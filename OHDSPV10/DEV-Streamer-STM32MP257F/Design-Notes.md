@@ -18,7 +18,7 @@ Reference design: ST **MB1936** (the STM32MP257F-EV1 motherboard, the Altium pro
 | USB host | USBH_HS (USB 2.0 HS) → USB-A with a current-limited power switch |
 | USB device | USB3DR in device mode (USB 2.0 lines only) → USB-C with 5.1 kΩ CC pull-downs. Also used for DFU flashing (STM32CubeProgrammer) and can act as a USB audio gadget (UAC2). |
 | Audio | 3 × I2S headers, each with 4 data lines, MCLK, BCLK, LRCLK and a reset (pinout in §3) |
-| Control | 1 × I2C/SPI control header, matching V1 P506/P511 |
+| Control | 4 × SPI (2×6 boxed) + 4 × I2C (2×4 boxed) control headers, with the V1 CoreOne-xCORE200 pinout (§4a) |
 | Extras | SPDIF RX input (optional), master audio clock, UART console header, SWD/JTAG, boot-mode switch, reset and user buttons, LEDs |
 | Power | 5 V in → STPMIC25 (the "STPMIC2" on EV1) for all rails, including DDR4 VDD/VPP/VTT/VREF |
 | PCB | 6 layers, through vias only (0.2 mm drill / 0.4 mm pad), 0.09–0.1 mm track/gap under the BGA. These are EV1's rules, and JLC/PCBWay can build them. |
@@ -136,8 +136,7 @@ Generated from ST's pin database (`STM32_open_pin_data/mcu/STM32MP257FAIx.xml`).
 | Header resets | GPIO | PG14, PG15, PI6 (provisional) |
 | Audio clock in | AUDIOCLK | PF13 / L4 |
 | SPDIF in | SPDIFRX_IN0 | PI10 / G16 |
-| Control I2C | I2C1_SCL / SDA | PG13 / K5, PI1 / H6 (same pins as EV1) |
-| Control SPI | SPI4 SCK / MOSI / MISO / NSS | PD7, PD6, PJ15, PD5 |
+| Control headers | 4 × SPI + 4 × I2C | see §4a (replaces the single I2C1/SPI4 control header of the first pass) |
 | Console | USART2 TX / RX | PA4, PA8 (EV1) |
 | PMIC | I2C7 SCL / SDA | PD15, PD14 (EV1) |
 | Ethernet | ETH1 RGMII + MDIO, PHY reset, PHY interrupt | as EV1 (PA11–15, PC0–2, PF0–3, PH9–13); reset PJ9, interrupt PA12 |
@@ -148,9 +147,57 @@ Generated from ST's pin database (`STM32_open_pin_data/mcu/STM32MP257FAIx.xml`).
 | H2 clock-link option | SAI3_SCK_B / SAI3_FS_B | PC8 / PC4 (0 Ω to H2 BCLK/LRCLK, DNP) |
 | H3 slave clocks | I2S1_CK / I2S1_WS | PD11 / PD2 (0 Ω to H3 BCLK/LRCLK, fitted) |
 
-100 GPIO remain free after this allocation, including all of PZ and PK and most of PG, PI and PJ.
+About 65 GPIO remain free after this allocation and the §4a headers, including all of PZ and most of PK, PI and PJ.
 
 QSPI NOR is dropped; boot is from SD or eMMC. This frees PD0–PD7. EV1's ETH2/ETH3, PCIe, display, camera and FDCAN are not used.
+
+### 4a. SPI / I2C control headers (added 2026-12-11) – `KiCad-Project/Headers.kicad_sch`
+
+The pinout copies V1 CoreOne-xCORE200 (P405 SPI, P404 I2C) and uses boxed 2.54 mm headers (`CONN_DIL_2X6_BOX_1MM`, `CONN_DIL_2X4_BOX_1MM`).
+
+| Header | Pinout |
+|---|---|
+| SPI 2×6 | 1/3/5/7/9/11 GND · 2 MISO (33 Ω series) · 4 SCLK · 6 MOSI · 8 CS · 10 RST · 12 MUTE |
+| I2C 2×4 | 1/3/5/7 GND · 2 SDA · 4 SCL · 6 RST · 8 MUTE |
+
+| Ref | Bus | SCK / SCL | MOSI / SDA | MISO | NSS (CS) | RST |
+|---|---|---|---|---|---|---|
+| J301 | SPI2 | PB0 / C11 | PB2 / C10 | PB6 / C12 | PB3 / E10 | PG5 |
+| J302 | SPI4 | PA6 / V14 | PA5 / Y13 | PJ15 / K2 | PA9 / T12 | PG6 |
+| J303 | SPI5 | PB15 / AB4 | PG3 / W4 | PG4 / AA4 | PC11 / AB7 | PG7 |
+| J304 | SPI7 | PB13 / D19 | PG11 / J4 | PA2 / W13 | PI1 / H6 | PG8 |
+| J305 | I2C1 | PA3 / T14 | PJ10 / M3 | – | – | PG9 |
+| J306 | I2C3 | PC12 / Y7 | PG0 / W7 | – | – | PG10 |
+| J307 | I2C4 | PC6 / AA10 | PA1 / V15 | – | – | PG12 |
+| J308 | I2C5 | PH6 / AA14 | PH2 / V13 | – | – | PG13 |
+
+- **MUTE:** one shared GPIO, `CTRL_MUTE` on PI0, with a 10 k pull-up so external boards stay muted until Linux drives it. This matches V1's shared AUD_MUTE.
+- **RST:** one GPIO per header, active low, with a 10 k pull-up.
+- **Pull-ups:** each I2C has 2.2 k pull-ups on SDA and SCL to VDDIO. V1 fitted one on SDA only.
+- **NSS:** the hardware NSS pin is used as CS; it can be driven as a GPIO CS in the device tree.
+- **More headers if wanted:** SPI8 (PZ pins), I2C6 and I2C8 are also free.
+- **Still to confirm:** VDDIO is 3.3 V for these banks; external 5 V boards need level shifting.
+
+## 4b. DDR4 – `KiCad-Project/DDR.kicad_sch` (added 2026-12-11)
+
+- U201 is **MT40A1G16TB-062E IT:F** on byte lanes 0/1, with U1 unit 6 (the MPU DDR PHY) moved to this sheet from the root.
+- Every MPU-ball ↔ DDR-ball pairing was copied from EV1's U29, the chip on lanes 0/1. The ADDR/CMD swizzle, DQ bit swaps and DQS/DM lanes are ST's verified mapping. An exported-netlist check found all 49 signal nets identical to EV1's U27↔U29.
+- **Unused (no-connect, as on EV1):** DDR_A1/A6/A7/A16/A19. Lanes 2/3 (DQ16–31, DQM2/3, DQS2/3) are also left open for 16-bit mode; confirm this against ST's DDR guidelines (AN5726 or the current equivalent) before layout.
+- **Passives, all as EV1:**
+  - 24 × 56 Ω ADDR/CMD/control terminations to VTT_DDR.
+  - 100 Ω across CLK_P/N.
+  - 240 Ω 1 % ZQ on the DDR4 (R201) and on the MPU (R202).
+  - 10 k pull-down on DDR_RESETN.
+  - TP201 on the MPU's internal DDR_VREF ball.
+  - DDR4 VREFCA from the PMIC's REFDDR (VREF_DDR).
+  - DDR4 PAR and TEN tied to GND; ALERT_n NC.
+- **Decoupling (EV1's per-chip set):**
+  - VDD_DDR: 8 × 100 nF + 3 × 10 µF.
+  - VPP_DDR: 2 × 100 nF.
+  - VREF_DDR: 2 × 100 nF.
+  - VTT_DDR: 10 × 100 nF + 2 × 10 µF.
+  - The MPU's VDDQDDR/VDDA18DDR balls are in other units and will be decoupled on the MPU power sheet.
+- ERC on /DDR/ shows 0 violations.
 
 ## 5. Power
 
@@ -206,16 +253,17 @@ All parts used by this project now come from `kicad-libs-v10`. The project's lib
 | `OHDSP_V1_Converted/OHDSP_V1_Symbols.kicad_sym` | All 174 V1 symbols (`MyKiCadLibs-Lib.lib`), converted to KiCad 10 format with `kicad-cli sym upgrade`. Footprint fields now point at `OHDSP-V1-Footprints`. |
 | `OHDSP_PWR_V10/OHDSP_PWR_V10.kicad_sym` | The 90 V1 power symbols plus the V10 rails (VDDCPU, VDDCORE, VDD_DDR, VPP_DDR, VTT_DDR, VREF_DDR, VDDIO, VDDA1V8_AON, VDD3V3_USB, VDD_SDCARD, VDDIO_SDCARD, VDD_EMMC, VDD_LDO6, VIN_DC, VBAT). |
 | `OHDSP_IC_Power/OHDSP_IC_Power.kicad_sym` | **New:** STPMIC25APQR and ST1S40IPUR, with typed pins (power_in/out, open-collector, etc.) and MPN fields. |
+| `OHDSP_IC_Memory/OHDSP_IC_Memory.kicad_sym` | **New:** MT40A1G16TB-062E (DDR4 x16, 96 balls; the pin map was taken from EV1 and grouped address/command, DQ and power). |
 | `OHDSP_IC_MCUs/OHDSP_IC_MCUs.kicad_sym` | STM32MP257FAI3 (yours; review below). |
 | `Footprints/OHDSP-V1-Footprints.pretty` | All 192 V1 footprints converted with `kicad-cli fp upgrade`. |
-| `Footprints/OHDSP-ICs-Semis.pretty` | TFBGA436 (yours), plus **ST_VQFN-56-1EP_6.5x6.5mm_P0.4mm** (STPMIC25) and **ST_VFQFPN-8-1EP_4x4mm_P0.8mm** (ST1S40), both extracted from ST's EV1 production PCB. |
+| `Footprints/OHDSP-ICs-Semis.pretty` | TFBGA436 (yours), plus **ST_VQFN-56-1EP_6.5x6.5mm_P0.4mm** (STPMIC25) and **ST_VFQFPN-8-1EP_4x4mm_P0.8mm** (ST1S40), both extracted from ST's EV1 production PCB, plus **Micron_FBGA-96_7.5x13mm_P0.8mm** (DDR4, from EV1 U29). The extracted footprints now have F.CrtYd courtyards. |
 | `Footprints/OHDSP-Passives.pretty` | 0201–1206 R/C, Kemet B tantalum, 8 × 10.5 electrolytic, 1812 fuse and 0603 LED copied from KiCad 10 stock; Murata DFE201610E / DFE252012F and Würth WE-LQS 5040 inductors extracted from EV1. |
 
 Notes:
 
 - The V1 LED, Schottky and polarised-cap symbols use pin 1 = anode/+, which matches the V1 footprints (`SMD-0603-LED`, `DIODE-SMA/SMB`). Do not pair the V1 LED symbol with KiCad's stock `LED_0603_1608Metric`, which has pad 1 = cathode.
 - The STPMIC25 footprint keeps ST's eight unnumbered corner anchor pads and a 4.7 mm exposed pad with 100 % paste. Consider splitting the EP paste into windows before ordering a stencil.
-- More parts will be added the same way as each sheet is drawn: DDR4 MT40A1G16, RTL8211F, USB-A/C, RJ45, microSD and the clock buffer.
+- More parts will be added the same way as each sheet is drawn: RTL8211F, USB-A/C, RJ45, microSD and the clock buffer.
 
 ### Library review (done 2026-12-11)
 
@@ -239,5 +287,5 @@ Notes:
 ### Project fixes applied
 
 - `fp-lib-table` pointed to an absolute OneDrive path, and `sym-lib-table` pointed to a `KiCad-Libs` folder and an `OHDSPPwr-Lib` library that don't exist. Both tables now use `${KIPRJMOD}/../../../kicad-libs-v10/...` only (see §7).
-- ERC: the Power sheet has 0 violations. The only remaining violations are the 436 unconnected STM32MP257F pins on the root sheet.
+- ERC: Power, DDR and Headers sheets have 0 violations. The remaining items are the MPU pins still unwired on the root sheet (358) and 22 global labels whose MPU end is not wired yet. These clear when the MPU GPIO/power sheets are drawn.
 - Still to do: the PCB is set to 2 copper layers and must be changed to 6.

@@ -189,4 +189,14 @@
 		(solder_mask_margin 0.05)
 	)
 	(embedded_fonts no)
+	(fp_rect
+		(start -1.45 -1.15)
+		(end 1.45 1.15)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
 )

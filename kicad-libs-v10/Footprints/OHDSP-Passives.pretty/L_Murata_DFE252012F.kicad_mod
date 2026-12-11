@@ -173,4 +173,14 @@
 			(xyz -0 -0 0)
 		)
 	)
+	(fp_rect
+		(start -1.65 -1.40)
+		(end 1.65 1.40)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
 )

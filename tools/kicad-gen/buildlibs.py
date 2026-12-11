@@ -53,3 +53,24 @@ lib = header() + [pm, st1s40]
 os.makedirs(os.path.join(L, 'OHDSP_IC_Power'), exist_ok=True)
 open(os.path.join(L, 'OHDSP_IC_Power', 'OHDSP_IC_Power.kicad_sym'), 'w', encoding='utf8').write(dumps(lib) + '\n')
 print('power ICs ok')
+
+# ---------- memory ----------
+mt = {'A1': 'VDDQ', 'A2': 'VSSQ', 'A3': 'DQ8', 'A7': 'UDQS_c', 'A8': 'VSSQ', 'A9': 'VDDQ', 'B1': 'VPP', 'B2': 'VSS', 'B3': 'VDD', 'B7': 'UDQS_t', 'B8': 'DQ9', 'B9': 'VDD', 'C1': 'VDDQ', 'C2': 'DQ12', 'C3': 'DQ10', 'C7': 'DQ11', 'C8': 'DQ13', 'C9': 'VSSQ', 'D1': 'VDD', 'D2': 'VSSQ', 'D3': 'DQ14', 'D7': 'DQ15', 'D8': 'VSSQ', 'D9': 'VDDQ', 'E1': 'VSS', 'E2': 'UDM_n/UDBI_n', 'E3': 'VSSQ', 'E7': 'LDM_n/LDBI_n', 'E8': 'VSSQ', 'E9': 'VSS', 'F1': 'VSSQ', 'F2': 'VDDQ', 'F3': 'LDQS_c', 'F7': 'DQ1', 'F8': 'VDDQ', 'F9': 'ZQ', 'G1': 'VDDQ', 'G2': 'DQ0', 'G3': 'LDQS_t', 'G7': 'VDD', 'G8': 'VSS', 'G9': 'VDDQ', 'H1': 'VSSQ', 'H2': 'DQ4', 'H3': 'DQ2', 'H7': 'DQ3', 'H8': 'DQ5', 'H9': 'VSSQ', 'J1': 'VDD', 'J2': 'VDDQ', 'J3': 'DQ6', 'J7': 'DQ7', 'J8': 'VDDQ', 'J9': 'VDD', 'K1': 'VSS', 'K2': 'CKE', 'K3': 'ODT', 'K7': 'CK_t', 'K8': 'CK_c', 'K9': 'VSS', 'L1': 'VDD', 'L2': 'WE_n/A14', 'L3': 'ACT_n', 'L7': 'CS_n', 'L8': 'RAS_n/A16', 'L9': 'VDD', 'M1': 'VREFCA', 'M2': 'BG0', 'M3': 'A10/AP', 'M7': 'A12/BC_n', 'M8': 'CAS_n/A15', 'M9': 'VSS', 'N1': 'VSS', 'N2': 'BA0', 'N3': 'A4', 'N7': 'A3', 'N8': 'BA1', 'N9': 'TEN', 'P1': 'RESET_n', 'P2': 'A6', 'P3': 'A0', 'P7': 'A1', 'P8': 'A5', 'P9': 'ALERT_n', 'R1': 'VDD', 'R2': 'A8', 'R3': 'A2', 'R7': 'A9', 'R8': 'A7', 'R9': 'VPP', 'T1': 'VSS', 'T2': 'A11', 'T3': 'PAR', 'T7': 'NC', 'T8': 'A13', 'T9': 'VDD'}
+by = {v: k for k, v in mt.items() if not v.startswith(('VDD', 'VSS', 'VPP'))}
+def P_(name, t): return (by[name], name, t)
+left = [P_(f'A{i}' if i not in (10, 12) else {10: 'A10/AP', 12: 'A12/BC_n'}[i], I) for i in range(14)] + \
+       [P_('BA0', I), P_('BA1', I), P_('BG0', I), None, P_('WE_n/A14', I), P_('CAS_n/A15', I), P_('RAS_n/A16', I),
+        P_('ACT_n', I), P_('CS_n', I), P_('CKE', I), P_('ODT', I), P_('CK_t', I), P_('CK_c', I), None,
+        P_('RESET_n', I), P_('ALERT_n', OC), P_('PAR', I), P_('TEN', I), P_('ZQ', P), P_('VREFCA', PI), P_('NC', NC)]
+right = [P_(f'DQ{i}', B) for i in range(8)] + [P_('LDQS_t', B), P_('LDQS_c', B), P_('LDM_n/LDBI_n', B), None] + \
+        [P_(f'DQ{i}', B) for i in range(8, 16)] + [P_('UDQS_t', B), P_('UDQS_c', B), P_('UDM_n/UDBI_n', B)]
+top = [(k, v, PI) for k, v in sorted(mt.items()) if v == 'VDD'] + [(k, v, PI) for k, v in sorted(mt.items()) if v == 'VDDQ'] + \
+      [(k, v, PI) for k, v in sorted(mt.items()) if v == 'VPP']
+bottom = [(k, v, PI) for k, v in sorted(mt.items()) if v == 'VSS'] + [(k, v, PI) for k, v in sorted(mt.items()) if v == 'VSSQ']
+assert len(left) - 2 + len(right) - 1 + len(top) + len(bottom) == 96
+mem = ic('MT40A1G16TB-062E', left, right, bottom, top, footprint='OHDSP-ICs-Semis:Micron_FBGA-96_7.5x13mm_P0.8mm',
+         datasheet='https://www.micron.com/products/memory/dram-components/ddr4-sdram',
+         description='DDR4 SDRAM 16 Gb (1 G x16), FBGA-96 7.5x13 mm. Same 96-ball x16 pinout as MT40A512M16 (8 Gb).',
+         keywords='DDR4 SDRAM x16', fp_filters='*FBGA*96*', extra={'MPN': 'MT40A1G16TB-062E IT:F', 'Manufacturer': 'Micron'})
+open(os.path.join(L, 'OHDSP_IC_Memory', 'OHDSP_IC_Memory.kicad_sym'), 'w', encoding='utf8').write(dumps(header() + [mem]) + '\n') if os.makedirs(os.path.join(L, 'OHDSP_IC_Memory'), exist_ok=True) is None else None
+print('memory ok')
