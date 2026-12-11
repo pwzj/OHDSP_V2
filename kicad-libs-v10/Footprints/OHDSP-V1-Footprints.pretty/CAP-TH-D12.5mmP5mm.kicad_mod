@@ -1,0 +1,101 @@
+(footprint "CAP-TH-D12.5mmP5mm"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "C**"
+		(at -0.254 -6.985 0)
+		(layer "F.SilkS")
+		(uuid "f2f8504b-06dd-4b77-a686-cf84c14acf18")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "CAP-TH-D12.5mmP5mm"
+		(at 0 -4.953 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "b7d3115b-7969-4f5c-a74c-3aa84a7e83ec")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "79a5ba60-d8f5-4780-9607-98973b0d5efe")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "70c70bc0-3409-49e4-8934-be2b6a7c78a0")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -5.104 0.056)
+		(end -4.088 0.056)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "596b40f7-db4c-4a75-ae51-dd4d4622ca40")
+	)
+	(fp_line
+		(start -4.596 -0.452)
+		(end -4.596 0.564)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "df456714-85ff-42ce-b759-69382e8c0bf0")
+	)
+	(fp_circle
+		(center 0 0)
+		(end 6.25 0)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "065dd4e6-6c5e-4583-baf7-89b2ba12bc3e")
+	)
+	(pad "1" thru_hole circle
+		(at -2.5 0)
+		(size 2 2)
+		(drill 1)
+		(layers "*.Cu" "*.Mask" "F.SilkS")
+		(remove_unused_layers no)
+		(uuid "1a69ff9e-df25-46c4-bc83-efbc47ba583f")
+	)
+	(pad "2" thru_hole circle
+		(at 2.5 0)
+		(size 2 2)
+		(drill 1)
+		(layers "*.Cu" "*.Mask" "F.SilkS")
+		(remove_unused_layers no)
+		(uuid "6f07cac7-9742-468c-9294-179a40746ab1")
+	)
+	(embedded_fonts no)
+)

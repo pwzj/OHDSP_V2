@@ -1,0 +1,131 @@
+(footprint "CONN-SCREW-2WAY-7.5mm-7.62mm"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "VAL**"
+		(at 0 -6.2 0)
+		(layer "F.SilkS")
+		(uuid "5a2a9ea1-f5b1-4edc-ab90-b447fc92ac7e")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "CONN-SCREW-2WAY-7.5mm-7.62mm"
+		(at 0 5.9 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "77eba963-78bb-4615-afc0-50b902de6605")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "56fe1195-ad38-4695-9d96-89b9958b923f")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "cab2d431-fa19-48d0-b5cd-b3c0aa626ec6")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -7.6 -5.2)
+		(end -7.6 4.6)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "d5bd3906-0272-4e54-89a1-f780dd95b9ea")
+	)
+	(fp_line
+		(start -7.6 4.6)
+		(end 0.1 4.6)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "d39ac596-1729-43a1-9b80-58e40b48a6f7")
+	)
+	(fp_line
+		(start 0 4.6)
+		(end 7.6 4.6)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "e0a40b2c-9d8a-456d-9b7b-fbc44bcea64b")
+	)
+	(fp_line
+		(start 7.6 -5.2)
+		(end -7.6 -5.2)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "64a4afd1-3e72-4d26-b644-aaea86aba5bd")
+	)
+	(fp_line
+		(start 7.6 4.6)
+		(end 7.6 -5.2)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "cc8a3c2f-d142-4dd6-867f-dcc63fc0b1a7")
+	)
+	(fp_text user "Front"
+		(at -0.1 3.6 0)
+		(layer "F.SilkS")
+		(uuid "d37ce9da-4687-4181-807e-0741ec77c5fc")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole circle
+		(at -3.77 0)
+		(size 3 3)
+		(drill 1.8)
+		(layers "*.Cu" "*.Mask" "F.SilkS")
+		(remove_unused_layers no)
+		(uuid "7f57f36b-ed19-4dc8-9f5d-c232365a6e42")
+	)
+	(pad "2" thru_hole circle
+		(at 3.77 0)
+		(size 3 3)
+		(drill 1.8)
+		(layers "*.Cu" "*.Mask" "F.SilkS")
+		(remove_unused_layers no)
+		(uuid "3b1d1f39-581f-40c4-987f-f095644bdfa5")
+	)
+	(embedded_fonts no)
+)
