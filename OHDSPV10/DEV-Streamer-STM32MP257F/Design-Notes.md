@@ -199,6 +199,68 @@ The pinout copies V1 CoreOne-xCORE200 (P405 SPI, P404 I2C) and uses boxed 2.54 m
   - The MPU's VDDQDDR/VDDA18DDR balls are in other units and will be decoupled on the MPU power sheet.
 - ERC on /DDR/ shows 0 violations.
 
+## 4c. MPU power – `KiCad-Project/MPU_Power.kicad_sch` (added 2026-12-11)
+
+U1 unit 7 (all 109 supply and ground balls) moved here from the root sheet. Every ball is on the same rail as EV1's U27; an exported-netlist check found 0 mismatches.
+
+| MPU supply | Rail |
+|---|---|
+| VDDCPU (7), VDDCORE (7), VDDGPU (6) | VDDCPU, VDDCORE, VDDGPU (PMIC BUCK1–3) |
+| VDDDSI, VDDLVDS, VDDCSI | VDDCORE (unused PHYs, powered as on EV1) |
+| VDD (6), VDDIO3, VDDIO4 | VDDIO |
+| VDDIO1 | VDDIO_SDCARD (SDMMC1, 3.3/1.8 V switchable) |
+| VDDIO2 | +1V8 (SDMMC2 eMMC bank) |
+| VDDQDDR (8) | VDD_DDR |
+| VDDA18 USB/COMBOPHY/DSI/LVDS/CSI/DDR/PLL1-3 | +1V8 |
+| VDDA18AON | VDDA1V8_AON |
+| VDDA18ADC | +1V8 via R401 0R (2.2 µF + 100 nF) |
+| VREF+ / VREF- | +1V8 via R402 0R (1 µF + 100 nF) / GND |
+| VDD33USB, VDD33UCPD | VDD3V3_USB via R403 0R (100 nF) |
+| VDDCOMBOPHY, VDDCOMBOPHYTX, VDDPCIECLK | VDDCORE via R404 0R 0603 (3 × 100 nF). Still needed for USB3DR even in HS-only mode. |
+| V08CAP | 4.7 µF only |
+| VBAT | BAT54C diode-OR: VDDIO via R405 0R, and an optional coin cell or supercap on J401 (DNP) via 20 Ω / 2.2 µF, as EV1 CN12 |
+
+- **Decoupling (EV1 Power_MPU set, 0201):**
+  - VDDCPU: 7 × 1 µF.
+  - VDDCORE: 6 × 1 µF + 3 × 100 nF.
+  - VDDGPU: 6 × 1 µF.
+  - VDDIO: 5 × 1 µF + 2 × 100 nF.
+  - VDD_DDR: 8 × 1 µF.
+  - +1V8: 8 × 100 nF.
+  - VDDA1V8_AON and VDDIO_SDCARD: 1 × 100 nF each.
+  - Place these on the underside, under the BGA.
+- **New library parts:** `OHDSP_Discretes:BAT54C` (from KiCad 10 stock; pins 1/2 anodes, 3 common cathode) and `OHDSP-ICs-Semis:SOT-23-3`.
+
+## 4d. MPU system – `KiCad-Project/MPU_System.kicad_sch` (added 2026-12-11)
+
+U1 unit 10 moved here from the root sheet. The circuits copy EV1's `MP257_18x18` and `Peripherals` sheets.
+
+- **HSE 40 MHz (X501):** a 1.8 V SPXO, NDK NZ1612SH (1.6 × 1.2 mm), feeding OSC_IN (HSE_IN).
+  - VDD comes from VDDA1V8_AON through 10 Ω, with 10 nF decoupling.
+  - EN is pulled to PWR_ON through 10 k, so the oscillator runs only while the PMIC has the MPU powered.
+  - OSC_OUT goes to GND through 1 k.
+  - EV1's pads also take a 4-pad crystal. That option (R503 0 Ω plus C501/C502 6.8 pF) is drawn DNP.
+  - The NDK MPN carries an ST-specific suffix. Check its availability, or use any 1.8 V CMOS 40 MHz SPXO in the same 1.6 × 1.2 mm 4-pad package.
+- **LSE 32.768 kHz (X502):** NX2012SA crystal with 2 × 6.8 pF, and 0 Ω in series on OSC32_OUT, as EV1.
+- **Reset and PMIC control:**
+  - NRST has SW502 (tact switch), 10 nF, and a link to the debug header.
+  - NRSTC1MS has 10 k to VDDIO and 10 k to PWR_CPU_ON.
+  - PWR_ON, PWR_CPU_ON, NRST and NRSTC1MS now join the Power sheet's 0 Ω links to the STPMIC25.
+  - PDR_ON is tied to VDDA1V8_AON.
+  - PWR_LP and NJTRST go to test points TP501 and TP502.
+- **Boot:** SW501, a 4-way DIP switch (Grayhill 76SB04ST footprint-compatible), pulls BOOT0–3 to VDDIO through 1 k when ON. They are low when OFF (internal pull-downs).
+  - Take the switch settings for SD, eMMC and USB/UART (DFU) boot from RM0457's boot table and copy them onto the silkscreen.
+- **Debug:** J501, the ARM Cortex 10-pin SWD/JTAG header (1.27 mm SMD, Samtec FTSH-105).
+  - Pinout: 1 VDDIO, 2 SWDIO/TMS, 4 SWCLK/TCK, 6 SWO/TDO, 8 TDI, 10 NRST; 3/5/9 GND.
+  - Pin 7 is left as the key (NC). EV1 tied it to SWCLK.
+- **Console:** J502, 3-pin 2.54 mm: 1 GND, 2 USART2_TX (PA4, from MPU), 3 USART2_RX (PA8, to MPU), with a 10 k pull-up on RX. EV1 routes this UART to its on-board ST-LINK instead.
+- **Still to connect on a GPIO sheet:** WAKEUPn → PC13, PMIC_INTn → PA0, and USART2 TX/RX → PA4/PA8.
+- **New library parts:**
+  - `OHDSP_Discretes:SW_DIP_x04` (KiCad stock).
+  - Footprints `Oscillator_NDK_NZ1612SH_1.6x1.2mm` and `Crystal_NDK_NX2012SA_2.0x1.2mm`, extracted from the EV1 PCB.
+  - New footprint library `OHDSP-Electromech.pretty` (KiCad stock copies): the 2×5 1.27 mm SMD header and the 4-way DIP switch.
+  - The V1 `XTAL-OSC-4PIN` symbol already matches the NZ1612SH pinout (1 EN, 2 GND, 3 OUT, 4 VDD).
+
 ## 5. Power
 
 **Implemented in `KiCad-Project/Power.kicad_sch`.** It is ERC-clean, and an exported netlist was checked against the generator's connection list (253 pin connections, 52 nets). The circuit is EV1's `Power_PMIC`, simplified as follows:
@@ -254,7 +316,9 @@ All parts used by this project now come from `kicad-libs-v10`. The project's lib
 | `OHDSP_PWR_V10/OHDSP_PWR_V10.kicad_sym` | The 90 V1 power symbols plus the V10 rails (VDDCPU, VDDCORE, VDD_DDR, VPP_DDR, VTT_DDR, VREF_DDR, VDDIO, VDDA1V8_AON, VDD3V3_USB, VDD_SDCARD, VDDIO_SDCARD, VDD_EMMC, VDD_LDO6, VIN_DC, VBAT). |
 | `OHDSP_IC_Power/OHDSP_IC_Power.kicad_sym` | **New:** STPMIC25APQR and ST1S40IPUR, with typed pins (power_in/out, open-collector, etc.) and MPN fields. |
 | `OHDSP_IC_Memory/OHDSP_IC_Memory.kicad_sym` | **New:** MT40A1G16TB-062E (DDR4 x16, 96 balls; the pin map was taken from EV1 and grouped address/command, DQ and power). |
+| `OHDSP_Discretes/OHDSP_Discretes.kicad_sym` | **New:** BAT54C (SOT-23-3). |
 | `OHDSP_IC_MCUs/OHDSP_IC_MCUs.kicad_sym` | STM32MP257FAI3 (yours; review below). |
+| `Footprints/OHDSP-Electromech.pretty` | **New:** connectors and switches copied from KiCad 10 stock (2×5 1.27 mm SMD header, 4-way DIP switch). |
 | `Footprints/OHDSP-V1-Footprints.pretty` | All 192 V1 footprints converted with `kicad-cli fp upgrade`. |
 | `Footprints/OHDSP-ICs-Semis.pretty` | TFBGA436 (yours), plus **ST_VQFN-56-1EP_6.5x6.5mm_P0.4mm** (STPMIC25) and **ST_VFQFPN-8-1EP_4x4mm_P0.8mm** (ST1S40), both extracted from ST's EV1 production PCB, plus **Micron_FBGA-96_7.5x13mm_P0.8mm** (DDR4, from EV1 U29). The extracted footprints now have F.CrtYd courtyards. |
 | `Footprints/OHDSP-Passives.pretty` | 0201–1206 R/C, Kemet B tantalum, 8 × 10.5 electrolytic, 1812 fuse and 0603 LED copied from KiCad 10 stock; Murata DFE201610E / DFE252012F and Würth WE-LQS 5040 inductors extracted from EV1. |
@@ -287,5 +351,5 @@ Notes:
 ### Project fixes applied
 
 - `fp-lib-table` pointed to an absolute OneDrive path, and `sym-lib-table` pointed to a `KiCad-Libs` folder and an `OHDSPPwr-Lib` library that don't exist. Both tables now use `${KIPRJMOD}/../../../kicad-libs-v10/...` only (see §7).
-- ERC: Power, DDR and Headers sheets have 0 violations. The remaining items are the MPU pins still unwired on the root sheet (358) and 22 global labels whose MPU end is not wired yet. These clear when the MPU GPIO/power sheets are drawn.
+- ERC: the Power, DDR, Headers, MPU_Power and MPU_System sheets have 0 violations. The remaining items are the MPU pins still unwired on the root sheet (230: the GPIO and PHY units) and 19 global labels (SPI/I2C headers, USART2, PMIC_INTn, WAKEUPn) whose GPIO end is not wired yet. These clear when the GPIO sheet is drawn.
 - Still to do: the PCB is set to 2 copper layers and must be changed to 6.

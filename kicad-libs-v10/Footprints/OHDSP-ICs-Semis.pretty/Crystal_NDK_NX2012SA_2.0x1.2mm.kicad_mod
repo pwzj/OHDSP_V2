@@ -1,0 +1,158 @@
+(footprint "Crystal_NDK_NX2012SA_2.0x1.2mm"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Extracted from ST MB1936 (STM32MP257F-EV1) PCB, X1")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 -1.82 90)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "9c60a193-58f3-4cf8-abb6-0330e2c129f5")
+		(effects
+			(font
+				(face "Arial")
+				(size 0.756 0.756)
+				(thickness 0.254)
+			)
+		)
+		(render_cache "X1" 0
+			(polygon
+				(pts
+					(xy 138.334967 105.06734)
+					(xy 138.627772 104.67164)
+					(xy 138.369542 104.308069)
+					(xy 138.488871 104.308069)
+					(xy 138.626202 104.502272)
+					(xy 138.687182 104.595196)
+					(xy 138.714177 104.553876)
+					(xy 138.747054 104.508965)
+					(xy 138.899435 104.308069)
+					(xy 139.008377 104.308069)
+					(xy 138.742438 104.665962)
+					(xy 139.029057 105.06734)
+					(xy 138.905112 105.06734)
+					(xy 138.714556 104.797246)
+					(xy 138.681504 104.746653)
+					(xy 138.645313 104.803432)
+					(xy 138.455265 105.06734)
+				)
+			)
+			(polygon
+				(pts
+					(xy 139.429696 105.06734)
+					(xy 139.336726 105.06734)
+					(xy 139.336726 104.473421)
+					(xy 139.299732 104.5042)
+					(xy 139.248695 104.537632)
+					(xy 139.194986 104.566693)
+					(xy 139.150832 104.585779)
+					(xy 139.150832 104.497148)
+					(xy 139.201395 104.470249)
+					(xy 139.246697 104.440329)
+					(xy 139.287148 104.407409)
+					(xy 139.32426 104.370425)
+					(xy 139.351251 104.336471)
+					(xy 139.369778 104.305114)
+					(xy 139.429696 104.305114)
+				)
+			)
+		)
+	)
+	(property "Value" "Crystal_NDK_NX2012SA_2.0x1.2mm"
+		(at 0 1.82 90)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "7b353f89-69ac-4178-b507-8ecd2677aa97")
+		(effects
+			(font
+				(size 1.524 1.524)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f70c5d87-2d86-45c3-ba80-79d4ca4076d0")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "60235978-98ae-43e0-850f-1cac38748b57")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start 1.05 0.75)
+		(end -1.05 0.75)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 0.125 0.55)
+		(end -0.125 0.55)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 0.125 -0.55)
+		(end -0.125 -0.55)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 1.05 -0.75)
+		(end -1.05 -0.75)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(pad "1" smd rect
+		(at -0.75 0)
+		(size 1 1.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.05)
+	)
+	(pad "2" smd rect
+		(at 0.75 0)
+		(size 1 1.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.05)
+	)
+	(embedded_fonts no)
+	(fp_rect
+		(start -1.50 -0.90)
+		(end 1.50 0.90)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
+)

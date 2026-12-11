@@ -5,4 +5,5 @@
 	(lib (name "OHDSP_PWR_V10") (type "KiCad") (uri "${KIPRJMOD}/../../../kicad-libs-v10/OHDSP_PWR_V10/OHDSP_PWR_V10.kicad_sym") (options "") (descr "Power rail symbols"))
 	(lib (name "OHDSP_V1_Symbols") (type "KiCad") (uri "${KIPRJMOD}/../../../kicad-libs-v10/OHDSP_V1_Converted/OHDSP_V1_Symbols.kicad_sym") (options "") (descr "OHDSP V1 symbols converted to KiCad 10"))
 	(lib (name "OHDSP_IC_Memory") (type "KiCad") (uri "${KIPRJMOD}/../../../kicad-libs-v10/OHDSP_IC_Memory/OHDSP_IC_Memory.kicad_sym") (options "") (descr "DRAM / flash"))
+	(lib (name "OHDSP_Discretes") (type "KiCad") (uri "${KIPRJMOD}/../../../kicad-libs-v10/OHDSP_Discretes/OHDSP_Discretes.kicad_sym") (options "") (descr "Diodes, transistors"))
 )

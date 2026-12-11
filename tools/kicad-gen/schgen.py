@@ -147,13 +147,24 @@ class Sheet:
         x, y = self.symbol(lib_id, ref, x, y, value=value, fields=fields, dnp=dnp, unit=unit)
         pins = self.lib.pins(lib_id, unit)
         # group adjacent pins on the same side sharing a power net -> one bus + one symbol
-        groups = {}
-        for num, net in conns.items():
-            if net in self.power_nets and bus:
-                px, py, prot, _, _ = pins[str(num)]
-                groups.setdefault((prot, net), []).append((px, py, str(num)))
+        # Only unbroken runs are bussed: a pin of another net between two pins ends the run,
+        # otherwise the bus wire would pass over (and short to) that pin's stub.
+        groups = []
+        if bus:
+            cn = {str(k): v for k, v in conns.items()}
+            for prot in {v[2] for v in pins.values()}:
+                side = sorted((k for k, v in pins.items() if v[2] == prot),
+                              key=lambda k: (pins[k][0], -pins[k][1]))
+                run, rnet = [], None
+                for k in side + [None]:
+                    net = cn.get(k) if k else None
+                    if k and net in self.power_nets and net == rnet:
+                        run.append(k); continue
+                    if len(run) > 1:
+                        groups.append((prot, rnet, [(pins[n][0], pins[n][1], n) for n in run]))
+                    run, rnet = ([k], net) if k and net in self.power_nets else ([], None)
         bussed = set()
-        for (prot, net), pts in groups.items():
+        for prot, net, pts in groups:
             if len(pts) < 2:
                 continue
             dx, dy = OUT[prot]
@@ -172,6 +183,10 @@ class Sheet:
                 mx, my = ends[len(ends) // 2]
                 self.wire(mx, my, mx, my + dy * 2.54)
                 self.power(net, mx, my + dy * 2.54, 0 if (gnd and dy > 0) or (not gnd and dy < 0) else 180)
+            elif side_labels:   # left/right column on an IC: one global label off the middle of the bus
+                mx, my = ends[(len(ends) - 1) // 2]
+                self.wire(mx, my, mx + dx * 2.54, my)
+                self.label(net, mx + dx * 2.54, my, 0 if dx > 0 else 180, glob=True)
             else:    # left/right column: symbol on top end (rail) or bottom end (GND)
                 ex_, ey_ = ends[-1] if gnd else ends[0]
                 self.power(net, ex_, ey_, 0)
