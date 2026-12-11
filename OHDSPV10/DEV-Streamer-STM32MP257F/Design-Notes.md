@@ -133,21 +133,29 @@ Generated from ST's pin database (`STM32_open_pin_data/mcu/STM32MP257FAIx.xml`).
 | H3 SD1 (out) | I2S1_SDO | PI5 / H5 |
 | H3 SD2 (in) | I2S3_SDI | PB10 / A11 |
 | H3 SD3 (in) | I2S1_SDI | PF12 / K3 |
-| Header resets | GPIO | PG14, PG15, PI6 (provisional) |
+| Header resets | GPIO | I2S_H1/H2/H3_RSTn on PG14, PG15, PI6 |
 | Audio clock in | AUDIOCLK | PF13 / L4 |
 | SPDIF in | SPDIFRX_IN0 | PI10 / G16 |
 | Control headers | 4 × SPI + 4 × I2C | see §4a (replaces the single I2C1/SPI4 control header of the first pass) |
 | Console | USART2 TX / RX | PA4, PA8 (EV1) |
 | PMIC | I2C7 SCL / SDA | PD15, PD14 (EV1) |
-| Ethernet | ETH1 RGMII + MDIO, PHY reset, PHY interrupt | as EV1 (PA11–15, PC0–2, PF0–3, PH9–13); reset PJ9, interrupt PA12 |
+| Ethernet | ETH1 RGMII + MDIO, PHY reset, PHY interrupt | as EV1 PCB: TX_CTL PA13, GTX_CLK PC0, TXD0–3 PA15/PC1/PH10/PH11, RX_CTL PA11, RX_CLK PA14, RXD0–3 PF1/PC2/PH12/PH13, CLK125 PH9, ETH1_CLK PF3, MDC PF0, MDIO PF2, PHY_INTn PA12, PHY_RSTn PJ9 |
 | SD card | SDMMC1 | PE0–PE5 (VDDIO1, switchable 3.3/1.8 V) |
 | eMMC | SDMMC2 | PE6–PE15 (VDDIO2) |
-| SD card detect | GPIO | move from PD9, which is now H1 SD0, to a free pin |
+| SD card detect | GPIO | SD_DETECTn on PD12 (EV1 used PD9, now H1 SD0) |
+| PMIC interrupt / wake | GPIO | PMIC_INTn PA0, WAKEUPn PC13 (EV1) |
+| USB | GPIO | USB_VBUS_SENSE PF10 (EV1), USBH_PWR_EN PJ3, USBH_OCn PJ4 |
+| Master-clock select | GPIO | MCLK_SEL PI4 (22.5792 / 24.576 MHz) |
+| LEDs / button | GPIO | LED_STATUS PJ0, LED_USER PJ1, USER_BTNn PJ2 |
 | H1 clock-link option | SAI4_SCK_A / SAI4_FS_A | PK2 / PK4 (0 Ω to H1 BCLK/LRCLK, DNP) |
 | H2 clock-link option | SAI3_SCK_B / SAI3_FS_B | PC8 / PC4 (0 Ω to H2 BCLK/LRCLK, DNP) |
 | H3 slave clocks | I2S1_CK / I2S1_WS | PD11 / PD2 (0 Ω to H3 BCLK/LRCLK, fitted) |
 
-About 65 GPIO remain free after this allocation and the §4a headers, including all of PZ and most of PK, PI and PJ.
+**Drawn in `KiCad-Project/MPU_GPIO.kicad_sch` (2026-12-11).** `tools/kicad-gen/gpio_alloc.py` is the single source of this table: 113 pins, each alternate function checked against ST's pin data, no duplicates. Every allocated pin has a global label; unused pins have no-connect flags.
+
+Bank supplies: VDD, VDDIO3 (port D) and VDDIO4 (port B) are on VDDIO = 3.3 V; VDDIO1 (PE0–5) is VDDIO_SDCARD; VDDIO2 (PE6–15) is 1.8 V for eMMC.
+
+**59 GPIO free:** PA7 PB4 PB9 PB12 PB14 PC3 PC5 PC9 PC10 PD0 PD5 PD6 PD7 PD13 PF4 PF5 PF6 PF8 PF9 PF11 PF14 PF15 PG1 PH3 PH4 PH5 PH7 PH8 PI2 PI3 PI7 PI8 PI9 PI11 PI12 PI13 PI14 PI15 PJ5 PJ6 PJ7 PJ8 PJ14 PK0 PK1 PK3 PK5 PK6 PK7 PZ0–PZ9.
 
 QSPI NOR is dropped; boot is from SD or eMMC. This frees PD0–PD7. EV1's ETH2/ETH3, PCIe, display, camera and FDCAN are not used.
 
@@ -254,7 +262,6 @@ U1 unit 10 moved here from the root sheet. The circuits copy EV1's `MP257_18x18`
   - Pinout: 1 VDDIO, 2 SWDIO/TMS, 4 SWCLK/TCK, 6 SWO/TDO, 8 TDI, 10 NRST; 3/5/9 GND.
   - Pin 7 is left as the key (NC). EV1 tied it to SWCLK.
 - **Console:** J502, 3-pin 2.54 mm: 1 GND, 2 USART2_TX (PA4, from MPU), 3 USART2_RX (PA8, to MPU), with a 10 k pull-up on RX. EV1 routes this UART to its on-board ST-LINK instead.
-- **Still to connect on a GPIO sheet:** WAKEUPn → PC13, PMIC_INTn → PA0, and USART2 TX/RX → PA4/PA8.
 - **New library parts:**
   - `OHDSP_Discretes:SW_DIP_x04` (KiCad stock).
   - Footprints `Oscillator_NDK_NZ1612SH_1.6x1.2mm` and `Crystal_NDK_NX2012SA_2.0x1.2mm`, extracted from the EV1 PCB.
@@ -351,5 +358,5 @@ Notes:
 ### Project fixes applied
 
 - `fp-lib-table` pointed to an absolute OneDrive path, and `sym-lib-table` pointed to a `KiCad-Libs` folder and an `OHDSPPwr-Lib` library that don't exist. Both tables now use `${KIPRJMOD}/../../../kicad-libs-v10/...` only (see §7).
-- ERC: the Power, DDR, Headers, MPU_Power and MPU_System sheets have 0 violations. The remaining items are the MPU pins still unwired on the root sheet (230: the GPIO and PHY units) and 19 global labels (SPI/I2C headers, USART2, PMIC_INTn, WAKEUPn) whose GPIO end is not wired yet. These clear when the GPIO sheet is drawn.
+- ERC: all six drawn sheets (Power, DDR, Headers, MPU_Power, MPU_System, MPU_GPIO) have 0 violations. Remaining: 56 unconnected pins in the MPU's high-speed units on the root sheet (DSI, LVDS, CSI, PCIe/USB PHY), and 74 GPIO labels for the sheets not drawn yet (Ethernet, I2S/audio clock, SD/eMMC, USB, LEDs/button).
 - Still to do: the PCB is set to 2 copper layers and must be changed to 6.
