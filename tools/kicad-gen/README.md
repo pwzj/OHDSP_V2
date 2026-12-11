@@ -12,6 +12,8 @@ Scripts used to build the V10 libraries and the Streamer Power sheet. Run them w
 - `m2_sheet.py <repo root>` regenerates `PCIe_M2.kicad_sch` (U1 unit 5: PCIe Gen2 x1 to an M.2 Key E socket, DSC557 refclk, USB PHY bias resistors), removes unit 5 from the root and adds the sheet symbol once. Same overwrite warning.
 - `rootsheet.py` is the shared helper that adds sub-sheet symbols to the root.
 - `stocklibs.py <kicad-libs-v10>` copies the KiCad 10 stock parts used here into `OHDSP_Discretes`, `OHDSP_Connectors` and the footprint libraries (flattening `extends`), and builds the eMMC and DSC557 symbols. It needs KiCad 10 installed at the default path.
+- `eth_sheet.py`, `audio_sheet.py`, `usb_sheet.py`, `pi_sheet.py`, `unused_sheet.py` `<repo root>` regenerate Ethernet, Audio, USB_UI, Pi_Header and MPU_Video_Unused (the last also removes U1 units 4/8/9 from the root). Same overwrite warning.
+- `rootlayout.py <repo root>` sets the root sheet to A3 and places all sheet symbols on a grid in page order. Run it after adding a sheet.
 - `gpio_sheet.py <repo root>` regenerates `MPU_GPIO.kicad_sch` from `gpio_alloc.py` (the single source of the pin allocation; every AF is checked against ST pin data before use). Unused pins get no-connects. Removes U1 units 1-3 from the root and adds the sheet symbol once. Same overwrite warning.
 - `schgen.py` `bus=True` only joins unbroken runs of same-rail pins (fixed 2026-12-11: earlier versions could bus past a pin of another rail and short it).
 - `verify.py power_expected.json` checks a netlist exported to `pwr.net` (`kicad-cli sch export netlist --format kicadsexpr`) against the generator's intended connections.

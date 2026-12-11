@@ -61,4 +61,14 @@ ALLOC = {
     'PI11': ('M2_UART_TX', 'UART8_TX'), 'PF11': ('M2_UART_RX', 'UART8_RX'),
     'PF9': ('M2_UART_RTS', 'UART8_RTS'), 'PB12': ('M2_UART_CTS', 'UART8_CTS'),
     'PI8': ('EMMC_RSTn', None),
+    # ---- Raspberry Pi 40-pin header (Pi_Header sheet); PCM shares H3 via 0R links
+    'PZ3': ('PI_SDA', 'I2C8_SDA'), 'PZ4': ('PI_SCL', 'I2C8_SCL'),
+    'PI2': ('PI_ID_SD', None), 'PI3': ('PI_ID_SC', None),
+    'PK5': ('PI_TXD', 'USART1_TX'), 'PK7': ('PI_RXD', 'USART1_RX'),
+    'PZ7': ('PI_MOSI', 'SPI8_MOSI'), 'PZ8': ('PI_MISO', 'SPI8_MISO'), 'PZ5': ('PI_SCLK', 'SPI8_SCK'),
+    'PZ6': ('PI_CE0', 'SPI8_NSS'), 'PZ2': ('PI_CE1', None),
+    'PI7': ('PI_PWM0', 'TIM3_CH2'), 'PB9': ('PI_PWM1', 'TIM10_CH1'), 'PF14': ('PI_GPCLK0', 'TIM3_CH4'),
+    'PI12': ('PI_GPIO5', None), 'PI13': ('PI_GPIO6', None), 'PI15': ('PI_GPIO16', None), 'PK0': ('PI_GPIO17', None),
+    'PH7': ('PI_GPIO22', None), 'PK3': ('PI_GPIO23', None), 'PK6': ('PI_GPIO24', None), 'PJ6': ('PI_GPIO25', None),
+    'PJ7': ('PI_GPIO26', None), 'PK1': ('PI_GPIO27', None),
 }

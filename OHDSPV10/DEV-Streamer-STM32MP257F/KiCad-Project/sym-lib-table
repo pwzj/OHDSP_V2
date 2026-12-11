@@ -8,4 +8,5 @@
 	(lib (name "OHDSP_Discretes") (type "KiCad") (uri "${KIPRJMOD}/../../../kicad-libs-v10/OHDSP_Discretes/OHDSP_Discretes.kicad_sym") (options "") (descr "Diodes, transistors"))
 	(lib (name "OHDSP_Connectors") (type "KiCad") (uri "${KIPRJMOD}/../../../kicad-libs-v10/OHDSP_Connectors/OHDSP_Connectors.kicad_sym") (options "") (descr "Connectors (microSD, M.2)"))
 	(lib (name "OHDSP_IC_Clock") (type "KiCad") (uri "${KIPRJMOD}/../../../kicad-libs-v10/OHDSP_IC_Clock/OHDSP_IC_Clock.kicad_sym") (options "") (descr "Clock generators"))
+	(lib (name "OHDSP_IC_Interface") (type "KiCad") (uri "${KIPRJMOD}/../../../kicad-libs-v10/OHDSP_IC_Interface/OHDSP_IC_Interface.kicad_sym") (options "") (descr "Interface ICs (Ethernet PHY)"))
 )

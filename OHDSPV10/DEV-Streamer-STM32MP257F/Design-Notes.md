@@ -153,12 +153,13 @@ Generated from ST's pin database (`STM32_open_pin_data/mcu/STM32MP257FAIx.xml`).
 | M.2 PCIe sideband | PCIE_CLKREQN AF / GPIO | CLKREQn PA7 (AF), PERSTn PJ8, WAKEn PH5, W_DISABLE1n PJ14, W_DISABLE2n PJ5 |
 | M.2 Bluetooth UART | UART8 TX / RX / RTS / CTS | PI11 / PF11 / PF9 / PB12 |
 | eMMC reset | GPIO (open-drain) | EMMC_RSTn PI8, pulled to +1V8 on the Storage sheet |
+| Pi header | I2C8 / USART1 / SPI8 / TIM3 / TIM10 / GPIO | see §4g (24 pins) |
 
-**Drawn in `KiCad-Project/MPU_GPIO.kicad_sch` (2026-12-11).** `tools/kicad-gen/gpio_alloc.py` is the single source of this table: 123 pins, each alternate function checked against ST's pin data, no duplicates. Every allocated pin has a global label; unused pins have no-connect flags.
+**Drawn in `KiCad-Project/MPU_GPIO.kicad_sch` (2026-12-11).** `tools/kicad-gen/gpio_alloc.py` is the single source of this table: 147 pins, each alternate function checked against ST's pin data, no duplicates. Every allocated pin has a global label; unused pins have no-connect flags.
 
 Bank supplies: VDD, VDDIO3 (port D) and VDDIO4 (port B) are on VDDIO = 3.3 V; VDDIO1 (PE0–5) is VDDIO_SDCARD; VDDIO2 (PE6–15) is 1.8 V for eMMC.
 
-**49 GPIO free:** PB4 PB9 PB14 PC3 PC5 PC9 PC10 PD0 PD5 PD6 PD7 PD13 PF4 PF5 PF6 PF8 PF14 PF15 PG1 PH3 PH4 PH7 PH8 PI2 PI3 PI7 PI9 PI12 PI13 PI14 PI15 PJ6 PJ7 PK0 PK1 PK3 PK5 PK6 PK7 PZ0–PZ9.
+**25 GPIO free:** PB4 PB14 PC3 PC5 PC9 PC10 PD0 PD5 PD6 PD7 PD13 PF4 PF5 PF6 PF8 PF15 PG1 PH3 PH4 PH8 PI9 PI14 PZ0 PZ1 PZ9.
 
 QSPI NOR is dropped; boot is from SD or eMMC. This frees PD0–PD7. EV1's ETH2/ETH3, display, camera and FDCAN are not used.
 
@@ -317,28 +318,78 @@ U1 unit 10 moved here from the root sheet. The circuits copy EV1's `MP257_18x18`
   - A 2230 card needs about 22 × 36 mm of board, plus an antenna cable route to the board edge.
 - Suitable cards are PCIe Wi-Fi with mainline Linux drivers, e.g. Intel AX210 (BT over USB only, so Wi-Fi only here) or NXP 88W8997 / AW-CM276 modules (PCIe + UART BT).
 
-## 4g. Raspberry Pi 40-pin header – feasibility (proposal, not drawn)
+## 4g. Raspberry Pi 40-pin header – `KiCad-Project/Pi_Header.kicad_sch` (added 2026-12-11)
 
-All Pi header functions fit on the 49 remaining free pins, mostly on dedicated alternate functions:
+J1101 is a 2 × 20 2.54 mm header with the Raspberry Pi pinout and 3.3 V logic. Pi functions map to these pins:
 
 | Pi pin (BCM) | Function | STM32MP257F pin |
 |---|---|---|
-| 3 / 5 (GPIO2/3) | I2C SDA / SCL | PZ3 / PZ4 (I2C8) |
-| 27 / 28 (GPIO0/1) | ID EEPROM SDA / SCL | PI2 / PI3 (i2c-gpio; no spare I2C block) |
+| 3 / 5 (GPIO2/3) | I2C SDA / SCL, 1K8 pull-ups | PZ3 / PZ4 (I2C8) |
+| 27 / 28 (GPIO0/1) | ID EEPROM SDA / SCL, 3K9 pull-ups | PI2 / PI3 (GPIO, Linux i2c-gpio) |
 | 8 / 10 (GPIO14/15) | UART TX / RX | PK5 / PK7 (USART1) |
-| 19 / 21 / 23 / 24 / 26 (GPIO10/9/11/8/7) | SPI0 MOSI / MISO / SCLK / CE0 / CE1 | PZ7 / PZ8 / PZ5 / PZ6 (SPI8) / PZ2 (GPIO CS) |
+| 19 / 21 / 23 / 24 / 26 (GPIO10/9/11/8/7) | SPI0 MOSI / MISO / SCLK / CE0 / CE1 | PZ7 / PZ8 / PZ5 / PZ6 (SPI8) / PZ2 (GPIO chip-select) |
 | 32 / 33 (GPIO12/13) | PWM0 / PWM1 | PI7 (TIM3_CH2) / PB9 (TIM10_CH1) |
 | 7 (GPIO4) | GPCLK0 | PF14 (TIM3_CH4) |
-| 12 / 35 / 38 / 40 (GPIO18/19/20/21) | PCM CLK / FS / DIN / DOUT | No spare SAI/I2S block: join H3's I2S3 bus through 0 Ω links (shared with H3) |
-| 29, 31, 36, 11, 15, 16, 18, 22, 37, 13 (GPIO5, 6, 16, 17, 27, 23, 24, 25, 26, 22) | GPIO | PI12 PI13 PI15 PK0 PK1 PK3 PK6 PJ6 PJ7 PH7 |
-| 2 / 4, 1 / 17 | 5 V, 3.3 V | +5V, +3V3 |
+| 12 / 35 / 40 / 38 (GPIO18/19/21/20) | PCM CLK / FS / DOUT / DIN | 0 Ω links R1107–R1110 to H3_BCLK / H3_LRCLK / H3_SD0 / H3_SD2 (fitted) |
+| 29, 31, 36, 11, 15, 16, 18, 22, 37, 13 (GPIO5, 6, 16, 17, 22, 23, 24, 25, 26, 27) | GPIO | PI12, PI13, PI15, PK0, PH7, PK3, PK6, PJ6, PJ7, PK1 |
+| 2 / 4, 1 / 17 | 5 V, 3.3 V | +5V / +3V3 through 0805 0 Ω links R1101 / R1102 |
 
-Limits:
-- The PCM pins share H3's bus.
-- SPI1 (GPIO16–21) is not available as a second SPI.
-- All pins are 3.3 V, the same as a Pi.
+- The PCM pins share H3's bus, so a Pi DAC HAT works out of the box. Remove R1107–R1110 if H3 and the Pi header are used by different boards.
+- SPI1 (GPIO16–21) is not available.
+- GPIOZ runs from VDD (3.3 V), the same as the other banks.
+- ⚠ The 3.3 V header pins load PMIC BUCK7. Budget about 200 mA for HATs.
+- ⚠ Board area: the header is 51 × 5 mm.
 
-The main cost is board area: the header is 51 × 5 mm on a 100 × 100 mm board that already has Ethernet, USB-A, USB-C, three I2S headers, eight control headers, microSD and the M.2 socket.
+## 4h. Ethernet – `KiCad-Project/Ethernet.kicad_sch` (added 2026-12-11, A2 sheet)
+
+This is EV1's `Ethernet1` circuit, taken from the PCB pad nets because the schematic conversion lost them:
+- RTL8211F-CG (U801) and a 48F-01GYDXNL magjack (J801). Both footprints were extracted from the EV1 PCB.
+- 22 Ω series resistors on all RGMII lines, 1K5 pull-ups on MDC/MDIO/INTB, a 10 k pull-up on PHYRSTB (PJ9).
+- CLKOUT → 22 Ω + 0 Ω → ETH1_CLK125 (PH9).
+- 25 MHz: crystal X801 fitted. To clock the PHY from ETH1_CLK (PF3) instead, fit R821 and remove the crystal.
+- Straps (Realtek names):
+  - PHYAD[2:0] = 001: RXD3 up, RXC and RXCTL down.
+  - PLLOFF = 0: RXD2 down.
+  - TXDLY = RXDLY = 1: RXD1 and RXD0 up.
+  - Each strap has both an up and a down footprint; the unused one is DNP.
+  - LED0 up / LED1 down sets CFG_LDO for 3.3 V RGMII I/O, as on EV1. LED2 drives a green status LED.
+- Supplies:
+  - 3.3 V comes through BLM18EG101 ferrites.
+  - 1.0 V comes from the PHY's own switching regulator (REG_OUT → 4.7 µH), then 0 Ω links to AVDD10 and DVDD10.
+  - Decoupling is copied from EV1.
+- ⚠ EV1's data has no fit/DNP information, so the strap choices come from Realtek's strap table.
+
+## 4i. Audio – `KiCad-Project/Audio.kicad_sch` (added 2026-12-11)
+
+- **Headers:** J901–J903 are the V2 2 × 8 I2S headers from §3, using footprint `CONN_DIL_2X08` until a boxed version exists.
+  - Every clock net uses the 0 Ω junction scheme from §3. Fitted links match the default table there.
+  - 33 Ω on every clock and data line; 10 k pull-ups on the /RST lines.
+- **Master clocks:**
+  - X901 (22.5792 MHz) and X902 (24.576 MHz) are 3.3 V tri-state oscillators. MCLK_SEL (PI4) enables one directly and the other through an NC7SZU04 inverter (U901), with a 10 k pull-down that selects 22.5792 MHz at reset.
+  - Both outputs join MCLK_MUX through 33 Ω resistors and feed the NB3L553 fan-out (U902).
+  - U902 outputs: Q0 → AUDIOCLK (PF13, SAI kernel clock); Q1–Q3 → H1–H3 MCLK links.
+  - ⚠ The oscillators must have a true tri-state OE pin, not standby-only.
+- **SPDIF:** a 3.3 V TOSLINK receiver (U903, V1 footprint `IC_SPDIF_OPTO`) → 33 Ω → SPDIFRX_IN0 (PI10).
+- **Library fix:** the V1 symbol `IC-LOGIC-NC7SZU04M5X` had output Y typed as an input. It is now an output.
+
+## 4j. USB, LEDs, button – `KiCad-Project/USB_UI.kicad_sch` (added 2026-12-11)
+
+- **USB-A host (J1001):** USBH_HS through a TPS2051C 0.5 A switch.
+  - EN on USBH_PWR_EN (PJ3) with a 100 k pull-down; /FLT on USBH_OCn (PJ4) with a 10 k pull-up.
+  - 100 µF + 100 nF on VBUS, USBLC6-2SC6 ESD.
+- **USB-C device (J1002, GCT USB4105):** USB3DR, USB 2.0 lines only.
+  - 5.1 kΩ Rd on CC1/CC2. 0 Ω links to the MPU's UCPD1_CC pins are DNP.
+  - VBUS is sensed through 56 k / 100 k on USB_VBUS_SENSE (PF10). It does **not** power the board.
+  - USBLC6-2SC6 ESD.
+- **LEDs and button:** LED_STATUS (PJ0, green) and LED_USER (PJ1, blue) through 1 k. USER_BTNn (PJ2) has a 10 k pull-up and 100 nF.
+
+## 4k. Unused video PHYs – `KiCad-Project/MPU_Video_Unused.kicad_sch` (added 2026-12-11)
+
+U1 units 4 (DSI), 8 (LVDS) and 9 (CSI) are on this sheet:
+- All lanes are no-connects.
+- DSI_REXT and CSI_REXT keep EV1's 200 Ω 1 % to GND.
+- Their supply balls stay on MPU_Power, wired as on EV1.
+- The root sheet now holds only sheet symbols (A3, 13 sheets).
 
 ## 5. Power
 
@@ -395,13 +446,14 @@ All parts used by this project now come from `kicad-libs-v10`. The project's lib
 | `OHDSP_PWR_V10/OHDSP_PWR_V10.kicad_sym` | The 90 V1 power symbols plus the V10 rails (VDDCPU, VDDCORE, VDD_DDR, VPP_DDR, VTT_DDR, VREF_DDR, VDDIO, VDDA1V8_AON, VDD3V3_USB, VDD_SDCARD, VDDIO_SDCARD, VDD_EMMC, VDD_LDO6, VIN_DC, VBAT). |
 | `OHDSP_IC_Power/OHDSP_IC_Power.kicad_sym` | **New:** STPMIC25APQR and ST1S40IPUR, with typed pins (power_in/out, open-collector, etc.) and MPN fields. |
 | `OHDSP_IC_Memory/OHDSP_IC_Memory.kicad_sym` | **New:** MT40A1G16TB-062E (DDR4 x16, 96 balls; the pin map was taken from EV1 and grouped address/command, DQ and power) and eMMC_JEDEC_153 (generated from the JEDEC ball map). |
+| `OHDSP_IC_Interface/OHDSP_IC_Interface.kicad_sym` | **New:** RTL8211F-CG (generated; footprint extracted from EV1 U39). |
 | `OHDSP_IC_Clock/OHDSP_IC_Clock.kicad_sym` | **New:** DSC557-0344FI0 100 MHz PCIe clock generator (footprint extracted from EV1 U33). |
-| `OHDSP_Connectors/OHDSP_Connectors.kicad_sym` | **New (KiCad stock, flattened):** Micro_SD_Card_Det_Hirose_DM3AT, Bus_M.2_Socket_E. |
-| `OHDSP_Discretes/OHDSP_Discretes.kicad_sym` | **New:** BAT54C (SOT-23-3), SW_DIP_x04, TPD4E05U06DQA (all KiCad stock). Rebuilt by `tools/kicad-gen/stocklibs.py`. |
+| `OHDSP_Connectors/OHDSP_Connectors.kicad_sym` | **New:** Micro_SD_Card_Det_Hirose_DM3AT, Bus_M.2_Socket_E, USB_A, USB_C_Receptacle_USB2.0_16P (KiCad stock, flattened); RJ45_Magjack_48F-01GYDXNL (generated). |
+| `OHDSP_Discretes/OHDSP_Discretes.kicad_sym` | **New:** BAT54C (SOT-23-3), SW_DIP_x04, TPD4E05U06DQA, USBLC6-2SC6, TPS2051CDBV, Crystal_GND24 (all KiCad stock). Rebuilt by `tools/kicad-gen/stocklibs.py`. |
 | `OHDSP_IC_MCUs/OHDSP_IC_MCUs.kicad_sym` | STM32MP257FAI3 (yours; review below). |
-| `Footprints/OHDSP-Electromech.pretty` | **New:** connectors and switches copied from KiCad 10 stock (2×5 1.27 mm SMD header, 4-way DIP switch, Hirose DM3AT microSD). |
+| `Footprints/OHDSP-Electromech.pretty` | **New:** connectors and switches copied from KiCad 10 stock (2×5 1.27 mm SMD header, 4-way DIP switch, Hirose DM3AT microSD, Würth USB-A, GCT USB4105 USB-C) plus the 48F-01GYDXNL magjack extracted from EV1. |
 | `Footprints/OHDSP-V1-Footprints.pretty` | All 192 V1 footprints converted with `kicad-cli fp upgrade`. |
-| `Footprints/OHDSP-ICs-Semis.pretty` | TFBGA436 (yours), plus **ST_VQFN-56-1EP_6.5x6.5mm_P0.4mm** (STPMIC25) and **ST_VFQFPN-8-1EP_4x4mm_P0.8mm** (ST1S40), both extracted from ST's EV1 production PCB, plus **Micron_FBGA-96_7.5x13mm_P0.8mm** (DDR4, from EV1 U29), **Microchip_DSC557_QFN-14_3.2x2.5mm** (from EV1 U33), and the KiCad stock LFBGA-153 (eMMC), USON-10 (TPD4E05U06) and SOT-23-3. The extracted footprints now have F.CrtYd courtyards. |
+| `Footprints/OHDSP-ICs-Semis.pretty` | TFBGA436 (yours), plus **ST_VQFN-56-1EP_6.5x6.5mm_P0.4mm** (STPMIC25) and **ST_VFQFPN-8-1EP_4x4mm_P0.8mm** (ST1S40), both extracted from ST's EV1 production PCB, plus **Micron_FBGA-96_7.5x13mm_P0.8mm** (DDR4, from EV1 U29), **Microchip_DSC557_QFN-14_3.2x2.5mm** (from EV1 U33), **Realtek_QFN-40-1EP_5x5mm_P0.4mm** (from EV1 U39), and the KiCad stock LFBGA-153 (eMMC), USON-10 (TPD4E05U06), SOT-23-3/5/6. The extracted footprints now have F.CrtYd courtyards. |
 | `Footprints/OHDSP-Passives.pretty` | 0201–1206 R/C, Kemet B tantalum, 8 × 10.5 electrolytic, 1812 fuse and 0603 LED copied from KiCad 10 stock; Murata DFE201610E / DFE252012F and Würth WE-LQS 5040 inductors extracted from EV1. |
 
 Notes:
@@ -432,5 +484,5 @@ Notes:
 ### Project fixes applied
 
 - `fp-lib-table` pointed to an absolute OneDrive path, and `sym-lib-table` pointed to a `KiCad-Libs` folder and an `OHDSPPwr-Lib` library that don't exist. Both tables now use `${KIPRJMOD}/../../../kicad-libs-v10/...` only (see §7).
-- ERC: all eight drawn sheets (Power, DDR, Headers, MPU_Power, MPU_System, MPU_GPIO, Storage, PCIe_M2) have 0 violations. Remaining: 38 unconnected pins in the MPU's display/camera units on the root sheet (DSI, LVDS, CSI), and 63 labels for the sheets not drawn yet (Ethernet, I2S/audio clock, USB, LEDs/button).
+- ERC: the whole project (13 sheets) reports **0 errors and 0 warnings** (`kicad-cli sch erc --severity-all`). Every sheet's exported netlist also matches its generator's connection list: no split or merged nets.
 - Still to do: the PCB is set to 2 copper layers and must be changed to 6.
