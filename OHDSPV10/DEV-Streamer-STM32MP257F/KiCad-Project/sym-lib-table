@@ -1,0 +1,6 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "MyKiCadLibs-Lib") (type "Legacy") (uri "${KIPRJMOD}/../../../KiCad-Libs/MyKiCadLibs-Lib.lib") (options "") (descr ""))
+	(lib (name "OHDSPPwr-Lib") (type "Legacy") (uri "${KIPRJMOD}/../../../KiCad-Libs/OHDSPPwr-Lib.lib") (options "") (descr ""))
+	(lib (name "OHDSP_IC_MCUs") (type "KiCad") (uri "${KIPRJMOD}/../../../kicad-libs-v10/OHDSP_IC_MCUs/OHDSP_IC_MCUs.kicad_sym") (options "") (descr ""))
+)
