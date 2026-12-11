@@ -55,4 +55,10 @@ ALLOC = {
     # ---- USB, LEDs, button
     'PF10': ('USB_VBUS_SENSE', None), 'PJ3': ('USBH_PWR_EN', None), 'PJ4': ('USBH_OCn', None),
     'PJ0': ('LED_STATUS', None), 'PJ1': ('LED_USER', None), 'PJ2': ('USER_BTNn', None),
+    # ---- M.2 Key E Wi-Fi/BT: PCIe sideband + BT UART8
+    'PA7': ('PCIE_CLKREQn', 'PCIE_CLKREQN'), 'PJ8': ('PCIE_PERSTn', None), 'PH5': ('PCIE_WAKEn', None),
+    'PJ14': ('M2_W_DISABLE1n', None), 'PJ5': ('M2_W_DISABLE2n', None),
+    'PI11': ('M2_UART_TX', 'UART8_TX'), 'PF11': ('M2_UART_RX', 'UART8_RX'),
+    'PF9': ('M2_UART_RTS', 'UART8_RTS'), 'PB12': ('M2_UART_CTS', 'UART8_CTS'),
+    'PI8': ('EMMC_RSTn', None),
 }
