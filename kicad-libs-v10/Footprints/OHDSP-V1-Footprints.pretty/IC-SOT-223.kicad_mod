@@ -1,0 +1,141 @@
+(footprint "IC-SOT-223"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "module CMS SOT223 4 pins")
+	(tags "CMS SOT")
+	(property "Reference" "REF**"
+		(at -4 0 90)
+		(layer "F.SilkS")
+		(uuid "5dd76df7-eb90-40b5-ad14-9057f995b87b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "SOT-223"
+		(at 4.1 0 90)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f5d83bdc-b293-4367-b61d-0be769892735")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "2f03704d-4c98-4128-823b-82805a922313")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "6208e1f4-520c-4b99-9fbe-042bfe29a5b5")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -3.3 -1.8)
+		(end 3.3 -1.8)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "51688cb4-0e72-4389-8e66-a87433542889")
+	)
+	(fp_line
+		(start -3.3 0)
+		(end -3.3 -1.8)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "2c217161-b1d6-48c3-af60-7af5e62e8d09")
+	)
+	(fp_line
+		(start -3.3 1.8)
+		(end -3.3 0)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "cea32444-d8c7-4b87-8c27-08665e98f072")
+	)
+	(fp_line
+		(start 3.3 -1.8)
+		(end 3.3 1.8)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "6a0a0dde-4d3a-4886-bb01-b25f079a5175")
+	)
+	(fp_line
+		(start 3.3 1.8)
+		(end -3.3 1.8)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "5657dc9c-6abb-4475-8b45-f50bc7eb0c91")
+	)
+	(pad "1" smd rect
+		(at -2.286 3.302)
+		(size 1.2 2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "0ee5ccd9-91fa-4c4b-bbac-3bf74172987b")
+	)
+	(pad "2" smd rect
+		(at 0 -3.302)
+		(size 3.6 2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "052d3647-44ea-42d7-8aa9-a43d144710ef")
+	)
+	(pad "2" smd rect
+		(at 0 3.302)
+		(size 1.2 2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "cc5f4e14-edc2-42df-b91c-47baf4f30f47")
+	)
+	(pad "3" smd rect
+		(at 2.286 3.302)
+		(size 1.2 2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "ae54b30c-18e8-4262-8eb0-50d5ea929a6d")
+	)
+	(embedded_fonts no)
+	(model "SMD_Packages.3dshapes/SOT-223.wrl"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 0.4 0.4 0.4)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

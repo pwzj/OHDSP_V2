@@ -1,0 +1,66 @@
+(footprint "IND-VLC4045"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 -3.5 0)
+		(layer "F.SilkS")
+		(uuid "959ecf98-0338-4248-b2d5-a62b58ed053c")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "IND-VLC4045"
+		(at 0 3.6 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "cbe41937-5348-4377-a15d-98a49e256b33")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a47063d1-8d84-4aae-bd75-4ed45c628a7d")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e72088c0-87da-4a32-aeb6-7d5adb081c2b")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(pad "1" smd rect
+		(at -1.6 0)
+		(size 2.1 5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "d1111afd-50d3-4e06-a9f0-f589807b0b20")
+	)
+	(pad "2" smd rect
+		(at 1.6 0)
+		(size 2.1 5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "68887a7c-099a-4ed0-9d8c-188cbca05e03")
+	)
+	(embedded_fonts no)
+)

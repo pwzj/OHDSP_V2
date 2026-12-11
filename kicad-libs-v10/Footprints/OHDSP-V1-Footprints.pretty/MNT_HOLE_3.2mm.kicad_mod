@@ -1,0 +1,64 @@
+(footprint "MNT_HOLE_3.2mm"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "MNT_HOLE_3.2mm"
+		(at -0.175 -3.75 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "3417eacd-82ed-4d3c-b39e-e5983cd4697e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "VAL**"
+		(at 0 -5 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "bce68fac-1c4a-4ec5-9c5f-6bc083869052")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "6849b34b-afed-4e68-96db-e314c1a7ced6")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "62809de5-89d9-432e-be47-099a0b3d9735")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(pad "" np_thru_hole circle
+		(at 0 0)
+		(size 3.2 3.2)
+		(drill 3.2)
+		(layers "*.Cu" "*.Mask" "F.SilkS")
+		(solder_mask_margin 1.5)
+		(clearance 1.6)
+		(uuid "d0cc1d7d-4f87-4bfe-9634-b040d2faa490")
+	)
+	(embedded_fonts no)
+)

@@ -1,0 +1,110 @@
+(footprint "IC-TO92"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 -2.54 0)
+		(layer "F.SilkS")
+		(uuid "e1caf71b-4fac-4474-9242-e807af9ba170")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "IC-TO92"
+		(at 0 5.08 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "628fb797-a80f-4ed9-aca6-39df009da5ef")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "30cfcb37-b378-44ad-b963-b57361c5900a")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "829bf53f-3027-4f27-8527-528e4fb84c51")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start 2.54 2.54)
+		(end -2.54 2.54)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "82a4fc61-2882-44f6-8a2c-2be5b66032e4")
+	)
+	(fp_arc
+		(start -2.54 2.54)
+		(mid -1.796051 0.743949)
+		(end 0 0)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "335a1901-37fa-4f5f-9e26-84aa92672cf3")
+	)
+	(fp_arc
+		(start 0 0)
+		(mid 1.796051 0.743949)
+		(end 2.54 2.54)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "bc9edae2-2553-4d75-8a45-4fd71bd31a74")
+	)
+	(pad "1" thru_hole circle
+		(at -2.54 2.54)
+		(size 1.6 1.6)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask" "F.SilkS")
+		(remove_unused_layers no)
+		(uuid "f79b5cf4-8008-4430-bae8-629c0cc36500")
+	)
+	(pad "2" thru_hole circle
+		(at 0 0)
+		(size 1.6 1.6)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask" "F.SilkS")
+		(remove_unused_layers no)
+		(uuid "320f614b-79f5-4cf3-b754-49a2c367ffdb")
+	)
+	(pad "3" thru_hole circle
+		(at 2.54 2.54)
+		(size 1.6 1.6)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask" "F.SilkS")
+		(remove_unused_layers no)
+		(uuid "40514bf7-7e6f-4e9e-823d-f614134724ec")
+	)
+	(embedded_fonts no)
+)

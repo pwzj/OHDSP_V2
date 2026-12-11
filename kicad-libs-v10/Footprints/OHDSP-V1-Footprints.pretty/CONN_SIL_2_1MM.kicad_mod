@@ -1,0 +1,110 @@
+(footprint "CONN_SIL_2_1MM"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "P601"
+		(at 1.95 1.85 0)
+		(layer "F.SilkS")
+		(uuid "8e88e4ab-8014-4c23-977c-cc2d684c455d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "CONN_2x1"
+		(at 1.27 -2.159 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "3cf995c3-900d-462a-b1c8-27d67a80ec54")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "63174ac9-f669-4a71-b238-7d9ab585ce87")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "95861c11-7a16-48dd-b610-12258f612025")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -1.143 -1.143)
+		(end -1.143 1.143)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "a92b57dd-345f-4701-8490-6db85a5ba477")
+	)
+	(fp_line
+		(start -1.143 -1.143)
+		(end 3.683 -1.143)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "40e85f55-643a-4544-a78e-e9ceae00ffbd")
+	)
+	(fp_line
+		(start 3.683 -1.143)
+		(end 3.683 1.143)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "403b159d-d830-4b2d-81c4-0ae6d3631d0d")
+	)
+	(fp_line
+		(start 3.683 1.143)
+		(end -1.143 1.143)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "92a255e3-1b4e-4451-be06-8a0cfef99dfd")
+	)
+	(pad "1" thru_hole rect
+		(at 0 0)
+		(size 1.6 1.6)
+		(drill 1)
+		(layers "*.Cu" "*.Mask" "F.SilkS")
+		(remove_unused_layers no)
+		(uuid "c8f4ba5f-0996-4fc9-b04b-a7f3aec51726")
+	)
+	(pad "2" thru_hole circle
+		(at 2.54 0)
+		(size 1.6 1.6)
+		(drill 1)
+		(layers "*.Cu" "*.Mask" "F.SilkS")
+		(remove_unused_layers no)
+		(uuid "15e586bb-6895-4878-9208-18fa1092dfd7")
+	)
+	(embedded_fonts no)
+)

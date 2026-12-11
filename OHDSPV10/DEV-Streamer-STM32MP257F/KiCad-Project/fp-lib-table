@@ -1,4 +1,6 @@
 (fp_lib_table
 	(version 7)
-	(lib (name "OHDSP-ICs-Semis") (type "KiCad") (uri "C:/Users/paulj/OneDrive/kicad-libs-v10/Footprints/OHDSP-ICs-Semis.pretty") (options "") (descr ""))
+	(lib (name "OHDSP-ICs-Semis") (type "KiCad") (uri "${KIPRJMOD}/../../../kicad-libs-v10/Footprints/OHDSP-ICs-Semis.pretty") (options "") (descr "IC packages"))
+	(lib (name "OHDSP-Passives") (type "KiCad") (uri "${KIPRJMOD}/../../../kicad-libs-v10/Footprints/OHDSP-Passives.pretty") (options "") (descr "R/C/L/fuse/LED"))
+	(lib (name "OHDSP-V1-Footprints") (type "KiCad") (uri "${KIPRJMOD}/../../../kicad-libs-v10/Footprints/OHDSP-V1-Footprints.pretty") (options "") (descr "OHDSP V1 footprints converted to KiCad 10"))
 )
