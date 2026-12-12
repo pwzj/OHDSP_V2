@@ -5,7 +5,8 @@ import os, sys, json
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 from sx import *
-from schgen import Lib, Sheet
+from schgen import Lib
+from neat import NeatSheet as Sheet
 
 ROOT = sys.argv[1]
 LIBS = ROOT + '/kicad-libs-v10/'
