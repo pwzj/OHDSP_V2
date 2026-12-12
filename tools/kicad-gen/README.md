@@ -1,5 +1,9 @@
 # kicad-gen
 
+> **WARNING: most scripts here overwrite files.** Every `*_sheet.py` rewrites its whole `.kicad_sch`. `rootlayout.py`, `buildlibs.py` and `stocklibs.py` rewrite the root sheet or libraries. Once a sheet has been edited by hand in KiCad, do not run its generator again. To make that impossible, delete or move this folder; git history keeps it. The full destructive / safe list is in `OHDSPV10/DEV-Streamer-STM32MP257F/HANDOFF.md` §4.
+>
+> Safe (they write nothing in the project): `schgen.py`, `neat.py`, `sx.py`, `symgen.py`, `rootsheet.py`, `gpio_alloc.py`, `verify.py`, `check.sh`.
+
 Scripts used to build the V10 libraries and the Streamer Power sheet. Run them with Python 3 and KiCad 10's `kicad-cli`.
 
 - `buildlibs.py <kicad-libs-v10>` regenerates `OHDSP_PWR_V10` (from `v1power.kicad_sym`, which is V1 `power.lib` converted, plus the V10 rails) and `OHDSP_IC_Power` (STPMIC25APQR, ST1S40IPUR).
@@ -25,3 +29,4 @@ Scripts used to build the V10 libraries and the Streamer Power sheet. Run them w
   `kicad-sch-api` and `kicad-skip` were tried for this. Both parse the sheets, but neither places parts or routes around obstacles, so the layout is done here.
 - `schgen.py` `bus=True` only joins unbroken runs of same-rail pins (fixed 2026-12-11: earlier versions could bus past a pin of another rail and short it).
 - `verify.py power_expected.json` checks a netlist exported to `pwr.net` (`kicad-cli sch export netlist --format kicadsexpr`) against the generator's intended connections.
+- `check.sh <SheetName> "<expected prefixes>"` (added 2026-12-12) runs ERC on the whole project, exports the netlist, runs `verify.py` for each prefix, and renders the sheet to PNG. It writes only git-ignored scratch files in this folder. Example: `sh tools/kicad-gen/check.sh Audio "audio"`.
