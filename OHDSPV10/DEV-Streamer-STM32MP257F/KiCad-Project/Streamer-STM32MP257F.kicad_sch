@@ -8671,6 +8671,52 @@
 		)
 	)
 	(sheet
+		(at 119.38000000000001 210.82)
+		(size 41.91 40.64)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "7b4e2c96-3a1f-4d58-b9e3-5c2a8f1d6e47")
+		(property "Sheetname" "Power_3V3"
+			(at 119.38000000000001 210.11 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Power_3V3.kicad_sch"
+			(at 119.38000000000001 252.04 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Streamer-STM32MP257F"
+				(path "/4adbd8ad-5cae-4740-806e-c9aba1b6a05f"
+					(page "15")
+				)
+			)
+		)
+	)
+	(sheet
 		(at 30.48 210.82)
 		(size 41.91 40.64)
 		(exclude_from_sim no)

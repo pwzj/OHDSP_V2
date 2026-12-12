@@ -19,7 +19,7 @@ lib = Lib({'OHDSP_V1_Symbols': LIBS + 'OHDSP_V1_Converted/OHDSP_V1_Symbols.kicad
            'OHDSP_Connectors': LIBS + 'OHDSP_Connectors/OHDSP_Connectors.kicad_sym',
            'OHDSP_IC_Interface': LIBS + 'OHDSP_IC_Interface/OHDSP_IC_Interface.kicad_sym'})
 sh = Sheet(lib, 'Streamer-STM32MP257F', f'/{ROOT_UUID}/{SHEET_UUID}', 'OHDSP_PWR_V10', paper='A2')
-sh.power_nets = {'GND', '+3V3'}
+sh.power_nets = {'GND', '+3V3_AUX'}
 MPU_NETS = ['ETH1_TX_CTL', 'ETH1_GTX_CLK', 'ETH1_TXD0', 'ETH1_TXD1', 'ETH1_TXD2', 'ETH1_TXD3', 'ETH1_RX_CTL',
             'ETH1_RX_CLK', 'ETH1_RXD0', 'ETH1_RXD1', 'ETH1_RXD2', 'ETH1_RXD3', 'ETH1_CLK125', 'ETH1_CLK',
             'ETH1_MDC', 'ETH1_MDIO', 'ETH1_PHY_INTn', 'ETH1_PHY_RSTn']
@@ -121,10 +121,10 @@ sh.text('MDI: 100 ohm differential pairs, keep the PHY close to the jack.', JX -
 
 # ---- PHY supplies (EV1: ferrites from 3V3, internal switching regulator for 1.0 V)
 YY = 360
-sh.text('Supplies: 3.3 V via ferrites; 1.0 V from the PHY switching regulator (REG_OUT -> 4.7 uH), 0R to AVDD10 / DVDD10.', 20, YY - 22, 1.5)
+sh.text('Supplies: +3V3_AUX (dedicated buck) via ferrites; 1.0 V from the PHY switching regulator (REG_OUT -> 4.7 uH), 0R to AVDD10 / DVDD10.', 20, YY - 22, 1.5)
 FB = 'OHDSP-Passives:L_0603_1608Metric'
-ind('L801', 25, YY, '+3V3', 'ETH_DVDD33', '100R@100MHz', FB, 'BLM18EG101TN1D (Murata)')
-ind('L802', 45, YY, '+3V3', 'ETH_AVDD33', '100R@100MHz', FB, 'BLM18EG101TN1D (Murata)')
+ind('L801', 25, YY, '+3V3_AUX', 'ETH_DVDD33', '100R@100MHz', FB, 'BLM18EG101TN1D (Murata)')
+ind('L802', 45, YY, '+3V3_AUX', 'ETH_AVDD33', '100R@100MHz', FB, 'BLM18EG101TN1D (Murata)')
 ind('L803', 65, YY, 'PHY_REG_OUT', 'ETH_1V0', '4.7uH', 'OHDSP-Passives:L_1210_3225Metric', 'LQH32PN4R7NN0L (Murata)')
 res('R841', 85, YY, 'ETH_1V0', 'ETH_AVDD10', '0R', 'RC0603JR-070RL', size='0603')
 res('R842', 105, YY, 'ETH_1V0', 'ETH_DVDD10', '0R', 'RC0603JR-070RL', size='0603')

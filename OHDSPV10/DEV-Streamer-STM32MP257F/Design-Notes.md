@@ -150,16 +150,16 @@ Generated from ST's pin database (`STM32_open_pin_data/mcu/STM32MP257FAIx.xml`).
 | H1 clock-link option | SAI4_SCK_A / SAI4_FS_A | PK2 / PK4 (0 Ω to H1 BCLK/LRCLK, DNP) |
 | H2 clock-link option | SAI3_SCK_B / SAI3_FS_B | PC8 / PC4 (0 Ω to H2 BCLK/LRCLK, DNP) |
 | H3 slave clocks | I2S1_CK / I2S1_WS | PD11 / PD2 (0 Ω to H3 BCLK/LRCLK, fitted) |
-| M.2 PCIe sideband | PCIE_CLKREQN AF / GPIO | CLKREQn PA7 (AF), PERSTn PJ8, WAKEn PH5, W_DISABLE1n PJ14, W_DISABLE2n PJ5 |
+| M.2 PCIe sideband | PCIE_CLKREQN AF / GPIO | CLKREQn PA7 (AF), PERSTn PJ8, WAKEn PH5, W_DISABLE1n PJ14, W_DISABLE2n PJ5, M2_PWR_EN PH3 (Wi-Fi buck enable) |
 | M.2 Bluetooth UART | UART8 TX / RX / RTS / CTS | PI11 / PF11 / PF9 / PB12 |
 | eMMC reset | GPIO (open-drain) | EMMC_RSTn PI8, pulled to +1V8 on the Storage sheet |
 | Pi header | I2C8 / USART1 / SPI8 / TIM3 / TIM10 / GPIO | see §4g (24 pins) |
 
-**Drawn in `KiCad-Project/MPU_GPIO.kicad_sch` (2026-12-11).** `tools/kicad-gen/gpio_alloc.py` is the single source of this table: 147 pins, each alternate function checked against ST's pin data, no duplicates. Every allocated pin has a global label; unused pins have no-connect flags.
+**Drawn in `KiCad-Project/MPU_GPIO.kicad_sch` (2026-12-11).** `tools/kicad-gen/gpio_alloc.py` is the single source of this table: 148 pins, each alternate function checked against ST's pin data, no duplicates. Every allocated pin has a global label; unused pins have no-connect flags.
 
 Bank supplies: VDD, VDDIO3 (port D) and VDDIO4 (port B) are on VDDIO = 3.3 V; VDDIO1 (PE0–5) is VDDIO_SDCARD; VDDIO2 (PE6–15) is 1.8 V for eMMC.
 
-**25 GPIO free:** PB4 PB14 PC3 PC5 PC9 PC10 PD0 PD5 PD6 PD7 PD13 PF4 PF5 PF6 PF8 PF15 PG1 PH3 PH4 PH8 PI9 PI14 PZ0 PZ1 PZ9.
+**24 GPIO free:** PB4 PB14 PC3 PC5 PC9 PC10 PD0 PD5 PD6 PD7 PD13 PF4 PF5 PF6 PF8 PF15 PG1 PH4 PH8 PI9 PI14 PZ0 PZ1 PZ9.
 
 QSPI NOR is dropped; boot is from SD or eMMC. This frees PD0–PD7. EV1's ETH2/ETH3, display, camera and FDCAN are not used.
 
@@ -311,8 +311,10 @@ U1 unit 10 moved here from the root sheet. The circuits copy EV1's `MP257_18x18`
   - Cards that only do BT over USB get Wi-Fi only.
 - **Unused M.2 pins:** USB, SDIO, PCM, LED, COEX, I2C and the second lane are left unconnected. SUSCLK has a DNP placeholder (R722).
 - **Power:**
-  - +3V3_M2 comes from +3V3 (PMIC BUCK7) through a 0805 0 Ω link (R716), with 2 × 22 µF and 2 × 100 nF.
-  - ⚠ Wi-Fi cards draw about 1 A peak (2 A on some Wi-Fi 6 cards). Check the BUCK7 budget; if it is too tight, a dedicated 3.3 V buck from +5V can replace R716.
+  - +3V3_M2 is its own 3 A buck (U1301 on the Power_3V3 sheet, §5a), switched by M2_PWR_EN (PH3). It is off at reset, so Linux can power-cycle the card.
+  - 2 × 22 µF and 2 × 100 nF sit at the socket.
+  - The card's sideband pull-ups (CLKREQ#, PEWAKE#, W_DISABLE#) go to +3V3_M2, so nothing back-feeds the card while it is off.
+  - The DSC557 refclk runs from +3V3_AUX.
 - **Mechanical:**
   - ⚠ The M.2 socket (TE 2199230-4 or similar) and its 2230 standoff need a vendor footprint. The symbol's footprint field is still empty.
   - A 2230 card needs about 22 × 36 mm of board, plus an antenna cable route to the board edge.
@@ -337,7 +339,7 @@ J1101 is a 2 × 20 2.54 mm header with the Raspberry Pi pinout and 3.3 V logic. 
 - The PCM pins share H3's bus, so a Pi DAC HAT works out of the box. Remove R1107–R1110 if H3 and the Pi header are used by different boards.
 - SPI1 (GPIO16–21) is not available.
 - GPIOZ runs from VDD (3.3 V), the same as the other banks.
-- ⚠ The 3.3 V header pins load PMIC BUCK7. Budget about 200 mA for HATs.
+- The 3.3 V header pins come from +3V3_AUX (U1302, 3 A shared with the Ethernet PHY and audio clocks), so HATs can draw about 1 A.
 - ⚠ Board area: the header is 51 × 5 mm.
 
 ## 4h. Ethernet – `KiCad-Project/Ethernet.kicad_sch` (added 2026-12-11, A2 sheet)
@@ -354,7 +356,7 @@ This is EV1's `Ethernet1` circuit, taken from the PCB pad nets because the schem
   - Each strap has both an up and a down footprint; the unused one is DNP.
   - LED0 up / LED1 down sets CFG_LDO for 3.3 V RGMII I/O, as on EV1. LED2 drives a green status LED.
 - Supplies:
-  - 3.3 V comes through BLM18EG101 ferrites.
+  - 3.3 V comes from +3V3_AUX through BLM18EG101 ferrites.
   - 1.0 V comes from the PHY's own switching regulator (REG_OUT → 4.7 µH), then 0 Ω links to AVDD10 and DVDD10.
   - Decoupling is copied from EV1.
 - ⚠ EV1's data has no fit/DNP information, so the strap choices come from Realtek's strap table.
@@ -369,6 +371,7 @@ This is EV1's `Ethernet1` circuit, taken from the PCB pad nets because the schem
   - Both outputs join MCLK_MUX through 33 Ω resistors and feed the NB3L553 fan-out (U902).
   - U902 outputs: Q0 → AUDIOCLK (PF13, SAI kernel clock); Q1–Q3 → H1–H3 MCLK links.
   - ⚠ The oscillators must have a true tri-state OE pin, not standby-only.
+- **Supply:** the oscillators, inverter, fan-out buffer and SPDIF receiver run from +3V3_AUX.
 - **SPDIF:** a 3.3 V TOSLINK receiver (U903, V1 footprint `IC_SPDIF_OPTO`) → 33 Ω → SPDIFRX_IN0 (PI10).
 - **Library fix:** the V1 symbol `IC-LOGIC-NC7SZU04M5X` had output Y typed as an input. It is now an output.
 
@@ -427,6 +430,26 @@ USB-A host 5 V will be fed from +5 V through a current-limited switch (STMPS2151
 5 V input current budget: about 2.5 W for MPU + DDR + PHY, plus 2.5 W for USB host → **5 V / 2 A minimum, 3 A recommended**.
 
 Power input as implemented: 7–18 V on J101 through the on-board buck, or 5 V on J102 (for example from the V1 PSU-5V-6V-Dual9V), selected by JP101. Powering from the USB-C device port is not provided.
+
+## 5a. Dedicated 3.3 V supplies – `KiCad-Project/Power_3V3.kicad_sch` (added 2026-12-12)
+
+PMIC BUCK7 (+3V3) and the 5 V buck are shared with the MPU and PMIC. The Wi-Fi card (1–2 A peaks) and Pi HATs therefore get two dedicated ST1S40 bucks, fed from VIN_DC:
+
+| Buck | Rail | Loads | Enable |
+|---|---|---|---|
+| U1301 | +3V3_M2 | M.2 Wi-Fi card and its sideband pull-ups | M2_PWR_EN (PH3) through 1 k, with a 100 k pull-down: off at reset. R1307 (DNP) ties it to VDDIO instead. |
+| U1302 | +3V3_AUX | Ethernet PHY, audio oscillators/buffer/SPDIF, PCIe refclk, Pi header 3.3 V pins | Follows VDDIO (10 k / 100 nF / 100 k), so it turns on after the PMIC brings up MPU I/O and off with it. Nothing back-powers the MPU pins. |
+
+- **Circuit:** V1 CoreOne's 3.3 V ST1S40 (36 k / 11k5 → 3.30 V), built from the board's existing 5 V-buck parts:
+  - ST1S40IPUR (LCSC C2688660), 3.3 µH Würth WE-LQS 5040, 2 × 47 µF out, 2 × 10 µF 25 V + 100 nF in.
+  - The 100 pF feed-forward cap is DNP, as on V1.
+  - V1 used the SOIC-8 ST1S40IDR. This board uses the DFN version already in the library.
+- **Input:** VIN_DC through R13x1 (fitted). If the board runs from 5 V only (JP101 set to external 5 V), fit R13x2 from +5V instead.
+- **BUCK7 (+3V3)** now has no loads. It could be disabled or re-purposed in the STPMIC25 NVM.
+- **VIN budget:**
+  - Worst case is about 15 W (5 V buck) + 6.6 W (Wi-Fi) + 4 W (aux), roughly 28 W at the input.
+  - ⚠ That is over 2 A below about 12 V. Use a 12 V adapter, or change F101 to a 3 A-hold PTC for 7–9 V inputs.
+  - ⚠ D101 (B340A, 3 A) is also close to its limit at low input voltage.
 
 ## 6. Layout notes for 100 × 100 mm
 
