@@ -3,7 +3,8 @@ dual audio master oscillators (44.1k / 48k families) selected by MCLK_SEL, NB3L5
 import os, sys, json
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
-from schgen import Lib, Sheet
+from schgen import Lib
+from neat import NeatSheet as Sheet
 from rootsheet import add_sheet
 
 ROOT = sys.argv[1]

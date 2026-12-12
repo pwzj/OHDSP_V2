@@ -5,7 +5,8 @@ part + inductor as the board's 5 V buck), fed from VIN_DC so they do not load PM
 import os, sys, json
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
-from schgen import Lib, Sheet
+from schgen import Lib
+from neat import NeatSheet as Sheet
 from rootsheet import add_sheet
 
 ROOT = sys.argv[1]
@@ -83,14 +84,8 @@ sh.text('Ties the aux loads (Ethernet PHY, audio clocks, Pi HATs) to the MPU I/O
 sh.text('BUDGET (VIN_DC): 5 V buck <= 15 W (PMIC rails, USB-A 0.5 A, Pi 5 V pins) + 3V3_M2 <= 6.6 W + 3V3_AUX <= 4 W typ.', 20, 215, 1.5)
 sh.text('At 7 V input the worst case exceeds the 2 A PTC: use a 12 V supply, or fit a 3 A-hold PTC (F101) for 7-9 V inputs.', 20, 219, 1.5)
 
-# flags: outputs are driven through inductors (passive) - flag for ERC
-for k, net in enumerate(['+3V3_M2', '+3V3_AUX', 'B1_VIN', 'B2_VIN']):
-    fx, fy = 300.0 + k * 20.32, 238.76
-    if net.startswith('+'):
-        sh.power(net, fx, fy, 0)
-    else:
-        sh.label(net, fx, fy, 0)
-    sh.wire(fx, fy, fx, fy + 5.08); sh.flag(fx, fy + 5.08, 180)
+for net in ['+3V3_M2', '+3V3_AUX', 'B1_VIN', 'B2_VIN']:
+    sh.pwr_flag(net)
 
 sh.write(PRJ + 'Power_3V3.kicad_sch', FILE_UUID)
 json.dump({f'{a}.{b}': n for (a, b), n in sh.expected.items()}, open(HERE + '/pwr3v3_expected.json', 'w'), indent=0)

@@ -3,7 +3,8 @@ Circuit follows ST MB1936 (STM32MP257F-EV1) Power_PMIC sheet, simplified:
 no current-sense shunts / measurement header, no PCIe LDO, no ST-LINK 5 V."""
 import os, sys, json
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from schgen import Lib, Sheet
+from schgen import Lib
+from neat import NeatSheet as Sheet
 
 ROOT = sys.argv[1]               # worktree root
 LIBS = ROOT + '/kicad-libs-v10/'
@@ -160,20 +161,8 @@ res('R114', 212, 228, '1K5', '0402', 'RC0402FR-071K5L', 'VDDIO', 'I2C7_SDA')
 # ------------------------------------------------------------------ power flags
 flag_nets = ['GND', '+5V', 'VIN_DC', 'VDDCPU', 'VDDCORE', 'VDDGPU', 'VDDIO', '+1V8', 'VDD_DDR', '+3V3',
              'VREF_DDR', 'VDDA1V8_AON']
-for j, net in enumerate(flag_nets):
-    x, y = 25.4 + j * 12.7, 269.24
-    if net == 'GND':
-        sh.power(net, x, y + 5.08, 0)
-    else:
-        sh.power(net, x, y, 0)
-    sh.wire(x, y, x, y + 5.08)
-    sh.flag(x, y + 5.08 if net != 'GND' else y, 180 if net != 'GND' else 0)
-
-# local net driven only through a 0R link
-x, y = 25.4 + len(flag_nets) * 12.7, 269.24
-sh.wire(x, y, x, y + 5.08)
-sh.label('LDO78IN', x, y, 90)
-sh.flag(x, y + 5.08, 180)
+for net in flag_nets + ['LDO78IN']:
+    sh.pwr_flag(net)
 
 sh.write(PRJ + 'Power.kicad_sch', FILE_UUID)
 json.dump({f'{r}.{p}': n for (r, p), n in sh.expected.items()}, open(os.path.dirname(os.path.abspath(__file__)) + '/power_expected.json', 'w'), indent=0)

@@ -8867,35 +8867,9 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "OHDSP V10 STREAMER - UNUSED MPU VIDEO PHYS: DSI (unit 4), LVDS (unit 8), CSI (unit 9)"
-		(exclude_from_sim no)
-		(at 20 15 0)
-		(effects
-			(font
-				(size 3 3)
-				(thickness 0.3)
-				(bold yes)
-			)
-			(justify left bottom)
-		)
-		(uuid "fd674aa0-5d80-4d52-9578-07a0c2b6b6d0")
-	)
-	(text "Lanes left unconnected. DSI/CSI REXT keep EV1's 200R 1% to GND; their supplies stay on MPU_Power as on EV1."
-		(exclude_from_sim no)
-		(at 20 25 0)
-		(effects
-			(font
-				(size 1.5 1.5)
-				(thickness 0.3)
-				(bold yes)
-			)
-			(justify left bottom)
-		)
-		(uuid "58f8830c-4f58-4914-9dfe-d924e772b350")
-	)
 	(symbol
 		(lib_id "OHDSP_IC_MCUs:STM32MP257FAI3")
-		(at 59.69 69.85 0)
+		(at 15.24 43.18 0)
 		(unit 4)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8903,9 +8877,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "1c497ff1-3ff2-4ef3-a4e1-8b50fb777326")
+		(uuid "5fb50ff3-e226-4258-8155-20d302dfe42e")
 		(property "Reference" "U1"
-			(at 62.23 67.31 0)
+			(at 15.24 36.83 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8916,7 +8890,7 @@
 			)
 		)
 		(property "Value" "STM32MP257FAI3"
-			(at 62.23 69.85 0)
+			(at 15.24 72.39 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8927,7 +8901,7 @@
 			)
 		)
 		(property "Footprint" "OHDSP-ICs-Semis:TFBGA436_STM"
-			(at 59.69 69.85 0)
+			(at 15.24 43.18 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -8939,7 +8913,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 59.69 69.85 0)
+			(at 15.24 43.18 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -8951,7 +8925,7 @@
 			)
 		)
 		(property "Description" "MPU, ARM Cortex-A35 + M33 32-bit MPU, 808KB RAM, With Crypto"
-			(at 59.69 69.85 0)
+			(at 15.24 43.18 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -8963,37 +8937,37 @@
 			)
 		)
 		(pin "A7"
-			(uuid "7c747cdb-68d3-462e-8a46-3ad62ede31e0")
+			(uuid "2474183a-474e-486d-bd03-bdddeae7034e")
 		)
 		(pin "A8"
-			(uuid "8b29a267-9831-4758-8169-7aec9cd6c907")
+			(uuid "a7c7b5c2-2ddd-410c-89e0-721231131c55")
 		)
 		(pin "B7"
-			(uuid "c086eee7-fac8-4886-b2ae-060141aa7b19")
+			(uuid "767f08b4-277d-4eaf-8f02-49b85ecea094")
 		)
 		(pin "B8"
-			(uuid "77b5a7bd-3375-4373-a4f6-1b422b092c8b")
+			(uuid "cd78e5b3-992d-49ab-b35c-df6837a3ae8c")
 		)
 		(pin "B9"
-			(uuid "adeb8c70-b4cc-4c31-8f7a-ada0a188899c")
+			(uuid "8d7622d5-88e1-42cc-ac8b-ebac0a21134d")
 		)
 		(pin "C8"
-			(uuid "80f283ec-429c-43c0-8e38-96fd51d4d821")
+			(uuid "6d486dda-aa84-4cb7-9202-8dc8d3e0a890")
 		)
 		(pin "C9"
-			(uuid "36b9b1f2-e3c1-48a1-8515-37ffe039c822")
+			(uuid "51ffaffe-4c04-4878-8b01-335ab299a751")
 		)
 		(pin "D8"
-			(uuid "af3c79e5-487b-41d4-a571-275553313518")
+			(uuid "fb20c488-bc6c-4b71-bcfe-b850a8795862")
 		)
 		(pin "D9"
-			(uuid "22f2d98d-64b8-42ab-b345-6a5097b6a8db")
+			(uuid "36aa4f82-eaa4-4be6-8ec7-4787f7266c98")
 		)
 		(pin "E8"
-			(uuid "30a5003f-f92c-470a-b0b9-5767dafde4a3")
+			(uuid "de782bc0-e95f-42e9-a1fe-856304a011b0")
 		)
 		(pin "E9"
-			(uuid "91773cca-737c-4bbe-80c7-b02539fc221c")
+			(uuid "e5e5c24f-fdd9-43dc-8487-fd4fa63dda2b")
 		)
 		(instances
 			(project "Streamer-STM32MP257F"
@@ -9005,79 +8979,69 @@
 		)
 	)
 	(no_connect
-		(at 59.69 92.71)
-		(uuid "5e94722d-53f6-412d-bd8a-64f796fb7bab")
+		(at 15.24 66.04)
+		(uuid "89606dcd-3212-4dde-b86b-d95ae767e880")
 	)
 	(no_connect
-		(at 59.69 72.39)
-		(uuid "8479a0d8-2e30-4c78-b8d5-3c244f5595ff")
+		(at 15.24 45.72)
+		(uuid "2450a2d8-ea07-4b51-b57f-e68540806f52")
 	)
 	(no_connect
-		(at 59.69 90.17)
-		(uuid "a9362c5f-3da1-4e8b-ba36-a0dd766c39ed")
+		(at 15.24 63.5)
+		(uuid "c9336679-2f84-4fc5-b304-2a131c327721")
 	)
 	(no_connect
-		(at 59.69 69.85)
-		(uuid "22a80e8a-b4c5-4f5f-ae52-bea799206dcf")
+		(at 15.24 43.18)
+		(uuid "45ccd60e-e32d-414e-ad84-59a882ca65f1")
 	)
 	(no_connect
-		(at 59.69 74.93)
-		(uuid "39d946f0-204e-4e12-a29d-b69ba40e0568")
+		(at 15.24 48.26)
+		(uuid "fbf1acd8-9b37-4830-8f6b-e1f61f271cc3")
 	)
 	(no_connect
-		(at 59.69 87.63)
-		(uuid "62ed0173-123d-4280-9de6-5109f227ef79")
+		(at 15.24 60.96)
+		(uuid "712b5d28-775f-42bd-a746-e9e8b471efda")
 	)
 	(no_connect
-		(at 59.69 77.47)
-		(uuid "53932ab8-60be-4f3e-9aa4-d83e6654134f")
+		(at 15.24 50.8)
+		(uuid "8b02f84b-fbf8-49e3-a9a8-c56f11736a33")
 	)
 	(no_connect
-		(at 59.69 85.09)
-		(uuid "c9b09c37-dbe5-4012-b599-721f1895ce54")
+		(at 15.24 58.42)
+		(uuid "9b8e0a43-3232-449f-8e54-6c00289d255f")
 	)
 	(no_connect
-		(at 59.69 82.55)
-		(uuid "01c995bf-24fe-440a-80b7-5d39b576eaf7")
+		(at 15.24 55.88)
+		(uuid "0f35c813-567a-4162-a3f8-dbc59c853e23")
+	)
+	(no_connect
+		(at 15.24 53.34)
+		(uuid "585657dd-bb66-42f1-9025-a9bca37463e4")
 	)
 	(wire
 		(pts
-			(xy 107.95 69.85)
-			(xy 110.49 69.85)
+			(xy 63.5 43.18)
+			(xy 66.04 43.18)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "de4fca80-8662-4f8a-8fc3-73609dbed366")
-	)
-	(label "DSI_REXT"
-		(at 110.49 69.85 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "ee08a2e1-d34b-47e9-aeeb-d9f79a862753")
-	)
-	(no_connect
-		(at 59.69 80.01)
-		(uuid "3258f8bb-90a5-4015-a70e-ea5573cf0a59")
+		(uuid "618dbf16-02dd-4ff4-bd32-b9ae77cb92ef")
 	)
 	(symbol
-		(lib_id "OHDSP_IC_MCUs:STM32MP257FAI3")
-		(at 199.39 69.85 0)
-		(unit 8)
+		(lib_id "OHDSP_V1_Symbols:R")
+		(at 69.85 49.53 0)
+		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "9d94a622-ed91-4a9d-9bef-7934d99af33e")
-		(property "Reference" "U1"
-			(at 201.93 67.31 0)
+		(uuid "8f90cce1-4157-415e-8c2f-c21db44e751b")
+		(property "Reference" "R1201"
+			(at 71.466 48.26 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9087,8 +9051,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "STM32MP257FAI3"
-			(at 201.93 69.85 0)
+		(property "Value" "200R 1%"
+			(at 71.466 50.8 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9098,8 +9062,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "OHDSP-ICs-Semis:TFBGA436_STM"
-			(at 199.39 69.85 0)
+		(property "Footprint" "OHDSP-Passives:R_0402_1005Metric"
+			(at 69.85 49.53 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -9111,7 +9075,208 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 199.39 69.85 0)
+			(at 69.85 49.53 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" ""
+			(at 69.85 49.53 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "MPN" "RC0402FR-07200RL"
+			(at 69.85 49.53 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "306cc73c-51f5-436e-a1a4-d7bfdb791b25")
+		)
+		(pin "2"
+			(uuid "69b38718-49c7-4c2e-905e-3c3f4386e8ea")
+		)
+		(instances
+			(project "Streamer-STM32MP257F"
+				(path "/4adbd8ad-5cae-4740-806e-c9aba1b6a05f/9e1c5a83-4f2d-4b6e-8a7c-3d5f1b9e7c26"
+					(reference "R1201")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "OHDSP_PWR_V10:GND")
+		(at 69.85 55.88 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "44bcd849-e62b-4537-99d5-8e7f5f93e734")
+		(property "Reference" "#PWR002"
+			(at 72.39 53.34 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "GND"
+			(at 69.85 60.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 69.85 55.88 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" ""
+			(at 69.85 55.88 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" "GROUND power-flag symbol"
+			(at 69.85 55.88 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "e28f780e-609f-43da-b43d-467bfb4a5622")
+		)
+		(instances
+			(project "Streamer-STM32MP257F"
+				(path "/4adbd8ad-5cae-4740-806e-c9aba1b6a05f/9e1c5a83-4f2d-4b6e-8a7c-3d5f1b9e7c26"
+					(reference "#PWR002")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 66.04 43.18)
+			(xy 69.85 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d2ee2401-d7bc-4419-a9bf-76e2e8ccc5b6")
+	)
+	(text "Lanes left unconnected. DSI/CSI REXT keep EV1's 200R 1% to GND; their supplies stay on MPU_Power as on EV1."
+		(exclude_from_sim no)
+		(at 14.54 33.0998 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.3)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "5a5b901b-5eb0-4919-b293-963a339483bc")
+	)
+	(symbol
+		(lib_id "OHDSP_IC_MCUs:STM32MP257FAI3")
+		(at 157.48 39.37 0)
+		(unit 8)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b3339dda-441f-4317-ae46-62eaba840827")
+		(property "Reference" "U1"
+			(at 157.48 33.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "STM32MP257FAI3"
+			(at 157.48 68.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "OHDSP-ICs-Semis:TFBGA436_STM"
+			(at 157.48 39.37 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" ""
+			(at 157.48 39.37 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -9123,7 +9288,7 @@
 			)
 		)
 		(property "Description" "MPU, ARM Cortex-A35 + M33 32-bit MPU, 808KB RAM, With Crypto"
-			(at 199.39 69.85 0)
+			(at 157.48 39.37 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -9135,64 +9300,64 @@
 			)
 		)
 		(pin "A2"
-			(uuid "eb8ae6b7-2d94-47a8-bc5b-5491f623d9c1")
+			(uuid "dd2c54e4-5da2-4289-a2b0-dddb81fc1e15")
 		)
 		(pin "A3"
-			(uuid "d7fd1028-fb3a-48ce-9f37-e4ad73bff14f")
+			(uuid "6d0b2133-1dc8-432d-82e9-d72f8333cd36")
 		)
 		(pin "A4"
-			(uuid "da6bf8b2-48c7-41db-8294-50278e89b9d2")
+			(uuid "83d21d80-46f0-4d4a-ab73-d708c63955ac")
 		)
 		(pin "B1"
-			(uuid "75bca8d9-d6a6-49b0-a1cf-032b19bd38a0")
+			(uuid "eb72a842-0e26-4a26-9228-e797a78abc9e")
 		)
 		(pin "B2"
-			(uuid "791c5e74-5516-4f7d-a6ff-15165d569f63")
+			(uuid "56d97673-147f-4b99-96dc-a3de642cc1a6")
 		)
 		(pin "B3"
-			(uuid "01c03826-338c-4d60-96d1-acc716d14124")
+			(uuid "4f73fd01-0c07-4533-abd8-e743b3e78196")
 		)
 		(pin "B4"
-			(uuid "435e28ad-0074-469c-ab4e-118cacf64ba8")
+			(uuid "cbf25cb6-cf71-4ca7-878e-b3aa1d116fba")
 		)
 		(pin "C1"
-			(uuid "f0b8df31-af2c-40c9-b70e-a0135b298b66")
+			(uuid "2058dac2-0f67-4696-80fd-58de6616abe1")
 		)
 		(pin "C2"
-			(uuid "fd3c9ec4-69d6-4cf8-b1ee-1a41b59e2e26")
+			(uuid "c45931b4-674f-452f-969b-ef39854fe48a")
 		)
 		(pin "C3"
-			(uuid "20be7255-8024-4617-8d49-757809374b9a")
+			(uuid "68ea130a-46b7-41af-b408-ee2a19b17b03")
 		)
 		(pin "D1"
-			(uuid "2654a9d7-8698-4fe4-a0f3-b19173d3fbbe")
+			(uuid "f969a2ac-ebb2-49e7-b29c-c4e8567a00bf")
 		)
 		(pin "D2"
-			(uuid "9d99b456-9028-4b42-a7a9-1e5c69d7d502")
+			(uuid "c3fa48ad-c2d4-4aee-b287-9e224755ea2f")
 		)
 		(pin "D3"
-			(uuid "0485c78a-f821-4cb7-9280-d41fdb17d2fc")
+			(uuid "2cc8362b-3b07-4631-9dad-4b8952209a0c")
 		)
 		(pin "D4"
-			(uuid "fb12ff5d-c310-425a-8514-e29798841664")
+			(uuid "8c78b67c-12b8-48b1-ab68-e8fce4a4a0e4")
 		)
 		(pin "E3"
-			(uuid "d980f7d6-e443-4fb1-aadd-db0e1e651e8b")
+			(uuid "3d8a587e-953e-4db2-aa14-bc56c7adc68f")
 		)
 		(pin "E4"
-			(uuid "821d421e-ddf9-4866-9acc-69ba19b6bc9b")
+			(uuid "2fcccf27-1af9-47a8-bcab-a1f7674deb9a")
 		)
 		(pin "F2"
-			(uuid "9f89ab6d-afa1-4f75-b575-c6db40965638")
+			(uuid "9146f01c-848c-4972-817b-fc96053b2a72")
 		)
 		(pin "F3"
-			(uuid "72172a59-e56e-43e9-89ed-9b604662b41d")
+			(uuid "61512d4d-20c6-4b4b-a54e-5932d50c9834")
 		)
 		(pin "F4"
-			(uuid "e4f7b6f2-f5ec-416e-8f4a-1e71d53824ee")
+			(uuid "e6e49095-4195-48f2-b1ce-2648dc9729fa")
 		)
 		(pin "F5"
-			(uuid "13b36573-59c4-4365-b548-200424caefaa")
+			(uuid "6ded4768-2625-405d-963c-a41d493814da")
 		)
 		(instances
 			(project "Streamer-STM32MP257F"
@@ -9204,88 +9369,88 @@
 		)
 	)
 	(no_connect
-		(at 240.03 77.47)
-		(uuid "c87ef9a3-e904-4735-8912-13c24092d441")
+		(at 198.12 46.99)
+		(uuid "0f36a266-45e2-49f1-b9b7-66b5bce222d5")
 	)
 	(no_connect
-		(at 240.03 74.93)
-		(uuid "ce8121d1-4f3e-4e31-90f7-a043d16cb03b")
+		(at 198.12 44.45)
+		(uuid "25b2ce07-bf63-4ceb-9a2d-5e6da8a221ae")
 	)
 	(no_connect
-		(at 240.03 72.39)
-		(uuid "75edc4f5-df3b-494a-a45e-d6aedd4697c1")
+		(at 198.12 41.91)
+		(uuid "6d8d7add-09cd-4e89-925d-76308b19c5a5")
 	)
 	(no_connect
-		(at 240.03 92.71)
-		(uuid "8dab0b44-4f66-4c46-8d89-9029ce5108a9")
+		(at 198.12 62.23)
+		(uuid "d42224e9-5f35-4079-a2c9-f8cbd48c2621")
 	)
 	(no_connect
-		(at 240.03 90.17)
-		(uuid "3d042f2f-66b4-44c5-aacb-86f21166ac6c")
+		(at 198.12 59.69)
+		(uuid "bfa67665-5205-4d74-b7a9-0a4b52110c4b")
 	)
 	(no_connect
-		(at 240.03 80.01)
-		(uuid "85ecf289-6a82-419f-aa17-97cf8a5ca8c5")
+		(at 198.12 49.53)
+		(uuid "e46f7964-3e56-4de9-92a4-62b9162e959f")
 	)
 	(no_connect
-		(at 240.03 69.85)
-		(uuid "ef40a62a-dbfd-4903-98e3-98fc44f42317")
+		(at 198.12 39.37)
+		(uuid "0b1cd387-a028-45e5-84e8-a47086ce0847")
 	)
 	(no_connect
-		(at 240.03 87.63)
-		(uuid "956a6581-c5df-4f35-9ca5-7d3d5a0f3a13")
+		(at 198.12 57.15)
+		(uuid "5c2972e9-716d-4843-a3aa-63e15cf6ec21")
 	)
 	(no_connect
-		(at 240.03 85.09)
-		(uuid "4e48d73e-6f93-40d5-a15d-1a9dec0254f9")
+		(at 198.12 54.61)
+		(uuid "9e43345b-f11c-4d68-a6b2-5ee1830db272")
 	)
 	(no_connect
-		(at 240.03 82.55)
-		(uuid "ac18cbc0-801f-4185-a582-8ebab0efad5f")
+		(at 198.12 52.07)
+		(uuid "41c8ad84-410b-4255-8130-f43a1208ae68")
 	)
 	(no_connect
-		(at 199.39 74.93)
-		(uuid "36f39256-2d9f-48f2-b83e-17852e6d674f")
+		(at 157.48 44.45)
+		(uuid "7a8bb21f-d7e1-49b1-b311-b543942f749f")
 	)
 	(no_connect
-		(at 199.39 77.47)
-		(uuid "dbe8f1f5-3523-482a-953c-280c203e494d")
+		(at 157.48 46.99)
+		(uuid "1961cae3-a1ce-435e-882e-9cdbd517908a")
 	)
 	(no_connect
-		(at 199.39 69.85)
-		(uuid "b54f14b0-c4a7-49a9-a609-0708311414ca")
+		(at 157.48 39.37)
+		(uuid "685057b4-b8d8-43d5-9c94-b7c9fdfa34ff")
 	)
 	(no_connect
-		(at 199.39 72.39)
-		(uuid "ecdb7eee-86b1-469d-992e-a21c11994c6d")
+		(at 157.48 41.91)
+		(uuid "9a920264-9405-4d43-bf07-deb1502a6841")
 	)
 	(no_connect
-		(at 199.39 82.55)
-		(uuid "3f61ee51-5a35-4259-89a3-96f596662ca4")
+		(at 157.48 52.07)
+		(uuid "0459245f-2089-4c39-9d27-4a8b4e630c4d")
 	)
 	(no_connect
-		(at 199.39 80.01)
-		(uuid "9415ef79-88af-4de4-9cd7-c7943fb7e517")
+		(at 157.48 49.53)
+		(uuid "b4e4834c-4db2-4772-9db0-a100ca29f309")
 	)
 	(no_connect
-		(at 199.39 87.63)
-		(uuid "92f34c5d-1182-45c4-9e65-7cf7ebf14c50")
+		(at 157.48 57.15)
+		(uuid "155e826b-9bb1-415f-b91a-ea73356810a5")
 	)
 	(no_connect
-		(at 199.39 85.09)
-		(uuid "72201ef4-e7df-4fb1-848e-70a177a57b09")
+		(at 157.48 54.61)
+		(uuid "698d785f-11ac-40b9-950b-a23cbb735c72")
 	)
 	(no_connect
-		(at 199.39 92.71)
-		(uuid "231c567f-727d-4d87-b341-849f0cbf6a71")
+		(at 157.48 62.23)
+		(uuid "62ca602c-aee4-4f10-81c1-fb36776142ee")
 	)
 	(no_connect
-		(at 199.39 90.17)
-		(uuid "197058be-f6ee-4e64-b77f-053318fee82d")
+		(at 157.48 59.69)
+		(uuid "2ebb1593-10a8-4ffd-b21b-a64ffe8bd1f9")
 	)
 	(symbol
 		(lib_id "OHDSP_IC_MCUs:STM32MP257FAI3")
-		(at 59.69 160.02 0)
+		(at 209.55 39.37 0)
 		(unit 9)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9293,9 +9458,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "d1bdb6f8-791b-480a-bf95-f94abf2612f5")
+		(uuid "762e76e0-2ba4-47d7-a501-2973d97eb1ae")
 		(property "Reference" "U1"
-			(at 62.23 157.48 0)
+			(at 209.55 33.02 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9306,7 +9471,7 @@
 			)
 		)
 		(property "Value" "STM32MP257FAI3"
-			(at 62.23 160.02 0)
+			(at 209.55 58.42 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9317,7 +9482,7 @@
 			)
 		)
 		(property "Footprint" "OHDSP-ICs-Semis:TFBGA436_STM"
-			(at 59.69 160.02 0)
+			(at 209.55 39.37 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -9329,7 +9494,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 59.69 160.02 0)
+			(at 209.55 39.37 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -9341,7 +9506,7 @@
 			)
 		)
 		(property "Description" "MPU, ARM Cortex-A35 + M33 32-bit MPU, 808KB RAM, With Crypto"
-			(at 59.69 160.02 0)
+			(at 209.55 39.37 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -9353,25 +9518,25 @@
 			)
 		)
 		(pin "B5"
-			(uuid "0bfbd67d-9f37-42ba-b70f-f335b87a79c0")
+			(uuid "4bb7ea90-529e-4b7e-90c4-22e49cda16a6")
 		)
 		(pin "C5"
-			(uuid "1f40f2aa-377f-467a-99e1-67b95557f5ef")
+			(uuid "532a3b17-6793-47d2-bb98-3f0a5d139531")
 		)
 		(pin "C6"
-			(uuid "002448b8-626c-453d-9244-05c139febb45")
+			(uuid "694af2ac-f3a7-4213-9b90-7ff04ef5049a")
 		)
 		(pin "D6"
-			(uuid "6475f50c-e8fb-4cf9-a75a-f758263200da")
+			(uuid "501e2a60-a83d-42ce-bb8a-7eea583f6048")
 		)
 		(pin "D7"
-			(uuid "d15c2456-9c47-485f-928e-1e820428e599")
+			(uuid "5a5bc448-eceb-4661-903f-4667a3c746bf")
 		)
 		(pin "E6"
-			(uuid "71293c2c-6ed9-4beb-8b28-eed4b779d65d")
+			(uuid "7504c296-a3d8-448b-8a8d-4688f16549e5")
 		)
 		(pin "E7"
-			(uuid "b7bfd4b0-36eb-40a4-be5b-20f4ad59ef9d")
+			(uuid "da2ccd62-eef3-4ac5-a623-816c27f284f7")
 		)
 		(instances
 			(project "Streamer-STM32MP257F"
@@ -9383,53 +9548,43 @@
 		)
 	)
 	(no_connect
-		(at 59.69 165.1)
-		(uuid "3524ead4-798a-423a-9238-44ce7f7c9f42")
+		(at 209.55 44.45)
+		(uuid "55b5c2ce-f90f-4279-9f21-3d0de64c963e")
 	)
 	(no_connect
-		(at 59.69 167.64)
-		(uuid "99eebe86-1ec9-47a1-b789-e38074082c22")
+		(at 209.55 46.99)
+		(uuid "f89e88f7-a090-41d3-b07d-9ee6942a4afb")
 	)
 	(no_connect
-		(at 59.69 162.56)
-		(uuid "3d2deb89-e43f-4298-aae0-a31153cac0fe")
+		(at 209.55 41.91)
+		(uuid "9a2acbed-5d7d-4e72-bdfc-6fc753590702")
 	)
 	(no_connect
-		(at 59.69 160.02)
-		(uuid "f2cecdb0-abcc-4f80-aa3b-3ba22bcc9d58")
+		(at 209.55 39.37)
+		(uuid "929615c1-5c00-42e4-9d9c-e29c2a39f57a")
 	)
 	(no_connect
-		(at 59.69 172.72)
-		(uuid "00df22c7-4d28-4d82-832d-be55dd51624d")
+		(at 209.55 52.07)
+		(uuid "6aa308bd-2baf-480c-ac6a-e61b6bd379b3")
+	)
+	(no_connect
+		(at 209.55 49.53)
+		(uuid "6c3e94dd-00fc-4b39-9272-861ceb7c1adc")
 	)
 	(wire
 		(pts
-			(xy 107.95 160.02)
-			(xy 110.49 160.02)
+			(xy 257.81 39.37)
+			(xy 260.35 39.37)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "61349a90-d9f8-4398-ac30-b6fe399cabb6")
-	)
-	(label "CSI_REXT"
-		(at 110.49 160.02 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "8614f684-3a5a-4621-824a-72aa1d3918c5")
-	)
-	(no_connect
-		(at 59.69 170.18)
-		(uuid "a443557a-01b2-4be2-88e8-023c57d07036")
+		(uuid "d07bf500-0343-4d52-a292-84c7cddb34ff")
 	)
 	(symbol
 		(lib_id "OHDSP_V1_Symbols:R")
-		(at 160.02 149.86 0)
+		(at 264.16 45.72 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9437,219 +9592,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "76accd84-562c-4c56-8123-2a477317dd67")
-		(property "Reference" "R1201"
-			(at 162.56 147.32 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "200R 1%"
-			(at 162.56 149.86 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "OHDSP-Passives:R_0402_1005Metric"
-			(at 160.02 149.86 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" ""
-			(at 160.02 149.86 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" ""
-			(at 160.02 149.86 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "MPN" "RC0402FR-07200RL"
-			(at 160.02 149.86 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "1"
-			(uuid "abf21ecb-d7bc-4a2b-ab88-9c9559842b48")
-		)
-		(pin "2"
-			(uuid "9d963c92-21d5-423c-8436-2eb71f683368")
-		)
-		(instances
-			(project "Streamer-STM32MP257F"
-				(path "/4adbd8ad-5cae-4740-806e-c9aba1b6a05f/9e1c5a83-4f2d-4b6e-8a7c-3d5f1b9e7c26"
-					(reference "R1201")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 160.02 143.51)
-			(xy 160.02 140.97)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fd389d06-5f60-4af8-8584-603921bbc360")
-	)
-	(label "DSI_REXT"
-		(at 160.02 140.97 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "b34d629d-cb78-4617-9842-3c5c1bd4dd88")
-	)
-	(wire
-		(pts
-			(xy 160.02 156.21)
-			(xy 160.02 158.75)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e4b5d8d2-018f-49eb-9016-42cb116743d2")
-	)
-	(symbol
-		(lib_id "OHDSP_PWR_V10:GND")
-		(at 160.02 158.75 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files no)
-		(dnp no)
-		(uuid "2114a180-c459-4d40-b550-8603d7720f2f")
-		(property "Reference" "#PWR001"
-			(at 162.56 156.21 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "GND"
-			(at 162.56 158.75 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 160.02 158.75 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" ""
-			(at 160.02 158.75 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" "GROUND power-flag symbol"
-			(at 160.02 158.75 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "1"
-			(uuid "6ead0a41-e5f2-4e2f-9ed6-8a051664dc81")
-		)
-		(instances
-			(project "Streamer-STM32MP257F"
-				(path "/4adbd8ad-5cae-4740-806e-c9aba1b6a05f/9e1c5a83-4f2d-4b6e-8a7c-3d5f1b9e7c26"
-					(reference "#PWR001")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "OHDSP_V1_Symbols:R")
-		(at 175.26 149.86 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "f8ab7527-d354-4ae9-8740-ba85a51154c4")
+		(uuid "ba3769da-1e93-4480-90e4-5c040b594c02")
 		(property "Reference" "R1202"
-			(at 177.8 147.32 0)
+			(at 265.776 44.45 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9660,7 +9605,7 @@
 			)
 		)
 		(property "Value" "200R 1%"
-			(at 177.8 149.86 0)
+			(at 265.776 46.99 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9671,7 +9616,7 @@
 			)
 		)
 		(property "Footprint" "OHDSP-Passives:R_0402_1005Metric"
-			(at 175.26 149.86 0)
+			(at 264.16 45.72 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -9683,7 +9628,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 175.26 149.86 0)
+			(at 264.16 45.72 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -9695,7 +9640,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 175.26 149.86 0)
+			(at 264.16 45.72 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -9707,7 +9652,7 @@
 			)
 		)
 		(property "MPN" "RC0402FR-07200RL"
-			(at 175.26 149.86 0)
+			(at 264.16 45.72 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -9719,10 +9664,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "ac17ce1f-22ce-4c0c-8ec5-788413b122a7")
+			(uuid "468c8b10-2656-4872-add8-910921104d84")
 		)
 		(pin "2"
-			(uuid "6d9f4cef-642d-4115-8c10-362941d314b4")
+			(uuid "c87491ea-112d-43a0-abe0-3c72ee15be4a")
 		)
 		(instances
 			(project "Streamer-STM32MP257F"
@@ -9733,41 +9678,9 @@
 			)
 		)
 	)
-	(wire
-		(pts
-			(xy 175.26 143.51)
-			(xy 175.26 140.97)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8fdfd223-dbb9-42f8-9cfe-4901ee3af7ae")
-	)
-	(label "CSI_REXT"
-		(at 175.26 140.97 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "9e6df5e8-8598-442c-bcda-50ef0e54b9e3")
-	)
-	(wire
-		(pts
-			(xy 175.26 156.21)
-			(xy 175.26 158.75)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5cecf918-c050-4ab1-8408-5873dc05e1c4")
-	)
 	(symbol
 		(lib_id "OHDSP_PWR_V10:GND")
-		(at 175.26 158.75 0)
+		(at 264.16 52.07 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9775,9 +9688,9 @@
 		(on_board no)
 		(in_pos_files no)
 		(dnp no)
-		(uuid "f4f65b51-b011-419f-befe-ebfd511f311f")
-		(property "Reference" "#PWR002"
-			(at 177.8 156.21 0)
+		(uuid "19009d7e-334a-40af-bc6d-73dbd4369bc3")
+		(property "Reference" "#PWR010"
+			(at 266.7 49.53 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -9789,18 +9702,17 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 177.8 158.75 0)
+			(at 264.16 56.27 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" ""
-			(at 175.26 158.75 0)
+			(at 264.16 52.07 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -9812,7 +9724,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 175.26 158.75 0)
+			(at 264.16 52.07 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -9824,7 +9736,7 @@
 			)
 		)
 		(property "Description" "GROUND power-flag symbol"
-			(at 175.26 158.75 0)
+			(at 264.16 52.07 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -9836,16 +9748,40 @@
 			)
 		)
 		(pin "1"
-			(uuid "fdb205fa-9245-4b56-ab30-98371df15c86")
+			(uuid "12e1420e-628a-4a11-b0af-dbea4ed86d96")
 		)
 		(instances
 			(project "Streamer-STM32MP257F"
 				(path "/4adbd8ad-5cae-4740-806e-c9aba1b6a05f/9e1c5a83-4f2d-4b6e-8a7c-3d5f1b9e7c26"
-					(reference "#PWR002")
+					(reference "#PWR010")
 					(unit 1)
 				)
 			)
 		)
+	)
+	(wire
+		(pts
+			(xy 260.35 39.37)
+			(xy 264.16 39.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e027d098-9560-4675-a8de-7781493ce83e")
+	)
+	(text "OHDSP V10 STREAMER - UNUSED MPU VIDEO PHYS: DSI (unit 4), LVDS (unit 8), CSI (unit 9)"
+		(exclude_from_sim no)
+		(at 15 18 0)
+		(effects
+			(font
+				(size 3 3)
+				(thickness 0.3)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "5e8ca4fb-140b-41e9-aa94-780dd4bf223d")
 	)
 	(embedded_fonts no)
 )

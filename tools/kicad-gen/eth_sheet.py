@@ -3,7 +3,8 @@ Circuit copied from ST MB1936 (STM32MP257F-EV1) Ethernet1 sheet (PCB pad nets; s
 import os, sys, json
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
-from schgen import Lib, Sheet
+from schgen import Lib
+from neat import NeatSheet as Sheet
 from rootsheet import add_sheet
 
 ROOT = sys.argv[1]
@@ -136,9 +137,8 @@ for i, (net, v) in enumerate(CAPS):
     cap(f'C{804 + i}', 130 + i * 16, YY, net, v, C22U if big else C100N, size='0603' if big else '0402', volt='6V3' if big else '10V')
 
 # flags: rails fed through ferrites / 0R / the PHY's own regulator
-for k, net in enumerate(['ETH_DVDD33', 'ETH_AVDD33', 'ETH_1V0', 'ETH_AVDD10', 'ETH_DVDD10']):
-    fx, fy = 480.06 + (k % 3) * 25.4, 304.8 + (k // 3) * 15.24
-    sh.label(net, fx, fy, 0); sh.wire(fx, fy, fx, fy + 5.08); sh.flag(fx, fy + 5.08, 180)
+for net in ['ETH_DVDD33', 'ETH_AVDD33', 'ETH_1V0', 'ETH_AVDD10', 'ETH_DVDD10']:
+    sh.pwr_flag(net)
 
 sh.write(PRJ + 'Ethernet.kicad_sch', FILE_UUID)
 json.dump({f'{a}.{b}': n for (a, b), n in sh.expected.items()}, open(HERE + '/eth_expected.json', 'w'), indent=0)

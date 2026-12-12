@@ -3,7 +3,8 @@ PCM pins join I2S header H3's bus through 0R links."""
 import os, sys, json
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
-from schgen import Lib, Sheet
+from schgen import Lib
+from neat import NeatSheet as Sheet
 from rootsheet import add_sheet
 from gpio_alloc import ALLOC
 
@@ -76,8 +77,8 @@ res('R1110', X + 45, Y + 10, 'PI_PCM_DIN', 'H3_SD2', '0R', R0)
 sh.text('H3_SD0 = I2S3_SDO (data out of the MPU), H3_SD2 = I2S3_SDI (data in).', X, Y + 34, 1.5)
 
 # flags for the 0R-fed header rails
-for net, fx, fy in [('PI_5V', 300.0, 45.72), ('PI_3V3', 320.04, 45.72)]:
-    sh.label(net, fx, fy, 0); sh.wire(fx, fy, fx, fy + 5.08); sh.flag(fx, fy + 5.08, 180)
+for net in ['PI_5V', 'PI_3V3']:
+    sh.pwr_flag(net)
 
 sh.write(PRJ + 'Pi_Header.kicad_sch', FILE_UUID)
 json.dump({f'{a}.{b}': n for (a, b), n in sh.expected.items()}, open(HERE + '/pi_expected.json', 'w'), indent=0)

@@ -6,7 +6,8 @@ import os, sys, json
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 from sx import *
-from schgen import Lib, Sheet
+from schgen import Lib
+from neat import NeatSheet as Sheet
 
 ROOT = sys.argv[1]
 LIBS = ROOT + '/kicad-libs-v10/'
@@ -96,7 +97,7 @@ sh.part(V1 + 'CONN_2x1', 'J401', 310, y1, {1: 'VBAT_IN', 2: 'GND'}, value='BACKU
         fields={'Footprint': 'OHDSP-V1-Footprints:CONN_SIL_2'})
 
 # VBAT is driven through D401 (passive): flag it for ERC
-sh.power('VBAT', 360.68, 236.22, 0); sh.wire(360.68, 236.22, 360.68, 241.3); sh.flag(360.68, 241.3, 180)
+sh.pwr_flag('VBAT')
 sh.write(PRJ + 'MPU_Power.kicad_sch', FILE_UUID)
 json.dump({f'{a}.{b}': n for (a, b), n in sh.expected.items()}, open(HERE + '/mpupwr_expected.json', 'w'), indent=0)
 

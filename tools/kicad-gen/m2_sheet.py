@@ -4,7 +4,8 @@ Moves U1 unit 5 off the root sheet."""
 import os, sys, json
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
-from schgen import Lib, Sheet
+from schgen import Lib
+from neat import NeatSheet as Sheet
 from rootsheet import add_sheet
 
 ROOT = sys.argv[1]
@@ -120,8 +121,8 @@ res('R729', UX + 26, UY + 28, 'M2_UART_CTS_P', 'M2_UART_CTS', '0R', R0, dnp=True
 res('R730', UX + 39, UY + 28, 'M2_UART_RTS_P', 'M2_UART_RTS', '0R', R0, dnp=True)
 
 # CLK_VDD and +3V3_M2 are fed through 0R links (passive): flag them for ERC
-for net, fx, fy in [('CLK_VDD', 160.02, 132.08)]:
-    sh.label(net, fx, fy, 0); sh.wire(fx, fy, fx, fy + 5.08); sh.flag(fx, fy + 5.08, 180)
+for net in ['CLK_VDD']:
+    sh.pwr_flag(net)
 
 sh.write(PRJ + 'PCIe_M2.kicad_sch', FILE_UUID)
 json.dump({f'{a}.{b}': n for (a, b), n in sh.expected.items()}, open(HERE + '/m2_expected.json', 'w'), indent=0)

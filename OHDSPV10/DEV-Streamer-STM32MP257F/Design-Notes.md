@@ -451,6 +451,10 @@ PMIC BUCK7 (+3V3) and the 5 V buck are shared with the MPU and PMIC. The Wi-Fi c
   - ⚠ That is over 2 A below about 12 V. Use a 12 V adapter, or change F101 to a 3 A-hold PTC for 7–9 V inputs.
   - ⚠ D101 (B340A, 3 A) is also close to its limit at low input voltage.
 
+## 5b. Schematic drawing style (2026-12-12)
+
+The generated sheets are drawn by `tools/kicad-gen/neat.py`. Passives sit next to the pins they serve and are joined by real wires. Net labels appear only where a net leaves its cluster or the sheet. Paper sizes: Power and Ethernet A1; DDR and MPU_Power A2; all others A3. Regenerating a sheet overwrites hand edits.
+
 ## 6. Layout notes for 100 × 100 mm
 
 - Floorplan: MPU in the centre-left with DDR4 immediately beside it (single chip, point-to-point, no fly-by). PMIC and inductors next to the MPU power balls. RJ45, USB-A and USB-C on one edge; the three I2S headers and the control header on the other edges, as on V1.
