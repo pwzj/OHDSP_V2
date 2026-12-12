@@ -20,7 +20,7 @@ lib = Lib({'OHDSP_V1_Symbols': LIBS + 'OHDSP_V1_Converted/OHDSP_V1_Symbols.kicad
            'OHDSP_IC_Clock': LIBS + 'OHDSP_IC_Clock/OHDSP_IC_Clock.kicad_sym',
            'OHDSP_IC_MCUs': LIBS + 'OHDSP_IC_MCUs/OHDSP_IC_MCUs.kicad_sym'})
 sh = Sheet(lib, 'Streamer-STM32MP257F', f'/{ROOT_UUID}/{SHEET_UUID}', 'OHDSP_PWR_V10')
-sh.power_nets = {'GND', '+3V3'}
+sh.power_nets = {'GND', '+3V3_AUX', '+3V3_M2'}
 sh.global_nets = {'USBH_DP', 'USBH_DM', 'USB3DR_DP', 'USB3DR_DM', 'UCPD1_CC1', 'UCPD1_CC2',
                   'PCIE_CLKREQn', 'PCIE_PERSTn', 'PCIE_WAKEn', 'M2_W_DISABLE1n', 'M2_W_DISABLE2n',
                   'M2_UART_TX', 'M2_UART_RX', 'M2_UART_RTS', 'M2_UART_CTS'}
@@ -66,7 +66,7 @@ sh.part('OHDSP_IC_Clock:DSC557-0344FI0', 'U702', X + 30, Y + 30,
         {1: 'CLK_OE', 12: 'CLK_VDD', 13: 'CLK_VDD', 11: 'CLK0_P', 10: 'CLK0_N', 8: 'CLK1_P', 9: 'CLK1_N',
          2: 'GND', 3: 'GND', 4: 'GND', 5: 'GND', 6: 'GND', 7: 'GND', 14: 'GND', 15: 'GND'},
         value='DSC557-0344FI0', bus=True, fields={'MPN': 'DSC557-0344FI0-T (Microchip)'})
-res('R704', X + 80, Y + 10, '+3V3', 'CLK_VDD', '0R', R0)
+res('R704', X + 80, Y + 10, '+3V3_AUX', 'CLK_VDD', '0R', R0)
 cap('C703', X + 93, Y + 10, 'CLK_VDD', '100nF', C100N)
 cap('C704', X + 106, Y + 10, 'CLK_VDD', '100nF', C100N)
 res('R705', X + 119, Y + 10, 'CLK_OE', 'CLK_VDD', '10K', R10K)
@@ -84,7 +84,7 @@ res('R715', X + 145, Y + 70, 'PCIE_CLKOUT_N', 'PCIE_CLKIN_N', '0R', R0, dnp=True
 # ---- M.2 Key E socket
 X, Y = 300, 120
 sh.text('M.2 2230 KEY E: PCIe x1 Wi-Fi + UART Bluetooth (UART8). USB/SDIO/PCM pins unused.', X - 32, Y + 62, 1.5)
-sh.text('+3V3_M2 from PMIC BUCK7 (+3V3): Wi-Fi peaks ~1 A - check BUCK7 budget / fit a dedicated buck if needed.', X - 32, Y + 66, 1.5)
+sh.text('+3V3_M2 = dedicated 3 A ST1S40 buck (Power_3V3 sheet), switched by M2_PWR_EN (PH3).', X - 32, Y + 66, 1.5)
 J = {}
 for p in (1, 7, 18, 33, 39, 45, 51, 57, 63, 69, 75): J[p] = 'GND'
 for p in (2, 4, 72, 74): J[p] = '+3V3_M2'
@@ -95,17 +95,16 @@ for p in lib.pins('OHDSP_Connectors:Bus_M.2_Socket_E', 1):
     J.setdefault(int(p), 'NC')
 sh.part('OHDSP_Connectors:Bus_M.2_Socket_E', 'J701', X, Y, J, value='M.2 Key E 2230', bus=True,
         fields={'MPN': 'TE 2199230-4 or equiv. M.2 Key E socket + 2230 standoff'})
-res('R716', X - 90, Y - 60, '+3V3', '+3V3_M2', '0R 2A', 'RC0805JR-070RL', size='0805')
 cap('C705', X - 77, Y - 60, '+3V3_M2', '22uF', C22U, size='0805')
 cap('C706', X - 64, Y - 60, '+3V3_M2', '22uF', C22U, size='0805')
 cap('C707', X - 51, Y - 60, '+3V3_M2', '100nF', C100N)
 cap('C708', X - 38, Y - 60, '+3V3_M2', '100nF', C100N)
 # sideband pull-ups (open-drain card outputs / default radios on)
-res('R717', X - 90, Y - 35, 'PCIE_CLKREQn', '+3V3', '10K', R10K)
-res('R718', X - 77, Y - 35, 'PCIE_WAKEn', '+3V3', '10K', R10K)
+res('R717', X - 90, Y - 35, 'PCIE_CLKREQn', '+3V3_M2', '10K', R10K)
+res('R718', X - 77, Y - 35, 'PCIE_WAKEn', '+3V3_M2', '10K', R10K)
 res('R719', X - 64, Y - 35, 'PCIE_PERSTn', 'GND', '10K', R10K)
-res('R720', X - 51, Y - 35, 'M2_W_DISABLE1n', '+3V3', '10K', R10K)
-res('R721', X - 38, Y - 35, 'M2_W_DISABLE2n', '+3V3', '10K', R10K)
+res('R720', X - 51, Y - 35, 'M2_W_DISABLE1n', '+3V3_M2', '10K', R10K)
+res('R721', X - 38, Y - 35, 'M2_W_DISABLE2n', '+3V3_M2', '10K', R10K)
 res('R722', X + 85, Y + 20, 'M2_SUSCLK', 'GND', '10K', R10K, dnp=True)
 sh.text('SUSCLK 32 kHz optional (R722 DNP placeholder).', X + 50, Y + 33, 1.25)
 # BT UART with 0R straight / crossover option (module-referenced pin names)
@@ -121,7 +120,7 @@ res('R729', UX + 26, UY + 28, 'M2_UART_CTS_P', 'M2_UART_CTS', '0R', R0, dnp=True
 res('R730', UX + 39, UY + 28, 'M2_UART_RTS_P', 'M2_UART_RTS', '0R', R0, dnp=True)
 
 # CLK_VDD and +3V3_M2 are fed through 0R links (passive): flag them for ERC
-for net, fx, fy in [('CLK_VDD', 160.02, 132.08), ('+3V3_M2', 200.66, 25.4)]:
+for net, fx, fy in [('CLK_VDD', 160.02, 132.08)]:
     sh.label(net, fx, fy, 0); sh.wire(fx, fy, fx, fy + 5.08); sh.flag(fx, fy + 5.08, 180)
 
 sh.write(PRJ + 'PCIe_M2.kicad_sch', FILE_UUID)

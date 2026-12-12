@@ -16,7 +16,7 @@ FILE_UUID = 'e5a7c9e1-3f5b-4d7c-9e1a-5b7d9f1c3e84'
 lib = Lib({'OHDSP_V1_Symbols': LIBS + 'OHDSP_V1_Converted/OHDSP_V1_Symbols.kicad_sym',
            'OHDSP_PWR_V10': LIBS + 'OHDSP_PWR_V10/OHDSP_PWR_V10.kicad_sym'})
 sh = Sheet(lib, 'Streamer-STM32MP257F', f'/{ROOT_UUID}/{SHEET_UUID}', 'OHDSP_PWR_V10')
-sh.power_nets = {'GND', '+3V3', 'VDDIO'}
+sh.power_nets = {'GND', '+3V3_AUX', 'VDDIO'}
 V1 = 'OHDSP_V1_Symbols:'
 FP = {'R0402': 'OHDSP-Passives:R_0402_1005Metric', 'C0402': 'OHDSP-Passives:C_0402_1005Metric'}
 
@@ -50,30 +50,30 @@ Y = 55
 sh.text('Master clock: 22.5792 MHz (44.1k family) or 24.576 MHz (48k family), selected by MCLK_SEL (PI4, high = 24.576).', 20, 27, 1.5)
 sh.text('Oscillators must have tri-state OE: the disabled one releases MCLK_MUX. Q0 feeds AUDIOCLK (SAI kernel clock).', 20, 30.5, 1.5)
 OSC = {'Footprint': 'OHDSP-V1-Footprints:XTAL_3.2x2.5_4PIN'}
-sh.part(V1 + 'XTAL-OSC-4PIN', 'X901', 40, Y, {1: 'MCLK_SELn', 2: 'GND', 3: 'OSC44_OUT', 4: '+3V3'}, value='22.5792MHz',
+sh.part(V1 + 'XTAL-OSC-4PIN', 'X901', 40, Y, {1: 'MCLK_SELn', 2: 'GND', 3: 'OSC44_OUT', 4: '+3V3_AUX'}, value='22.5792MHz',
         fields=dict(OSC, MPN='SiT8008BI-12-33E-22.579200 (SiTime, OE) or equiv. 3.3 V CMOS tri-state'))
-sh.part(V1 + 'XTAL-OSC-4PIN', 'X902', 100, Y, {1: 'MCLK_SEL', 2: 'GND', 3: 'OSC48_OUT', 4: '+3V3'}, value='24.576MHz',
+sh.part(V1 + 'XTAL-OSC-4PIN', 'X902', 100, Y, {1: 'MCLK_SEL', 2: 'GND', 3: 'OSC48_OUT', 4: '+3V3_AUX'}, value='24.576MHz',
         fields=dict(OSC, MPN='SiT8008BI-12-33E-24.576000 (SiTime, OE) or equiv. 3.3 V CMOS tri-state'))
-cap('C901', 40, Y + 25, '+3V3', '100nF', C100N)
-cap('C902', 100, Y + 25, '+3V3', '100nF', C100N)
+cap('C901', 40, Y + 25, '+3V3_AUX', '100nF', C100N)
+cap('C902', 100, Y + 25, '+3V3_AUX', '100nF', C100N)
 res('R901', 65, Y + 25, 'OSC44_OUT', 'MCLK_MUX', '33R', R33)
 res('R902', 125, Y + 25, 'OSC48_OUT', 'MCLK_MUX', '33R', R33)
-sh.part(V1 + 'IC-LOGIC-NC7SZU04M5X', 'U901', 160, Y, {1: 'NC', 2: 'MCLK_SEL', 3: 'GND', 4: 'MCLK_SELn', 5: '+3V3'},
+sh.part(V1 + 'IC-LOGIC-NC7SZU04M5X', 'U901', 160, Y, {1: 'NC', 2: 'MCLK_SEL', 3: 'GND', 4: 'MCLK_SELn', 5: '+3V3_AUX'},
         value='NC7SZU04', fields={'Footprint': 'OHDSP-V1-Footprints:IC-SOT23-5', 'MPN': 'NC7SZU04M5X (onsemi)'})
-cap('C903', 150, Y + 25, '+3V3', '100nF', C100N)
+cap('C903', 150, Y + 25, '+3V3_AUX', '100nF', C100N)
 res('R903', 170, Y + 25, 'MCLK_SEL', 'GND', '10K', R10K)
-sh.part(V1 + 'IC-CLK-FANOUT-NB3L553', 'U902', 225, Y, {1: '+3V3', 2: 'MCLK_Q0', 3: 'MCLK_BUF1', 4: 'GND',
+sh.part(V1 + 'IC-CLK-FANOUT-NB3L553', 'U902', 225, Y, {1: '+3V3_AUX', 2: 'MCLK_Q0', 3: 'MCLK_BUF1', 4: 'GND',
         5: 'MCLK_MUX', 6: 'MCLK_BUF2', 7: 'MCLK_BUF3', 8: 'MCLK_OE'}, value='NB3L553',
         fields={'Footprint': 'OHDSP-V1-Footprints:IC_SOIC_8', 'MPN': 'NB3L553DR2G (onsemi)'})
-cap('C904', 205, Y + 25, '+3V3', '100nF', C100N)
-res('R904', 245, Y + 25, 'MCLK_OE', '+3V3', '10K', R10K)
+cap('C904', 205, Y + 25, '+3V3_AUX', '100nF', C100N)
+res('R904', 245, Y + 25, 'MCLK_OE', '+3V3_AUX', '10K', R10K)
 res('R905', 260, Y + 25, 'MCLK_Q0', 'AUDIOCLK', '33R', R33)
 
 # ---------------- SPDIF optical input ----------------
-sh.text('SPDIF in: 3.3 V TOSLINK receiver -> SPDIFRX_IN0 (PI10).', 300, 27, 1.5)
+sh.text('Clock/SPDIF parts run from +3V3_AUX. SPDIF in: 3.3 V TOSLINK receiver -> SPDIFRX_IN0 (PI10).', 300, 27, 1.5)
 sh.part(V1 + 'IC-SPDIF-RX-OPTO', 'U903', 320, Y, {1: 'SPDIF_VCC', 2: 'GND', 3: 'SPDIF_OUT'}, value='TOSLINK RX',
         fields={'Footprint': 'OHDSP-V1-Footprints:IC_SPDIF_OPTO', 'MPN': 'PLR135/T10 (Everlight, 3.3 V) or equiv.'})
-res('R906', 345, Y + 25, '+3V3', 'SPDIF_VCC', '47R', 'RC0402FR-0747RL')
+res('R906', 345, Y + 25, '+3V3_AUX', 'SPDIF_VCC', '47R', 'RC0402FR-0747RL')
 cap('C905', 360, Y + 25, 'SPDIF_VCC', '100nF', C100N)
 res('R907', 375, Y + 25, 'SPDIF_OUT', 'SPDIFRX_IN0', '33R', R33)
 

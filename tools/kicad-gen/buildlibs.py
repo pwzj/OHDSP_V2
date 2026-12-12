@@ -17,7 +17,9 @@ rails = [('VIN_DC', 'Raw DC input after fuse (6-18 V)'), ('VDDCPU', 'STM32MP25 C
          ('VREF_DDR', 'DDR reference (STPMIC25 REFDDR)'), ('VDDA1V8_AON', 'STM32MP25 always-on 1.8 V (STPMIC25 LDO1)'),
          ('VDD3V3_USB', 'STM32MP25 USB 3.3 V (STPMIC25 LDO4)'), ('VDD_SDCARD', 'microSD card supply (STPMIC25 LDO7)'),
          ('VDDIO_SDCARD', 'SDMMC1 I/O supply 1.8/3.3 V (STPMIC25 LDO8)'), ('VDD_EMMC', 'eMMC supply (STPMIC25 LDO2)'),
-         ('VDD_LDO6', 'STPMIC25 LDO6 spare output'), ('VBAT', 'STM32MP25 backup domain supply')]
+         ('VDD_LDO6', 'STPMIC25 LDO6 spare output'), ('VBAT', 'STM32MP25 backup domain supply'),
+         ('+3V3_M2', '3.3 V M.2 Wi-Fi supply (dedicated ST1S40 buck, GPIO enabled)'),
+         ('+3V3_AUX', '3.3 V aux supply: Ethernet PHY, audio clocks, PCIe refclk, Pi header (dedicated ST1S40 buck)')]
 existing = {s[1] for s in syms}
 out = header() + syms + [rename_power(tmpl, n, d) for n, d in rails if n not in existing]
 open(os.path.join(L, 'OHDSP_PWR_V10', 'OHDSP_PWR_V10.kicad_sym'), 'w', encoding='utf8').write(dumps(out) + '\n')

@@ -61,6 +61,7 @@ ALLOC = {
     'PI11': ('M2_UART_TX', 'UART8_TX'), 'PF11': ('M2_UART_RX', 'UART8_RX'),
     'PF9': ('M2_UART_RTS', 'UART8_RTS'), 'PB12': ('M2_UART_CTS', 'UART8_CTS'),
     'PI8': ('EMMC_RSTn', None),
+    'PH3': ('M2_PWR_EN', None),
     # ---- Raspberry Pi 40-pin header (Pi_Header sheet); PCM shares H3 via 0R links
     'PZ3': ('PI_SDA', 'I2C8_SDA'), 'PZ4': ('PI_SCL', 'I2C8_SCL'),
     'PI2': ('PI_ID_SD', None), 'PI3': ('PI_ID_SC', None),

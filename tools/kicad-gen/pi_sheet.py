@@ -17,7 +17,7 @@ FILE_UUID = 'b7c9e1f3-5a2d-4c8e-9f1a-3d5c7e9a1b42'
 lib = Lib({'OHDSP_V1_Symbols': LIBS + 'OHDSP_V1_Converted/OHDSP_V1_Symbols.kicad_sym',
            'OHDSP_PWR_V10': LIBS + 'OHDSP_PWR_V10/OHDSP_PWR_V10.kicad_sym'})
 sh = Sheet(lib, 'Streamer-STM32MP257F', f'/{ROOT_UUID}/{SHEET_UUID}', 'OHDSP_PWR_V10')
-sh.power_nets = {'GND', '+5V', '+3V3'}
+sh.power_nets = {'GND', '+5V', '+3V3_AUX'}
 PI = sorted(n for n, _ in ALLOC.values() if n.startswith('PI_'))
 sh.global_nets = set(PI) | {'H3_BCLK', 'H3_LRCLK', 'H3_SD0', 'H3_SD2'}
 V1 = 'OHDSP_V1_Symbols:'
@@ -51,10 +51,10 @@ sh.part(V1 + 'CONN_02X20', 'J1101', 120, 110, J, value='Pi 40-pin',
 # power
 X, Y = 220, 50
 sh.text('Header supplies: 0R links let the 5 V / 3.3 V pins be isolated (e.g. if a HAT back-feeds 5 V).', X, Y - 15.5, 1.5)
-sh.text('+3V3 is PMIC BUCK7: budget ~200 mA for HATs on the 3.3 V pins.', X, Y - 12, 1.5)
+sh.text('PI_3V3 comes from +3V3_AUX (dedicated 3 A buck): HATs can draw ~1 A from the 3.3 V pins.', X, Y - 12, 1.5)
 res('R1101', X, Y + 10, '+5V', 'PI_5V', '0R 2A', R0_0805, size='0805')
 cap('C1101', X + 15, Y + 10, 'PI_5V', '10uF', 'GRM21BR61A106KE19', size='0805')
-res('R1102', X + 35, Y + 10, '+3V3', 'PI_3V3', '0R', R0_0805, size='0805')
+res('R1102', X + 35, Y + 10, '+3V3_AUX', 'PI_3V3', '0R', R0_0805, size='0805')
 cap('C1102', X + 50, Y + 10, 'PI_3V3', '100nF', 'CC0402KRX7R7BB104')
 
 # pull-ups as on a Pi
