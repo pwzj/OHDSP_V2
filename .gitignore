@@ -53,3 +53,8 @@ tools/kicad-gen/erc.rpt
 tools/kicad-gen/one.pdf
 tools/kicad-gen/one-*.png
 tools/kicad-gen/__pycache__/
+
+# board generator scratch output (OHDSPV10/<board>/gen/check.sh, connectors.py)
+OHDSPV10/*/gen/out/
+OHDSPV10/*/gen/__pycache__/
+OHDSPV10/*/gen/sheets/__pycache__/
