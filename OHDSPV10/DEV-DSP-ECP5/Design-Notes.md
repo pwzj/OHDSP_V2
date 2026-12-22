@@ -1,6 +1,6 @@
 # OHDSP V10 – Tile DSP (ECP5 + STM32G0B1) – Specification
 
-Status: draft 1, 2026-12-22. Architecture only: no HDL, firmware or schematic exists yet. "Tile DSP" is a working name.
+Status: draft 2, 2026-12-22. The tiles, frame bus, host link and PC tool work in simulation (§18). No hardware, STM32 firmware or schematic exists yet. "Tile DSP" is a working name.
 
 An open audio DSP board, programmed from an open Windows application. The V1 DSP-ADAU1452 is the performance benchmark. This design does not copy its architecture, instruction set, register map or software.
 
@@ -45,7 +45,7 @@ The ADAU1452 does 1.2 G MAC/s (64×32) and up to 3,072 biquads per sample [V]. A
 ## 3. System overview
 
 ```
- Windows app ──USB──► STM32G0B1 ──SPI + IRQ──► ┌────────────── ECP5 ──────────────┐
+ Windows app ──USB──► STM32G0B1 ──UART + IRQ─► ┌────────────── ECP5 ──────────────┐
                         │  │  └──JTAG─────────►│ control ─► parameters, meters     │
         knobs, display ─┘  └─I2C─► ADC/DAC     │                                   │
         6 × analogue in                        │ I2S/TDM in ─► frame bus ─► I2S/TDM out
@@ -165,7 +165,7 @@ A chain of filters on one channel must wait for each result. It takes 43 cycles 
 
 All blocks exchange audio through one time-shared 36-bit bus with **512 slots per frame**. A slot has one source and any number of listeners. 512 slots still fit at 192 kHz, where a frame is 512 cycles.
 
-**Each tile adds two samples of delay** (one to process, one to cross the bus; confirmed by `sim/bus_tb.sv`). Input to output through one tile is two samples, about 42 µs at 48 kHz. This rule affects the compiler most:
+**Each tile adds two samples of delay** (one to process, one to cross the bus; confirmed in simulation). Input to output through one tile is three samples, about 63 µs at 48 kHz, plus the serial ports and converters. This rule affects the compiler most:
 
 - Within a tile, blocks add no delay.
 - A design split across tiles gains two samples per crossing.
@@ -227,7 +227,7 @@ Block RAM runs out before multipliers. The 45F budget is tight at 93 %, so proto
 | New preset, same design | Write the whole spare bank, then switch all tiles on the same frame |
 | New design | If enough tiles are free: load it alongside, then crossfade. Otherwise: fade out, load, fade in |
 
-After a bank switch, the FPGA copies the active bank into the spare one, so partial updates always start from current values.
+After a bank switch, the host writes the same values to the other bank, so both stay equal.
 
 ## 9. STM32G0B1 controller
 
@@ -240,11 +240,12 @@ Taken from the ST datasheet [V] except where marked. Check in ST's pin database 
 | Function | Pins | Notes |
 |---|---|---|
 | USB | PA11, PA12 | 12 Mbit/s, no crystal needed |
-| SPI1 to FPGA | PA4 CS, PA5 SCK, PA6 MISO, PA7 MOSI | 16 MHz [T]; the peripheral supports 32 |
+| FPGA link (USART1) | PA9 TX, PA10 RX | 2 Mbaud, see Interface-Spec.md |
+| Spare (SPI1) | PA4–PA7 | free since the FPGA link became a UART |
 | Aux analogue ×6 | PA0–PA3, PB0, PB1 | 12-bit ADC inputs 0–3, 8 and 9 |
 | SPI2 (display/expansion) | PB12–PB15 | |
-| I2C1 (converters, clocks) | PB8, PB9 | check mapping |
-| Debug UART | PB6, PB7 | |
+| I2C1 (converters, clocks) | PB6, PB7 | |
+| Debug UART (USART3) | PB8 TX, PB9 RX | |
 | FPGA JTAG | PD1 TCK, PD2 TMS, PD3 TDI, PB11 TDO | plain GPIO |
 | FPGA control | PC13 IRQ, PC14 PROGRAMN, PC15 DONE, PD0 INITN | |
 | Encoder + button | PB4, PB5, PB3 | check mapping |
@@ -289,30 +290,11 @@ The STM32 normally writes the flash through the FPGA. Only a valid, fully writte
 
 ## 11. Control protocol
 
-The same messages run over USB, SPI1 and the external SPI header.
+Specified in **[Interface-Spec.md](Interface-Spec.md)** and implemented in `hdl/control.sv` and `software/TileDsp`.
 
-| Field | Bytes | |
-|---|---|---|
-| Magic | 2 | `0x4F 0x44` |
-| Protocol version | 1 | |
-| Message type | 1 | |
-| Sequence | 2 | echoed in the reply |
-| Length | 2 | payload bytes, up to 1,024 |
-| Payload | n | little-endian |
-| CRC-32 | 4 | |
-
-| Group | Messages |
-|---|---|
-| System | identify, capabilities (tiles, RAM, sample rates), status, reset |
-| Project | begin, write block, verify, activate, store, list, delete |
-| Parameters | set, set group (applied on the same frame), ramp, read |
-| Monitoring | subscribe to meters, meter data, probe data |
-| Audio | clock source, sample rate, port format, mute |
-| Update | FPGA image, STM32 image |
-
-- Parameters have stable IDs from the project file, not raw memory addresses.
-- The FPGA accepts commands from both SPI1 and the external header. Loading a project takes a lock, so only one side can do it at a time.
-- One schema file defines all messages. The HDL constants, C headers and app code are generated from it.
+- The FPGA understands the protocol directly, so a development board can be programmed through its USB serial chip with no STM32.
+- On the OHDSP board the STM32 passes frames through unchanged and answers its own message types. **The STM32–FPGA link is therefore a UART, not SPI**.
+- Still to add: stored projects, parameter ramps, port and clock settings, probe streams, firmware update, and a lock for when two hosts are connected.
 - Use a USB ID from pid.codes, or similar. Do not borrow another vendor's.
 
 ## 12. Windows software
@@ -342,27 +324,7 @@ The same messages run over USB, SPI1 and the external SPI header.
 - Order: (1) fixed-point round and saturate, (2) one filter, (3) the tile instruction set, (4) a whole multi-tile design, (5) the compiler.
 - Decision point after step 4: compare speed. If C# cannot simulate large designs in real time and Rust can, the app calls the Rust simulator as a library. Otherwise Rust stays a learning project.
 
-Example project (illustrative syntax):
-
-```toml
-format = 1
-sample_rate = 48000
-
-[block.eq_l]
-type = "eq"
-in = "input.1"
-bands = [{ type = "peak", f = 63, gain_db = -4.5, q = 3.0 }]
-
-[block.xo_l]
-type = "crossover"
-in = "eq_l"
-f = 2200
-slope = "LR4"
-
-[output]
-1 = "xo_l.low"
-2 = "xo_l.high"
-```
+Projects are JSON files with comments allowed; see `software/examples/two-way-stereo.json`.
 
 **First block library:** gain, mute, mix, phase invert, delay, parametric EQ, crossover (Butterworth, Linkwitz-Riley), FIR, compressor, limiter, noise gate, tone/noise generator, meter.
 

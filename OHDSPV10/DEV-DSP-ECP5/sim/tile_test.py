@@ -106,7 +106,7 @@ integer fo, n, i; initial begin
  for(n=0;n<{frames + 2};n=n+1) begin
   frame=1; @(negedge clk); frame=0;
   for(i=0;i<{flen};i=i+1) begin
-   bv=(i<32); bs=i; bd = (i>=3 && i<=18 && (i-3)%5==0 && n<{frames}) ? xm[4*n+(i-3)/5] : 36'hABCDE1234;
+   bv=(i>=7 && i<39); bs=i-7; bd = (i>=10 && i<=25 && (i-10)%5==0 && n<{frames}) ? xm[4*n+(i-10)/5] : 36'hABCDE1234;
    if(i<7) oa=i; if(i>=1 && i<8 && n>=2) $fwrite(fo,"%h\\n",od);
    @(negedge clk); end end $fclose(fo); $finish; end endmodule""")
         subprocess.run(["iverilog", "-g2012", "-o", P("t.vvp"), P("tb.sv"), os.path.join(HDL, "tile.sv"), os.path.join(HDL, "mul36.sv")], check=True)

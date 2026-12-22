@@ -14,7 +14,8 @@ module tile #(parameter int ID = 0) (
     input  wire logic [8:0]  bus_slot,
     input  wire logic [35:0] bus_data,
     input  wire logic [4:0]  out_addr,           // frame bus reads this tile's outputs
-    output logic [35:0] out_data);
+    output logic [35:0] out_data,
+    output logic        overrun);           // program was still running at the next frame
 
     localparam logic [3:0] NOP=0, LDA=1, ADDA=2, SUBA=3, MUL=4, MAC=5, MSUB=6, MAC2=7,
                            MULG=8, MACG=9, RSB2=10, MINA=11, MAXA=12, REP=13, HALT=14;
@@ -27,7 +28,6 @@ module tile #(parameter int ID = 0) (
 
     (* ram_style = "block" *) logic [35:0] prog [1024];
     (* ram_style = "block" *) logic [35:0] data [1024];
-    (* ram_style = "block" *) logic [35:0] coef [2048];
 
     // Fetch and loop control. REP: a = last body offset, b = extra passes, dst = {coef stride, data stride}
     logic [9:0] pc, loop_start, loop_end, loop_cnt, off_d, off_c;
@@ -43,6 +43,7 @@ module tile #(parameter int ID = 0) (
         ir   <= ir_q;
         go1 <= going; go2 <= go1; pc1 <= pc; pc2 <= pc1;
         od1 <= off_d; oc1 <= off_c; od2 <= od1; oc2 <= oc1;
+        if (!run) overrun <= 0; else if (frame && going) overrun <= 1;
         if (!run) begin going <= 0; in_loop <= 0; bankframe <= 0; end
         else if (frame) begin
             pc <= 0; going <= 1; in_loop <= 0; off_d <= 0; off_c <= 0;
@@ -79,13 +80,20 @@ module tile #(parameter int ID = 0) (
 
     // Bus input buffer: double-banked, 32 words, filled from an ordered list of slots
     (* ram_style = "distributed" *) logic [35:0] inbuf [64]; logic [9:0] listen [32];
-    logic [4:0] lp; logic [9:0] lcur; logic bv; logic [8:0] bs; logic [35:0] bd, bd2; logic hit; logic [4:0] hp;
-    assign lcur = listen[lp];
+    logic [4:0] lp, hc; logic [9:0] lcur, lnext; logic [1:0] prime; logic bv; logic [8:0] bs; logic [35:0] bd, bd2; logic hit; logic [4:0] hp;
+    // The next two list entries are held in registers, so matching a slot involves no memory read
+    wire match = bv && lcur[9] && lcur[8:0] == bs;
+    wire step = match || prime != 0;
     always_ff @(posedge clk) begin
         if (cwe && csp == 3) listen[cad[4:0]] <= cda[9:0];
         bv <= bus_valid; bs <= bus_slot; bd <= bus_data; bd2 <= bd;
-        hit <= bv && lcur[9] && lcur[8:0] == bs; hp <= lp;
-        if (frame || !run) lp <= 0; else if (bv && lcur[9] && lcur[8:0] == bs) lp <= lp + 5'd1;
+        hit <= match; hp <= hc;
+        if (frame || !run) begin lp <= 0; hc <= 0; prime <= 2; end
+        else begin
+            if (step) begin lcur <= lnext; lnext <= listen[lp]; lp <= lp + 5'd1; end
+            if (match) hc <= hc + 5'd1;
+            if (prime != 0) prime <= prime - 1'b1;
+        end
         if (hit) inbuf[{bankframe, hp}] <= bd2;
     end
 
@@ -98,12 +106,20 @@ module tile #(parameter int ID = 0) (
     always_ff @(posedge clk) begin
         if (dw) data[dwa] <= dwd;
         dq <= data[da3];
-        if (cwe && csp == 2) coef[cad] <= cda;
-        cq <= coef[{coef_bank, ca3}];
         iq <= inbuf[{~bankframe, da3[4:0]}]; io4 <= io3;
         dr <= dq; ir5 <= iq; cr <= cq; io5 <= io4;   // block RAM outputs are slow: no logic here
         x5 <= io5 ? ir5 : dr; c5 <= cr;
     end
+
+    // Four 2048 x 9 memories, so that no multiplexer is needed after the slow memory outputs
+    genvar k;
+    generate for (k = 0; k < 4; k++) begin : cm
+        (* ram_style = "block" *) logic [8:0] coef [2048];
+        always_ff @(posedge clk) begin
+            if (cwe && csp == 2) coef[cad] <= cda[k * 9 +: 9];
+            cq[k * 9 +: 9] <= coef[{coef_bank, ca3}];
+        end
+    end endgenerate
 
     // Control pipeline: index = clocks after the address stage
     // Plain vectors, not structs: Yosys silently mishandles arrays of structs. {op, st, ac, ds}
