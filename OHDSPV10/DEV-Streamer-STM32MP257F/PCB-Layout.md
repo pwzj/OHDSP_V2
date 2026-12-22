@@ -6,8 +6,36 @@ Status 2026-12-22: outline, layer count and first placement of all 552 parts. **
 
 - **150 × 100 mm**, 6 copper layers (signal, GND, signal, power, GND, signal). M3 holes 5 mm in from each corner, as V1.
 - 100 × 100 mm does not work: courtyards come to about 7,000 mm² including the M.2 card (70 % of the board), and the internal headers alone need about 300 mm of edge.
-- The dielectric stackup, impedances and net classes are **not set**. The MB1936 KiCad conversion has no stackup data, so take it from the PCB maker.
-- Rules in the project are 0.1 mm track/clearance and 0.45/0.2 mm vias, chosen for the 0.8 mm BGA. Check them against the PCB maker.
+- Rules in the project are 0.1 mm track/clearance and 0.45/0.2 mm vias, chosen for the 0.8 mm BGA.
+
+## Stackup and impedance
+
+Set by `tools/kicad-pcb/stackup.py`. ENIG finish.
+
+| Layer | Use | Below it (PCBWay 6-layer, 2116, 1 oz) |
+|---|---|---|
+| F.Cu | parts, DDR data, Ethernet, USB, PCIe | 0.1195 mm prepreg, Er 4.45 |
+| In1 | solid GND, no splits | 0.43 mm core, Er 4.6 |
+| In2 | ribbon-header signals near the board edges, power areas in the middle | 0.175 mm prepreg, Er 4.74 |
+| In3 | power areas; **no copper under header traces on In2** | 0.43 mm core |
+| In4 | GND, with a VDD_DDR area under the DDR address/command traces (AN5724 7.5.2, and as EV1) | 0.1195 mm prepreg |
+| B.Cu | DDR address/command, decoupling, other signals | |
+
+Widths were picked to suit both PCBWay 2116 and JLCPCB JLC06161H-3313, so either can build it. 2D field solver results (it agrees with textbook cases to 1.5 %, and gives ST's 55 ohm for EV1's 0.09 mm DDR tracks). The board house should confirm them.
+
+| Net class | Track / gap (mm) | PCBWay | JLCPCB | Target |
+|---|---|---|---|---|
+| DDR_55R | 0.135 | 56 | 53 | 55 (AN5724) |
+| DDR_100R_DIFF | 0.10 / 0.15 | 102 | 100 | 100 (AN5724) |
+| SE_50R (RGMII, SD, eMMC) | 0.15 | 54 | 50 | 50 |
+| USB_90R_DIFF, PCIE_90R_DIFF | 0.14 / 0.15 | 91 | 88 | 90 (AN5489) |
+| MDI_100R_DIFF | 0.12 / 0.20 | 102 | 99 | 100 |
+| HEADER_RIBBON on In2, In3 clear | 0.10 | 80 | 90 | 89 |
+
+- An 89 ohm trace on the outer layers would be 0.03 mm wide, so header signals go on In2, between In1 and In4. With copper on In3 below them they drop to 55-60 ohm.
+- Keep header traces 0.8 mm apart or more (coupling about 5-6 %; 17-18 % at 0.4 mm), wider for clocks.
+- Ribbon cable, ground-signal-ground at 1.27 mm pitch, by hand calculation: about 91 ohm for 26 AWG and 106 ohm for 28 AWG, with an assumed effective Er of 2. The V1 drawing specifies 26 AWG for 89 ohm.
+- 4 layers was rejected: AN5724 allows it for this package, but then all power rails share one layer, which breaks the reference plane for bottom-layer signals.
 
 ## Floorplan (top view)
 
