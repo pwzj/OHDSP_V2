@@ -104,6 +104,10 @@ Placement and pad changes made for routing:
 - PMIC, MPU, DDR4 and PHY passives start from EV1 positions. EV1 terminates the address bus behind its second DRAM; here the terminations sit either side of U201.
 - Rear (98 parts): MPU and DDR decoupling, DNP options, and a few 0402s that did not fit on top.
 
+## Teardrops
+
+On for all vias and pads except the DDR nets, which are left off so the length-matched routing keeps its shape. After adding tracks or parts, use Edit > Edit Teardrops for the new pads and vias, and leave the DDR net classes out. Teardrops where a track changes width are off.
+
 ## Open points
 
 1. **J701** has no footprint in the schematic. The board uses the new `OHDSP-Electromech:M2_KeyE_Socket_2230`, derived from the Key M socket in KiCad's CM5 demo (CERN-OHL-S). Check it against the chosen socket's drawing, then set the field in the schematic.
