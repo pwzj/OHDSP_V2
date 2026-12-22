@@ -5,7 +5,7 @@ Status 2026-12-22: initial layout. All 552 parts placed and every net routed (Ki
 ## Board
 
 - **150 × 100 mm**, 6 copper layers (signal, GND, signal, power, GND, signal). M3 holes 5 mm in from each corner, as V1.
-- 100 × 100 mm does not work: courtyards come to about 7,000 mm² including the M.2 card (70 % of the board), and the internal headers alone need about 300 mm of edge.
+- 100 × 100 mm looks possible with the M.2 on the rear and four fewer headers. See `PCB-10x10-Trial.md`.
 - Rules in the project are 0.1 mm track/clearance and 0.5/0.2 mm vias, chosen for the 0.8 mm BGA and PCBWay's 0.15 mm via ring.
 
 ## Stackup and impedance
