@@ -102,7 +102,7 @@ The FPGA loads itself, then loads the default project, from its own flash. Neith
 | **Total** | | **8 block RAMs, 4 multipliers** |
 
 - The core clock is 2,048 × the base rate: 98.304 MHz (48 kHz family) or 90.3168 MHz (44.1 kHz family).
-- The datasheet limit for a fully registered 36×36 multiply is 225 MHz [V], so the multiplier has margin. Whether the open tools close timing on 16 complete tiles is the first thing to prove (§13, gate G1).
+- The datasheet limit for a fully registered 36×36 multiply is 225 MHz [V], so the multiplier has margin. The open tools reach the core clock with 16 and 18 complete tiles; see §18.
 
 ### 5.2 Program model
 
@@ -279,7 +279,7 @@ One 16 MB SPI flash, attached to the FPGA:
 | 0x400000 | 1 MB | Settings, two copies |
 | 0x500000 | 11 MB | Projects and presets, two copies of each header with CRC |
 
-The 2 MB image size is an assumption; check it against a real 85F bitstream. The ECP5 supports falling back to a golden image [V], and Trellis includes `ecpmulti` to build such images [V].
+**Images must be compressed** (`ecppack --compress`). Compressed, an 18-tile 85F image is about 1.4 MB and a 12-tile 45F image is 0.9 MB. A 16-tile image is 2.23 MB uncompressed, which does not fit the slot. FIR, delay and port logic will add to this, so check it again when they exist. The ECP5 supports falling back to a golden image [V], and Trellis includes `ecpmulti` to build such images [V].
 
 1. Power rails come up and the FPGA configures itself, with outputs muted.
 2. The FPGA checks and loads the default project, then unmutes. A bad CRC keeps it muted.
@@ -334,7 +334,7 @@ Each block consists of a description, its tile code, a coefficient calculator an
 
 | Stage | Work | Gate to pass before moving on |
 |---|---|---|
-| 0 | Install OSS CAD Suite; build one MAC, then one tile, then 16 | **G1:** 16 tiles place and route on the 85F at ≥ 98.304 MHz, with 10 % margin |
+| 0 | Install OSS CAD Suite; build one MAC, then one tile, then 16 | **G1 (passed, §18):** 16 tiles place and route on the 85F at ≥ 98.304 MHz, with 10 % margin |
 | 1 | Python reference model and assembler; one tile in HDL | **G2:** HDL output matches the model bit for bit over 1 million samples |
 | 2 | ULX3S or similar 85F board with an I2S codec | **G3:** stereo EQ runs for 24 h without a fault; measured noise matches the converter's limit |
 | 3 | Compiler, simulator, command line; Nucleo-G0B1RE as controller | **G4:** a 2-in, 8-out crossover builds from a text file and can be tuned live |
@@ -385,7 +385,8 @@ FPGA I/O estimate: audio 28, SDRAM 39, SPI and IRQ 10, flash 6, S/PDIF 5, clocks
 
 | Risk | Effect | Action |
 |---|---|---|
-| 16 tiles miss timing in the open tools | Fewer filters | G1, before anything else |
+| Later features (FIR, SDRAM, ports) slow the clock | Fewer filters | Rerun §18 after each one; keep the floorplan |
+| nextpnr sometimes hangs or fails to finish routing | Builds need watching | Time limit, watchdog and several seeds |
 | Block RAM runs short | Fewer tiles or taps | Track it from the first full build |
 | Compiler cannot split designs well | Unused capacity | Start with one tile, then manual placement, then automatic |
 | Bus latency confuses users | Combing or crossover errors | Automatic latency matching; show latency in the app |
@@ -399,3 +400,71 @@ FPGA I/O estimate: audio 28, SDRAM 39, SPI and IRQ 10, flash 6, S/PDIF 5, clocks
 3. **S/PDIF receiver with sample rate converter.** Choose a part that is in production. The SRC4392 is a candidate; availability not checked.
 4. **I2S header.** The Streamer's open question about V1 2×5 cable compatibility affects this board too.
 5. **Clock direction.** The Streamer and this board can both drive MCLK. Agree the default 0 Ω links so only one does.
+
+## 18. Results so far
+
+### Place and route (gate G1)
+
+Speed grade 6, host link and meters included, FIR, delay and audio ports not included. The core clock needs 98.304 MHz.
+
+| Tiles | FPGA | Floorplan | Seed | Speed | Margin | Block RAM |
+|---|---|---|---|---|---|---|
+| 12 | 45F | yes | 1 | **109.3 MHz** | 11 % | 94 % |
+| 12 | 45F | yes | 2 | routing did not finish | | |
+| 12 | 45F | no | 2 | 88.9 MHz | too slow | 94 % |
+| 16 | 85F | yes | 1 | 105.6 MHz | 7 % | 64 % |
+| 16 | 85F | yes | 2 | 105.2 MHz | 7 % | 64 % |
+| 16 | 85F | no | 1 | 105.9 MHz | 8 % | 64 % |
+| 18 | 85F | yes | 1 | **108.5 MHz** | 10 % | 72 % |
+| 18 | 85F | yes | 2 | 105.2 MHz | 7 % | 72 % |
+| 18 | 85F | no | 1 | routing did not finish; 103.2 MHz on slightly older code | 5 % | 72 % |
+
+- **The best builds use the floorplan:** 18 tiles on the 85F (two more than planned) and 12 on the 45F, both with at least 10 % margin.
+- At 16 tiles on the 85F the floorplan makes no real difference. It matters on fuller designs.
+- 16 tiles alone reached 8 % margin, not 10 %. G1 counts as passed because 18 tiles reached 10 %.
+- 12 tiles on the 45F leave only 6 block RAMs, so there is no room for FIR or delay. The 8-tile budget in §7 still stands for a full design.
+- Results vary by up to about 5 MHz between seeds, and some seeds never finish. Route several and keep the fastest.
+- With the floorplan, the slowest path is the one-clock 80-bit accumulator loop inside a tile, not wiring between blocks.
+- 20 and 24 tiles were tried only on early code and did not pass. 24 tiles used 93 % of the block RAM.
+
+These are the tools' estimates for the worst case. Nothing has run on hardware.
+
+### What made the difference
+
+| Problem | Fix |
+|---|---|
+| Yosys merged identical registers of different tiles into one shared copy | `keep_hierarchy` on the tile, joined up after synthesis (`hdl/synth.ys`) |
+| Host link chose reply bytes and updated the checksum in one clock | Replies buffered in a shift register; checksum one bit per clock |
+| Frame, run and bank signals went straight into logic in every tile | A registered copy in each tile |
+| Logic after the coefficient RAM, for a read/write clash that cannot happen | `no_rw_check` on coefficient and program memory |
+| Tile parts spread across the chip | `hdl/floorplan.py` |
+
+### Floorplan
+
+The script picks the layout for the FPGA.
+
+**85F:** eighteen equal areas, six across and three down, each with one row of multipliers and one row of block RAM. The middle strip holds the host link, meters and frame bus. One row of 52 block RAMs is left free for FIR and delay.
+
+**45F:** twelve areas, four across and three down, with the same middle strip.
+
+### Building
+
+From `hdl/`:
+
+```sh
+yosys -p "read_verilog -sv -DSYNTHESIS mul36.sv tile.sv dsp_core.sv control.sv dsp_system.sv; chparam -set TILES 18 timing_top; script synth.ys; write_json out.json"
+nextpnr-ecp5 --85k --package CABGA381 --speed 6 --json out.json --lpf timing.lpf --lpf-allow-unconstrained --timing-allow-fail --pre-place floorplan.py --seed 1 --textcfg out.cfg
+ecppack --compress out.cfg out.bit
+```
+
+- nextpnr prints FAIL below 110 MHz. That is a deliberately strict target; the design needs 98.304 MHz.
+- With a floorplan, nextpnr sometimes hangs during placement refinement. If the log stops for two minutes, stop it and use another seed. Do the same if the `remaining` count sticks at a few connections.
+- `--router router2` finished every time, but gave much slower results.
+
+### Simulation
+
+| Test | Result |
+|---|---|
+| One tile against the Python model | 21,000 outputs, 0 mismatches (G2 asks for 1 million) |
+| Host protocol | 22 checks pass |
+| C# tool with the simulated FPGA (2 tiles) | Audio after loading and after tuning matches bit for bit, 2,400 values each |

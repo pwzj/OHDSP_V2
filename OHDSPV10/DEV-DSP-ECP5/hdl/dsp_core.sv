@@ -51,7 +51,7 @@ module dsp_core #(parameter int TILES = 16, parameter int FRAME_BITS = 11) (
     genvar t;
     generate for (t = 0; t < 32; t++) begin : g
         if (t < TILES) begin : u
-            tile #(.ID(t)) i (.clk, .run, .frame, .coef_bank(bank),
+            tile #(.ID(t)) i (.clk, .run_i(run), .frame_i(frame), .coef_bank_i(bank),
                 .cfg_we(cfg_we && !cfg_space[2]), .cfg_tile, .cfg_space(cfg_space[1:0]), .cfg_addr, .cfg_data,
                 .bus_valid, .bus_slot, .bus_data, .out_addr(sa), .out_data(to[t]), .overrun(overrun[t]));
         end else begin : x
@@ -60,9 +60,13 @@ module dsp_core #(parameter int TILES = 16, parameter int FRAME_BITS = 11) (
         end
     end endgenerate
 
-    logic [287:0] ohold;
+    logic [287:0] ohold; logic [7:0] oe; logic [35:0] od;          // decode first, then store
     always_ff @(posedge clk) begin
-        for (int i = 0; i < 8; i++) if (bus_valid && bus_slot == 9'(504 + i)) ohold[i * 36 +: 36] <= bus_data;
+        for (int i = 0; i < 8; i++) begin
+            oe[i] <= bus_valid && bus_slot == 9'(504 + i);
+            if (oe[i]) ohold[i * 36 +: 36] <= od;
+        end
+        od <= bus_data;
         if (frame) begin ext_out <= ohold; ohold <= '0; end
         if (!run) begin ext_out <= '0; ohold <= '0; end
     end

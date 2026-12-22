@@ -36,7 +36,8 @@ module system_tb;
                     for (int j = 0; j < 8; j++) begin rx = v[j]; repeat (BIT) @(negedge clk); end
                     rx = 1; repeat (BIT) @(negedge clk);
                 end
-                quiet = 0; while (quiet < 40 * BIT + (2 << FRAME_BITS)) @(negedge clk);
+                // Allow time to unpack a full write before the first reply byte, then only a short gap
+                quiet = 0; while (quiet < (ng == 0 ? 8192 : 40 * BIT + (1 << FRAME_BITS))) @(negedge clk);
                 $write("r %0h", ng); for (int i = 0; i < ng; i++) $write(" %h", got[i]); $write("\n"); $fflush;
             end
             if (cmd == 2) begin

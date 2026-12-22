@@ -17,11 +17,11 @@ endmodule
 // Timing harness: the full system with a serial stand-in for the audio ports, so nothing is optimised away.
 module timing_top #(parameter int TILES = 16) (
     input wire logic clk, rx, sd_i, output logic tx, sd_o, lrck_o);
-    logic frame, r; logic [287:0] in, si, out, so; logic [5:0] d;
+    logic frame, r, tick; logic [287:0] in, si, out, so; logic [5:0] d;
     dsp_system #(.TILES(TILES)) sys (.clk, .rx(r), .tx, .frame, .ext_in(in), .ext_out(out));
     always_ff @(posedge clk) begin
-        r <= rx; d <= d + 1'b1; lrck_o <= frame ^ lrck_o; sd_o <= so[287];
-        if (&d) begin si <= {si[286:0], sd_i}; so <= so << 1; end
+        r <= rx; d <= d + 1'b1; tick <= &d; lrck_o <= frame ^ lrck_o; sd_o <= so[287];
+        if (tick) begin si <= {si[286:0], sd_i}; so <= so << 1; end
         if (frame) begin in <= si; so <= out; end
     end
 endmodule

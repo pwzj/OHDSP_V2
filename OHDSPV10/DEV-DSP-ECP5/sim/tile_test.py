@@ -96,7 +96,7 @@ def main():
         open(P("tb.sv"), "w").write(f"""`timescale 1ns/1ns
 module tb; logic clk=0, run=0, frame=0, we=0, bv=0; wire g=1'b0; always #5 clk=~clk;
 logic [51:0] cf[{len(cfg)}]; logic [35:0] xm[{4 * frames}]; logic [51:0] w=0; logic [8:0] bs=0; logic [35:0] bd=0, od; logic [4:0] oa=0;
-tile #(.ID(3)) u(.clk(clk),.run(run),.frame(frame),.coef_bank(g),.cfg_we(we),.cfg_tile(5'd3),.cfg_space(w[49:48]),.cfg_addr(w[46:36]),
+tile #(.ID(3)) u(.clk(clk),.run_i(run),.frame_i(frame),.coef_bank_i(g),.cfg_we(we),.cfg_tile(5'd3),.cfg_space(w[49:48]),.cfg_addr(w[46:36]),
  .cfg_data(w[35:0]),.bus_valid(bv),.bus_slot(bs),.bus_data(bd),.out_addr(oa),.out_data(od));
 integer fo, n, i; initial begin
  $readmemh("{P('cfg.hex')}", cf); $readmemh("{P('x.hex')}", xm); fo=$fopen("{P('y.hex')}","w");
@@ -107,7 +107,7 @@ integer fo, n, i; initial begin
   frame=1; @(negedge clk); frame=0;
   for(i=0;i<{flen};i=i+1) begin
    bv=(i>=7 && i<39); bs=i-7; bd = (i>=10 && i<=25 && (i-10)%5==0 && n<{frames}) ? xm[4*n+(i-10)/5] : 36'hABCDE1234;
-   if(i<7) oa=i; if(i>=1 && i<8 && n>=2) $fwrite(fo,"%h\\n",od);
+   if(i>=1 && i<8) oa=i-1; if(i>=2 && i<9 && n>=2) $fwrite(fo,"%h\\n",od);
    @(negedge clk); end end $fclose(fo); $finish; end endmodule""")
         subprocess.run(["iverilog", "-g2012", "-o", P("t.vvp"), P("tb.sv"), os.path.join(HDL, "tile.sv"), os.path.join(HDL, "mul36.sv")], check=True)
         subprocess.run(["vvp", "-n", P("t.vvp")], check=True, stdout=subprocess.DEVNULL)

@@ -3,8 +3,11 @@
 // Not included yet: LOG2/EXP2/RECIP/NOISE, SHL/SHR, SEL, data x data, fault handling.
 // Instruction: [35] store, [34:31] op, [30:29] acc, [28:20] dst, [19:10] a (data), [9:0] b (coef)
 // No interlocks: the assembler must leave LATENCY slots between a store and its first read.
+// Kept separate in synthesis: otherwise Yosys merges identical registers of different tiles into one shared copy,
+// and signals then have to cross the chip between tiles.
+(* keep_hierarchy *)
 module tile #(parameter int ID = 0) (
-    input  wire logic        clk, run, frame, coef_bank,
+    input  wire logic        clk, run_i, frame_i, coef_bank_i,
     input  wire logic        cfg_we,
     input  wire logic [4:0]  cfg_tile,
     input  wire logic [1:0]  cfg_space,          // 0 program, 1 data, 2 coefficients, 3 bus listen list
@@ -20,13 +23,19 @@ module tile #(parameter int ID = 0) (
     localparam logic [3:0] NOP=0, LDA=1, ADDA=2, SUBA=3, MUL=4, MAC=5, MSUB=6, MAC2=7,
                            MULG=8, MACG=9, RSB2=10, MINA=11, MAXA=12, REP=13, HALT=14;
 
+    // Local copies, so that nothing crosses the chip and then passes through logic in one clock
+    logic run = 0, frame = 0, coef_bank = 0;
+    always_ff @(posedge clk) begin run <= run_i; frame <= frame_i; coef_bank <= coef_bank_i; end
+
     // Configuration bus, registered locally
     logic cwe; logic [1:0] csp; logic [10:0] cad; logic [35:0] cda;
     always_ff @(posedge clk) begin
         cwe <= cfg_we && cfg_tile == 5'(ID); csp <= cfg_space; cad <= cfg_addr; cda <= cfg_data;
     end
 
-    (* ram_style = "block" *) logic [35:0] prog [1024];
+    // no_rw_check: never read and written at the same address together. Programs are only written while stopped, and
+    // coefficients only in the spare bank. Data memory does not have it, because a program may do this
+    (* ram_style = "block", no_rw_check *) logic [35:0] prog [1024];
     (* ram_style = "block" *) logic [35:0] data [1024];
 
     // Fetch and loop control. REP: a = last body offset, b = extra passes, dst = {coef stride, data stride}
@@ -114,7 +123,7 @@ module tile #(parameter int ID = 0) (
     // Four 2048 x 9 memories, so that no multiplexer is needed after the slow memory outputs
     genvar k;
     generate for (k = 0; k < 4; k++) begin : cm
-        (* ram_style = "block" *) logic [8:0] coef [2048];
+        (* ram_style = "block", no_rw_check *) logic [8:0] coef [2048];
         always_ff @(posedge clk) begin
             if (cwe && csp == 2) coef[cad] <= cda[k * 9 +: 9];
             cq[k * 9 +: 9] <= coef[{coef_bank, ca3}];
