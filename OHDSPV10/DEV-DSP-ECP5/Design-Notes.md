@@ -1,6 +1,6 @@
 # OHDSP V10 – Tile DSP (ECP5 + STM32G0B1) – Specification
 
-Status: draft 2, 2026-12-22. The tiles, frame bus, host link and PC tool work in simulation (§18). An image for a ready-made board builds, but nothing has run on hardware. No STM32 firmware or schematic exists yet. "Tile DSP" is a working name.
+Status: draft 2, 2026-12-22. The tiles, frame bus, host link and PC tool work in simulation (§18). An image for a ready-made board builds, but nothing has run on hardware. No STM32 firmware or schematic exists yet; [Schematic-Design.md](Schematic-Design.md) is the guide for drawing one. New here? Start with [HANDOFF.md](HANDOFF.md). "Tile DSP" is a working name.
 
 An open audio DSP board, programmed from an open Windows application. The V1 DSP-ADAU1452 is the performance benchmark. This design does not copy its architecture, instruction set, register map or software.
 
@@ -233,26 +233,9 @@ After a bank switch, the host writes the same values to the other bank, so both 
 
 **Part:** STM32G0B1CET6 (LQFP-48, 7 × 7 mm, 512 KB flash, 144 KB RAM). The CBT6 has the same pinout with 128 KB flash.
 
-### 9.1 Provisional pins
+### 9.1 Pins
 
-Taken from the ST datasheet [V] except where marked. Check in ST's pin database before drawing the schematic.
-
-| Function | Pins | Notes |
-|---|---|---|
-| USB | PA11, PA12 | 12 Mbit/s, no crystal needed |
-| FPGA link (USART1) | PA9 TX, PA10 RX | 2 Mbaud, see Interface-Spec.md |
-| Spare (SPI1) | PA4–PA7 | free since the FPGA link became a UART |
-| Aux analogue ×6 | PA0–PA3, PB0, PB1 | 12-bit ADC inputs 0–3, 8 and 9 |
-| SPI2 (display/expansion) | PB12–PB15 | |
-| I2C1 (converters, clocks) | PB6, PB7 | |
-| Debug UART (USART3) | PB8 TX, PB9 RX | |
-| FPGA JTAG | PD1 TCK, PD2 TMS, PD3 TDI, PB11 TDO | plain GPIO |
-| FPGA control | PC13 IRQ, PC14 PROGRAMN, PC15 DONE, PD0 INITN | |
-| Encoder + button | PB4, PB5, PB3 | check mapping |
-| Infrared input | PB10 | |
-| Clock select, mute, power good | PA8, PA15, PB2 | |
-| LEDs | PC6, PC7 | |
-| SWD | PA13, PA14 | PA14 is also BOOT0 |
+See [Schematic-Design.md](Schematic-Design.md) §8. It replaces the provisional list that was here, which had the FPGA's INITN on PD0. That pin can have a pull-down at reset and could have stopped the FPGA from loading.
 
 ### 9.2 Firmware rules
 
@@ -365,17 +348,19 @@ If G1 fails, the first options are fewer tiles, a deeper pipeline, or a faster s
 | 3.3 V clean | Oscillators and clock buffer | separate low-noise regulator |
 
 - Power-on reset waits for the 1.1 V, 2.5 V and bank 8 I/O supplies [V]. Rails must rise monotonically [V].
+- **The 3.3 V rail must come up before 1.1 V or 2.5 V**, because the FPGA loads from flash as soon as those are good [V].
+- Circuits, part numbers and power-up order are in [Schematic-Design.md](Schematic-Design.md) §4.
 - Estimate core current properly from the G1 build before choosing the regulator.
 - Six layers is a sensible starting point for this BGA with SDRAM. The Streamer's design rules can be reused.
 
-FPGA I/O estimate: audio 28, SDRAM 39, SPI and IRQ 10, flash 6, S/PDIF 5, clocks 4, LEDs and spare 20. That is about 112 of 203.
+FPGA I/O: 103 of 203 used. The pin plan is [FPGA-Pins-RevA.csv](FPGA-Pins-RevA.csv), checked with the tools on both FPGAs.
 
 ## 15. Sources
 
 | Fact | Source |
 |---|---|
 | ECP5 multipliers, RAM, packages, I/O counts | Lattice ECP5 product page, read 2026-12-22 |
-| ECP5 speeds, supplies, static current, dual boot | FPGA-DS-02012 **v1.9 (2018)**. v3.4 is current: recheck before schematic |
+| ECP5 speeds, supplies, static current, dual boot | FPGA-DS-02012 v1.9 (2018). Supplies, reset and pin rules rechecked in v3.4 (2025); multiplier speeds are still from v1.9 |
 | Tool support for `MULT18X18D` and `ALU54B` | nextpnr `ecp5/pack.cc` and Yosys `lattice/dsp_map_18x18.v`. Project Trellis's README is more cautious about advanced DSP features |
 | STM32G0B1 | ST DS13560 Rev 6 |
 | ADAU1452 | Analog Devices data sheet Rev. A (2014) |
@@ -395,7 +380,7 @@ FPGA I/O estimate: audio 28, SDRAM 39, SPI and IRQ 10, flash 6, S/PDIF 5, clocks
 
 ## 17. Open questions
 
-1. **Licences.** Suggested: CERN-OHL-S for hardware and HDL, GPLv3 for the app, and a permissive licence for blocks, as they end up inside users' projects.
+1. **Licences.** V2 PCBs are CERN-OHL-S v2 (repository README). Suggested for the rest: CERN-OHL-S for the HDL, GPLv3 for the app, and a permissive licence for blocks, as they end up inside users' projects.
 2. **Name.** Needs a trademark check.
 3. **S/PDIF receiver with sample rate converter.** Choose a part that is in production. The SRC4392 is a candidate; availability not checked.
 4. **I2S header.** The Streamer's open question about V1 2×5 cable compatibility affects this board too.

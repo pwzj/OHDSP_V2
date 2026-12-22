@@ -1,0 +1,104 @@
+Sheet,Signal,Ball,Bank,Direction,Pull,Drive_mA,Pin_function,Note
+Clocks,mclk,G2,6,in,NONE,,PCLKT6_1,22.5792 or 24.576 MHz. Same pin as the ULX3S clock
+Control,host_sck,C6,0,in,UP,,,SPI from the Streamer
+Control,host_mosi,A7,0,in,UP,,,
+Control,host_miso,C7,0,out,UP,8,,high-impedance when not selected
+Control,host_csn,D6,0,in,UP,,,
+Control,aud_mute,D7,0,out,NONE,8,,high = muted; 2.2k pull-up keeps it muted while the FPGA loads
+Control,exp[0],A17,1,io,DOWN,8,,expansion header
+Control,exp[1],A16,1,io,DOWN,8,,expansion header
+Control,exp[2],B17,1,io,DOWN,8,,expansion header
+Control,exp[3],B16,1,io,DOWN,8,,expansion header
+Control,exp[4],B18,1,io,DOWN,8,,expansion header
+Control,exp[5],A15,1,io,DOWN,8,,expansion header
+Control,exp[6],C17,1,io,DOWN,8,,expansion header
+Control,exp[7],B15,1,io,DOWN,8,,expansion header
+Control,led[0],D3,7,out,NONE,4,,
+Control,led[1],E3,7,out,NONE,4,,
+Control,led[2],C4,7,out,NONE,4,,
+Control,led[3],E4,7,out,NONE,4,,
+Controller,mcu_rx,N1,6,in,UP,,,from STM32 PA9
+Controller,mcu_tx,M1,6,out,UP,4,,to STM32 PA10
+Controller,mcu_irq,N2,6,out,UP,4,,to STM32 PC6
+Controller,mcu_mute_req,P1,6,in,UP,,,from STM32 PC7
+Controller,mcu_sck,P2,6,in,UP,,,"spare fast link, STM32 PA5"
+Controller,mcu_miso,L1,6,out,UP,4,,STM32 PA6
+Controller,mcu_mosi,N3,6,in,UP,,,STM32 PA7
+Controller,mcu_csn,L2,6,in,UP,,,STM32 PA15
+FPGA_Config,flash_csn,R2,8,out,UP,8,HOLDN/DI/BUSY/CSSPIN/CEN,CSSPIN
+FPGA_Config,flash_mosi,W2,8,io,UP,8,D0/MOSI/IO0,IO0
+FPGA_Config,flash_miso,V2,8,io,UP,8,D1/MISO/IO1,IO1
+FPGA_Config,flash_wpn,Y2,8,io,UP,8,D2/IO2,IO2
+FPGA_Config,flash_holdn,W1,8,io,UP,8,D3/IO3,IO3
+I2S_Headers,i2s1_bclk,A10,0,io,DOWN,8,PCLKT0_1,"clock-capable pin, so the port can also be a slave"
+I2S_Headers,i2s2_bclk,B11,0,io,DOWN,8,PCLKT0_0,"clock-capable pin, so the port can also be a slave"
+I2S_Headers,i2s3_bclk,B12,1,io,DOWN,8,PCLKT1_0,"clock-capable pin, so the port can also be a slave"
+I2S_Headers,i2s4_bclk,D11,1,io,DOWN,8,PCLKT1_1,"clock-capable pin, so the port can also be a slave"
+I2S_Headers,i2s1_lrck,B9,0,io,DOWN,8,,
+I2S_Headers,i2s1_sd[0],A8,0,io,DOWN,8,,input or output
+I2S_Headers,i2s1_sd[1],C10,0,io,DOWN,8,,input or output
+I2S_Headers,i2s1_sd[2],B8,0,io,DOWN,8,,input or output
+I2S_Headers,i2s1_sd[3],C9,0,io,DOWN,8,,input or output
+I2S_Headers,i2s2_lrck,D10,0,io,DOWN,8,,
+I2S_Headers,i2s2_sd[0],D9,0,io,DOWN,8,,input or output
+I2S_Headers,i2s2_sd[1],C8,0,io,DOWN,8,,input or output
+I2S_Headers,i2s2_sd[2],E10,0,io,DOWN,8,,input or output
+I2S_Headers,i2s2_sd[3],D8,0,io,DOWN,8,,input or output
+I2S_Headers,i2s3_lrck,A12,1,io,DOWN,8,,
+I2S_Headers,i2s3_sd[0],B13,1,io,DOWN,8,,input or output
+I2S_Headers,i2s3_sd[1],A13,1,io,DOWN,8,,input or output
+I2S_Headers,i2s3_sd[2],C13,1,io,DOWN,8,,input or output
+I2S_Headers,i2s3_sd[3],A14,1,io,DOWN,8,,input or output
+I2S_Headers,i2s4_lrck,D13,1,io,DOWN,8,,
+I2S_Headers,i2s4_sd[0],E13,1,io,DOWN,8,,input or output
+I2S_Headers,i2s4_sd[1],D14,1,io,DOWN,8,,input or output
+I2S_Headers,i2s4_sd[2],C14,1,io,DOWN,8,,input or output
+I2S_Headers,i2s4_sd[3],E14,1,io,DOWN,8,,input or output
+I2S_Headers,mclk_ext,A6,0,in,DOWN,,ULC_GPLL1T_IN,"clock from I2S header 1, link not fitted; PLL input pin"
+SDRAM,sdram_clk,G20,2,out,NONE,8,,"drive with an output register, 33R in series"
+SDRAM,sdram_cke,F20,2,out,NONE,4,,
+SDRAM,sdram_csn,H20,2,out,NONE,4,,
+SDRAM,sdram_rasn,F19,2,out,NONE,4,,
+SDRAM,sdram_casn,E20,2,out,NONE,4,,
+SDRAM,sdram_wen,G18,2,out,NONE,4,,
+SDRAM,sdram_ba[0],E19,2,out,NONE,4,,
+SDRAM,sdram_ba[1],F18,2,out,NONE,4,,
+SDRAM,sdram_a[0],H18,2,out,NONE,4,,
+SDRAM,sdram_a[1],E18,2,out,NONE,4,,
+SDRAM,sdram_a[2],D19,2,out,NONE,4,,
+SDRAM,sdram_a[3],F17,2,out,NONE,4,,
+SDRAM,sdram_a[4],H17,2,out,NONE,4,,
+SDRAM,sdram_a[5],D18,2,out,NONE,4,,
+SDRAM,sdram_a[6],E17,2,out,NONE,4,,
+SDRAM,sdram_a[7],J17,2,out,NONE,4,,
+SDRAM,sdram_a[8],K18,2,out,NONE,4,,
+SDRAM,sdram_a[9],C20,2,out,NONE,4,,
+SDRAM,sdram_a[10],G16,2,out,NONE,4,,
+SDRAM,sdram_a[11],F16,2,out,NONE,4,,
+SDRAM,sdram_a[12],H16,2,out,NONE,4,,
+SDRAM,sdram_dqm[0],P20,3,out,NONE,4,,
+SDRAM,sdram_dqm[1],N20,3,out,NONE,4,,
+SDRAM,sdram_dq[0],P19,3,io,NONE,4,,
+SDRAM,sdram_dq[1],R20,3,io,NONE,4,,
+SDRAM,sdram_dq[2],N19,3,io,NONE,4,,
+SDRAM,sdram_dq[3],P18,3,io,NONE,4,,
+SDRAM,sdram_dq[4],T20,3,io,NONE,4,,
+SDRAM,sdram_dq[5],N18,3,io,NONE,4,,
+SDRAM,sdram_dq[6],R18,3,io,NONE,4,,
+SDRAM,sdram_dq[7],T19,3,io,NONE,4,,
+SDRAM,sdram_dq[8],M18,3,io,NONE,4,,
+SDRAM,sdram_dq[9],T18,3,io,NONE,4,,
+SDRAM,sdram_dq[10],P17,3,io,NONE,4,,
+SDRAM,sdram_dq[11],U20,3,io,NONE,4,,
+SDRAM,sdram_dq[12],N17,3,io,NONE,4,,
+SDRAM,sdram_dq[13],R17,3,io,NONE,4,,
+SDRAM,sdram_dq[14],U19,3,io,NONE,4,,
+SDRAM,sdram_dq[15],M17,3,io,NONE,4,,
+SPDIF,spdif_coax_o,A18,1,out,NONE,12,,
+SPDIF,spdif_opt_o,B19,1,out,NONE,4,,
+SPDIF,src_bck,C1,7,out,NONE,4,,SRC4392 port A clock
+SPDIF,src_lrck,B1,7,out,NONE,4,,
+SPDIF,src_sdo,C2,7,in,NONE,,,SRC4392 SDOUTA: received audio
+SPDIF,src_sdi,D1,7,out,NONE,4,,SRC4392 SDINA: spare
+SPDIF,src_lockn,D2,7,in,NONE,,,SRC4392 LOCK
+SPDIF,src_rdyn,C3,7,in,NONE,,,SRC4392 RDY
