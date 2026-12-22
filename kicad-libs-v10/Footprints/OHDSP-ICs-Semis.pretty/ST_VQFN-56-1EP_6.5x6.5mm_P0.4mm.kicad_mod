@@ -308,8 +308,8 @@
 			)
 		)
 	)
-	(pad "" smd custom
-		(at -2.97 -2.495)
+	(pad "1" smd custom
+		(at -2.97 -2.495 270)
 		(size 0.000001 0.000001)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.05)
@@ -331,8 +331,8 @@
 			)
 		)
 	)
-	(pad "" smd custom
-		(at -2.97 2.495)
+	(pad "14" smd custom
+		(at -2.97 2.495 270)
 		(size 0.000001 0.000001)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.05)
@@ -354,8 +354,8 @@
 			)
 		)
 	)
-	(pad "" smd custom
-		(at -2.495 -2.97)
+	(pad "56" smd custom
+		(at -2.495 -2.97 270)
 		(size 0.000001 0.000001)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.05)
@@ -377,8 +377,8 @@
 			)
 		)
 	)
-	(pad "" smd custom
-		(at -2.495 2.97)
+	(pad "15" smd custom
+		(at -2.495 2.97 270)
 		(size 0.000001 0.000001)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.05)
@@ -400,8 +400,8 @@
 			)
 		)
 	)
-	(pad "" smd custom
-		(at 2.495 -2.97)
+	(pad "43" smd custom
+		(at 2.495 -2.97 270)
 		(size 0.000001 0.000001)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.05)
@@ -423,8 +423,8 @@
 			)
 		)
 	)
-	(pad "" smd custom
-		(at 2.495 2.97)
+	(pad "28" smd custom
+		(at 2.495 2.97 270)
 		(size 0.000001 0.000001)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.05)
@@ -446,8 +446,8 @@
 			)
 		)
 	)
-	(pad "" smd custom
-		(at 2.97 -2.495)
+	(pad "42" smd custom
+		(at 2.97 -2.495 270)
 		(size 0.000001 0.000001)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.05)
@@ -469,8 +469,8 @@
 			)
 		)
 	)
-	(pad "" smd custom
-		(at 2.97 2.495)
+	(pad "29" smd custom
+		(at 2.97 2.495 270)
 		(size 0.000001 0.000001)
 		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.05)
@@ -577,13 +577,13 @@
 		(solder_mask_margin 0.05)
 	)
 	(pad "15" smd rect
-		(at -2.6 3.245)
+		(at -2.6 3.245 270)
 		(size 0.55 0.21)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(solder_mask_margin 0.05)
 	)
 	(pad "16" smd rect
-		(at -2.2 3.17)
+		(at -2.2 3.17 270)
 		(size 0.7 0.21)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(solder_mask_margin 0.05)
@@ -751,7 +751,7 @@
 		(solder_mask_margin 0.05)
 	)
 	(pad "44" smd rect
-		(at 2.2 -3.17)
+		(at 2.2 -3.17 270)
 		(size 0.7 0.21)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(solder_mask_margin 0.05)
@@ -823,7 +823,7 @@
 		(solder_mask_margin 0.05)
 	)
 	(pad "56" smd rect
-		(at -2.6 -3.245)
+		(at -2.6 -3.245 270)
 		(size 0.55 0.21)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(solder_mask_margin 0.05)
