@@ -1,0 +1,12 @@
+{
+  // First listen on a ULX3S. With switch 1 on, both channels carry white noise.
+  // Left: a low-pass you can hear move. Change "f", save, then run "tiledsp tune". Right: the same noise, unfiltered.
+  "format": 1,
+  "name": "ULX3S first test",
+  "sample_rate": 48000,
+  "channels": [
+    { "name": "Left, filtered", "input": 1, "output": 1, "gain_db": 0,
+      "filters": [ { "type": "lowpass", "f": 1000, "slope": "LR4" } ] },
+    { "name": "Right, plain", "input": 2, "output": 2, "gain_db": 0 }
+  ]
+}

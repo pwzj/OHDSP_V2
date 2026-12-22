@@ -13,6 +13,7 @@ The HDL tests need Icarus Verilog from the [OSS CAD Suite](https://github.com/Yo
 ```sh
 python sim/tile_test.py          # one tile against the Python model
 python sim/link_test.py          # host protocol, including errors
+python sim/board_test.py         # complete ULX3S design, through its pins
 iverilog -g2012 -o system.vvp sim/system_tb.sv hdl/dsp_system.sv hdl/control.sv hdl/dsp_core.sv hdl/tile.sv hdl/mul36.sv
 dotnet run -c Release --project software/TileDsp -- selftest system.vvp
 ```

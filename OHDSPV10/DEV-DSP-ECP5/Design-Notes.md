@@ -1,6 +1,6 @@
 # OHDSP V10 – Tile DSP (ECP5 + STM32G0B1) – Specification
 
-Status: draft 2, 2026-12-22. The tiles, frame bus, host link and PC tool work in simulation (§18). No hardware, STM32 firmware or schematic exists yet. "Tile DSP" is a working name.
+Status: draft 2, 2026-12-22. The tiles, frame bus, host link and PC tool work in simulation (§18). An image for a ready-made board builds, but nothing has run on hardware. No STM32 firmware or schematic exists yet. "Tile DSP" is a working name.
 
 An open audio DSP board, programmed from an open Windows application. The V1 DSP-ADAU1452 is the performance benchmark. This design does not copy its architecture, instruction set, register map or software.
 
@@ -433,7 +433,7 @@ These are the tools' estimates for the worst case. Nothing has run on hardware.
 
 | Problem | Fix |
 |---|---|
-| Yosys merged identical registers of different tiles into one shared copy | `keep_hierarchy` on the tile, joined up after synthesis (`hdl/synth.ys`) |
+| Yosys merged identical registers of different tiles into one shared copy | `keep_hierarchy` on the tile, joined up after synthesis (see `build.py`) |
 | Host link chose reply bytes and updated the checksum in one clock | Replies buffered in a shift register; checksum one bit per clock |
 | Frame, run and bank signals went straight into logic in every tile | A registered copy in each tile |
 | Logic after the coefficient RAM, for a read/write clash that cannot happen | `no_rw_check` on coefficient and program memory |
@@ -449,16 +449,14 @@ The script picks the layout for the FPGA.
 
 ### Building
 
-From `hdl/`:
-
 ```sh
-yosys -p "read_verilog -sv -DSYNTHESIS mul36.sv tile.sv dsp_core.sv control.sv dsp_system.sv; chparam -set TILES 18 timing_top; script synth.ys; write_json out.json"
-nextpnr-ecp5 --85k --package CABGA381 --speed 6 --json out.json --lpf timing.lpf --lpf-allow-unconstrained --timing-allow-fail --pre-place floorplan.py --seed 1 --textcfg out.cfg
-ecppack --compress out.cfg out.bit
+python build.py --board timing --device 85 --tiles 18    # the DSP alone, as in the table above
+python build.py --device 85 --tiles 16                   # complete image for a ULX3S board
 ```
 
-- nextpnr prints FAIL below 110 MHz. That is a deliberately strict target; the design needs 98.304 MHz.
-- With a floorplan, nextpnr sometimes hangs during placement refinement. If the log stops for two minutes, stop it and use another seed. Do the same if the `remaining` count sticks at a few connections.
+- The script does synthesis, placement, routing and packing, and keeps the first seed with enough margin or the fastest one.
+- nextpnr sometimes hangs, or loops on the last few connections. The script notices, stops that run and tries another seed.
+- nextpnr's own log says FAIL below 110 MHz. That is a deliberately strict target; the design needs 98.304 MHz.
 - `--router router2` finished every time, but gave much slower results.
 
 ### Simulation
@@ -467,4 +465,14 @@ ecppack --compress out.cfg out.bit
 |---|---|
 | One tile against the Python model | 21,000 outputs, 0 mismatches (G2 asks for 1 million) |
 | Host protocol | 22 checks pass |
+| ULX3S design, through its pins only | Serial link, all 8 audio channels bit for bit, lights, headphone jack |
 | C# tool with the simulated FPGA (2 tiles) | Audio after loading and after tuning matches bit for bit, 2,400 values each |
+
+### Development board (towards gate G3)
+
+`hdl/boards/ulx3s.sv` puts the DSP on a Radiona ULX3S, with the clock, serial link, four stereo I2S inputs and outputs, and a basic feed to the headphone jack. See [Getting-Started-ULX3S.md](Getting-Started-ULX3S.md). It has not run on a board yet.
+
+| Build | Speed (98.333 MHz needed) | Margin | Image |
+|---|---|---|---|
+| ULX3S-85F, 16 tiles | 103.8 MHz | 6 % | 1.24 MB |
+| ULX3S-45F, 12 tiles | 109.5 MHz | 11 % | 0.90 MB |

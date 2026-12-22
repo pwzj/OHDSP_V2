@@ -1,7 +1,0 @@
-# Synthesis for the timing harness. Set the tile count first, for example:
-#   yosys -p "read_verilog -sv -DSYNTHESIS mul36.sv tile.sv dsp_core.sv control.sv dsp_system.sv; chparam -set TILES 16 timing_top; script synth.ys; write_json out.json"
-synth_ecp5 -abc9 -top timing_top
-# Tiles were kept apart while optimising. Join the finished netlist up without optimising across them
-setattr -mod -unset keep_hierarchy *
-flatten
-stat

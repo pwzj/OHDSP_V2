@@ -2,7 +2,8 @@
 // Everything except board-specific clocks, pins and audio ports.
 module dsp_system #(parameter int TILES = 16, FRAME_BITS = 11, CLK_HZ = 98304000, BAUD = 2000000) (
     input wire logic clk, rx, output logic tx, output logic frame,
-    input wire logic [287:0] ext_in, output logic [287:0] ext_out);
+    input wire logic [287:0] ext_in, output logic [287:0] ext_out,
+    output logic running = 0, output logic fault = 0);
     logic we, runr, bankr, run, bank, bv, mq, ma; logic [4:0] tl; logic [2:0] sp; logic [10:0] ad; logic [35:0] da, bd, md;
     logic [31:0] ov; logic [8:0] bs, ms;
     control #(.TILES(TILES), .FRAME_BITS(FRAME_BITS), .CLK_HZ(CLK_HZ), .BAUD(BAUD)) ctl (.clk, .rx, .tx,
@@ -12,6 +13,7 @@ module dsp_system #(parameter int TILES = 16, FRAME_BITS = 11, CLK_HZ = 98304000
         .cfg_space(sp), .cfg_addr(ad), .cfg_data(da), .ext_in, .ext_out, .frame, .run, .bank, .overrun(ov),
         .bus_valid(bv), .bus_slot(bs), .bus_data(bd));
     meters mtr (.clk, .frame, .bus_valid(bv), .bus_slot(bs), .bus_data(bd), .req(mq), .slot(ms), .ack(ma), .data(md));
+    always_ff @(posedge clk) begin running <= run; fault <= |ov; end     // for status lights
 endmodule
 
 // Timing harness: the full system with a serial stand-in for the audio ports, so nothing is optimised away.
