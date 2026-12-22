@@ -1,10 +1,10 @@
 """Legibility check (safe, read-only): text over text / wires / bodies, sideways power symbols, labels struck
 through by wires.   usage: python lint.py [-v] <sheet.kicad_sch> ..."""
-import os, sys, math
+import os, re, sys, math
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from sx import *
 from schgen import Lib
-from neat import NeatSheet, R
+from neat import NeatSheet, R, tw
 
 
 class FileLib(Lib):
@@ -13,6 +13,32 @@ class FileLib(Lib):
 
     def get(self, lib_id):
         return self.syms[lib_id]
+
+
+def pin_name_clashes(sym):
+    """pin names that run into each other inside a symbol (fix these in the library), per unit"""
+    pn = kid(sym, 'pin_names')
+    off = float(kid(pn, 'offset')[1]) if pn and kid(pn, 'offset') else 0.508
+    if off == 0 or pn and ('hide' in pn or kid(pn, 'hide')):
+        return []
+    out = []
+    for unit in sorted({int(s[1].rsplit('_', 2)[-2]) for s in kids(sym, 'symbol')}):
+        bx = []
+        for s in kids(sym, 'symbol'):
+            for p in kids(s, 'pin') if int(s[1].rsplit('_', 2)[-2]) in (0, unit) else ():
+                nm = kid(p, 'name'); n = re.sub(r'~\{(.*?)\}', r'\1', nm[1])
+                if not n or kid(p, 'hide'):
+                    continue
+                sz = float(kid(kid(kid(nm, 'effects'), 'font'), 'size')[1]); at = kid(p, 'at')
+                t = math.radians(float(at[3])); c, q = round(math.cos(t)), round(math.sin(t))
+                d = float(kid(p, 'length')[1]) + off; w = tw(n, sz); h = sz / 2
+                x, y = float(at[1]) + c * d, float(at[2]) + q * d
+                r = R(min(x, x + c * w) - h * abs(q), min(y, y + q * w) - h * abs(c),
+                      max(x, x + c * w) + h * abs(q), max(y, y + q * w) + h * abs(c))
+                if not any(n == n2 and (r.x0, r.y0) == (r2.x0, r2.y0) for n2, r2 in bx):      # stacked pins
+                    bx.append((n, r))
+        out += [(unit, a, b) for i, (a, ra) in enumerate(bx) for b, rb in bx[:i] if ra.hit(rb, -0.1)]
+    return out
 
 
 def check(path):
@@ -47,6 +73,8 @@ def check(path):
             if ref.startswith('#PWR') and int(float(kid(it, 'at')[3])) % 180:
                 sideways.append(name)
     out = [('sideways power', n, '') for n in sideways]
+    for s in kids(kid(t, 'lib_symbols'), 'symbol'):
+        out += [('pin names in symbol', s[1], f'unit {u}: {a} / {b}') for u, a, b in pin_name_clashes(s)]
     for i, (k, n, r) in enumerate(texts):
         for k2, n2, r2 in texts[i + 1:]:
             if k == k2 == 'number':      # stacked / fine-pitch pins: the symbol's own business

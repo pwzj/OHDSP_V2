@@ -6,6 +6,8 @@ class Q(str):
 
 TOK = re.compile(r'"((?:[^"\\]|\\.)*)"|(\()|(\))|([^\s()"]+)')
 
+ESC = re.compile(r'\\(.)', re.S)
+
 def loads(s):
     stack = [[]]
     for m in TOK.finditer(s):
@@ -16,14 +18,14 @@ def loads(s):
             x = stack.pop()
             stack[-1].append(x)
         elif q is not None:
-            stack[-1].append(Q(q.replace('\\"', '"').replace('\\\\', '\\')))
+            stack[-1].append(Q(ESC.sub(lambda e: {'n': '\n', 't': '\t', 'r': '\r'}.get(e[1], e[1]), q)))
         else:
             stack[-1].append(a)
     return stack[0]
 
 def _atom(x):
     if isinstance(x, Q):
-        return '"' + x.replace('\\', '\\\\').replace('"', '\\"') + '"'
+        return '"' + x.replace('\\', '\\\\').replace('"', '\\"').replace('\n', '\\n').replace('\t', '\\t').replace('\r', '\\r') + '"'
     return str(x)
 
 def dumps(node, indent=0):

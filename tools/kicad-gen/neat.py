@@ -22,7 +22,7 @@ PAPERS = [('A4', 297, 210), ('A3', 420, 297), ('A2', 594, 420), ('A1', 841, 594)
 SAT_PREFIX = ('R', 'C', 'L', 'D', 'F', 'FB')
 G = 2.54
 CHAR = 0.95          # stroke-font advance per char, as a fraction of text size
-REFGAP = 2.3         # in-line parts: reference to body, clears the '~' pin name of the V1 symbols
+REFGAP = 0.8         # in-line parts: gap from reference to body
 CLR = 0.5            # collision clearance (mm)
 
 
@@ -307,12 +307,16 @@ class NeatSheet(Sheet):
         elif fields_side == 'row':      # dense rows: reference on the wire before the body, value inside / after it
             s = self._row_s
             e0, e1 = (b.x0, b.x1) if s > 0 else (b.x1, b.x0)
-            fp = {'Reference': (e0 - s * (REFGAP + tw(ref) / 2), cy - 1.05, 0, []),
+            fp = {'Reference': (e0 - s * (self.refgap(rec) + tw(ref) / 2), cy - 1.05, 0, []),
                   'Value': (cx, cy, 0, [], 1.0) if inside else (e1 + s * (0.4 + tw(val) / 2), cy - 1.05, 0, [])}
         else:
             fp = {'Reference': (cx, min(b.y0, cy) - 1.1, 0, []),
                   'Value': (cx, cy, 0, [], 1.0) if inside else (cx, max(b.y1, cy) + 1.3, 0, [])}
         self.emit_part(rec, cx, cy, rot, fp)
+
+    def refgap(self, rec):
+        # diodes and LEDs show pin numbers on their leads: keep the reference clear of them
+        return 2.3 if self.pin_nums(rec['lib_id'], rec['unit'], 0, 0, 0) else REFGAP
 
     def val_inside(self, rec):
         val = rec['value'] or ''
@@ -764,7 +768,7 @@ class NeatSheet(Sheet):
                     b = self.body(rec['lib_id'], rec['unit'], 0, 0, rot, pins=False)
                     lead = L - max(abs(b.x0), abs(b.x1))
                     geo.append((r, rec, rot, L, lead))
-                    need = max(need, tw(rec['ref']) + REFGAP + 0.4 - lead)
+                    need = max(need, tw(rec['ref']) + self.refgap(rec) + 0.4 - lead)
                 u0 = max(up(cur + need), lastw + G)
                 cur, lastw = self._links(geo, u0, X, s)
             buses = {}
@@ -796,7 +800,7 @@ class NeatSheet(Sheet):
                         rot, L = self.two_pin_rot(rec, pin, (-s, 0))
                         b = self.body(rec['lib_id'], rec['unit'], 0, 0, rot, pins=False)
                         geo.append((r, rec, rot, L, L - max(abs(b.x0), abs(b.x1))))
-            need = max([tw(g[1]['ref']) + REFGAP + 0.4 - g[4] for g in geo], default=0)
+            need = max([tw(g[1]['ref']) + self.refgap(g[1]) + 0.4 - g[4] for g in geo], default=0)
             obs = [q for it in self.items[first:] for q in self.rects(it)]
             u = max(up(ucol + need), (lastw_col + G) if (ucol or joins) else G)
             while True:
@@ -859,7 +863,7 @@ class NeatSheet(Sheet):
             ln = next((i for i, l in enumerate(lanes) if not l or r['y'] - l[-1][0] > h + l[-1][1] + 0.3), 1)
             lanes[ln].append((r['y'], h, r, rec, rot, L, lead))
         for ln in lanes:
-            u = u0 if ln is lanes[0] else up(uend + max([tw(t[3]['ref']) + REFGAP + 0.4 - t[6] for t in ln], default=0))
+            u = u0 if ln is lanes[0] else up(uend + max([tw(t[3]['ref']) + self.refgap(t[3]) + 0.4 - t[6] for t in ln], default=0))
             for y, h, r, rec, rot, L, lead in ln:
                 self.place_2pin(rec, X(u + L), y, rot, 'row')
                 r['gaps'].append((u, u + 2 * L))

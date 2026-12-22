@@ -9,7 +9,7 @@
 		(in_pos_files yes)
 		(duplicate_pin_numbers_are_jumpers no)
 		(property "Reference" "U"
-			(at -15.24 36.83 0)
+			(at -15.24 41.91 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20,7 +20,7 @@
 			)
 		)
 		(property "Value" "STPMIC25APQR"
-			(at -15.24 -36.83 0)
+			(at -15.24 -39.37 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -109,8 +109,8 @@
 		)
 		(symbol "STPMIC25APQR_0_1"
 			(rectangle
-				(start -15.24 35.56)
-				(end 15.24 -33.02)
+				(start -15.24 40.64)
+				(end 15.24 -35.56)
 				(stroke
 					(width 0.254)
 					(type default)
@@ -122,7 +122,7 @@
 		)
 		(symbol "STPMIC25APQR_1_1"
 			(pin power_in line
-				(at -17.78 33.02 0)
+				(at -17.78 38.1 0)
 				(length 2.54)
 				(name "VIN"
 					(effects
@@ -140,7 +140,7 @@
 				)
 			)
 			(pin power_in line
-				(at -17.78 30.48 0)
+				(at -17.78 35.56 0)
 				(length 2.54)
 				(name "BUCK1IN"
 					(effects
@@ -158,7 +158,7 @@
 				)
 			)
 			(pin power_in line
-				(at -17.78 27.94 0)
+				(at -17.78 33.02 0)
 				(length 2.54)
 				(name "BUCK2IN"
 					(effects
@@ -176,7 +176,7 @@
 				)
 			)
 			(pin power_in line
-				(at -17.78 25.4 0)
+				(at -17.78 30.48 0)
 				(length 2.54)
 				(name "BUCK3IN"
 					(effects
@@ -194,7 +194,7 @@
 				)
 			)
 			(pin power_in line
-				(at -17.78 22.86 0)
+				(at -17.78 27.94 0)
 				(length 2.54)
 				(name "BUCK4IN"
 					(effects
@@ -212,7 +212,7 @@
 				)
 			)
 			(pin power_in line
-				(at -17.78 20.32 0)
+				(at -17.78 25.4 0)
 				(length 2.54)
 				(name "BUCK5IN"
 					(effects
@@ -230,7 +230,7 @@
 				)
 			)
 			(pin power_in line
-				(at -17.78 17.78 0)
+				(at -17.78 22.86 0)
 				(length 2.54)
 				(name "BUCK6IN"
 					(effects
@@ -248,7 +248,7 @@
 				)
 			)
 			(pin power_in line
-				(at -17.78 15.24 0)
+				(at -17.78 20.32 0)
 				(length 2.54)
 				(name "BUCK7IN"
 					(effects
@@ -266,7 +266,7 @@
 				)
 			)
 			(pin power_in line
-				(at -17.78 12.7 0)
+				(at -17.78 17.78 0)
 				(length 2.54)
 				(name "LDO12IN"
 					(effects
@@ -284,7 +284,7 @@
 				)
 			)
 			(pin power_in line
-				(at -17.78 10.16 0)
+				(at -17.78 15.24 0)
 				(length 2.54)
 				(name "LDO56IN"
 					(effects
@@ -302,7 +302,7 @@
 				)
 			)
 			(pin power_in line
-				(at -17.78 5.08 0)
+				(at -17.78 10.16 0)
 				(length 2.54)
 				(name "LDO3IN"
 					(effects
@@ -320,7 +320,7 @@
 				)
 			)
 			(pin power_in line
-				(at -17.78 2.54 0)
+				(at -17.78 7.62 0)
 				(length 2.54)
 				(name "LDO78IN"
 					(effects
@@ -338,7 +338,7 @@
 				)
 			)
 			(pin power_in line
-				(at -17.78 0 0)
+				(at -17.78 5.08 0)
 				(length 2.54)
 				(name "VIO"
 					(effects
@@ -356,7 +356,7 @@
 				)
 			)
 			(pin input line
-				(at -17.78 -2.54 0)
+				(at -17.78 2.54 0)
 				(length 2.54)
 				(name "VBUS"
 					(effects
@@ -374,7 +374,7 @@
 				)
 			)
 			(pin input line
-				(at -17.78 -7.62 0)
+				(at -17.78 -2.54 0)
 				(length 2.54)
 				(name "PONKEYn"
 					(effects
@@ -392,7 +392,7 @@
 				)
 			)
 			(pin input line
-				(at -17.78 -10.16 0)
+				(at -17.78 -5.08 0)
 				(length 2.54)
 				(name "WAKEUPn"
 					(effects
@@ -410,7 +410,7 @@
 				)
 			)
 			(pin input line
-				(at -17.78 -12.7 0)
+				(at -17.78 -7.62 0)
 				(length 2.54)
 				(name "PWRCTRL1"
 					(effects
@@ -428,7 +428,7 @@
 				)
 			)
 			(pin input line
-				(at -17.78 -15.24 0)
+				(at -17.78 -10.16 0)
 				(length 2.54)
 				(name "PWRCTRL2"
 					(effects
@@ -446,7 +446,7 @@
 				)
 			)
 			(pin input line
-				(at -17.78 -17.78 0)
+				(at -17.78 -12.7 0)
 				(length 2.54)
 				(name "PWRCTRL3"
 					(effects
@@ -464,7 +464,7 @@
 				)
 			)
 			(pin input line
-				(at -17.78 -22.86 0)
+				(at -17.78 -17.78 0)
 				(length 2.54)
 				(name "SCL"
 					(effects
@@ -482,7 +482,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at -17.78 -25.4 0)
+				(at -17.78 -20.32 0)
 				(length 2.54)
 				(name "SDA"
 					(effects
@@ -500,7 +500,7 @@
 				)
 			)
 			(pin open_collector line
-				(at -17.78 -27.94 0)
+				(at -17.78 -22.86 0)
 				(length 2.54)
 				(name "INTn"
 					(effects
@@ -518,7 +518,7 @@
 				)
 			)
 			(pin open_collector line
-				(at -17.78 -30.48 0)
+				(at -17.78 -25.4 0)
 				(length 2.54)
 				(name "RSTn"
 					(effects
@@ -536,7 +536,7 @@
 				)
 			)
 			(pin output line
-				(at 17.78 33.02 180)
+				(at 17.78 38.1 180)
 				(length 2.54)
 				(name "VLX1"
 					(effects
@@ -554,7 +554,7 @@
 				)
 			)
 			(pin input line
-				(at 17.78 30.48 180)
+				(at 17.78 35.56 180)
 				(length 2.54)
 				(name "VOUT1"
 					(effects
@@ -572,7 +572,7 @@
 				)
 			)
 			(pin output line
-				(at 17.78 27.94 180)
+				(at 17.78 33.02 180)
 				(length 2.54)
 				(name "VLX2"
 					(effects
@@ -590,7 +590,7 @@
 				)
 			)
 			(pin input line
-				(at 17.78 25.4 180)
+				(at 17.78 30.48 180)
 				(length 2.54)
 				(name "VOUT2"
 					(effects
@@ -608,7 +608,7 @@
 				)
 			)
 			(pin output line
-				(at 17.78 22.86 180)
+				(at 17.78 27.94 180)
 				(length 2.54)
 				(name "VLX3"
 					(effects
@@ -626,7 +626,7 @@
 				)
 			)
 			(pin input line
-				(at 17.78 20.32 180)
+				(at 17.78 25.4 180)
 				(length 2.54)
 				(name "VOUT3"
 					(effects
@@ -644,7 +644,7 @@
 				)
 			)
 			(pin output line
-				(at 17.78 17.78 180)
+				(at 17.78 22.86 180)
 				(length 2.54)
 				(name "VLX4"
 					(effects
@@ -662,7 +662,7 @@
 				)
 			)
 			(pin input line
-				(at 17.78 15.24 180)
+				(at 17.78 20.32 180)
 				(length 2.54)
 				(name "VOUT4"
 					(effects
@@ -680,7 +680,7 @@
 				)
 			)
 			(pin output line
-				(at 17.78 12.7 180)
+				(at 17.78 17.78 180)
 				(length 2.54)
 				(name "VLX5"
 					(effects
@@ -698,7 +698,7 @@
 				)
 			)
 			(pin input line
-				(at 17.78 10.16 180)
+				(at 17.78 15.24 180)
 				(length 2.54)
 				(name "VOUT5"
 					(effects
@@ -716,7 +716,7 @@
 				)
 			)
 			(pin output line
-				(at 17.78 7.62 180)
+				(at 17.78 12.7 180)
 				(length 2.54)
 				(name "VLX6"
 					(effects
@@ -734,7 +734,7 @@
 				)
 			)
 			(pin input line
-				(at 17.78 5.08 180)
+				(at 17.78 10.16 180)
 				(length 2.54)
 				(name "VOUT6"
 					(effects
@@ -752,7 +752,7 @@
 				)
 			)
 			(pin output line
-				(at 17.78 2.54 180)
+				(at 17.78 7.62 180)
 				(length 2.54)
 				(name "VLX7"
 					(effects
@@ -770,7 +770,7 @@
 				)
 			)
 			(pin input line
-				(at 17.78 0 180)
+				(at 17.78 5.08 180)
 				(length 2.54)
 				(name "VOUT7"
 					(effects
@@ -788,7 +788,7 @@
 				)
 			)
 			(pin power_out line
-				(at 17.78 -5.08 180)
+				(at 17.78 0 180)
 				(length 2.54)
 				(name "LDO1OUT"
 					(effects
@@ -806,7 +806,7 @@
 				)
 			)
 			(pin power_out line
-				(at 17.78 -7.62 180)
+				(at 17.78 -2.54 180)
 				(length 2.54)
 				(name "LDO2OUT"
 					(effects
@@ -824,7 +824,7 @@
 				)
 			)
 			(pin power_out line
-				(at 17.78 -10.16 180)
+				(at 17.78 -5.08 180)
 				(length 2.54)
 				(name "LDO3OUT"
 					(effects
@@ -842,7 +842,7 @@
 				)
 			)
 			(pin power_out line
-				(at 17.78 -12.7 180)
+				(at 17.78 -7.62 180)
 				(length 2.54)
 				(name "REFDDR"
 					(effects
@@ -860,7 +860,7 @@
 				)
 			)
 			(pin power_out line
-				(at 17.78 -15.24 180)
+				(at 17.78 -10.16 180)
 				(length 2.54)
 				(name "LDO4OUT"
 					(effects
@@ -878,7 +878,7 @@
 				)
 			)
 			(pin power_out line
-				(at 17.78 -17.78 180)
+				(at 17.78 -12.7 180)
 				(length 2.54)
 				(name "LDO5OUT"
 					(effects
@@ -896,7 +896,7 @@
 				)
 			)
 			(pin power_out line
-				(at 17.78 -20.32 180)
+				(at 17.78 -15.24 180)
 				(length 2.54)
 				(name "LDO6OUT"
 					(effects
@@ -914,7 +914,7 @@
 				)
 			)
 			(pin power_out line
-				(at 17.78 -22.86 180)
+				(at 17.78 -17.78 180)
 				(length 2.54)
 				(name "LDO7OUT"
 					(effects
@@ -932,7 +932,7 @@
 				)
 			)
 			(pin power_out line
-				(at 17.78 -25.4 180)
+				(at 17.78 -20.32 180)
 				(length 2.54)
 				(name "LDO8OUT"
 					(effects
@@ -950,7 +950,7 @@
 				)
 			)
 			(pin power_out line
-				(at 17.78 -27.94 180)
+				(at 17.78 -22.86 180)
 				(length 2.54)
 				(name "INTLDO"
 					(effects
@@ -968,7 +968,7 @@
 				)
 			)
 			(pin power_in line
-				(at -10.16 -35.56 90)
+				(at -10.16 -38.1 90)
 				(length 2.54)
 				(name "GNDLDO"
 					(effects
@@ -986,7 +986,7 @@
 				)
 			)
 			(pin power_in line
-				(at -7.62 -35.56 90)
+				(at -7.62 -38.1 90)
 				(length 2.54)
 				(name "AGND"
 					(effects
@@ -1004,7 +1004,7 @@
 				)
 			)
 			(pin power_in line
-				(at -5.08 -35.56 90)
+				(at -5.08 -38.1 90)
 				(length 2.54)
 				(name "PGND1"
 					(effects
@@ -1022,7 +1022,7 @@
 				)
 			)
 			(pin power_in line
-				(at -2.54 -35.56 90)
+				(at -2.54 -38.1 90)
 				(length 2.54)
 				(name "PGND2"
 					(effects
@@ -1040,7 +1040,7 @@
 				)
 			)
 			(pin power_in line
-				(at 0 -35.56 90)
+				(at 0 -38.1 90)
 				(length 2.54)
 				(name "PGND3"
 					(effects
@@ -1058,7 +1058,7 @@
 				)
 			)
 			(pin power_in line
-				(at 2.54 -35.56 90)
+				(at 2.54 -38.1 90)
 				(length 2.54)
 				(name "PGND4"
 					(effects
@@ -1076,7 +1076,7 @@
 				)
 			)
 			(pin power_in line
-				(at 5.08 -35.56 90)
+				(at 5.08 -38.1 90)
 				(length 2.54)
 				(name "PGND5"
 					(effects
@@ -1094,7 +1094,7 @@
 				)
 			)
 			(pin power_in line
-				(at 7.62 -35.56 90)
+				(at 7.62 -38.1 90)
 				(length 2.54)
 				(name "PGND6"
 					(effects
@@ -1112,7 +1112,7 @@
 				)
 			)
 			(pin power_in line
-				(at 10.16 -35.56 90)
+				(at 10.16 -38.1 90)
 				(length 2.54)
 				(name "PGND7"
 					(effects
@@ -1130,7 +1130,7 @@
 				)
 			)
 			(pin power_in line
-				(at 12.7 -35.56 90)
+				(at 12.7 -38.1 90)
 				(length 2.54)
 				(name "EP"
 					(effects

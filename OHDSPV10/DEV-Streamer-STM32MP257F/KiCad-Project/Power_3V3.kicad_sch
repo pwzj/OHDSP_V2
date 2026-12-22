@@ -1387,7 +1387,7 @@
 				(pin passive line
 					(at 0 5.08 270)
 					(length 4.318)
-					(name "~"
+					(name ""
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1405,7 +1405,7 @@
 				(pin passive line
 					(at 0 -5.08 90)
 					(length 4.318)
-					(name "~"
+					(name ""
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1746,7 +1746,7 @@
 				(pin passive line
 					(at 0 6.35 270)
 					(length 2.54)
-					(name "~"
+					(name ""
 						(effects
 							(font
 								(size 1.524 1.524)
@@ -1764,7 +1764,7 @@
 				(pin passive line
 					(at 0 -6.35 90)
 					(length 2.54)
-					(name "~"
+					(name ""
 						(effects
 							(font
 								(size 1.524 1.524)
@@ -1785,7 +1785,7 @@
 	)
 	(symbol
 		(lib_id "OHDSP_IC_Power:ST1S40IPUR")
-		(at 139.7 71.12 0)
+		(at 137.16 71.12 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1793,9 +1793,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "363d85ed-7919-4f71-9ac3-83e65beb4865")
+		(uuid "754c958c-f562-4286-910a-3afc92cbfe61")
 		(property "Reference" "U1301"
-			(at 129.54 60.2 0)
+			(at 127 60.2 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1806,7 +1806,7 @@
 			)
 		)
 		(property "Value" "ST1S40IPUR"
-			(at 129.54 62.1 0)
+			(at 127 62.1 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1817,7 +1817,7 @@
 			)
 		)
 		(property "Footprint" "OHDSP-ICs-Semis:ST_VFQFPN-8-1EP_4x4mm_P0.8mm"
-			(at 139.7 71.12 0)
+			(at 137.16 71.12 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -1829,7 +1829,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.st.com/resource/en/datasheet/st1s40.pdf"
-			(at 139.7 71.12 0)
+			(at 137.16 71.12 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -1841,7 +1841,7 @@
 			)
 		)
 		(property "Description" "3 A, 4-18 V synchronous step-down regulator, 850 kHz, DFN8 4x4"
-			(at 139.7 71.12 0)
+			(at 137.16 71.12 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -1853,7 +1853,7 @@
 			)
 		)
 		(property "MPN" "ST1S40IPUR (ST, LCSC C2688660)"
-			(at 139.7 71.12 0)
+			(at 137.16 71.12 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -1865,31 +1865,31 @@
 			)
 		)
 		(pin "1"
-			(uuid "6c9af36e-9e6b-41ba-86ee-405a97b27e49")
+			(uuid "83540a35-b0f8-416a-987b-a7fde9c72eae")
 		)
 		(pin "6"
-			(uuid "244e49aa-c64e-47a5-a693-034f4970f294")
+			(uuid "bd377f51-abfc-4891-b4de-1b7832ba530a")
 		)
 		(pin "2"
-			(uuid "09baf016-2300-4712-8396-403072a4a73a")
+			(uuid "d26bb73d-53bb-4325-84cc-b11f5d8bd661")
 		)
 		(pin "7"
-			(uuid "8685eb9e-06bc-40da-be9a-cca43f068e97")
+			(uuid "2780db4d-d2be-4e66-8a38-cefbde13efb3")
 		)
 		(pin "3"
-			(uuid "f5352d60-5a57-4a16-86cb-69f50367a9f9")
+			(uuid "da9da4d7-8af0-4c86-8836-a3382fbb7ac9")
 		)
 		(pin "5"
-			(uuid "4b3df6ad-ba4f-4fc4-8387-d267cb1237d8")
+			(uuid "80c8d32b-ba3e-4cf3-8fca-24a54bf4b7e9")
 		)
 		(pin "4"
-			(uuid "5848471f-f02f-49ff-9ab7-c5968d38d62f")
+			(uuid "049a63f3-1587-4247-9cb8-6eeb85bab252")
 		)
 		(pin "8"
-			(uuid "0ce73020-20e2-4935-9648-de69cdd01334")
+			(uuid "c98987d7-e0cd-490c-87f4-9a22be06c603")
 		)
 		(pin "9"
-			(uuid "39b489d1-d16d-4fcc-9961-d5ef86abb1a9")
+			(uuid "43532a91-eac3-4a2e-aedc-b7e532d17d55")
 		)
 		(instances
 			(project "Streamer-STM32MP257F"
@@ -1902,6 +1902,17 @@
 	)
 	(wire
 		(pts
+			(xy 134.62 76.2)
+			(xy 134.62 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a736cc2a-0f36-4c16-8ae5-7d60fe407de0")
+	)
+	(wire
+		(pts
 			(xy 137.16 76.2)
 			(xy 137.16 78.74)
 		)
@@ -1909,7 +1920,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "0e95fad1-63ba-4cc7-bf26-d9fe09951a15")
+		(uuid "a75ec836-dc70-4cf1-be5a-ac02273225c1")
 	)
 	(wire
 		(pts
@@ -1920,18 +1931,18 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "b0c38836-3a9f-4e85-9bcc-2fa63cbd28c9")
+		(uuid "8acde742-5c40-4f6c-9a41-00af72ffa71d")
 	)
 	(wire
 		(pts
-			(xy 142.24 76.2)
-			(xy 142.24 78.74)
+			(xy 134.62 78.74)
+			(xy 137.16 78.74)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "2aa28b3d-7f16-4ca2-aab9-e1962da71d11")
+		(uuid "723cd6ec-bac6-4508-a871-9b65c78e7aeb")
 	)
 	(wire
 		(pts
@@ -1942,22 +1953,11 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "4f49144e-5169-4d29-8741-ddac2b8a78b4")
-	)
-	(wire
-		(pts
-			(xy 139.7 78.74)
-			(xy 142.24 78.74)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a2ac3080-b508-41ef-a2ca-d5b638490ba0")
+		(uuid "42adbfeb-e8a1-4e01-965b-8e4c42412563")
 	)
 	(symbol
 		(lib_id "OHDSP_PWR_V10:GND")
-		(at 139.7 78.74 0)
+		(at 137.16 78.74 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1965,9 +1965,9 @@
 		(on_board no)
 		(in_pos_files no)
 		(dnp no)
-		(uuid "c57dcf01-052c-4e0f-b676-a4d4bb86fa5f")
+		(uuid "b7844134-2990-4b67-aee1-f7b3b69df38b")
 		(property "Reference" "#PWR15001"
-			(at 142.24 76.2 0)
+			(at 139.7 76.2 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -1979,7 +1979,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 139.7 82.44 0)
+			(at 137.16 82.44 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1989,7 +1989,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 139.7 78.74 0)
+			(at 137.16 78.74 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -2001,7 +2001,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 139.7 78.74 0)
+			(at 137.16 78.74 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -2013,7 +2013,7 @@
 			)
 		)
 		(property "Description" "GROUND power-flag symbol"
-			(at 139.7 78.74 0)
+			(at 137.16 78.74 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -2025,7 +2025,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "5c006fd2-de48-4268-b999-7eada667757c")
+			(uuid "c533a661-3d94-4490-a9ce-f0fc0e6fef6a")
 		)
 		(instances
 			(project "Streamer-STM32MP257F"
@@ -2038,40 +2038,40 @@
 	)
 	(wire
 		(pts
-			(xy 127 68.58)
 			(xy 124.46 68.58)
+			(xy 121.92 68.58)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "c9a26b54-3cdb-4e4f-a16d-3a2997608a74")
+		(uuid "83b5b2ab-c456-4291-a7e3-19b7082b1a82")
 	)
 	(wire
 		(pts
-			(xy 124.46 66.04)
-			(xy 124.46 68.58)
+			(xy 121.92 66.04)
+			(xy 121.92 68.58)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "93ef8345-2f9b-4327-97d9-726a21b433ba")
+		(uuid "8c7e9d58-ac2a-49ba-9b90-5abf98a2b050")
 	)
 	(wire
 		(pts
-			(xy 114.3 66.04)
-			(xy 114.3 73.66)
+			(xy 111.76 66.04)
+			(xy 111.76 73.66)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "49604516-2a8f-497c-b6bd-a8de2e697f6b")
+		(uuid "b0c3eb86-737a-49c1-b743-57545704065e")
 	)
 	(symbol
 		(lib_id "OHDSP_V1_Symbols:C")
-		(at 114.3 78.74 0)
+		(at 111.76 78.74 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2079,9 +2079,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "563367ca-24b0-4055-9d27-635710ef0833")
+		(uuid "78d47165-13f3-47dd-8d34-2561c2bcb6ec")
 		(property "Reference" "C1311"
-			(at 116.932 77.47 0)
+			(at 114.392 77.47 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2092,7 +2092,7 @@
 			)
 		)
 		(property "Value" "10uF/25V"
-			(at 116.932 80.01 0)
+			(at 114.392 80.01 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2103,7 +2103,7 @@
 			)
 		)
 		(property "Footprint" "OHDSP-Passives:C_0805_2012Metric"
-			(at 114.3 78.74 0)
+			(at 111.76 78.74 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -2115,7 +2115,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 114.3 78.74 0)
+			(at 111.76 78.74 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -2127,7 +2127,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 114.3 78.74 0)
+			(at 111.76 78.74 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -2139,7 +2139,7 @@
 			)
 		)
 		(property "MPN" "CC0805KRX5R8BB106"
-			(at 114.3 78.74 0)
+			(at 111.76 78.74 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -2151,10 +2151,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "703d3130-6f2c-4686-ad18-809b260d86fe")
+			(uuid "aec53df1-a880-4f3f-93a2-e9b4c0c58ed3")
 		)
 		(pin "2"
-			(uuid "7d99ded9-aef4-44fc-ac5d-cc1b589b350d")
+			(uuid "ea70f53c-3416-4e85-a8c4-c1a1ad05ce94")
 		)
 		(instances
 			(project "Streamer-STM32MP257F"
@@ -2167,18 +2167,18 @@
 	)
 	(wire
 		(pts
-			(xy 99.06 66.04)
-			(xy 99.06 73.66)
+			(xy 96.52 66.04)
+			(xy 96.52 73.66)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "f45f96cb-c575-4f7e-8909-15fa821fb362")
+		(uuid "48ee4ef2-e0b0-4399-9dc1-3a5bd5c137f0")
 	)
 	(symbol
 		(lib_id "OHDSP_V1_Symbols:C")
-		(at 99.06 78.74 0)
+		(at 96.52 78.74 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2186,9 +2186,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "f6dc4942-48d1-4b91-a86b-adb2b0694ec3")
+		(uuid "e87b9548-7902-4bf0-af94-b64dd535533c")
 		(property "Reference" "C1312"
-			(at 101.692 77.47 0)
+			(at 99.152 77.47 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2199,7 +2199,7 @@
 			)
 		)
 		(property "Value" "10uF/25V"
-			(at 101.692 80.01 0)
+			(at 99.152 80.01 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2210,7 +2210,7 @@
 			)
 		)
 		(property "Footprint" "OHDSP-Passives:C_0805_2012Metric"
-			(at 99.06 78.74 0)
+			(at 96.52 78.74 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -2222,7 +2222,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 99.06 78.74 0)
+			(at 96.52 78.74 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -2234,7 +2234,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 99.06 78.74 0)
+			(at 96.52 78.74 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -2246,7 +2246,7 @@
 			)
 		)
 		(property "MPN" "CC0805KRX5R8BB106"
-			(at 99.06 78.74 0)
+			(at 96.52 78.74 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -2258,10 +2258,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "4c2ed78d-4a7a-4d70-ac35-135e3b1725f0")
+			(uuid "813c43f0-5f85-4e92-9133-651d7f2d3400")
 		)
 		(pin "2"
-			(uuid "1c01032e-7b9e-4dc2-8761-e732ea8ed467")
+			(uuid "95315b3e-3d77-443f-9f27-6aafa87cb91e")
 		)
 		(instances
 			(project "Streamer-STM32MP257F"
@@ -2274,18 +2274,18 @@
 	)
 	(wire
 		(pts
-			(xy 81.28 66.04)
-			(xy 81.28 73.66)
+			(xy 78.74 66.04)
+			(xy 78.74 73.66)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "0c057735-0b34-486e-b44f-cca5ee0e4322")
+		(uuid "0896c653-b781-4ebd-9ce1-af880927a4ba")
 	)
 	(symbol
 		(lib_id "OHDSP_V1_Symbols:C")
-		(at 81.28 78.74 0)
+		(at 78.74 78.74 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2293,9 +2293,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "0752219c-6a5c-45e0-b98f-03dd0de6cc09")
+		(uuid "83da2005-bbc8-4583-9dae-63adc5b7159f")
 		(property "Reference" "C1313"
-			(at 83.912 77.47 0)
+			(at 81.372 77.47 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2306,7 +2306,7 @@
 			)
 		)
 		(property "Value" "100nF/50V"
-			(at 83.912 80.01 0)
+			(at 81.372 80.01 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2317,7 +2317,7 @@
 			)
 		)
 		(property "Footprint" "OHDSP-Passives:C_0402_1005Metric"
-			(at 81.28 78.74 0)
+			(at 78.74 78.74 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -2329,7 +2329,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 81.28 78.74 0)
+			(at 78.74 78.74 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -2341,7 +2341,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 81.28 78.74 0)
+			(at 78.74 78.74 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -2353,7 +2353,7 @@
 			)
 		)
 		(property "MPN" "CC0402KRX7R7BB104"
-			(at 81.28 78.74 0)
+			(at 78.74 78.74 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -2365,10 +2365,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "3da93358-9194-4a36-925f-08837084c35b")
+			(uuid "cf5c01c4-5bdb-4a3d-ab0a-f6db209ad952")
 		)
 		(pin "2"
-			(uuid "51e7a6b6-15a7-4cfa-a95f-124672ecb7c8")
+			(uuid "fb423204-92ed-4554-be19-520848223f8d")
 		)
 		(instances
 			(project "Streamer-STM32MP257F"
@@ -2381,18 +2381,18 @@
 	)
 	(wire
 		(pts
-			(xy 76.2 71.12)
-			(xy 76.2 73.66)
+			(xy 73.66 71.12)
+			(xy 73.66 73.66)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "a7959ece-a4d8-4508-bfbf-18a93dd55c2d")
+		(uuid "af70bdc2-c399-43d5-81e2-6f675d6ef08c")
 	)
 	(symbol
 		(lib_id "OHDSP_V1_Symbols:R")
-		(at 76.2 80.01 0)
+		(at 73.66 80.01 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2400,9 +2400,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "cf16fe1c-9f39-45e9-94a6-96af0857625b")
+		(uuid "bce8a70e-5e4c-495e-ab29-9c1b0aee7c61")
 		(property "Reference" "R1306"
-			(at 74.3 80.01 90)
+			(at 71.76 80.01 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2412,7 +2412,7 @@
 			)
 		)
 		(property "Value" "100K"
-			(at 76.2 80.01 90)
+			(at 73.66 80.01 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2422,7 +2422,7 @@
 			)
 		)
 		(property "Footprint" "OHDSP-Passives:R_0402_1005Metric"
-			(at 76.2 80.01 0)
+			(at 73.66 80.01 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -2434,7 +2434,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 76.2 80.01 0)
+			(at 73.66 80.01 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -2446,7 +2446,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 76.2 80.01 0)
+			(at 73.66 80.01 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -2458,7 +2458,7 @@
 			)
 		)
 		(property "MPN" "RC0402FR-07100KL"
-			(at 76.2 80.01 0)
+			(at 73.66 80.01 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -2470,10 +2470,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "6293d797-18ef-41da-8693-804e3238c91f")
+			(uuid "1e4f08e3-1fb8-467a-9a66-4bfc13f23380")
 		)
 		(pin "2"
-			(uuid "9f6d4900-c5fc-406c-acf3-971652f6271e")
+			(uuid "314322ce-8751-463a-95fd-626199bc85df")
 		)
 		(instances
 			(project "Streamer-STM32MP257F"
@@ -2486,73 +2486,73 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 83.82)
-			(xy 114.3 86.36)
+			(xy 111.76 83.82)
+			(xy 111.76 86.36)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "f0863eff-24f2-4207-995d-711062908cd0")
+		(uuid "a2e1e284-14f3-4507-8043-35e4fa6f70cc")
 	)
 	(wire
 		(pts
-			(xy 99.06 83.82)
-			(xy 99.06 86.36)
+			(xy 96.52 83.82)
+			(xy 96.52 86.36)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "65bcd0c3-9713-4a0c-8bb3-cca4fb858cd8")
+		(uuid "95758168-938f-4843-b8c3-47dfc7aa5d3b")
 	)
 	(wire
 		(pts
-			(xy 81.28 83.82)
-			(xy 81.28 86.36)
+			(xy 78.74 83.82)
+			(xy 78.74 86.36)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "0790a182-b600-4f29-80f8-6f8a67e35bfe")
+		(uuid "e8cb978d-962c-4284-9cc2-b0f6800c8541")
 	)
 	(wire
 		(pts
-			(xy 114.3 86.36)
-			(xy 99.06 86.36)
+			(xy 111.76 86.36)
+			(xy 96.52 86.36)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "124317d1-495b-4168-bd10-7bd20ecceac1")
+		(uuid "d60d0ff5-55d3-44b0-a44f-4deb91cc3f35")
 	)
 	(wire
 		(pts
-			(xy 99.06 86.36)
-			(xy 81.28 86.36)
+			(xy 96.52 86.36)
+			(xy 78.74 86.36)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "2a27ad42-1010-4cb3-ab8a-6a3516eda5c5")
+		(uuid "4b24a71d-00a1-4cdb-aa4d-eaea9ae5902f")
 	)
 	(wire
 		(pts
-			(xy 81.28 86.36)
-			(xy 76.2 86.36)
+			(xy 78.74 86.36)
+			(xy 73.66 86.36)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "6326b368-a6ae-4e31-b870-11593e99e111")
+		(uuid "0a8a2ee5-2c44-416c-af3e-806c118bc49a")
 	)
 	(symbol
 		(lib_id "OHDSP_PWR_V10:GND")
-		(at 81.28 86.36 0)
+		(at 78.74 86.36 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2560,9 +2560,9 @@
 		(on_board no)
 		(in_pos_files no)
 		(dnp no)
-		(uuid "eb4db449-9f4c-4cd0-89a7-55897090cc36")
+		(uuid "6b11c533-b95c-473d-8d80-e0707f62a68d")
 		(property "Reference" "#PWR15002"
-			(at 83.82 83.82 0)
+			(at 81.28 83.82 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -2574,7 +2574,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 81.28 90.06 0)
+			(at 78.74 90.06 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2584,7 +2584,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 81.28 86.36 0)
+			(at 78.74 86.36 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -2596,7 +2596,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 81.28 86.36 0)
+			(at 78.74 86.36 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -2608,7 +2608,7 @@
 			)
 		)
 		(property "Description" "GROUND power-flag symbol"
-			(at 81.28 86.36 0)
+			(at 78.74 86.36 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -2620,7 +2620,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "ec2f4298-56a9-4863-83ff-33c75285b77b")
+			(uuid "ca9124f0-5691-46aa-b989-6727491004ab")
 		)
 		(instances
 			(project "Streamer-STM32MP257F"
@@ -2633,18 +2633,18 @@
 	)
 	(wire
 		(pts
-			(xy 71.12 66.04)
-			(xy 71.12 63.5)
+			(xy 68.58 66.04)
+			(xy 68.58 63.5)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "403d5926-910c-4dc7-a152-e8de26c0d627")
+		(uuid "1d919d9c-4940-46b1-a8c7-3f836af0b493")
 	)
 	(symbol
 		(lib_id "OHDSP_V1_Symbols:R")
-		(at 71.12 57.15 0)
+		(at 68.58 57.15 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2652,9 +2652,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp yes)
-		(uuid "76adbec3-8d88-4200-b9d9-a05ce300fe4c")
+		(uuid "713b1350-48af-4c65-9e86-a18f28ac721f")
 		(property "Reference" "R1312"
-			(at 69.22 57.15 90)
+			(at 66.68 57.15 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2664,7 +2664,7 @@
 			)
 		)
 		(property "Value" "0R"
-			(at 71.12 57.15 90)
+			(at 68.58 57.15 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2674,7 +2674,7 @@
 			)
 		)
 		(property "Footprint" "OHDSP-Passives:R_0805_2012Metric"
-			(at 71.12 57.15 0)
+			(at 68.58 57.15 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -2686,7 +2686,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 71.12 57.15 0)
+			(at 68.58 57.15 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -2698,7 +2698,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 71.12 57.15 0)
+			(at 68.58 57.15 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -2710,7 +2710,7 @@
 			)
 		)
 		(property "MPN" "RC0805JR-070RL"
-			(at 71.12 57.15 0)
+			(at 68.58 57.15 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -2722,10 +2722,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "152d63b7-2682-4c3e-b6fa-91fc3fa32cc7")
+			(uuid "87e29010-1b3a-409a-bfce-b51cc87c8d0b")
 		)
 		(pin "2"
-			(uuid "bd629210-2377-4b50-92ae-24f8283b2663")
+			(uuid "2429c01e-7660-4270-849a-25efef887afc")
 		)
 		(instances
 			(project "Streamer-STM32MP257F"
@@ -2738,7 +2738,7 @@
 	)
 	(symbol
 		(lib_id "OHDSP_PWR_V10:+5V")
-		(at 71.12 50.8 0)
+		(at 68.58 50.8 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2746,9 +2746,9 @@
 		(on_board no)
 		(in_pos_files no)
 		(dnp no)
-		(uuid "e859e796-5374-4943-9f80-318d9dab623e")
+		(uuid "fd77c5d2-7e53-415b-88ed-c2f8baa95042")
 		(property "Reference" "#PWR15003"
-			(at 73.66 48.26 0)
+			(at 71.12 48.26 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -2760,7 +2760,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 71.12 47.3 0)
+			(at 68.58 47.3 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2770,7 +2770,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 71.12 50.8 0)
+			(at 68.58 50.8 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -2782,7 +2782,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 71.12 50.8 0)
+			(at 68.58 50.8 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -2794,7 +2794,7 @@
 			)
 		)
 		(property "Description" "power-flag symbol"
-			(at 71.12 50.8 0)
+			(at 68.58 50.8 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -2806,7 +2806,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "7a78478a-3659-435c-9112-f33532c9c3c3")
+			(uuid "007b9771-0984-49ce-a0bd-c3e2c144a8b5")
 		)
 		(instances
 			(project "Streamer-STM32MP257F"
@@ -2819,18 +2819,18 @@
 	)
 	(wire
 		(pts
-			(xy 63.5 71.12)
-			(xy 63.5 63.5)
+			(xy 60.96 71.12)
+			(xy 60.96 63.5)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "6f4bef9b-0d89-4764-ba2f-b8a013a5da14")
+		(uuid "0cf28859-fb96-49b1-9b91-9113c31d38e2")
 	)
 	(symbol
 		(lib_id "OHDSP_V1_Symbols:R")
-		(at 63.5 57.15 0)
+		(at 60.96 57.15 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2838,9 +2838,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp yes)
-		(uuid "ed7de796-1cd6-42a7-b1a9-76a70d2c3cdf")
+		(uuid "d0165d6a-6082-42ad-978c-aa2b0e34e2f5")
 		(property "Reference" "R1307"
-			(at 61.6 57.15 90)
+			(at 59.06 57.15 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2850,7 +2850,7 @@
 			)
 		)
 		(property "Value" "0R"
-			(at 63.5 57.15 90)
+			(at 60.96 57.15 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2860,7 +2860,7 @@
 			)
 		)
 		(property "Footprint" "OHDSP-Passives:R_0402_1005Metric"
-			(at 63.5 57.15 0)
+			(at 60.96 57.15 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -2872,7 +2872,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 63.5 57.15 0)
+			(at 60.96 57.15 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -2884,7 +2884,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 63.5 57.15 0)
+			(at 60.96 57.15 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -2896,7 +2896,7 @@
 			)
 		)
 		(property "MPN" "RC0402JR-070RL"
-			(at 63.5 57.15 0)
+			(at 60.96 57.15 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -2908,10 +2908,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "d1400e2a-04a4-40bd-9520-171a17b0a205")
+			(uuid "5321dcbb-1a1c-4c44-a84e-47399b6d7f9c")
 		)
 		(pin "2"
-			(uuid "c289d338-7710-48ac-b046-d00ce6624680")
+			(uuid "14a81f14-95e8-4801-ae3e-ffd69a799b64")
 		)
 		(instances
 			(project "Streamer-STM32MP257F"
@@ -2924,7 +2924,7 @@
 	)
 	(symbol
 		(lib_id "OHDSP_PWR_V10:VDDIO")
-		(at 63.5 50.8 0)
+		(at 60.96 50.8 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2932,9 +2932,9 @@
 		(on_board no)
 		(in_pos_files no)
 		(dnp no)
-		(uuid "51022c99-6120-4454-b6b4-f6430b181411")
+		(uuid "eca57600-5e1d-4cb8-8c54-7a439f292f27")
 		(property "Reference" "#PWR15004"
-			(at 66.04 48.26 0)
+			(at 63.5 48.26 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -2946,7 +2946,7 @@
 			)
 		)
 		(property "Value" "VDDIO"
-			(at 63.5 47.3 0)
+			(at 60.96 47.3 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2956,7 +2956,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 63.5 50.8 0)
+			(at 60.96 50.8 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -2968,7 +2968,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 63.5 50.8 0)
+			(at 60.96 50.8 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -2980,7 +2980,7 @@
 			)
 		)
 		(property "Description" "STM32MP25 3.3 V I/O supply (STPMIC25 BUCK4)"
-			(at 63.5 50.8 0)
+			(at 60.96 50.8 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -2992,7 +2992,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "0f7e10da-c468-4cbc-8c43-3c5c75d49c71")
+			(uuid "c4458128-1644-4a3b-8658-b0b316e0d593")
 		)
 		(instances
 			(project "Streamer-STM32MP257F"
@@ -3005,18 +3005,18 @@
 	)
 	(wire
 		(pts
-			(xy 55.88 66.04)
-			(xy 55.88 63.5)
+			(xy 53.34 66.04)
+			(xy 53.34 63.5)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "79d1458c-9398-42e1-b269-1a36578f0919")
+		(uuid "e2ea4989-4463-4fa4-8913-5193f60a44b5")
 	)
 	(symbol
 		(lib_id "OHDSP_V1_Symbols:R")
-		(at 55.88 57.15 0)
+		(at 53.34 57.15 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3024,9 +3024,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "daa711c6-73d7-4e30-80a6-da01022a6d47")
+		(uuid "ad7c1662-550c-425f-9fb0-18e6001351be")
 		(property "Reference" "R1311"
-			(at 53.98 57.15 90)
+			(at 51.44 57.15 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3036,7 +3036,7 @@
 			)
 		)
 		(property "Value" "0R"
-			(at 55.88 57.15 90)
+			(at 53.34 57.15 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3046,7 +3046,7 @@
 			)
 		)
 		(property "Footprint" "OHDSP-Passives:R_0805_2012Metric"
-			(at 55.88 57.15 0)
+			(at 53.34 57.15 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -3058,7 +3058,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 55.88 57.15 0)
+			(at 53.34 57.15 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -3070,7 +3070,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 55.88 57.15 0)
+			(at 53.34 57.15 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -3082,7 +3082,7 @@
 			)
 		)
 		(property "MPN" "RC0805JR-070RL"
-			(at 55.88 57.15 0)
+			(at 53.34 57.15 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -3094,10 +3094,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "38fa6fe0-1d9a-469f-87ab-69741f701ad8")
+			(uuid "cf1b5acb-91bd-41d6-a6e0-cc4a56678d6c")
 		)
 		(pin "2"
-			(uuid "21532eee-edbd-4ad2-940a-8b9767b2897c")
+			(uuid "454cc67f-b2ef-4bf0-93db-3b676855a746")
 		)
 		(instances
 			(project "Streamer-STM32MP257F"
@@ -3110,7 +3110,7 @@
 	)
 	(symbol
 		(lib_id "OHDSP_PWR_V10:VIN_DC")
-		(at 55.88 50.8 0)
+		(at 53.34 50.8 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3118,9 +3118,9 @@
 		(on_board no)
 		(in_pos_files no)
 		(dnp no)
-		(uuid "5409773e-5227-43de-82d6-42b1e6b8473c")
+		(uuid "87cfbd9e-564c-4eb2-b67b-b9cfcfad3848")
 		(property "Reference" "#PWR15005"
-			(at 58.42 48.26 0)
+			(at 55.88 48.26 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -3132,7 +3132,7 @@
 			)
 		)
 		(property "Value" "VIN_DC"
-			(at 55.88 47.3 0)
+			(at 53.34 47.3 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3142,7 +3142,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 55.88 50.8 0)
+			(at 53.34 50.8 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -3154,7 +3154,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 55.88 50.8 0)
+			(at 53.34 50.8 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -3166,7 +3166,7 @@
 			)
 		)
 		(property "Description" "Raw DC input after fuse (6-18 V)"
-			(at 55.88 50.8 0)
+			(at 53.34 50.8 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -3178,7 +3178,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "d0bb73e4-67c3-474e-84da-3ca8398d3b62")
+			(uuid "fe2b75b0-0c8e-4801-b31d-64b89ca5165a")
 		)
 		(instances
 			(project "Streamer-STM32MP257F"
@@ -3199,9 +3199,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "46c11d5b-1390-4ada-be9f-ed389c21969e")
+		(uuid "6c8d9385-dca5-4097-8713-5f707c2044c1")
 		(property "Reference" "R1305"
-			(at 45.9563 70.07 90)
+			(at 44.4563 70.07 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3269,10 +3269,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "2d9b4bfa-2571-4654-968a-085634b7f03a")
+			(uuid "0e6ca177-429e-46c4-96a1-305f0d106fac")
 		)
 		(pin "2"
-			(uuid "89299d44-5146-4317-9231-d5978d88a6e0")
+			(uuid "96e2b1f3-7536-4e13-8daa-172d72ad7cb3")
 		)
 		(instances
 			(project "Streamer-STM32MP257F"
@@ -3292,7 +3292,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "ad90f462-54be-4872-8e91-1d6d99641251")
+		(uuid "5ad445c5-9fbc-4262-aa0d-c13bc95d52e4")
 	)
 	(label "B1_VIN"
 		(at 17.78 66.04 0)
@@ -3302,84 +3302,84 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "2b94abe1-a21f-43ed-82ed-fec7122c4ef2")
-	)
-	(wire
-		(pts
-			(xy 127 66.04)
-			(xy 124.46 66.04)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "89d64168-83da-42bd-befa-c1e35146f660")
+		(uuid "2cd862c2-5a46-4c5e-8500-57d898cf6050")
 	)
 	(wire
 		(pts
 			(xy 124.46 66.04)
-			(xy 114.3 66.04)
+			(xy 121.92 66.04)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "365200ab-ffc2-44f3-8907-69e7a73f1ced")
+		(uuid "9f9c937d-6165-4d33-b156-9795f02b5388")
 	)
 	(wire
 		(pts
-			(xy 114.3 66.04)
-			(xy 99.06 66.04)
+			(xy 121.92 66.04)
+			(xy 111.76 66.04)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "4db9d600-f0b5-4edc-aa63-1ae45c3b8840")
+		(uuid "3d5ccb53-7f84-4dab-b930-8d1cee847f54")
 	)
 	(wire
 		(pts
-			(xy 99.06 66.04)
-			(xy 81.28 66.04)
+			(xy 111.76 66.04)
+			(xy 96.52 66.04)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "9316bac0-08d7-4cda-96c9-2c185e0052f3")
+		(uuid "081f917c-ce75-41bb-9c37-a8a70184c1c6")
 	)
 	(wire
 		(pts
-			(xy 81.28 66.04)
-			(xy 71.12 66.04)
+			(xy 96.52 66.04)
+			(xy 78.74 66.04)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "93b5d8c1-8b8d-4062-9ed7-27a3004c4e73")
+		(uuid "f0616f05-748a-459a-9278-ee5ebc23cf51")
 	)
 	(wire
 		(pts
-			(xy 71.12 66.04)
-			(xy 55.88 66.04)
+			(xy 78.74 66.04)
+			(xy 68.58 66.04)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "3bc0060a-f591-49d5-98d4-d1c7e06d6192")
+		(uuid "5f76b20f-4a66-4d24-8f0f-0f86cd254023")
 	)
 	(wire
 		(pts
-			(xy 55.88 66.04)
+			(xy 68.58 66.04)
+			(xy 53.34 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "724db465-2286-4e79-9b36-3581f48bbafa")
+	)
+	(wire
+		(pts
+			(xy 53.34 66.04)
 			(xy 27.94 66.04)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "1fdc51b9-a328-46db-a5b6-b43fd2905757")
+		(uuid "05f79a05-fb87-4669-834f-51938d2ad696")
 	)
 	(global_label "M2_PWR_EN"
 		(shape bidirectional)
@@ -3391,7 +3391,7 @@
 			)
 			(justify right)
 		)
-		(uuid "ba313cb9-c54e-4378-849e-0902edbccfbd")
+		(uuid "09f19ebb-fdd6-4658-b92c-da9a5ab12699")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 27.94 71.12 0)
 			(show_name no)
@@ -3407,36 +3407,36 @@
 	)
 	(wire
 		(pts
-			(xy 127 71.12)
-			(xy 76.2 71.12)
+			(xy 124.46 71.12)
+			(xy 73.66 71.12)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "8608bc6d-e6fa-4385-b235-14bd81d71f6b")
+		(uuid "8e57fba8-4113-47b3-8945-1ca87c133190")
 	)
 	(wire
 		(pts
-			(xy 76.2 71.12)
-			(xy 63.5 71.12)
+			(xy 73.66 71.12)
+			(xy 60.96 71.12)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "df2b2c9d-2c8f-408e-bd99-4209a0d61bb1")
+		(uuid "a448eac2-d9ff-44f4-a269-22b5d020fee9")
 	)
 	(wire
 		(pts
-			(xy 63.5 71.12)
+			(xy 60.96 71.12)
 			(xy 43.18 71.12)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "4cbd8c5e-17e1-4699-8687-574dadc9ff6c")
+		(uuid "6cb68805-d81e-4393-b6ba-08ce0052099f")
 	)
 	(wire
 		(pts
@@ -3447,26 +3447,26 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "93f3754b-4737-4d1d-9ace-706312fd32f1")
+		(uuid "d53f5121-3819-42de-b967-38779d78348f")
 	)
 	(no_connect
-		(at 152.4 71.12)
-		(uuid "caede30b-0cca-43bc-93b0-0c9c2cfa22d3")
+		(at 149.86 71.12)
+		(uuid "075be251-04fd-4d29-93f7-aacced48a762")
 	)
 	(wire
 		(pts
-			(xy 157.48 68.58)
-			(xy 157.48 73.66)
+			(xy 154.94 68.58)
+			(xy 154.94 73.66)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "83f331e5-c17d-4d24-91ad-e3fd8863babc")
+		(uuid "628b9478-9ec8-4fef-b707-a587dc4e55e7")
 	)
 	(symbol
 		(lib_id "OHDSP_V1_Symbols:R")
-		(at 157.48 80.01 0)
+		(at 154.94 80.01 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3474,9 +3474,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "80ca6d29-2122-44cb-bb20-686d55590c16")
+		(uuid "f0b2b467-041e-4dc2-a007-e73a2db47334")
 		(property "Reference" "R1314"
-			(at 155.58 80.01 90)
+			(at 153.04 80.01 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3486,7 +3486,7 @@
 			)
 		)
 		(property "Value" "11K5 1%"
-			(at 157.48 80.01 90)
+			(at 154.94 80.01 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3496,7 +3496,7 @@
 			)
 		)
 		(property "Footprint" "OHDSP-Passives:R_0402_1005Metric"
-			(at 157.48 80.01 0)
+			(at 154.94 80.01 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -3508,7 +3508,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 157.48 80.01 0)
+			(at 154.94 80.01 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -3520,7 +3520,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 157.48 80.01 0)
+			(at 154.94 80.01 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -3532,7 +3532,7 @@
 			)
 		)
 		(property "MPN" "RC0402FR-0711K5L"
-			(at 157.48 80.01 0)
+			(at 154.94 80.01 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -3544,10 +3544,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "de2ff52e-1a94-494a-9a99-aa872aa85fbe")
+			(uuid "40a90d30-a646-427b-b48d-399853476d28")
 		)
 		(pin "2"
-			(uuid "bdfb259f-afdd-42cb-bdc0-3a587aa55a31")
+			(uuid "ec12a6e4-9b57-4087-b397-773166b406dc")
 		)
 		(instances
 			(project "Streamer-STM32MP257F"
@@ -3560,7 +3560,7 @@
 	)
 	(symbol
 		(lib_id "OHDSP_PWR_V10:GND")
-		(at 157.48 86.36 0)
+		(at 154.94 86.36 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3568,9 +3568,9 @@
 		(on_board no)
 		(in_pos_files no)
 		(dnp no)
-		(uuid "d6025fd1-a8db-4799-a028-623deceb7755")
+		(uuid "09cb8620-d789-4e06-bd05-5e7408c0b62b")
 		(property "Reference" "#PWR15006"
-			(at 160.02 83.82 0)
+			(at 157.48 83.82 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -3582,7 +3582,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 157.48 90.06 0)
+			(at 154.94 90.06 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3592,7 +3592,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 157.48 86.36 0)
+			(at 154.94 86.36 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -3604,7 +3604,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 157.48 86.36 0)
+			(at 154.94 86.36 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -3616,7 +3616,7 @@
 			)
 		)
 		(property "Description" "GROUND power-flag symbol"
-			(at 157.48 86.36 0)
+			(at 154.94 86.36 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -3628,7 +3628,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "ac8034cf-3a34-4a04-ac07-676d4c34c00b")
+			(uuid "2e5e83ac-7454-4124-8502-525b24935933")
 		)
 		(instances
 			(project "Streamer-STM32MP257F"
@@ -3641,18 +3641,18 @@
 	)
 	(wire
 		(pts
-			(xy 162.56 68.58)
-			(xy 162.56 63.5)
+			(xy 160.02 68.58)
+			(xy 160.02 63.5)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "24359882-8faa-4ab4-bb52-5fa56efd7f0e")
+		(uuid "56958e89-fd4f-4c12-b339-a05b3953bd45")
 	)
 	(symbol
 		(lib_id "OHDSP_V1_Symbols:R")
-		(at 162.56 57.15 0)
+		(at 160.02 57.15 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3660,9 +3660,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "f62e47dc-e1b2-4d66-b0d0-412a73980e9a")
+		(uuid "6f46acf3-8e4c-490e-b7fb-4f4b0454ebed")
 		(property "Reference" "R1313"
-			(at 160.66 57.15 90)
+			(at 158.12 57.15 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3672,7 +3672,7 @@
 			)
 		)
 		(property "Value" "36K 1%"
-			(at 162.56 57.15 90)
+			(at 160.02 57.15 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3682,7 +3682,7 @@
 			)
 		)
 		(property "Footprint" "OHDSP-Passives:R_0402_1005Metric"
-			(at 162.56 57.15 0)
+			(at 160.02 57.15 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -3694,7 +3694,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 162.56 57.15 0)
+			(at 160.02 57.15 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -3706,7 +3706,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 162.56 57.15 0)
+			(at 160.02 57.15 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -3718,7 +3718,7 @@
 			)
 		)
 		(property "MPN" "RC0402FR-0736KL"
-			(at 162.56 57.15 0)
+			(at 160.02 57.15 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -3730,10 +3730,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "9169e127-ba15-4a89-92aa-2bfb091b756e")
+			(uuid "91bf62e6-cd3d-498c-bc43-8f38fdd0d0cd")
 		)
 		(pin "2"
-			(uuid "f7a04a3f-97c5-468b-90a0-efbf3b0ee573")
+			(uuid "3d7dc37e-0c57-457d-866b-b7dfd95a3aa6")
 		)
 		(instances
 			(project "Streamer-STM32MP257F"
@@ -3746,18 +3746,18 @@
 	)
 	(wire
 		(pts
-			(xy 167.64 68.58)
-			(xy 167.64 63.5)
+			(xy 165.1 68.58)
+			(xy 165.1 63.5)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "e024e091-7f02-4959-b3a6-ee22ca3a537d")
+		(uuid "825a291a-4f34-4921-a6ab-e5d620b723d4")
 	)
 	(symbol
 		(lib_id "OHDSP_V1_Symbols:C")
-		(at 167.64 58.42 0)
+		(at 165.1 58.42 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3765,9 +3765,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp yes)
-		(uuid "4564c8b6-04b9-4646-9e96-cd0c05af27b5")
+		(uuid "0d4638c7-39a8-43a4-9b7f-7b7a564b562e")
 		(property "Reference" "C1314"
-			(at 170.272 57.15 0)
+			(at 167.732 57.15 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3778,7 +3778,7 @@
 			)
 		)
 		(property "Value" "100pF/50V"
-			(at 170.272 59.69 0)
+			(at 167.732 59.69 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3789,7 +3789,7 @@
 			)
 		)
 		(property "Footprint" "OHDSP-Passives:C_0402_1005Metric"
-			(at 167.64 58.42 0)
+			(at 165.1 58.42 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -3801,7 +3801,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 167.64 58.42 0)
+			(at 165.1 58.42 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -3813,7 +3813,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 167.64 58.42 0)
+			(at 165.1 58.42 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -3825,7 +3825,7 @@
 			)
 		)
 		(property "MPN" "CC0402JRNPO9BN101"
-			(at 167.64 58.42 0)
+			(at 165.1 58.42 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -3837,10 +3837,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "bd1b154c-864e-4bdf-b09f-ff1b3a255c71")
+			(uuid "4ad920a0-2a18-4a3e-8b91-0b971d2f2dc4")
 		)
 		(pin "2"
-			(uuid "f9dabbda-3886-4588-a1be-deb6cf9f22f5")
+			(uuid "8cf5bfe6-315f-4bef-acac-b4ddc1e7a771")
 		)
 		(instances
 			(project "Streamer-STM32MP257F"
@@ -3853,29 +3853,29 @@
 	)
 	(wire
 		(pts
-			(xy 167.64 53.34)
-			(xy 167.64 50.8)
+			(xy 165.1 53.34)
+			(xy 165.1 50.8)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "fd4fb867-3065-4d88-8446-3d74958bcf6a")
+		(uuid "e55ef047-1538-49df-8bee-4768f181bc88")
 	)
 	(wire
 		(pts
-			(xy 162.56 50.8)
-			(xy 167.64 50.8)
+			(xy 160.02 50.8)
+			(xy 165.1 50.8)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "948d6914-083e-46c4-88fc-6798702d2a82")
+		(uuid "690d97a0-bb32-40ae-84a1-9f36d24da5c5")
 	)
 	(symbol
 		(lib_id "OHDSP_PWR_V10:+3V3_M2")
-		(at 167.64 50.8 0)
+		(at 165.1 50.8 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3883,9 +3883,9 @@
 		(on_board no)
 		(in_pos_files no)
 		(dnp no)
-		(uuid "61b92def-2c67-44f2-86b4-c57e5e6a660f")
+		(uuid "4b89968e-724b-45cc-9002-dbe536f19bb0")
 		(property "Reference" "#PWR15007"
-			(at 170.18 48.26 0)
+			(at 167.64 48.26 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -3897,7 +3897,7 @@
 			)
 		)
 		(property "Value" "+3V3_M2"
-			(at 167.64 47.3 0)
+			(at 165.1 47.3 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3907,7 +3907,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 167.64 50.8 0)
+			(at 165.1 50.8 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -3919,7 +3919,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 167.64 50.8 0)
+			(at 165.1 50.8 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -3931,7 +3931,7 @@
 			)
 		)
 		(property "Description" "3.3 V M.2 Wi-Fi supply (dedicated ST1S40 buck, GPIO enabled)"
-			(at 167.64 50.8 0)
+			(at 165.1 50.8 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -3943,7 +3943,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "f064a943-11af-48d1-83f7-29b3c5f281a4")
+			(uuid "b2e335e7-39a4-4b45-a106-547ca20b19b1")
 		)
 		(instances
 			(project "Streamer-STM32MP257F"
@@ -3956,7 +3956,7 @@
 	)
 	(symbol
 		(lib_id "OHDSP_V1_Symbols:INDUCTOR")
-		(at 182.88 66.04 90)
+		(at 177.8 66.04 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3964,9 +3964,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "6adb563b-8e08-48d6-b86d-da00a4e5bd17")
+		(uuid "88a9037b-4730-44a7-982b-86cb1fe652d4")
 		(property "Reference" "L1301"
-			(at 172.5853 64.99 90)
+			(at 169.0054 64.99 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3976,7 +3976,7 @@
 			)
 		)
 		(property "Value" "3.3uH"
-			(at 191.3508 64.99 90)
+			(at 186.2708 64.99 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3986,7 +3986,7 @@
 			)
 		)
 		(property "Footprint" "OHDSP-Passives:L_Wurth_WE-LQS_5040"
-			(at 182.88 66.04 0)
+			(at 177.8 66.04 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -3998,7 +3998,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 182.88 66.04 0)
+			(at 177.8 66.04 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -4010,7 +4010,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 182.88 66.04 0)
+			(at 177.8 66.04 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -4022,7 +4022,7 @@
 			)
 		)
 		(property "MPN" "74404054033 (Wurth)"
-			(at 182.88 66.04 0)
+			(at 177.8 66.04 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -4034,10 +4034,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "b8bfb117-b61b-4ad7-becc-5bab36d53ba5")
+			(uuid "bd215305-8c72-48ca-818b-a833e3a9a164")
 		)
 		(pin "2"
-			(uuid "08fc6e24-c774-4423-9b58-02b1350dbc00")
+			(uuid "4cc27044-1b76-4c1d-b2eb-25c4947ae171")
 		)
 		(instances
 			(project "Streamer-STM32MP257F"
@@ -4050,7 +4050,7 @@
 	)
 	(global_label "+3V3_M2"
 		(shape bidirectional)
-		(at 195.58 66.04 0)
+		(at 190.5 66.04 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -4058,9 +4058,9 @@
 			)
 			(justify left)
 		)
-		(uuid "c2709ad2-137e-4f00-86c5-e662aa8fb021")
+		(uuid "ade10089-68f9-42d4-83ff-d2279d38197f")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 195.58 66.04 0)
+			(at 190.5 66.04 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -4074,58 +4074,58 @@
 	)
 	(wire
 		(pts
-			(xy 152.4 66.04)
-			(xy 175.26 66.04)
+			(xy 149.86 66.04)
+			(xy 170.18 66.04)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "49f4fc5f-e945-45a2-a297-3f28036cdccc")
+		(uuid "b26bae99-46a3-4139-9f0d-1a6b4c9a4e85")
 	)
 	(wire
 		(pts
+			(xy 185.42 66.04)
 			(xy 190.5 66.04)
-			(xy 195.58 66.04)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "c10ff7ed-bc6c-4914-9fc3-9bd802df3e68")
+		(uuid "42ac0a94-3d19-4daa-9906-d2fe04316956")
 	)
 	(wire
 		(pts
-			(xy 152.4 68.58)
-			(xy 157.48 68.58)
+			(xy 149.86 68.58)
+			(xy 154.94 68.58)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "1f0cf963-312a-4c86-8873-29be6bb13854")
+		(uuid "dbabebb1-56c8-49c4-9ff1-c8f6d8fea2e8")
 	)
 	(wire
 		(pts
-			(xy 157.48 68.58)
-			(xy 162.56 68.58)
+			(xy 154.94 68.58)
+			(xy 160.02 68.58)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "ea39fabe-7123-456e-b0d6-a5267b7c8afa")
+		(uuid "cc0248b8-cd97-4aaa-bea6-d063feff9b06")
 	)
 	(wire
 		(pts
-			(xy 162.56 68.58)
-			(xy 167.64 68.58)
+			(xy 160.02 68.58)
+			(xy 165.1 68.58)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "625fe1d5-85a6-45bd-a857-6afc91cf49d4")
+		(uuid "32164763-cfba-490f-abb6-ed942bb91fd8")
 	)
 	(symbol
 		(lib_id "OHDSP_V1_Symbols:C")
@@ -4137,7 +4137,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "f3375d10-7972-4bc9-9215-3d8d1014668c")
+		(uuid "f18f22de-a798-419f-b6f5-5e5e4b44c761")
 		(property "Reference" "C1315"
 			(at 21.682 106.68 0)
 			(show_name no)
@@ -4209,10 +4209,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "4cb1074d-e67b-4e30-84e2-0544d6f24ee5")
+			(uuid "83e263e1-eb52-4975-89ea-52a449870c06")
 		)
 		(pin "2"
-			(uuid "c092f57b-9c5f-4020-989a-960b032f7d3f")
+			(uuid "009a83ea-ee75-47c0-a6c4-7715352100f4")
 		)
 		(instances
 			(project "Streamer-STM32MP257F"
@@ -4233,7 +4233,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "68268f2d-9217-42a3-bcb6-a0285ac8d88c")
+		(uuid "7904d5af-f518-430e-a95a-3e70a3e12361")
 		(property "Reference" "C1316"
 			(at 42.002 106.68 0)
 			(show_name no)
@@ -4305,10 +4305,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "0855de43-1f19-4549-95e1-5ed50e7953de")
+			(uuid "1b4f54ee-fe66-48d5-b680-b187369fa084")
 		)
 		(pin "2"
-			(uuid "63891b82-0282-43a7-b114-24a18195fa14")
+			(uuid "b1402a2e-41bd-411e-a236-f3d6337f183d")
 		)
 		(instances
 			(project "Streamer-STM32MP257F"
@@ -4329,7 +4329,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "e010157c-f851-4106-abdc-194e00607c05")
+		(uuid "20ec9013-d844-464e-874d-c0d498541e5e")
 		(property "Reference" "C1317"
 			(at 62.322 106.68 0)
 			(show_name no)
@@ -4401,10 +4401,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "da9cf2a0-833e-4d5b-a8b2-638a8f566efd")
+			(uuid "be063a29-40df-445f-8a2c-0547c7312206")
 		)
 		(pin "2"
-			(uuid "186aba0c-7542-4d6b-9f95-5a59027fe0ab")
+			(uuid "75253534-f0cb-4247-a1d5-6923e9660703")
 		)
 		(instances
 			(project "Streamer-STM32MP257F"
@@ -4424,7 +4424,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "d24f99e8-ebca-4996-8c9c-26be5f4304af")
+		(uuid "8b697e2a-889d-4bb6-b1ea-6a0e29f98250")
 	)
 	(wire
 		(pts
@@ -4435,7 +4435,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "bc1ccf91-ea2b-46af-b34a-07999bd1d67f")
+		(uuid "6994ade0-f2e3-4241-b7df-baf9c4d13178")
 	)
 	(wire
 		(pts
@@ -4446,7 +4446,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "ff6de96e-a314-48d5-9822-cf356138a770")
+		(uuid "58da6729-2cc0-4859-b479-f028ee8758d7")
 	)
 	(wire
 		(pts
@@ -4457,7 +4457,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "30eed8c7-8e6a-4664-9b76-cc2e48d8c370")
+		(uuid "a805b844-0bf0-439a-b914-4176b2e857d1")
 	)
 	(symbol
 		(lib_id "OHDSP_PWR_V10:+3V3_M2")
@@ -4469,7 +4469,7 @@
 		(on_board no)
 		(in_pos_files no)
 		(dnp no)
-		(uuid "30bcfae3-aba0-470b-b280-05859eeaabfe")
+		(uuid "c5087c30-4935-4b2d-8e28-c4e5f9125688")
 		(property "Reference" "#PWR15008"
 			(at 21.59 100.33 0)
 			(show_name no)
@@ -4529,7 +4529,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "95bf99c6-6bc7-4d67-9abf-890a485be1e8")
+			(uuid "ce16d4a6-0277-4898-8fdc-ff815ace0e54")
 		)
 		(instances
 			(project "Streamer-STM32MP257F"
@@ -4550,7 +4550,7 @@
 		(on_board no)
 		(in_pos_files no)
 		(dnp no)
-		(uuid "7fad0ea1-bad5-405e-85a1-7a11d4a4f7a1")
+		(uuid "3b76c5d7-5895-4fd4-9930-94dbe1c6db84")
 		(property "Reference" "#PWR15009"
 			(at 21.59 110.49 0)
 			(show_name no)
@@ -4610,7 +4610,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "939491d5-49b8-4203-b3a8-729691f0a829")
+			(uuid "ffea570e-d01a-46ce-aa1b-f7db11acda38")
 		)
 		(instances
 			(project "Streamer-STM32MP257F"
@@ -4632,7 +4632,7 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "835bb195-4d01-405b-a483-cc4eb8bccdea")
+		(uuid "f7e88cf0-0a71-4e87-ae87-b6a5c139367d")
 	)
 	(text "Fit R1307 (and omit R1305) to power the card whenever VDDIO is up."
 		(exclude_from_sim no)
@@ -4645,7 +4645,7 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "edb3c4e8-d4f1-4dcf-b748-ea6942362cae")
+		(uuid "1c91ebc3-1161-434a-9aee-bce3d74000da")
 	)
 	(text "Input: VIN_DC (R13x1 fitted). If the board runs from 5 V only (JP101 = external 5 V), fit R13x2 from +5V instead."
 		(exclude_from_sim no)
@@ -4658,7 +4658,7 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "38fa9295-0f78-4c33-b4c0-e60875386965")
+		(uuid "00b959f2-7f33-4108-87cf-e36f798a061d")
 	)
 	(text "Circuit = V1 CoreOne 3V3 ST1S40 (36K / 11K5 -> 3.30 V) with the board's 5 V-buck parts (ST1S40IPUR, 3.3 uH WE-LQS 5040, 2 x 47 uF)."
 		(exclude_from_sim no)
@@ -4671,7 +4671,7 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "2b1af57d-dfc5-478d-99c2-daf9e1455467")
+		(uuid "83cc290a-ee6d-4c99-b627-f16be7c08dbc")
 	)
 	(text "Why: PMIC BUCK7 (+3V3) and the 5 V buck are shared with the MPU/PMIC. Wi-Fi peaks (1-2 A) and HAT loads get their own bucks."
 		(exclude_from_sim no)
@@ -4684,7 +4684,7 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "d9ccbda9-56e3-4832-88a3-11f0b4e6c08b")
+		(uuid "b90aecc9-d182-4df0-b38d-3f67bd48ab6d")
 	)
 	(text "U1301: +3V3_M2   (EN = M2_PWR_EN, PH3; 100K pull-down = off at reset)"
 		(exclude_from_sim no)
@@ -4697,11 +4697,11 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "75992d60-6f17-4396-adcc-c34ef0a6be5d")
+		(uuid "9e8b743c-3ffe-473d-9633-d260994ac86d")
 	)
 	(symbol
 		(lib_id "OHDSP_IC_Power:ST1S40IPUR")
-		(at 334.01 64.77 0)
+		(at 328.93 64.77 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4709,9 +4709,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "6c709603-8ac3-4f1c-9b7d-f4f9548d72c6")
+		(uuid "51b7c7f8-8afc-437f-883e-0e6eea160a74")
 		(property "Reference" "U1302"
-			(at 323.85 53.85 0)
+			(at 318.77 53.85 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4722,7 +4722,7 @@
 			)
 		)
 		(property "Value" "ST1S40IPUR"
-			(at 323.85 55.75 0)
+			(at 318.77 55.75 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4733,7 +4733,7 @@
 			)
 		)
 		(property "Footprint" "OHDSP-ICs-Semis:ST_VFQFPN-8-1EP_4x4mm_P0.8mm"
-			(at 334.01 64.77 0)
+			(at 328.93 64.77 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -4745,7 +4745,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.st.com/resource/en/datasheet/st1s40.pdf"
-			(at 334.01 64.77 0)
+			(at 328.93 64.77 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -4757,7 +4757,7 @@
 			)
 		)
 		(property "Description" "3 A, 4-18 V synchronous step-down regulator, 850 kHz, DFN8 4x4"
-			(at 334.01 64.77 0)
+			(at 328.93 64.77 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -4769,7 +4769,7 @@
 			)
 		)
 		(property "MPN" "ST1S40IPUR (ST, LCSC C2688660)"
-			(at 334.01 64.77 0)
+			(at 328.93 64.77 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -4781,31 +4781,31 @@
 			)
 		)
 		(pin "1"
-			(uuid "ca7d9631-b85d-46c0-b333-fefea9af53ca")
+			(uuid "0ac76f12-3575-4f13-943e-20a7c0d5a843")
 		)
 		(pin "6"
-			(uuid "55f355cc-270c-4473-b285-4e7bb9335876")
+			(uuid "8a3faf1c-d66f-49b1-8714-bb9998dea0a6")
 		)
 		(pin "2"
-			(uuid "3b2fb844-ca04-4ab7-8b1c-7aef33183579")
+			(uuid "be95e892-7db8-4c4e-85d2-ad2163a0e207")
 		)
 		(pin "7"
-			(uuid "3e43196d-64d2-4d1e-8454-32f592cffead")
+			(uuid "c4b681a4-b859-4fdc-a777-a232684cffcf")
 		)
 		(pin "3"
-			(uuid "c35b4293-3c92-4d41-b12f-37774bf0510c")
+			(uuid "d94c81a0-dbf3-48d8-a2cb-895f33c7abb2")
 		)
 		(pin "5"
-			(uuid "a5d496f6-7746-4e40-9c61-2adbe1740201")
+			(uuid "07879678-1eee-42ee-8532-e8702dee46e4")
 		)
 		(pin "4"
-			(uuid "0939a295-b1b8-46d2-aa6e-6d717e6dd74e")
+			(uuid "1f53cb3a-28a2-459e-91e5-60bb867bcb8f")
 		)
 		(pin "8"
-			(uuid "06f07b89-f33c-4953-a366-a42599924bce")
+			(uuid "e1353c92-8d79-4c21-bbac-e1aa0fda00d7")
 		)
 		(pin "9"
-			(uuid "955f7f00-1d22-4038-af44-4ed493aeb207")
+			(uuid "fb42780a-9ca1-4fca-9542-005753d866a2")
 		)
 		(instances
 			(project "Streamer-STM32MP257F"
@@ -4818,6 +4818,28 @@
 	)
 	(wire
 		(pts
+			(xy 326.39 69.85)
+			(xy 326.39 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "15d295ea-ba26-471b-9348-113d9d9deef9")
+	)
+	(wire
+		(pts
+			(xy 328.93 69.85)
+			(xy 328.93 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d5e76610-fa08-4a4a-a1d8-b95ab8a28038")
+	)
+	(wire
+		(pts
 			(xy 331.47 69.85)
 			(xy 331.47 72.39)
 		)
@@ -4825,55 +4847,33 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "b17629cb-1142-4a91-a7ab-c444e24cb105")
+		(uuid "676a7cfa-3c9b-4213-b224-5576b7b7f6d9")
 	)
 	(wire
 		(pts
-			(xy 334.01 69.85)
-			(xy 334.01 72.39)
+			(xy 326.39 72.39)
+			(xy 328.93 72.39)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "25b4db6a-0525-4d32-9ef3-1a4bffc2b3df")
+		(uuid "d84c8698-b903-478f-9f27-93accef67d09")
 	)
 	(wire
 		(pts
-			(xy 336.55 69.85)
-			(xy 336.55 72.39)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ea474a93-c353-4642-870a-c50d6a57b007")
-	)
-	(wire
-		(pts
+			(xy 328.93 72.39)
 			(xy 331.47 72.39)
-			(xy 334.01 72.39)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "379f9647-e74a-4810-9eb6-c0e7dee4e79b")
-	)
-	(wire
-		(pts
-			(xy 334.01 72.39)
-			(xy 336.55 72.39)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9b306480-d7e4-4f04-8643-b00ada91b9a2")
+		(uuid "331b3bad-bf87-433b-84a1-370858055065")
 	)
 	(symbol
 		(lib_id "OHDSP_PWR_V10:GND")
-		(at 334.01 72.39 0)
+		(at 328.93 72.39 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4881,9 +4881,9 @@
 		(on_board no)
 		(in_pos_files no)
 		(dnp no)
-		(uuid "4bf82d09-d1b4-451c-b2ed-050bcd589cec")
+		(uuid "7a32e22c-d16a-44d1-bf0f-fdf8b2378ec1")
 		(property "Reference" "#PWR15010"
-			(at 336.55 69.85 0)
+			(at 331.47 69.85 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -4895,7 +4895,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 334.01 76.09 0)
+			(at 328.93 76.09 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4905,7 +4905,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 334.01 72.39 0)
+			(at 328.93 72.39 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -4917,7 +4917,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 334.01 72.39 0)
+			(at 328.93 72.39 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -4929,7 +4929,7 @@
 			)
 		)
 		(property "Description" "GROUND power-flag symbol"
-			(at 334.01 72.39 0)
+			(at 328.93 72.39 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -4941,7 +4941,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "86d14454-a9fb-44e3-8ae0-c27e32745c33")
+			(uuid "77fea0ac-08da-4132-bd9e-ec744bee3a6d")
 		)
 		(instances
 			(project "Streamer-STM32MP257F"
@@ -4954,40 +4954,40 @@
 	)
 	(wire
 		(pts
-			(xy 321.31 62.23)
-			(xy 318.77 62.23)
+			(xy 316.23 62.23)
+			(xy 313.69 62.23)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "f76aff8f-450f-4266-ad50-1daf0342bac9")
+		(uuid "10391603-bf08-4751-a508-b0381e7e9449")
 	)
 	(wire
 		(pts
-			(xy 318.77 59.69)
-			(xy 318.77 62.23)
+			(xy 313.69 59.69)
+			(xy 313.69 62.23)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "6897fcac-2524-4695-b0e3-016367870a42")
+		(uuid "600fddd5-949e-4979-8aca-da8c50c5263c")
 	)
 	(wire
 		(pts
-			(xy 308.61 59.69)
-			(xy 308.61 67.31)
+			(xy 303.53 59.69)
+			(xy 303.53 67.31)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "89a7bc7d-2a66-44c6-a395-a91999698c50")
+		(uuid "f5e748f5-0ec9-47f4-b500-fef0140e0e29")
 	)
 	(symbol
 		(lib_id "OHDSP_V1_Symbols:C")
-		(at 308.61 72.39 0)
+		(at 303.53 72.39 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4995,9 +4995,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "109fd169-9948-4a57-ba84-a3552a9d1c6b")
+		(uuid "4155b10e-0b0f-41c7-bd2f-0d87448d92ef")
 		(property "Reference" "C1321"
-			(at 311.242 71.12 0)
+			(at 306.162 71.12 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5008,7 +5008,7 @@
 			)
 		)
 		(property "Value" "10uF/25V"
-			(at 311.242 73.66 0)
+			(at 306.162 73.66 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5019,7 +5019,7 @@
 			)
 		)
 		(property "Footprint" "OHDSP-Passives:C_0805_2012Metric"
-			(at 308.61 72.39 0)
+			(at 303.53 72.39 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -5031,7 +5031,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 308.61 72.39 0)
+			(at 303.53 72.39 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -5043,7 +5043,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 308.61 72.39 0)
+			(at 303.53 72.39 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -5055,7 +5055,7 @@
 			)
 		)
 		(property "MPN" "CC0805KRX5R8BB106"
-			(at 308.61 72.39 0)
+			(at 303.53 72.39 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -5067,10 +5067,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "4d71dc61-d546-4c03-a523-765c240faf1a")
+			(uuid "4140bb19-cdd5-4867-99f2-5f3c337a5897")
 		)
 		(pin "2"
-			(uuid "309f5337-bcea-4f3f-8e3f-038a0c013678")
+			(uuid "19e06fae-e445-4463-8f31-6227e09b0df6")
 		)
 		(instances
 			(project "Streamer-STM32MP257F"
@@ -5083,18 +5083,18 @@
 	)
 	(wire
 		(pts
-			(xy 293.37 59.69)
-			(xy 293.37 67.31)
+			(xy 288.29 59.69)
+			(xy 288.29 67.31)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "7669cd16-3748-480e-9e99-d97607dea916")
+		(uuid "2c37bf75-c0fc-4ffe-bc83-6c22da380ad9")
 	)
 	(symbol
 		(lib_id "OHDSP_V1_Symbols:C")
-		(at 293.37 72.39 0)
+		(at 288.29 72.39 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5102,9 +5102,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "dc8684c9-c071-432e-9438-a3d9cf42b316")
+		(uuid "74f4f1e6-26d6-4ed2-a3d5-711bce9f0f86")
 		(property "Reference" "C1322"
-			(at 296.002 71.12 0)
+			(at 290.922 71.12 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5115,7 +5115,7 @@
 			)
 		)
 		(property "Value" "10uF/25V"
-			(at 296.002 73.66 0)
+			(at 290.922 73.66 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5126,7 +5126,7 @@
 			)
 		)
 		(property "Footprint" "OHDSP-Passives:C_0805_2012Metric"
-			(at 293.37 72.39 0)
+			(at 288.29 72.39 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -5138,7 +5138,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 293.37 72.39 0)
+			(at 288.29 72.39 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -5150,7 +5150,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 293.37 72.39 0)
+			(at 288.29 72.39 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -5162,7 +5162,7 @@
 			)
 		)
 		(property "MPN" "CC0805KRX5R8BB106"
-			(at 293.37 72.39 0)
+			(at 288.29 72.39 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -5174,10 +5174,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "ea68fd55-8287-49f5-8948-d367c09f3107")
+			(uuid "df5b3917-321b-4fa8-8f25-ac63f2c464a2")
 		)
 		(pin "2"
-			(uuid "da4017c4-31c4-4988-ace8-48c197bf1677")
+			(uuid "8ec3d014-d22d-403f-a764-9388f5f8c84a")
 		)
 		(instances
 			(project "Streamer-STM32MP257F"
@@ -5190,18 +5190,18 @@
 	)
 	(wire
 		(pts
-			(xy 275.59 59.69)
-			(xy 275.59 67.31)
+			(xy 270.51 59.69)
+			(xy 270.51 67.31)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "e370ba4e-5759-4390-8890-9f19b8a23a5d")
+		(uuid "9a841a19-20f8-4a69-89d9-bc8701d15e48")
 	)
 	(symbol
 		(lib_id "OHDSP_V1_Symbols:C")
-		(at 275.59 72.39 0)
+		(at 270.51 72.39 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5209,9 +5209,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "c84a4b7b-384c-458a-8eb7-dfd9e6f7989e")
+		(uuid "d0880e73-e4e7-44e9-aaf5-fa1573d1eac0")
 		(property "Reference" "C1323"
-			(at 278.222 71.12 0)
+			(at 273.142 71.12 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5222,7 +5222,7 @@
 			)
 		)
 		(property "Value" "100nF/50V"
-			(at 278.222 73.66 0)
+			(at 273.142 73.66 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5233,7 +5233,7 @@
 			)
 		)
 		(property "Footprint" "OHDSP-Passives:C_0402_1005Metric"
-			(at 275.59 72.39 0)
+			(at 270.51 72.39 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -5245,7 +5245,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 275.59 72.39 0)
+			(at 270.51 72.39 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -5257,7 +5257,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 275.59 72.39 0)
+			(at 270.51 72.39 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -5269,7 +5269,7 @@
 			)
 		)
 		(property "MPN" "CC0402KRX7R7BB104"
-			(at 275.59 72.39 0)
+			(at 270.51 72.39 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -5281,122 +5281,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "8367a162-5f32-4cef-bbea-eb223c1abab5")
+			(uuid "afabfd26-df48-43a0-9427-f64d0653ccea")
 		)
 		(pin "2"
-			(uuid "0f082fcb-010a-4afd-98fa-4e2922f3247e")
+			(uuid "df096463-b3eb-4ff4-b00c-3b06900e1d32")
 		)
 		(instances
 			(project "Streamer-STM32MP257F"
 				(path "/4adbd8ad-5cae-4740-806e-c9aba1b6a05f/7b4e2c96-3a1f-4d58-b9e3-5c2a8f1d6e47"
 					(reference "C1323")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 257.81 64.77)
-			(xy 257.81 67.31)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "426f3ea9-cdfd-4daa-a9ad-8e2f1bdd1af1")
-	)
-	(symbol
-		(lib_id "OHDSP_V1_Symbols:C")
-		(at 257.81 72.39 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "290d4fb1-d86a-4688-944b-dc1a0efcce3c")
-		(property "Reference" "C1308"
-			(at 260.442 71.12 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100nF/50V"
-			(at 260.442 73.66 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "OHDSP-Passives:C_0402_1005Metric"
-			(at 257.81 72.39 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" ""
-			(at 257.81 72.39 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" ""
-			(at 257.81 72.39 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "MPN" "CC0402KRX7R7BB104"
-			(at 257.81 72.39 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "1"
-			(uuid "4ca85260-144c-4d97-8b58-ec3e0065e26d")
-		)
-		(pin "2"
-			(uuid "f176dbc1-ac1c-48e0-8351-e7b13de5d202")
-		)
-		(instances
-			(project "Streamer-STM32MP257F"
-				(path "/4adbd8ad-5cae-4740-806e-c9aba1b6a05f/7b4e2c96-3a1f-4d58-b9e3-5c2a8f1d6e47"
-					(reference "C1308")
 					(unit 1)
 				)
 			)
@@ -5411,11 +5304,11 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "2b724b7d-1965-46cb-9c40-fd9f4b114442")
+		(uuid "49bac8f1-0529-4977-9f62-6b73d14467f5")
 	)
 	(symbol
-		(lib_id "OHDSP_V1_Symbols:R")
-		(at 252.73 73.66 0)
+		(lib_id "OHDSP_V1_Symbols:C")
+		(at 252.73 72.39 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5423,29 +5316,31 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "efdcf3fa-7ce7-47f2-80c2-9b5e98ffeb3b")
-		(property "Reference" "R1309"
-			(at 250.83 73.66 90)
+		(uuid "1344a30b-6ebd-4ece-90d6-ced8c92316fd")
+		(property "Reference" "C1308"
+			(at 255.362 71.12 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Value" "100K"
-			(at 252.73 73.66 90)
+		(property "Value" "100nF/50V"
+			(at 255.362 73.66 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Footprint" "OHDSP-Passives:R_0402_1005Metric"
-			(at 252.73 73.66 0)
+		(property "Footprint" "OHDSP-Passives:C_0402_1005Metric"
+			(at 252.73 72.39 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -5457,7 +5352,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 252.73 73.66 0)
+			(at 252.73 72.39 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -5469,7 +5364,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 252.73 73.66 0)
+			(at 252.73 72.39 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -5480,8 +5375,8 @@
 				(justify left)
 			)
 		)
-		(property "MPN" "RC0402FR-07100KL"
-			(at 252.73 73.66 0)
+		(property "MPN" "CC0402KRX7R7BB104"
+			(at 252.73 72.39 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -5493,10 +5388,115 @@
 			)
 		)
 		(pin "1"
-			(uuid "5b2002ca-608f-4a32-87ec-390d91d6bb4b")
+			(uuid "048f9294-61f5-4fed-bf8e-65e81bb997af")
 		)
 		(pin "2"
-			(uuid "6a3d405a-cefc-4764-8673-e019c4c4be27")
+			(uuid "d541f83a-7318-4f0e-83ca-3fdc9956455c")
+		)
+		(instances
+			(project "Streamer-STM32MP257F"
+				(path "/4adbd8ad-5cae-4740-806e-c9aba1b6a05f/7b4e2c96-3a1f-4d58-b9e3-5c2a8f1d6e47"
+					(reference "C1308")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 247.65 64.77)
+			(xy 247.65 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "08198887-3371-406b-a7eb-cfd0c5bf4c14")
+	)
+	(symbol
+		(lib_id "OHDSP_V1_Symbols:R")
+		(at 247.65 73.66 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9ac3457a-4cb7-47d0-8f85-1c40f3dbece8")
+		(property "Reference" "R1309"
+			(at 245.75 73.66 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100K"
+			(at 247.65 73.66 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "OHDSP-Passives:R_0402_1005Metric"
+			(at 247.65 73.66 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" ""
+			(at 247.65 73.66 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" ""
+			(at 247.65 73.66 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "MPN" "RC0402FR-07100KL"
+			(at 247.65 73.66 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "b761697a-3039-4d43-a53c-0c91e67389f2")
+		)
+		(pin "2"
+			(uuid "e36b54d5-bcfe-4655-bb96-92b9db6b635f")
 		)
 		(instances
 			(project "Streamer-STM32MP257F"
@@ -5509,95 +5509,95 @@
 	)
 	(wire
 		(pts
-			(xy 308.61 77.47)
-			(xy 308.61 80.01)
+			(xy 303.53 77.47)
+			(xy 303.53 80.01)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "240477f3-103e-44b1-a2a4-f627027bc87f")
+		(uuid "66effd36-090d-4acf-b2d1-d4fa69fbd2be")
 	)
 	(wire
 		(pts
-			(xy 293.37 77.47)
-			(xy 293.37 80.01)
+			(xy 288.29 77.47)
+			(xy 288.29 80.01)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "5c3327a0-01c8-4f3b-8e67-3ae8b5617321")
+		(uuid "f18c33af-33f6-4eb3-b494-e9fe3579d479")
 	)
 	(wire
 		(pts
-			(xy 275.59 77.47)
-			(xy 275.59 80.01)
+			(xy 270.51 77.47)
+			(xy 270.51 80.01)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "fe531b46-c5b3-4759-8792-aeb85394f2a5")
+		(uuid "44bbc490-4e7e-4a0b-a649-4e915f673dbe")
 	)
 	(wire
 		(pts
-			(xy 257.81 77.47)
-			(xy 257.81 80.01)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f27abed9-f522-4a19-8f62-c6676fa7a307")
-	)
-	(wire
-		(pts
-			(xy 308.61 80.01)
-			(xy 293.37 80.01)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ac00f23d-799e-4f6a-875b-d8592cb59573")
-	)
-	(wire
-		(pts
-			(xy 293.37 80.01)
-			(xy 275.59 80.01)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "08e58f08-bf0a-4ee8-a7c3-f6c446e69a64")
-	)
-	(wire
-		(pts
-			(xy 275.59 80.01)
-			(xy 257.81 80.01)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c20a9844-00de-463b-a033-bb2202c84d23")
-	)
-	(wire
-		(pts
-			(xy 257.81 80.01)
+			(xy 252.73 77.47)
 			(xy 252.73 80.01)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "3a66c5c5-f79f-4cfd-887b-a94ad9f09101")
+		(uuid "4e1a20ab-182d-4efe-9c0b-a5a7d496901b")
+	)
+	(wire
+		(pts
+			(xy 303.53 80.01)
+			(xy 288.29 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e520ac0f-5354-438c-be32-7099e0ecff17")
+	)
+	(wire
+		(pts
+			(xy 288.29 80.01)
+			(xy 270.51 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8eaed8d2-65a3-45b0-bec7-d7b0282bb903")
+	)
+	(wire
+		(pts
+			(xy 270.51 80.01)
+			(xy 252.73 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5e78e977-b397-4b45-99bb-3cffe467fe57")
+	)
+	(wire
+		(pts
+			(xy 252.73 80.01)
+			(xy 247.65 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a174bfd0-3392-4157-937c-68ef82457fc1")
 	)
 	(symbol
 		(lib_id "OHDSP_PWR_V10:GND")
-		(at 275.59 80.01 0)
+		(at 270.51 80.01 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5605,9 +5605,9 @@
 		(on_board no)
 		(in_pos_files no)
 		(dnp no)
-		(uuid "26f26263-080c-4be5-af3b-64ae676e6d66")
+		(uuid "151902be-5d37-47d2-b898-f75791ceae29")
 		(property "Reference" "#PWR15011"
-			(at 278.13 77.47 0)
+			(at 273.05 77.47 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -5619,7 +5619,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 275.59 83.71 0)
+			(at 270.51 83.71 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5629,7 +5629,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 275.59 80.01 0)
+			(at 270.51 80.01 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -5641,7 +5641,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 275.59 80.01 0)
+			(at 270.51 80.01 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -5653,7 +5653,7 @@
 			)
 		)
 		(property "Description" "GROUND power-flag symbol"
-			(at 275.59 80.01 0)
+			(at 270.51 80.01 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -5665,7 +5665,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "8b031d33-a3dc-4c0e-bd43-197d90898150")
+			(uuid "6d6ce7a4-eaa9-436b-9b55-374c941cf59a")
 		)
 		(instances
 			(project "Streamer-STM32MP257F"
@@ -5678,18 +5678,18 @@
 	)
 	(wire
 		(pts
-			(xy 247.65 59.69)
-			(xy 247.65 57.15)
+			(xy 242.57 59.69)
+			(xy 242.57 57.15)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "510651e5-84ea-42c6-a012-df4591756e94")
+		(uuid "97f417b3-e29d-4c6f-948f-20566d478456")
 	)
 	(symbol
 		(lib_id "OHDSP_V1_Symbols:R")
-		(at 247.65 50.8 0)
+		(at 242.57 50.8 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5697,9 +5697,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp yes)
-		(uuid "74e2fae9-b4d5-464d-ace1-86fea8a537dc")
+		(uuid "2f7ef67c-63e3-4701-80d4-c52ead221eda")
 		(property "Reference" "R1322"
-			(at 245.75 50.8 90)
+			(at 240.67 50.8 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5709,7 +5709,7 @@
 			)
 		)
 		(property "Value" "0R"
-			(at 247.65 50.8 90)
+			(at 242.57 50.8 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5719,7 +5719,7 @@
 			)
 		)
 		(property "Footprint" "OHDSP-Passives:R_0805_2012Metric"
-			(at 247.65 50.8 0)
+			(at 242.57 50.8 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -5731,7 +5731,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 247.65 50.8 0)
+			(at 242.57 50.8 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -5743,7 +5743,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 247.65 50.8 0)
+			(at 242.57 50.8 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -5755,7 +5755,7 @@
 			)
 		)
 		(property "MPN" "RC0805JR-070RL"
-			(at 247.65 50.8 0)
+			(at 242.57 50.8 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -5767,10 +5767,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "5904ff8d-d838-42b0-96c1-31cc31bf7cf7")
+			(uuid "ea84ace5-0155-4924-bac8-123be029c16b")
 		)
 		(pin "2"
-			(uuid "ad60f11c-b694-4bdd-9d60-e26c029ab654")
+			(uuid "01c30576-06c3-4a3e-b9e5-feddd6055518")
 		)
 		(instances
 			(project "Streamer-STM32MP257F"
@@ -5783,7 +5783,7 @@
 	)
 	(symbol
 		(lib_id "OHDSP_PWR_V10:+5V")
-		(at 247.65 44.45 0)
+		(at 242.57 44.45 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5791,9 +5791,9 @@
 		(on_board no)
 		(in_pos_files no)
 		(dnp no)
-		(uuid "99d3cf1c-6407-4c0b-ad97-8c18bca5c4dd")
+		(uuid "6d769bf8-2530-43eb-9769-4d4755b07c66")
 		(property "Reference" "#PWR15012"
-			(at 250.19 41.91 0)
+			(at 245.11 41.91 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -5805,7 +5805,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 247.65 40.95 0)
+			(at 242.57 40.95 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5815,7 +5815,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 247.65 44.45 0)
+			(at 242.57 44.45 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -5827,7 +5827,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 247.65 44.45 0)
+			(at 242.57 44.45 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -5839,7 +5839,7 @@
 			)
 		)
 		(property "Description" "power-flag symbol"
-			(at 247.65 44.45 0)
+			(at 242.57 44.45 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -5851,7 +5851,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "7b830dca-4580-45a6-a8e7-ff2581aa6a9e")
+			(uuid "984304ee-cd1b-435f-8817-29d1126a08de")
 		)
 		(instances
 			(project "Streamer-STM32MP257F"
@@ -5864,18 +5864,18 @@
 	)
 	(wire
 		(pts
-			(xy 240.03 64.77)
-			(xy 240.03 57.15)
+			(xy 234.95 64.77)
+			(xy 234.95 57.15)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "7fa44f5c-7bb0-4bd5-9ad3-0458bbea9628")
+		(uuid "d6e7f6b2-202f-4442-a42d-493e8e4f4006")
 	)
 	(symbol
 		(lib_id "OHDSP_V1_Symbols:R")
-		(at 240.03 50.8 0)
+		(at 234.95 50.8 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5883,9 +5883,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "411b9fa1-3b76-49b7-9a64-e2f3e3925720")
+		(uuid "46980f21-1e52-410b-9ed0-779f85d58dc2")
 		(property "Reference" "R1308"
-			(at 238.13 50.8 90)
+			(at 233.05 50.8 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5895,7 +5895,7 @@
 			)
 		)
 		(property "Value" "10K"
-			(at 240.03 50.8 90)
+			(at 234.95 50.8 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5905,7 +5905,7 @@
 			)
 		)
 		(property "Footprint" "OHDSP-Passives:R_0402_1005Metric"
-			(at 240.03 50.8 0)
+			(at 234.95 50.8 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -5917,7 +5917,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 240.03 50.8 0)
+			(at 234.95 50.8 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -5929,7 +5929,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 240.03 50.8 0)
+			(at 234.95 50.8 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -5941,7 +5941,7 @@
 			)
 		)
 		(property "MPN" "RC0402FR-0710KL"
-			(at 240.03 50.8 0)
+			(at 234.95 50.8 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -5953,10 +5953,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "de549672-45c8-4241-9f45-dd9d0434a21b")
+			(uuid "07082906-4ba3-4e54-a7cb-3fa94c5f3b34")
 		)
 		(pin "2"
-			(uuid "2e186d6c-f0c9-4e44-b1cd-64e98420c1f0")
+			(uuid "5c212ab5-7300-448e-9fdb-0ce00b5f6b7e")
 		)
 		(instances
 			(project "Streamer-STM32MP257F"
@@ -5969,7 +5969,7 @@
 	)
 	(symbol
 		(lib_id "OHDSP_PWR_V10:VDDIO")
-		(at 240.03 44.45 0)
+		(at 234.95 44.45 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5977,9 +5977,9 @@
 		(on_board no)
 		(in_pos_files no)
 		(dnp no)
-		(uuid "df38afee-83ec-4d52-aae7-715abc89203f")
+		(uuid "06ea34ee-8be6-421c-8812-60644bee44de")
 		(property "Reference" "#PWR15013"
-			(at 242.57 41.91 0)
+			(at 237.49 41.91 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -5991,7 +5991,7 @@
 			)
 		)
 		(property "Value" "VDDIO"
-			(at 240.03 40.95 0)
+			(at 234.95 40.95 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6001,7 +6001,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 240.03 44.45 0)
+			(at 234.95 44.45 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -6013,7 +6013,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 240.03 44.45 0)
+			(at 234.95 44.45 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -6025,7 +6025,7 @@
 			)
 		)
 		(property "Description" "STM32MP25 3.3 V I/O supply (STPMIC25 BUCK4)"
-			(at 240.03 44.45 0)
+			(at 234.95 44.45 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -6037,7 +6037,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "a598a6bc-af66-4cb3-a4d1-1b044423e4d9")
+			(uuid "6bafa780-907d-48b1-a4bd-426ed456ea95")
 		)
 		(instances
 			(project "Streamer-STM32MP257F"
@@ -6050,18 +6050,18 @@
 	)
 	(wire
 		(pts
-			(xy 232.41 59.69)
-			(xy 232.41 57.15)
+			(xy 227.33 59.69)
+			(xy 227.33 57.15)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "1b1c2bab-8bfb-4c39-a188-c72b5dbebde9")
+		(uuid "d859da3a-83d9-4822-b701-7cb1086c31e2")
 	)
 	(symbol
 		(lib_id "OHDSP_V1_Symbols:R")
-		(at 232.41 50.8 0)
+		(at 227.33 50.8 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6069,9 +6069,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "4e15b8d8-0d6b-460f-a651-b9bb1adacf7e")
+		(uuid "9ead6970-a8bd-4f48-8a9d-7941ccdb72bc")
 		(property "Reference" "R1321"
-			(at 230.51 50.8 90)
+			(at 225.43 50.8 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6081,7 +6081,7 @@
 			)
 		)
 		(property "Value" "0R"
-			(at 232.41 50.8 90)
+			(at 227.33 50.8 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6091,7 +6091,7 @@
 			)
 		)
 		(property "Footprint" "OHDSP-Passives:R_0805_2012Metric"
-			(at 232.41 50.8 0)
+			(at 227.33 50.8 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -6103,7 +6103,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 232.41 50.8 0)
+			(at 227.33 50.8 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -6115,7 +6115,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 232.41 50.8 0)
+			(at 227.33 50.8 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -6127,7 +6127,7 @@
 			)
 		)
 		(property "MPN" "RC0805JR-070RL"
-			(at 232.41 50.8 0)
+			(at 227.33 50.8 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -6139,10 +6139,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "dc5876aa-0691-4520-b22e-79288ee285e5")
+			(uuid "96949c13-1ba3-452b-94b3-03a62d3ddd95")
 		)
 		(pin "2"
-			(uuid "d755ef8c-3626-476a-a72d-37af58821b42")
+			(uuid "38527904-1c8e-49fb-8d1c-30d0d49896a8")
 		)
 		(instances
 			(project "Streamer-STM32MP257F"
@@ -6155,7 +6155,7 @@
 	)
 	(symbol
 		(lib_id "OHDSP_PWR_V10:VIN_DC")
-		(at 232.41 44.45 0)
+		(at 227.33 44.45 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6163,9 +6163,9 @@
 		(on_board no)
 		(in_pos_files no)
 		(dnp no)
-		(uuid "ed573fec-3c65-41bb-a549-546ba5115614")
+		(uuid "56b96f4f-30c3-43ae-bd21-462cbc0f339f")
 		(property "Reference" "#PWR15014"
-			(at 234.95 41.91 0)
+			(at 229.87 41.91 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -6177,7 +6177,7 @@
 			)
 		)
 		(property "Value" "VIN_DC"
-			(at 232.41 40.95 0)
+			(at 227.33 40.95 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6187,7 +6187,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 232.41 44.45 0)
+			(at 227.33 44.45 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -6199,7 +6199,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 232.41 44.45 0)
+			(at 227.33 44.45 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -6211,7 +6211,7 @@
 			)
 		)
 		(property "Description" "Raw DC input after fuse (6-18 V)"
-			(at 232.41 44.45 0)
+			(at 227.33 44.45 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -6223,7 +6223,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "6ce8e14b-84b5-42f1-b234-95dc5f9d8fb0")
+			(uuid "4568f281-b229-4f46-a7db-5d5685ff1f7f")
 		)
 		(instances
 			(project "Streamer-STM32MP257F"
@@ -6236,153 +6236,153 @@
 	)
 	(wire
 		(pts
-			(xy 227.33 59.69)
-			(xy 217.17 59.69)
+			(xy 222.25 59.69)
+			(xy 212.09 59.69)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "5c983a93-16d4-4b93-a715-8f645f730cc9")
+		(uuid "9ccc9d01-67f9-470d-8e93-d50a6c66f122")
 	)
 	(label "B2_VIN"
-		(at 217.17 59.69 0)
+		(at 212.09 59.69 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "9230045d-ec9e-40dc-8018-0ec8ba0047ab")
+		(uuid "1d2c733b-4fab-4700-8e90-8b0e32bfe2aa")
 	)
 	(wire
 		(pts
-			(xy 321.31 59.69)
-			(xy 318.77 59.69)
+			(xy 316.23 59.69)
+			(xy 313.69 59.69)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "65b85a28-1a32-4630-b763-5b5f83138f30")
+		(uuid "1cd61a70-ecb8-4bdf-93e5-52487973c105")
 	)
 	(wire
 		(pts
-			(xy 318.77 59.69)
-			(xy 308.61 59.69)
+			(xy 313.69 59.69)
+			(xy 303.53 59.69)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "d6643eb1-0a82-4ec7-93c4-300d3cb7aaf5")
+		(uuid "b78cf692-9193-4ab0-9351-a5c97441c1c0")
 	)
 	(wire
 		(pts
-			(xy 308.61 59.69)
-			(xy 293.37 59.69)
+			(xy 303.53 59.69)
+			(xy 288.29 59.69)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "e90b91ee-2dfc-4020-86b3-99d53bb8cdf0")
+		(uuid "7c8d6c5f-b926-4ca3-ac24-1f38a85bd6de")
 	)
 	(wire
 		(pts
-			(xy 293.37 59.69)
-			(xy 275.59 59.69)
+			(xy 288.29 59.69)
+			(xy 270.51 59.69)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "eb988685-9612-4025-a2a4-679314804080")
+		(uuid "a025fae2-a3c3-4e07-9ede-b4c452b71e4e")
 	)
 	(wire
 		(pts
-			(xy 275.59 59.69)
-			(xy 247.65 59.69)
+			(xy 270.51 59.69)
+			(xy 242.57 59.69)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "102dfde4-6c2f-4fca-a6eb-ed9274ee6dde")
+		(uuid "5b1b6a7d-b8ec-4567-b30d-d39c7162ff74")
 	)
 	(wire
 		(pts
-			(xy 247.65 59.69)
-			(xy 232.41 59.69)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9df53a28-0bf1-4c1e-b5c0-0cc7446c8563")
-	)
-	(wire
-		(pts
-			(xy 232.41 59.69)
+			(xy 242.57 59.69)
 			(xy 227.33 59.69)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "90cfb4cc-e1c8-4097-a731-273b387dafbf")
+		(uuid "93df789f-db79-4a4b-a15d-5e914243862c")
 	)
 	(wire
 		(pts
-			(xy 321.31 64.77)
-			(xy 257.81 64.77)
+			(xy 227.33 59.69)
+			(xy 222.25 59.69)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "932d4ae1-0027-4053-8134-4c159b8c11cd")
+		(uuid "210b030a-3298-422c-b550-115f8c2c035e")
 	)
 	(wire
 		(pts
-			(xy 257.81 64.77)
+			(xy 316.23 64.77)
 			(xy 252.73 64.77)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "1177e023-729d-44f1-a7da-1254897fc8a7")
+		(uuid "867a7272-c89d-440b-8deb-b86fe47eafca")
 	)
 	(wire
 		(pts
 			(xy 252.73 64.77)
-			(xy 240.03 64.77)
+			(xy 247.65 64.77)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "2d2615ab-b1d8-42d7-940f-2890b67b53a0")
+		(uuid "7135430b-c116-44c6-b624-1b35c3557cc8")
+	)
+	(wire
+		(pts
+			(xy 247.65 64.77)
+			(xy 234.95 64.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "35ee94d5-c58e-48e0-a152-5a2aca3eda08")
 	)
 	(no_connect
-		(at 346.71 64.77)
-		(uuid "0c832887-cec9-47b7-9be1-31596c3c6686")
+		(at 341.63 64.77)
+		(uuid "1ab20796-1630-4048-9e10-98f67e954f2b")
 	)
 	(wire
 		(pts
-			(xy 351.79 62.23)
-			(xy 351.79 67.31)
+			(xy 346.71 62.23)
+			(xy 346.71 67.31)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "caf87cc7-67fe-4116-b6cb-506973785db9")
+		(uuid "b3eb6b60-e406-4b4b-b1c9-7b8bb0267826")
 	)
 	(symbol
 		(lib_id "OHDSP_V1_Symbols:R")
-		(at 351.79 73.66 0)
+		(at 346.71 73.66 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6390,9 +6390,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "aab23315-4b27-4a20-b1c2-bc6887a8bfc8")
+		(uuid "37b4bf4c-8d1a-4e88-9c1a-8186304e05a5")
 		(property "Reference" "R1324"
-			(at 349.89 73.66 90)
+			(at 344.81 73.66 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6402,7 +6402,7 @@
 			)
 		)
 		(property "Value" "11K5 1%"
-			(at 351.79 73.66 90)
+			(at 346.71 73.66 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6412,7 +6412,7 @@
 			)
 		)
 		(property "Footprint" "OHDSP-Passives:R_0402_1005Metric"
-			(at 351.79 73.66 0)
+			(at 346.71 73.66 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -6424,7 +6424,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 351.79 73.66 0)
+			(at 346.71 73.66 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -6436,7 +6436,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 351.79 73.66 0)
+			(at 346.71 73.66 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -6448,7 +6448,7 @@
 			)
 		)
 		(property "MPN" "RC0402FR-0711K5L"
-			(at 351.79 73.66 0)
+			(at 346.71 73.66 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -6460,10 +6460,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "45842c4c-dc61-4d7e-b24e-ccefcfad01bb")
+			(uuid "2213736e-6bfc-4640-8ba1-ea7a00c53a62")
 		)
 		(pin "2"
-			(uuid "291fa052-e2dd-4af0-aed1-ba60d29951e2")
+			(uuid "904b26c4-19ca-493b-a718-22383917e4f6")
 		)
 		(instances
 			(project "Streamer-STM32MP257F"
@@ -6476,7 +6476,7 @@
 	)
 	(symbol
 		(lib_id "OHDSP_PWR_V10:GND")
-		(at 351.79 80.01 0)
+		(at 346.71 80.01 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6484,9 +6484,9 @@
 		(on_board no)
 		(in_pos_files no)
 		(dnp no)
-		(uuid "8f9a8101-cae8-4c67-9ee8-60c0535e609f")
+		(uuid "0d0564c6-6d10-4bfa-a1be-4c1c112e4152")
 		(property "Reference" "#PWR15015"
-			(at 354.33 77.47 0)
+			(at 349.25 77.47 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -6498,7 +6498,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 351.79 83.71 0)
+			(at 346.71 83.71 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6508,7 +6508,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 351.79 80.01 0)
+			(at 346.71 80.01 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -6520,7 +6520,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 351.79 80.01 0)
+			(at 346.71 80.01 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -6532,7 +6532,7 @@
 			)
 		)
 		(property "Description" "GROUND power-flag symbol"
-			(at 351.79 80.01 0)
+			(at 346.71 80.01 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -6544,12 +6544,117 @@
 			)
 		)
 		(pin "1"
-			(uuid "9a9d7633-3eff-403f-baca-ff5538c9aed3")
+			(uuid "d296ec83-8df9-43a2-a929-fe8cb6d206ce")
 		)
 		(instances
 			(project "Streamer-STM32MP257F"
 				(path "/4adbd8ad-5cae-4740-806e-c9aba1b6a05f/7b4e2c96-3a1f-4d58-b9e3-5c2a8f1d6e47"
 					(reference "#PWR15015")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 351.79 62.23)
+			(xy 351.79 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cdd8eb5d-9d31-4b4f-8f07-1efa89ad70d7")
+	)
+	(symbol
+		(lib_id "OHDSP_V1_Symbols:R")
+		(at 351.79 50.8 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0fece857-b16d-4f53-9533-f951b591cd4f")
+		(property "Reference" "R1323"
+			(at 349.89 50.8 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "36K 1%"
+			(at 351.79 50.8 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "OHDSP-Passives:R_0402_1005Metric"
+			(at 351.79 50.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" ""
+			(at 351.79 50.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" ""
+			(at 351.79 50.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "MPN" "RC0402FR-0736KL"
+			(at 351.79 50.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "c67f1f4b-e89e-4de1-958e-3ef0060aafe1")
+		)
+		(pin "2"
+			(uuid "f1fda898-633b-4b51-a137-a36e4b8d0ff2")
+		)
+		(instances
+			(project "Streamer-STM32MP257F"
+				(path "/4adbd8ad-5cae-4740-806e-c9aba1b6a05f/7b4e2c96-3a1f-4d58-b9e3-5c2a8f1d6e47"
+					(reference "R1323")
 					(unit 1)
 				)
 			)
@@ -6564,116 +6669,11 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "526eedba-8b9b-42f1-b42c-9057a531ec1a")
-	)
-	(symbol
-		(lib_id "OHDSP_V1_Symbols:R")
-		(at 356.87 50.8 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "624f6504-e825-43cd-9fd2-daf06852937e")
-		(property "Reference" "R1323"
-			(at 354.97 50.8 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "36K 1%"
-			(at 356.87 50.8 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" "OHDSP-Passives:R_0402_1005Metric"
-			(at 356.87 50.8 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" ""
-			(at 356.87 50.8 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" ""
-			(at 356.87 50.8 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "MPN" "RC0402FR-0736KL"
-			(at 356.87 50.8 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "1"
-			(uuid "a32b4956-c433-4baf-ae94-8373427ef300")
-		)
-		(pin "2"
-			(uuid "06fef05f-bc29-4a6a-9fb5-c3be6a22f047")
-		)
-		(instances
-			(project "Streamer-STM32MP257F"
-				(path "/4adbd8ad-5cae-4740-806e-c9aba1b6a05f/7b4e2c96-3a1f-4d58-b9e3-5c2a8f1d6e47"
-					(reference "R1323")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 361.95 62.23)
-			(xy 361.95 57.15)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f86767cc-230c-4e03-a07b-1d5cdb83bcb6")
+		(uuid "6e0d0871-ec2b-48bb-ac35-3843cddfc7e3")
 	)
 	(symbol
 		(lib_id "OHDSP_V1_Symbols:C")
-		(at 361.95 52.07 0)
+		(at 356.87 52.07 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6681,9 +6681,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp yes)
-		(uuid "6acf5f41-7ee3-45b8-8c49-cf03d7a9bbbe")
+		(uuid "38dd7f74-4102-40dd-87bd-571505f0a812")
 		(property "Reference" "C1324"
-			(at 364.582 50.8 0)
+			(at 359.502 50.8 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6694,7 +6694,7 @@
 			)
 		)
 		(property "Value" "100pF/50V"
-			(at 364.582 53.34 0)
+			(at 359.502 53.34 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6705,7 +6705,7 @@
 			)
 		)
 		(property "Footprint" "OHDSP-Passives:C_0402_1005Metric"
-			(at 361.95 52.07 0)
+			(at 356.87 52.07 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -6717,7 +6717,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 361.95 52.07 0)
+			(at 356.87 52.07 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -6729,7 +6729,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 361.95 52.07 0)
+			(at 356.87 52.07 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -6741,7 +6741,7 @@
 			)
 		)
 		(property "MPN" "CC0402JRNPO9BN101"
-			(at 361.95 52.07 0)
+			(at 356.87 52.07 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -6753,10 +6753,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "a3e954e1-1607-4681-a5ea-a2fb2a0bff7d")
+			(uuid "9c6549a5-86a8-4602-9eac-0bb7a603867c")
 		)
 		(pin "2"
-			(uuid "26b22828-0cd9-4f3e-ab56-0a52e1723573")
+			(uuid "56d4b924-7f75-4442-ba4c-00ccbee98019")
 		)
 		(instances
 			(project "Streamer-STM32MP257F"
@@ -6769,29 +6769,29 @@
 	)
 	(wire
 		(pts
-			(xy 361.95 46.99)
-			(xy 361.95 44.45)
+			(xy 356.87 46.99)
+			(xy 356.87 44.45)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "1dd1e22b-10d5-40ed-b5ae-c0db0a341f6d")
+		(uuid "b984f341-8240-40b7-81fa-33290f8e5c37")
 	)
 	(wire
 		(pts
+			(xy 351.79 44.45)
 			(xy 356.87 44.45)
-			(xy 361.95 44.45)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "e39571b1-1792-4429-baa0-7fc9ca2d7bf7")
+		(uuid "f0adde24-0637-4ac7-8538-54cb222bd546")
 	)
 	(symbol
 		(lib_id "OHDSP_PWR_V10:+3V3_AUX")
-		(at 361.95 44.45 0)
+		(at 356.87 44.45 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6799,9 +6799,9 @@
 		(on_board no)
 		(in_pos_files no)
 		(dnp no)
-		(uuid "43a58f00-aaab-4cf7-81ad-5eb90cbdb34c")
+		(uuid "322d78d8-aeae-44b5-b2e5-dcac851bb1d4")
 		(property "Reference" "#PWR15016"
-			(at 364.49 41.91 0)
+			(at 359.41 41.91 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -6813,7 +6813,7 @@
 			)
 		)
 		(property "Value" "+3V3_AUX"
-			(at 361.95 40.95 0)
+			(at 356.87 40.95 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6823,7 +6823,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 361.95 44.45 0)
+			(at 356.87 44.45 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -6835,7 +6835,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 361.95 44.45 0)
+			(at 356.87 44.45 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -6847,7 +6847,7 @@
 			)
 		)
 		(property "Description" "3.3 V aux supply: Ethernet PHY, audio clocks, PCIe refclk, Pi header (dedicated ST1S40 buck)"
-			(at 361.95 44.45 0)
+			(at 356.87 44.45 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -6859,7 +6859,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "8f40a9c1-c4ac-49db-9fdf-b9353db43c5e")
+			(uuid "b5f4f528-49cd-47f8-a426-61611ed711b7")
 		)
 		(instances
 			(project "Streamer-STM32MP257F"
@@ -6872,7 +6872,7 @@
 	)
 	(symbol
 		(lib_id "OHDSP_V1_Symbols:INDUCTOR")
-		(at 377.19 59.69 90)
+		(at 369.57 59.69 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6880,9 +6880,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "fa256599-4b4b-4c38-9533-0af00f3fcb05")
+		(uuid "ad77a031-b957-4bcc-8f4b-51346b24eee6")
 		(property "Reference" "L1302"
-			(at 366.8953 58.64 90)
+			(at 360.7754 58.64 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6892,7 +6892,7 @@
 			)
 		)
 		(property "Value" "3.3uH"
-			(at 385.6608 58.64 90)
+			(at 378.0408 58.64 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6902,7 +6902,7 @@
 			)
 		)
 		(property "Footprint" "OHDSP-Passives:L_Wurth_WE-LQS_5040"
-			(at 377.19 59.69 0)
+			(at 369.57 59.69 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -6914,7 +6914,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 377.19 59.69 0)
+			(at 369.57 59.69 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -6926,7 +6926,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 377.19 59.69 0)
+			(at 369.57 59.69 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -6938,7 +6938,7 @@
 			)
 		)
 		(property "MPN" "74404054033 (Wurth)"
-			(at 377.19 59.69 0)
+			(at 369.57 59.69 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -6950,10 +6950,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "601a8a9f-ad90-4b21-804c-006803fb45ec")
+			(uuid "3b5a24bf-ea28-4526-995f-ba2c612b6eba")
 		)
 		(pin "2"
-			(uuid "fb67ffff-54db-4fea-bbff-f933a9c8ba7e")
+			(uuid "cc31b94b-714f-456c-aaae-8df2dbd9d44e")
 		)
 		(instances
 			(project "Streamer-STM32MP257F"
@@ -6966,7 +6966,7 @@
 	)
 	(global_label "+3V3_AUX"
 		(shape bidirectional)
-		(at 389.89 59.69 0)
+		(at 382.27 59.69 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -6974,9 +6974,9 @@
 			)
 			(justify left)
 		)
-		(uuid "ad74f3bd-8432-44c0-886b-24d5ff62f9c3")
+		(uuid "c8eae16b-8373-4abf-b6b8-3712a70a9cfb")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 389.89 59.69 0)
+			(at 382.27 59.69 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -6990,25 +6990,36 @@
 	)
 	(wire
 		(pts
-			(xy 346.71 59.69)
-			(xy 369.57 59.69)
+			(xy 341.63 59.69)
+			(xy 361.95 59.69)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "f8dc7393-f4e2-42b0-8a0c-0b574c2d23a9")
+		(uuid "d41ced07-0c4e-415d-a677-ea9da2def3be")
 	)
 	(wire
 		(pts
-			(xy 384.81 59.69)
-			(xy 389.89 59.69)
+			(xy 377.19 59.69)
+			(xy 382.27 59.69)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "939411f1-78d0-4c10-a941-f6840fcb614e")
+		(uuid "0b7120de-2b10-4a88-be0f-3edb080eeaf3")
+	)
+	(wire
+		(pts
+			(xy 341.63 62.23)
+			(xy 346.71 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6232c159-53e4-49a8-a1f9-52ec15b4b179")
 	)
 	(wire
 		(pts
@@ -7019,7 +7030,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "04cba015-0549-47de-a076-0f0ec343869c")
+		(uuid "96cde6c9-c240-4d8f-8a0f-e3e32ce76593")
 	)
 	(wire
 		(pts
@@ -7030,22 +7041,11 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "bcd7de0c-8f49-4320-b99f-b48994dffb4f")
-	)
-	(wire
-		(pts
-			(xy 356.87 62.23)
-			(xy 361.95 62.23)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3dd73c5a-e86b-48e2-af41-34861110d561")
+		(uuid "c42ff1a5-cf2b-4738-b5d0-8c6263495b19")
 	)
 	(symbol
 		(lib_id "OHDSP_V1_Symbols:C")
-		(at 222.25 101.6 0)
+		(at 217.17 101.6 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7053,9 +7053,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "16bf2067-b116-487d-9b26-d7987f889c28")
+		(uuid "54799b39-1380-4acb-8638-390056e0f7aa")
 		(property "Reference" "C1325"
-			(at 224.882 100.33 0)
+			(at 219.802 100.33 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7066,7 +7066,7 @@
 			)
 		)
 		(property "Value" "47uF/10V"
-			(at 224.882 102.87 0)
+			(at 219.802 102.87 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7077,7 +7077,7 @@
 			)
 		)
 		(property "Footprint" "OHDSP-Passives:C_0805_2012Metric"
-			(at 222.25 101.6 0)
+			(at 217.17 101.6 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -7089,7 +7089,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 222.25 101.6 0)
+			(at 217.17 101.6 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -7101,7 +7101,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 222.25 101.6 0)
+			(at 217.17 101.6 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -7113,7 +7113,7 @@
 			)
 		)
 		(property "MPN" "GRM21BR61A476ME15"
-			(at 222.25 101.6 0)
+			(at 217.17 101.6 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -7125,10 +7125,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "5f035994-0487-422f-b576-f5eeb61ee222")
+			(uuid "8809c9ec-8be3-4c4c-adf8-950440a94bdd")
 		)
 		(pin "2"
-			(uuid "a22a9760-2586-4c76-ac83-29738598b555")
+			(uuid "74979a4d-8993-4d5a-ba1b-bcffec83ae34")
 		)
 		(instances
 			(project "Streamer-STM32MP257F"
@@ -7141,7 +7141,7 @@
 	)
 	(symbol
 		(lib_id "OHDSP_V1_Symbols:C")
-		(at 242.57 101.6 0)
+		(at 237.49 101.6 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7149,9 +7149,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "f8d259a8-8c5e-4110-b311-39c9a8db379b")
+		(uuid "870f11ad-a2be-4a3a-b040-eda94dff5634")
 		(property "Reference" "C1326"
-			(at 245.202 100.33 0)
+			(at 240.122 100.33 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7162,7 +7162,7 @@
 			)
 		)
 		(property "Value" "47uF/10V"
-			(at 245.202 102.87 0)
+			(at 240.122 102.87 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7173,7 +7173,7 @@
 			)
 		)
 		(property "Footprint" "OHDSP-Passives:C_0805_2012Metric"
-			(at 242.57 101.6 0)
+			(at 237.49 101.6 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -7185,7 +7185,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 242.57 101.6 0)
+			(at 237.49 101.6 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -7197,7 +7197,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 242.57 101.6 0)
+			(at 237.49 101.6 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -7209,7 +7209,7 @@
 			)
 		)
 		(property "MPN" "GRM21BR61A476ME15"
-			(at 242.57 101.6 0)
+			(at 237.49 101.6 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -7221,10 +7221,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "27eac623-9f78-4c74-8c1b-bbd749e468f5")
+			(uuid "1661c6fd-4e57-44bd-9264-7c5dce00db76")
 		)
 		(pin "2"
-			(uuid "ea4c58ac-4192-4ea3-9fe2-9aadb1f474ab")
+			(uuid "91f98a72-4f53-4e1c-a8fe-e84fb011159e")
 		)
 		(instances
 			(project "Streamer-STM32MP257F"
@@ -7237,7 +7237,7 @@
 	)
 	(symbol
 		(lib_id "OHDSP_V1_Symbols:C")
-		(at 262.89 101.6 0)
+		(at 257.81 101.6 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7245,9 +7245,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "b3a717fe-da51-4089-b0d0-fc85b35b8c17")
+		(uuid "50302c2d-1bd4-4645-bd8e-af72f42aa75e")
 		(property "Reference" "C1327"
-			(at 265.522 100.33 0)
+			(at 260.442 100.33 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7258,7 +7258,7 @@
 			)
 		)
 		(property "Value" "100nF/50V"
-			(at 265.522 102.87 0)
+			(at 260.442 102.87 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7269,7 +7269,7 @@
 			)
 		)
 		(property "Footprint" "OHDSP-Passives:C_0402_1005Metric"
-			(at 262.89 101.6 0)
+			(at 257.81 101.6 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -7281,7 +7281,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 262.89 101.6 0)
+			(at 257.81 101.6 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -7293,7 +7293,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 262.89 101.6 0)
+			(at 257.81 101.6 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -7305,7 +7305,7 @@
 			)
 		)
 		(property "MPN" "CC0402KRX7R7BB104"
-			(at 262.89 101.6 0)
+			(at 257.81 101.6 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -7317,10 +7317,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "57747200-03b5-4056-82f9-9a435de54701")
+			(uuid "61021617-74ae-4e69-8af3-84cf015bb732")
 		)
 		(pin "2"
-			(uuid "a3113026-167d-4d37-8cc0-ef86ddf8eed7")
+			(uuid "932853e7-e745-4aa8-bf22-f80d1a8d7cbb")
 		)
 		(instances
 			(project "Streamer-STM32MP257F"
@@ -7333,51 +7333,51 @@
 	)
 	(wire
 		(pts
-			(xy 222.25 96.52)
-			(xy 242.57 96.52)
+			(xy 217.17 96.52)
+			(xy 237.49 96.52)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "289d3266-1722-4221-a0ac-bdaf4edae16d")
+		(uuid "88ef7989-6fdf-46a4-9b84-8c29f277debc")
 	)
 	(wire
 		(pts
-			(xy 222.25 106.68)
-			(xy 242.57 106.68)
+			(xy 217.17 106.68)
+			(xy 237.49 106.68)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "67002327-16c4-409e-98ad-be0cab09067d")
+		(uuid "4b728041-d89f-487e-8050-661840a682cb")
 	)
 	(wire
 		(pts
-			(xy 242.57 96.52)
-			(xy 262.89 96.52)
+			(xy 237.49 96.52)
+			(xy 257.81 96.52)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "1756fe33-2cc0-4629-999a-2d0f9523ad35")
+		(uuid "ac4c46b1-86bc-4f50-ab5a-3539d5b1f369")
 	)
 	(wire
 		(pts
-			(xy 242.57 106.68)
-			(xy 262.89 106.68)
+			(xy 237.49 106.68)
+			(xy 257.81 106.68)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "ad68fe8a-8f3e-42fb-8e46-27e4e7cd82d2")
+		(uuid "061d17de-667b-4635-8c1e-a4c8989a7b11")
 	)
 	(symbol
 		(lib_id "OHDSP_PWR_V10:+3V3_AUX")
-		(at 222.25 96.52 0)
+		(at 217.17 96.52 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7385,9 +7385,9 @@
 		(on_board no)
 		(in_pos_files no)
 		(dnp no)
-		(uuid "4004d3fb-80e5-4288-97da-9255b79afbc3")
+		(uuid "0a112c63-0618-4bd4-b42e-795b41137275")
 		(property "Reference" "#PWR15017"
-			(at 224.79 93.98 0)
+			(at 219.71 93.98 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -7399,7 +7399,7 @@
 			)
 		)
 		(property "Value" "+3V3_AUX"
-			(at 222.25 93.02 0)
+			(at 217.17 93.02 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7409,7 +7409,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 222.25 96.52 0)
+			(at 217.17 96.52 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -7421,7 +7421,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 222.25 96.52 0)
+			(at 217.17 96.52 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -7433,7 +7433,7 @@
 			)
 		)
 		(property "Description" "3.3 V aux supply: Ethernet PHY, audio clocks, PCIe refclk, Pi header (dedicated ST1S40 buck)"
-			(at 222.25 96.52 0)
+			(at 217.17 96.52 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -7445,7 +7445,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "06a9ed64-92c0-4a49-a8b2-6f8ab5866683")
+			(uuid "1df780c0-4905-43a1-85e5-b45c9685c9f2")
 		)
 		(instances
 			(project "Streamer-STM32MP257F"
@@ -7458,7 +7458,7 @@
 	)
 	(symbol
 		(lib_id "OHDSP_PWR_V10:GND")
-		(at 222.25 106.68 0)
+		(at 217.17 106.68 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7466,9 +7466,9 @@
 		(on_board no)
 		(in_pos_files no)
 		(dnp no)
-		(uuid "da1fe6e4-310d-41f5-b978-7375c9bc78c9")
+		(uuid "ba1cac19-aeb0-436e-b41e-dd2f708d57be")
 		(property "Reference" "#PWR15018"
-			(at 224.79 104.14 0)
+			(at 219.71 104.14 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -7480,7 +7480,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 222.25 110.38 0)
+			(at 217.17 110.38 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7490,7 +7490,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 222.25 106.68 0)
+			(at 217.17 106.68 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -7502,7 +7502,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 222.25 106.68 0)
+			(at 217.17 106.68 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -7514,7 +7514,7 @@
 			)
 		)
 		(property "Description" "GROUND power-flag symbol"
-			(at 222.25 106.68 0)
+			(at 217.17 106.68 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -7526,7 +7526,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "06a6491c-4fed-4ded-a728-b772bcb1d0ac")
+			(uuid "1c355b4f-cfc3-4723-a60b-50bbee109f85")
 		)
 		(instances
 			(project "Streamer-STM32MP257F"
@@ -7539,7 +7539,7 @@
 	)
 	(text "At 7 V input the worst case exceeds the 2 A PTC: use a 12 V supply, or fit a 3 A-hold PTC (F101) for 7-9 V inputs."
 		(exclude_from_sim no)
-		(at 217.17 37.2197 0)
+		(at 212.09 37.2197 0)
 		(effects
 			(font
 				(size 1.5 1.5)
@@ -7548,11 +7548,11 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "1a21f3b8-300f-458a-acc5-7ef910047542")
+		(uuid "65399e0a-d06e-40bb-a474-20652ecfd519")
 	)
 	(text "BUDGET (VIN_DC): 5 V buck <= 15 W (PMIC rails, USB-A 0.5 A, Pi 5 V pins) + 3V3_M2 <= 6.6 W + 3V3_AUX <= 4 W typ."
 		(exclude_from_sim no)
-		(at 217.17 34.2197 0)
+		(at 212.09 34.2197 0)
 		(effects
 			(font
 				(size 1.5 1.5)
@@ -7561,11 +7561,11 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "919efff1-95ef-4038-80bc-03df170f6576")
+		(uuid "4548427e-8f0e-4229-8348-13a92f615fb5")
 	)
 	(text "Ties the aux loads (Ethernet PHY, audio clocks, Pi HATs) to the MPU I/O domain: no back-powering of MPU pins."
 		(exclude_from_sim no)
-		(at 217.17 31.2197 0)
+		(at 212.09 31.2197 0)
 		(effects
 			(font
 				(size 1.5 1.5)
@@ -7574,11 +7574,11 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "bc829be8-50c8-4ad9-a771-1c8520dbc980")
+		(uuid "a3f3bc8d-3441-4bc0-90b3-38305d3b959f")
 	)
 	(text "U1302: +3V3_AUX   (EN follows VDDIO: on after the PMIC brings up MPU I/O, off with it)"
 		(exclude_from_sim no)
-		(at 217.17 28.2197 0)
+		(at 212.09 28.2197 0)
 		(effects
 			(font
 				(size 2 2)
@@ -7587,22 +7587,22 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "b63342b9-b998-40ad-826c-93d3e6b2073c")
+		(uuid "eef24517-4e5a-42d5-a6cd-fc66f1bb541a")
 	)
 	(wire
 		(pts
-			(xy 220.98 130.81)
-			(xy 238.76 130.81)
+			(xy 215.9 130.81)
+			(xy 233.68 130.81)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "fff4691b-f371-404b-8f75-0344bfeb54ba")
+		(uuid "1483af23-e8c7-4cf4-bd41-56dab6107889")
 	)
 	(symbol
 		(lib_id "OHDSP_PWR_V10:PWR_FLAG")
-		(at 238.76 130.81 0)
+		(at 233.68 130.81 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7610,9 +7610,9 @@
 		(on_board no)
 		(in_pos_files no)
 		(dnp no)
-		(uuid "a70a1dbb-77b1-43cb-b5e0-010544e49543")
+		(uuid "6aa4526d-829e-42e3-90d0-87d7d28e0b25")
 		(property "Reference" "#FLG15019"
-			(at 241.3 128.27 0)
+			(at 236.22 128.27 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -7624,7 +7624,7 @@
 			)
 		)
 		(property "Value" "PWR_FLAG"
-			(at 238.76 127.31 0)
+			(at 233.68 127.31 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7634,7 +7634,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 238.76 130.81 0)
+			(at 233.68 130.81 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -7646,7 +7646,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 238.76 130.81 0)
+			(at 233.68 130.81 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -7658,7 +7658,7 @@
 			)
 		)
 		(property "Description" "general power-flag symbol"
-			(at 238.76 130.81 0)
+			(at 233.68 130.81 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -7670,7 +7670,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "91b4e4f1-3c8b-4892-831e-1d167e376124")
+			(uuid "95f76598-054d-4658-86da-d9e69d39553c")
 		)
 		(instances
 			(project "Streamer-STM32MP257F"
@@ -7683,7 +7683,7 @@
 	)
 	(symbol
 		(lib_id "OHDSP_PWR_V10:+3V3_M2")
-		(at 220.98 130.81 0)
+		(at 215.9 130.81 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7691,9 +7691,9 @@
 		(on_board no)
 		(in_pos_files no)
 		(dnp no)
-		(uuid "5b72b362-fd6b-42ec-b1a6-a71137dfceab")
+		(uuid "2259e7f1-0c85-4efd-bb0e-4cad34bcce34")
 		(property "Reference" "#PWR15020"
-			(at 223.52 128.27 0)
+			(at 218.44 128.27 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -7705,7 +7705,7 @@
 			)
 		)
 		(property "Value" "+3V3_M2"
-			(at 220.98 127.31 0)
+			(at 215.9 127.31 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7715,7 +7715,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 220.98 130.81 0)
+			(at 215.9 130.81 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -7727,7 +7727,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 220.98 130.81 0)
+			(at 215.9 130.81 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -7739,7 +7739,7 @@
 			)
 		)
 		(property "Description" "3.3 V M.2 Wi-Fi supply (dedicated ST1S40 buck, GPIO enabled)"
-			(at 220.98 130.81 0)
+			(at 215.9 130.81 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -7751,7 +7751,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "f3a012bf-5b4c-43b2-8cb2-9cff5780f3ff")
+			(uuid "42bb8fac-08a3-4395-bb0f-9a93233df521")
 		)
 		(instances
 			(project "Streamer-STM32MP257F"
@@ -7764,18 +7764,18 @@
 	)
 	(wire
 		(pts
-			(xy 254 130.81)
-			(xy 271.78 130.81)
+			(xy 248.92 130.81)
+			(xy 266.7 130.81)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "408c5019-ed37-4946-92d2-80b469c89b94")
+		(uuid "edb0edd0-429f-492f-b425-a4b7d091235f")
 	)
 	(symbol
 		(lib_id "OHDSP_PWR_V10:PWR_FLAG")
-		(at 271.78 130.81 0)
+		(at 266.7 130.81 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7783,9 +7783,9 @@
 		(on_board no)
 		(in_pos_files no)
 		(dnp no)
-		(uuid "4d029559-36b7-45a6-93a5-2928909997bd")
+		(uuid "0fa8918f-f3cc-494b-b520-680dd1596c93")
 		(property "Reference" "#FLG15021"
-			(at 274.32 128.27 0)
+			(at 269.24 128.27 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -7797,7 +7797,7 @@
 			)
 		)
 		(property "Value" "PWR_FLAG"
-			(at 271.78 127.31 0)
+			(at 266.7 127.31 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7807,7 +7807,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 271.78 130.81 0)
+			(at 266.7 130.81 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -7819,7 +7819,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 271.78 130.81 0)
+			(at 266.7 130.81 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -7831,7 +7831,7 @@
 			)
 		)
 		(property "Description" "general power-flag symbol"
-			(at 271.78 130.81 0)
+			(at 266.7 130.81 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -7843,7 +7843,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "f7a6e3ae-ff58-42da-9b9f-5e5a37f6174e")
+			(uuid "6ddf6bc8-b72c-47a5-bd47-eb354ac24d5c")
 		)
 		(instances
 			(project "Streamer-STM32MP257F"
@@ -7856,7 +7856,7 @@
 	)
 	(symbol
 		(lib_id "OHDSP_PWR_V10:+3V3_AUX")
-		(at 254 130.81 0)
+		(at 248.92 130.81 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7864,9 +7864,9 @@
 		(on_board no)
 		(in_pos_files no)
 		(dnp no)
-		(uuid "82accf1a-fcb1-44d5-9714-8d5a4a244e63")
+		(uuid "75a64e59-4bb4-4507-8048-32d3a309170d")
 		(property "Reference" "#PWR15022"
-			(at 256.54 128.27 0)
+			(at 251.46 128.27 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -7878,7 +7878,7 @@
 			)
 		)
 		(property "Value" "+3V3_AUX"
-			(at 254 127.31 0)
+			(at 248.92 127.31 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7888,7 +7888,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 254 130.81 0)
+			(at 248.92 130.81 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -7900,7 +7900,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 254 130.81 0)
+			(at 248.92 130.81 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -7912,7 +7912,7 @@
 			)
 		)
 		(property "Description" "3.3 V aux supply: Ethernet PHY, audio clocks, PCIe refclk, Pi header (dedicated ST1S40 buck)"
-			(at 254 130.81 0)
+			(at 248.92 130.81 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -7924,7 +7924,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "11185ffd-f788-4c22-a6d7-8235d963eee9")
+			(uuid "f0c70797-3bcd-4ab1-b416-7878e08116e1")
 		)
 		(instances
 			(project "Streamer-STM32MP257F"
@@ -7937,18 +7937,18 @@
 	)
 	(wire
 		(pts
-			(xy 287.02 130.81)
-			(xy 304.8 130.81)
+			(xy 281.94 130.81)
+			(xy 299.72 130.81)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "b38348a7-3e31-4805-982b-b4a902f6cf25")
+		(uuid "600175aa-b582-4944-8ebf-238c1217d9c0")
 	)
 	(symbol
 		(lib_id "OHDSP_PWR_V10:PWR_FLAG")
-		(at 304.8 130.81 0)
+		(at 299.72 130.81 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7956,9 +7956,9 @@
 		(on_board no)
 		(in_pos_files no)
 		(dnp no)
-		(uuid "e45a50e3-5143-4bc0-b94c-8ea94ce4ee7c")
+		(uuid "7445be5b-c2ca-4304-b732-2469a3e96f2a")
 		(property "Reference" "#FLG15023"
-			(at 307.34 128.27 0)
+			(at 302.26 128.27 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -7970,7 +7970,7 @@
 			)
 		)
 		(property "Value" "PWR_FLAG"
-			(at 304.8 127.31 0)
+			(at 299.72 127.31 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7980,7 +7980,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 304.8 130.81 0)
+			(at 299.72 130.81 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -7992,7 +7992,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 304.8 130.81 0)
+			(at 299.72 130.81 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -8004,7 +8004,7 @@
 			)
 		)
 		(property "Description" "general power-flag symbol"
-			(at 304.8 130.81 0)
+			(at 299.72 130.81 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -8016,7 +8016,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "5ebea54b-0f56-4214-bba4-f37e715ce7de")
+			(uuid "ccc4f039-722d-43e1-9987-fe4eb20b92f1")
 		)
 		(instances
 			(project "Streamer-STM32MP257F"
@@ -8028,29 +8028,29 @@
 		)
 	)
 	(label "B1_VIN"
-		(at 287.02 130.81 0)
+		(at 281.94 130.81 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "3edcbd8e-6e43-4d24-99a6-e93d6e1822df")
+		(uuid "b1b9beb2-bf53-4357-8cf7-3a96e78060a1")
 	)
 	(wire
 		(pts
-			(xy 320.04 130.81)
-			(xy 337.82 130.81)
+			(xy 314.96 130.81)
+			(xy 332.74 130.81)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "a61c3fa9-f58a-44f4-b5e3-304b32042650")
+		(uuid "d893b4a8-4e61-4ed9-9e8d-e0da98558668")
 	)
 	(symbol
 		(lib_id "OHDSP_PWR_V10:PWR_FLAG")
-		(at 337.82 130.81 0)
+		(at 332.74 130.81 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8058,9 +8058,9 @@
 		(on_board no)
 		(in_pos_files no)
 		(dnp no)
-		(uuid "c4a7a030-e334-4d0d-b1ce-de999ad41234")
+		(uuid "f9d5b945-0376-4b92-94d0-3334d7074b7c")
 		(property "Reference" "#FLG15024"
-			(at 340.36 128.27 0)
+			(at 335.28 128.27 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -8072,7 +8072,7 @@
 			)
 		)
 		(property "Value" "PWR_FLAG"
-			(at 337.82 127.31 0)
+			(at 332.74 127.31 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8082,7 +8082,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 337.82 130.81 0)
+			(at 332.74 130.81 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -8094,7 +8094,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 337.82 130.81 0)
+			(at 332.74 130.81 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -8106,7 +8106,7 @@
 			)
 		)
 		(property "Description" "general power-flag symbol"
-			(at 337.82 130.81 0)
+			(at 332.74 130.81 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -8118,7 +8118,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "3569e021-696d-4514-a3d9-637efcab9ecb")
+			(uuid "741cbdab-53f4-44ba-a8de-3a0de5be3567")
 		)
 		(instances
 			(project "Streamer-STM32MP257F"
@@ -8130,18 +8130,18 @@
 		)
 	)
 	(label "B2_VIN"
-		(at 320.04 130.81 0)
+		(at 314.96 130.81 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "6e0756ba-4ca8-4eec-8c96-d06646a6c7cc")
+		(uuid "9555a69b-1a94-4038-a920-78e03dd463ea")
 	)
 	(text "POWER FLAGS (ERC)"
 		(exclude_from_sim no)
-		(at 216.7572 123.5798 0)
+		(at 211.6772 123.5798 0)
 		(effects
 			(font
 				(size 2 2)
@@ -8150,229 +8150,229 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "c8b92a01-0ce4-44c7-ada5-e4d79d237974")
+		(uuid "2fe327c4-94be-49c8-9df6-6af08783b823")
 	)
 	(junction
-		(at 139.7 78.74)
+		(at 137.16 78.74)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "fff9ab19-9d39-4a17-89a6-784540187d5e")
+		(uuid "b3508b40-c4a7-424b-9dea-a02696167e24")
 	)
 	(junction
-		(at 124.46 66.04)
+		(at 121.92 66.04)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "246809b2-6415-4996-bde8-84f95f98c91c")
+		(uuid "4f8082cc-b653-4980-9ceb-99809d460c51")
 	)
 	(junction
-		(at 114.3 66.04)
+		(at 111.76 66.04)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "22848b09-caae-432d-83e2-b3c9f42a82a3")
+		(uuid "a13cbce0-e500-477d-bec7-2bc99a84e02e")
 	)
 	(junction
-		(at 99.06 66.04)
+		(at 96.52 66.04)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "30119f4c-8f88-4d76-a223-4fdd2c20d6b4")
+		(uuid "aff06195-afd5-4651-a301-72fe7d81cde2")
 	)
 	(junction
-		(at 81.28 66.04)
+		(at 78.74 66.04)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "49fa503b-1f95-47a3-a07b-5ae79b2d79ee")
+		(uuid "afea13ff-6ef2-41e5-bca6-303351b69b97")
 	)
 	(junction
-		(at 76.2 71.12)
+		(at 73.66 71.12)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "40bc85e6-7136-4373-9483-2bcf23eae25b")
+		(uuid "c3f44ca2-3b9e-4fef-ba11-b71246363912")
 	)
 	(junction
-		(at 99.06 86.36)
+		(at 96.52 86.36)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "7a9b42a6-d8a8-4bdf-a03f-1d328ece7954")
+		(uuid "0ed733cb-6704-40be-89aa-fe536ab0a5da")
 	)
 	(junction
-		(at 81.28 86.36)
+		(at 78.74 86.36)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "363d20b8-f335-47be-82e3-2e23688469f1")
+		(uuid "b1a72de6-46ee-4c5e-be79-8f5dc53c2e8c")
 	)
 	(junction
-		(at 71.12 66.04)
+		(at 68.58 66.04)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "adc02830-f56e-4dab-93e5-cb10efe7a0e2")
+		(uuid "49ab4d20-0c4f-4929-bb35-76917b4ac792")
 	)
 	(junction
-		(at 63.5 71.12)
+		(at 60.96 71.12)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "4dcb181d-55e1-4a4a-829d-a47df2906175")
+		(uuid "c9953470-6150-47ff-b3c8-2731d4df9b0d")
 	)
 	(junction
-		(at 55.88 66.04)
+		(at 53.34 66.04)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "8c82d143-d2be-4f12-8085-d3e84b5e13e4")
+		(uuid "77f98211-f134-4ddb-9497-66cb7b685800")
 	)
 	(junction
-		(at 157.48 68.58)
+		(at 154.94 68.58)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "2eca7a57-13bc-4b6f-beec-5dcf0d35d358")
+		(uuid "cb61472c-d373-401a-aa65-351faf2bde33")
 	)
 	(junction
-		(at 162.56 68.58)
+		(at 160.02 68.58)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "aa56e86a-5db4-4511-ba8d-a501792c1d1d")
+		(uuid "65597533-b49f-4b7f-8433-df43296a79bf")
 	)
 	(junction
-		(at 167.64 50.8)
+		(at 165.1 50.8)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "b7c0647f-2034-42e9-9dfd-5ec80e6cb2cc")
+		(uuid "a056816c-0232-45bd-80c0-95420bb147d0")
 	)
 	(junction
 		(at 19.05 102.87)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "74f72a16-94c6-49e6-b8cd-907f5dcf1338")
+		(uuid "49e6253d-5bdf-48c4-9226-19ee76994bea")
 	)
 	(junction
 		(at 19.05 113.03)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "591dde61-e60b-495a-95ad-0dc88ee04021")
+		(uuid "0d1e70db-ed4e-459c-93f3-d811a22c9ba5")
 	)
 	(junction
 		(at 39.37 102.87)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "1ec2d440-2656-4c14-ba8e-75275fe8f891")
+		(uuid "2186ab21-d61e-4878-ab0e-69d4d81667cc")
 	)
 	(junction
 		(at 39.37 113.03)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "3b4aa3b3-86c1-48e5-8ed4-99cbf1e96bbc")
+		(uuid "2a432e69-137e-4130-98c1-4b4886145a06")
 	)
 	(junction
-		(at 334.01 72.39)
+		(at 328.93 72.39)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "90896d1c-728c-4070-ae3f-884a1036b986")
+		(uuid "1ae36d5c-98f7-4b5d-9f55-b30bb0d5a357")
 	)
 	(junction
-		(at 318.77 59.69)
+		(at 313.69 59.69)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "1ecf87c2-9b57-45a1-bfe0-d2aa8d1d5ba0")
+		(uuid "3db23365-15cc-463c-af72-a4ba577c5bc2")
 	)
 	(junction
-		(at 308.61 59.69)
+		(at 303.53 59.69)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "175c49c7-a347-4c7d-a0b9-e15d7a074a3f")
+		(uuid "fe841d58-34d4-45fe-848b-47e60aee187c")
 	)
 	(junction
-		(at 293.37 59.69)
+		(at 288.29 59.69)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "c8666790-0dff-4141-9571-b2194f245e06")
+		(uuid "abcacbf3-c821-4e89-9c5a-eef4126427e7")
 	)
 	(junction
-		(at 275.59 59.69)
+		(at 270.51 59.69)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "57be0938-389c-46d6-96d5-750149ed27bd")
-	)
-	(junction
-		(at 257.81 64.77)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "d052c438-6912-4902-8ce7-8d37e46bf374")
+		(uuid "69dc2e52-4a69-4ebb-89dc-68ec1f823430")
 	)
 	(junction
 		(at 252.73 64.77)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "c7889e8d-0bd0-4097-9933-01c8a829e522")
+		(uuid "798b9da6-eb18-4cff-a120-a42a02805140")
 	)
 	(junction
-		(at 293.37 80.01)
+		(at 247.65 64.77)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "d5478a88-5f18-4e63-a515-749529bd5f75")
+		(uuid "f8876e31-c9fe-4a9b-941f-109815823ee2")
 	)
 	(junction
-		(at 275.59 80.01)
+		(at 288.29 80.01)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "455f79bb-8ea2-48cd-b6fd-40136791c635")
+		(uuid "0a7b31a7-4200-4958-82c3-b0aa0cbc2e16")
 	)
 	(junction
-		(at 257.81 80.01)
+		(at 270.51 80.01)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "e84dfa4b-2e18-4c3a-9ab1-d9e7e047b470")
+		(uuid "f3c03f08-80d0-4147-8949-bec575ed8322")
 	)
 	(junction
-		(at 247.65 59.69)
+		(at 252.73 80.01)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "20d1b242-29b9-41cf-bd3d-b7c1e8023eb4")
+		(uuid "00b14314-0420-4904-8d16-bdb995433631")
 	)
 	(junction
-		(at 232.41 59.69)
+		(at 242.57 59.69)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "111c3f43-ee89-4b32-960e-bf9fc55e9dfd")
+		(uuid "6052844e-b653-4ee3-9dfe-1127d30f5f2e")
+	)
+	(junction
+		(at 227.33 59.69)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "91e638c4-87a4-4ab9-8334-c62acac0d54b")
+	)
+	(junction
+		(at 346.71 62.23)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "12d781ad-fce6-4e98-912b-dee8ca41ceb2")
 	)
 	(junction
 		(at 351.79 62.23)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "0aa8ca2c-bd64-46d4-944d-ebc06c7cbce5")
+		(uuid "7fe3c339-13fc-4e3a-9663-1294ceaf852f")
 	)
 	(junction
-		(at 356.87 62.23)
+		(at 356.87 44.45)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "24a3deee-7b9e-451e-9d84-420943f322c1")
+		(uuid "4180f065-3af9-4d47-af6b-4eeb02fb8029")
 	)
 	(junction
-		(at 361.95 44.45)
+		(at 217.17 106.68)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "95308ec9-421d-4dc3-87ba-2f92e6710f50")
+		(uuid "011db292-3dff-40ab-b590-ba781fe4768c")
 	)
 	(junction
-		(at 222.25 106.68)
+		(at 217.17 96.52)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "a59c03a3-5dc8-4735-9c97-f7fbb03c7257")
+		(uuid "92f88911-b286-418c-b7ea-e5d3cf0bd53b")
 	)
 	(junction
-		(at 222.25 96.52)
+		(at 237.49 106.68)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "46c095a6-62c4-4aec-8e98-e6de5c48a907")
+		(uuid "4aea7dad-8ab6-4495-9b29-98cbfc4daa7c")
 	)
 	(junction
-		(at 242.57 106.68)
+		(at 237.49 96.52)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "2f4f65e3-b14c-488a-9294-c58c0170dfb1")
-	)
-	(junction
-		(at 242.57 96.52)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "45c35964-b5f2-4290-8531-0bed29fb5ee6")
+		(uuid "d4ab9d30-ccf9-4f31-9bcb-428ee5518557")
 	)
 	(text "OHDSP V10 STREAMER - DEDICATED 3.3 V SUPPLIES (2 x ST1S40, 3 A each, from VIN_DC)"
 		(exclude_from_sim no)
@@ -8385,7 +8385,7 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "c2976d58-034f-410d-97a8-04aac89c8be4")
+		(uuid "c53a750f-130c-458b-b08a-702d60a2873b")
 	)
 	(embedded_fonts no)
 )

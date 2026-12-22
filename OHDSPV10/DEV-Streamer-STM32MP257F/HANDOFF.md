@@ -70,7 +70,8 @@ This file lets a new session (or a person) pick up the Streamer board without th
 - ERC on the whole project: 0 errors, 0 warnings.
 - `verify.py` on all 14 sheets: no split or merged nets.
 - `lint.py` on all 15 sheets: 0 overlaps.
-- The 2026-12-22 clean-up changed the drawing only: the netlist (569 nets, 552 parts, values, footprints, fields) is identical to the one before it.
+- The 2026-12-22 clean-up changed the drawing only: same 569 nets, 552 parts, values, footprints and fields. 16 automatically named nets lost a `~` from their name (`Net-(C458-~-Pad1)` is now `Net-(C458-Pad1)`); their connections are the same.
+- Symbol libraries, same date: the `~` pin names (old KiCad for "no name") in `OHDSP_V1_Symbols` are blank, and the STPMIC25, MT40A1G16, eMMC, DSC557, TOSLINK receiver and CS3318 symbols were enlarged so their pin names no longer overlap.
 
 ## 4. Scripts – read before running anything
 
@@ -111,7 +112,7 @@ The sheet scripts are the specification of each sheet: they hold every part, val
 |---|---|
 | `schgen.py` | `Sheet` / `Lib` classes: symbol loading, parts, labels, power symbols, no-connects, writing `.kicad_sch` |
 | `neat.py` | `NeatSheet(Sheet)`, the layout pass all sheet scripts use: wired passive clusters, decoupling banks, fan-outs, collision checks, packing, paper size. `NEAT_DEBUG=1` prints route fallbacks |
-| `lint.py [-v] <sheet.kicad_sch> ...` | read-only legibility check: text over text, wires or bodies, sideways power symbols. It estimates text sizes, so look at a render too |
+| `lint.py [-v] <sheet.kicad_sch> ...` | read-only legibility check: text over text, wires or bodies, sideways power symbols, pin names that collide inside a symbol. It estimates text sizes, so look at a render too |
 | `sx.py` | S-expression parser and helpers |
 | `symgen.py` | symbol builder used by the library scripts |
 | `rootsheet.py` | helper that adds sheet symbols to the root (called by the sheet scripts) |
@@ -175,7 +176,7 @@ Run these in Git Bash, from the repo root.
    - Either specify a 12 V adapter or use a 3 A-hold PTC and a larger diode.
 7. **BUCK7 (+3V3 on the PMIC)** now feeds only its own output parts, after the split to Power_3V3. Disable it in PMIC NVM, or move loads back to it.
 8. **Board area is tight** for 100 × 100 mm. See `Design-Notes.md` §6.
-9. **Cosmetic:** some symbols have pin names that overlap inside the body, where bottom or top pins meet side pins (U101, U201, U702). Fix these in the symbol libraries, not on the sheets.
+9. **Template project:** `TEMPLATE-Board` still has the older sheet layout (`lint.py` reports 13 overlaps, ERC 15 `isolated_pin_label`). Its symbols do match the current libraries.
 10. **Still unconfirmed for STM32MP25:** SAI internal sync (`SYNCIN`). The 0 Ω links make the board work without it.
 
 ## 6. Suggested next steps

@@ -166,7 +166,7 @@
 			(pin passive line
 				(at 0 5.08 270)
 				(length 4.318)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.016 1.016)
@@ -184,7 +184,7 @@
 			(pin passive line
 				(at 0 -5.08 90)
 				(length 4.318)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.016 1.016)
@@ -302,7 +302,7 @@
 			(pin passive line
 				(at 0 0 0)
 				(length 3.7084)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -320,7 +320,7 @@
 			(pin passive line
 				(at 3.81 -3.81 90)
 				(length 2.54)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -8053,7 +8053,7 @@
 			(pin input line
 				(at 0 -2.54 0)
 				(length 5.08)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -8071,7 +8071,7 @@
 			(pin input line
 				(at 0 -7.62 0)
 				(length 5.08)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -8089,7 +8089,7 @@
 			(pin input line
 				(at 0 -10.16 0)
 				(length 5.08)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -8107,7 +8107,7 @@
 			(pin input line
 				(at 0 0 0)
 				(length 5.08)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -8125,7 +8125,7 @@
 			(pin input line
 				(at 0 -5.08 0)
 				(length 5.08)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -8143,7 +8143,7 @@
 			(pin input line
 				(at 0 -12.7 0)
 				(length 5.08)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -8752,7 +8752,7 @@
 			(pin input line
 				(at 0 0 0)
 				(length 5.08)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -8770,7 +8770,7 @@
 			(pin input line
 				(at 0 -2.54 0)
 				(length 5.08)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -8788,7 +8788,7 @@
 			(pin input line
 				(at 0 -5.08 0)
 				(length 5.08)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -8806,7 +8806,7 @@
 			(pin input line
 				(at 0 -7.62 0)
 				(length 5.08)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -8824,7 +8824,7 @@
 			(pin input line
 				(at 0 -10.16 0)
 				(length 5.08)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -8842,7 +8842,7 @@
 			(pin input line
 				(at 0 -12.7 0)
 				(length 5.08)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -8860,7 +8860,7 @@
 			(pin input line
 				(at 0 -15.24 0)
 				(length 5.08)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -8878,7 +8878,7 @@
 			(pin input line
 				(at 0 -17.78 0)
 				(length 5.08)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -9971,7 +9971,7 @@
 			(pin input line
 				(at 0 0 0)
 				(length 5.08)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -9989,7 +9989,7 @@
 			(pin input line
 				(at 0 -5.08 0)
 				(length 5.08)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -10007,7 +10007,7 @@
 			(pin input line
 				(at 0 -7.62 0)
 				(length 5.08)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -10025,7 +10025,7 @@
 			(pin input line
 				(at 0 -2.54 0)
 				(length 5.08)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -10043,7 +10043,7 @@
 			(pin input line
 				(at 0 -10.16 0)
 				(length 5.08)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -10061,7 +10061,7 @@
 			(pin input line
 				(at 0 -12.7 0)
 				(length 5.08)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -10079,7 +10079,7 @@
 			(pin input line
 				(at 0 -15.24 0)
 				(length 5.08)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -10097,7 +10097,7 @@
 			(pin input line
 				(at 0 -17.78 0)
 				(length 5.08)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -10115,7 +10115,7 @@
 			(pin input line
 				(at 0 -20.32 0)
 				(length 5.08)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -10133,7 +10133,7 @@
 			(pin input line
 				(at 0 -22.86 0)
 				(length 5.08)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -10151,7 +10151,7 @@
 			(pin input line
 				(at 0 -25.4 0)
 				(length 5.08)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -10169,7 +10169,7 @@
 			(pin input line
 				(at 0 -27.94 0)
 				(length 5.08)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -10187,7 +10187,7 @@
 			(pin input line
 				(at 0 -30.48 0)
 				(length 5.08)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -10358,7 +10358,7 @@
 			(pin passive line
 				(at 0 5.08 270)
 				(length 3.81)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.016 1.016)
@@ -10376,7 +10376,7 @@
 			(pin passive line
 				(at 0 -5.08 90)
 				(length 4.572)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.016 1.016)
@@ -10668,7 +10668,7 @@
 			(pin passive line
 				(at -7.62 0 0)
 				(length 5.08)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.016 1.016)
@@ -10686,7 +10686,7 @@
 			(pin passive line
 				(at -2.54 -3.81 90)
 				(length 5.08)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -10704,7 +10704,7 @@
 			(pin passive line
 				(at 7.62 0 180)
 				(length 5.08)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.016 1.016)
@@ -10722,7 +10722,7 @@
 			(pin passive line
 				(at 2.54 -3.81 90)
 				(length 5.08)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -10906,7 +10906,7 @@
 			(pin passive line
 				(at 0 5.08 270)
 				(length 4.318)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.016 1.016)
@@ -10924,7 +10924,7 @@
 			(pin passive line
 				(at 0 -5.08 90)
 				(length 4.318)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.016 1.016)
@@ -12450,7 +12450,7 @@
 			(pin input line
 				(at 5.08 -5.08 90)
 				(length 2.54)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -12468,7 +12468,7 @@
 			(pin input line
 				(at 7.62 5.08 270)
 				(length 2.54)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -12486,7 +12486,7 @@
 			(pin input line
 				(at 10.16 -5.08 90)
 				(length 2.54)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -12504,7 +12504,7 @@
 			(pin input line
 				(at 15.24 1.27 180)
 				(length 2.54)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -12522,7 +12522,7 @@
 			(pin input line
 				(at 0 1.27 0)
 				(length 2.54)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -12676,7 +12676,7 @@
 			(pin input line
 				(at 5.08 -5.08 90)
 				(length 2.54)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -12694,7 +12694,7 @@
 			(pin input line
 				(at 5.08 5.08 270)
 				(length 2.54)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -12712,7 +12712,7 @@
 			(pin input line
 				(at 0 0 0)
 				(length 2.54)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -12732,7 +12732,7 @@
 			(pin input line
 				(at 5.08 -5.08 90)
 				(length 2.54)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -12750,7 +12750,7 @@
 			(pin input line
 				(at 0 0 0)
 				(length 2.54)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -12768,7 +12768,7 @@
 			(pin input line
 				(at 5.08 5.08 270)
 				(length 2.54)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -12922,7 +12922,7 @@
 			(pin input line
 				(at 5.08 -5.08 90)
 				(length 2.54)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -12940,7 +12940,7 @@
 			(pin input line
 				(at 0 0 0)
 				(length 2.54)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -12958,7 +12958,7 @@
 			(pin input line
 				(at 5.08 5.08 270)
 				(length 2.54)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -12978,7 +12978,7 @@
 			(pin input line
 				(at 5.08 -5.08 90)
 				(length 2.54)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -12996,7 +12996,7 @@
 			(pin input line
 				(at 0 0 0)
 				(length 2.54)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -13014,7 +13014,7 @@
 			(pin input line
 				(at 5.08 5.08 270)
 				(length 2.54)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -13158,7 +13158,7 @@
 			(pin input line
 				(at 0 0 0)
 				(length 2.54)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -13176,7 +13176,7 @@
 			(pin input line
 				(at 5.08 5.08 270)
 				(length 2.54)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -13194,7 +13194,7 @@
 			(pin input line
 				(at 5.08 -5.08 90)
 				(length 2.54)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -13328,7 +13328,7 @@
 			(pin passive line
 				(at 0 3.81 270)
 				(length 1.27)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.524 1.524)
@@ -13346,7 +13346,7 @@
 			(pin passive line
 				(at 0 -3.81 90)
 				(length 1.27)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.524 1.524)
@@ -26337,7 +26337,7 @@
 			(pin input line
 				(at 0 -64.77 0)
 				(length 5.08)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -35104,7 +35104,7 @@
 			(pin input line
 				(at 0 0 0)
 				(length 5.08)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -35122,7 +35122,7 @@
 			(pin input line
 				(at 15.24 0 180)
 				(length 4.5974)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -35165,7 +35165,7 @@
 			(pin input line
 				(at 0 0 0)
 				(length 5.08)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -35183,7 +35183,7 @@
 			(pin input line
 				(at 15.24 0 180)
 				(length 4.5974)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -35226,7 +35226,7 @@
 			(pin input line
 				(at 0 0 0)
 				(length 5.08)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -35244,7 +35244,7 @@
 			(pin input line
 				(at 15.24 0 180)
 				(length 4.5974)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -35287,7 +35287,7 @@
 			(pin input line
 				(at 15.24 0 180)
 				(length 4.5974)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -35305,7 +35305,7 @@
 			(pin input line
 				(at 0 0 0)
 				(length 5.08)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -35348,7 +35348,7 @@
 			(pin input line
 				(at 15.24 0 180)
 				(length 4.5974)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -35366,7 +35366,7 @@
 			(pin input line
 				(at 0 0 0)
 				(length 5.08)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -35409,7 +35409,7 @@
 			(pin input line
 				(at 15.24 0 180)
 				(length 4.5974)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -35427,7 +35427,7 @@
 			(pin input line
 				(at 0 0 0)
 				(length 5.08)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -35591,7 +35591,7 @@
 			(pin input line
 				(at 0 0 0)
 				(length 5.08)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -35609,7 +35609,7 @@
 			(pin input line
 				(at 15.24 0 180)
 				(length 4.5974)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -35652,7 +35652,7 @@
 			(pin input line
 				(at 0 0 0)
 				(length 5.08)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -35670,7 +35670,7 @@
 			(pin input line
 				(at 15.24 0 180)
 				(length 4.5974)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -35713,7 +35713,7 @@
 			(pin input line
 				(at 0 0 0)
 				(length 5.08)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -35731,7 +35731,7 @@
 			(pin input line
 				(at 15.24 0 180)
 				(length 4.5974)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -35774,7 +35774,7 @@
 			(pin input line
 				(at 15.24 0 180)
 				(length 4.5974)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -35792,7 +35792,7 @@
 			(pin input line
 				(at 0 0 0)
 				(length 5.08)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -35835,7 +35835,7 @@
 			(pin input line
 				(at 15.24 0 180)
 				(length 4.5974)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -35853,7 +35853,7 @@
 			(pin input line
 				(at 0 0 0)
 				(length 5.08)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -35896,7 +35896,7 @@
 			(pin input line
 				(at 15.24 0 180)
 				(length 4.5974)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -35914,7 +35914,7 @@
 			(pin input line
 				(at 0 0 0)
 				(length 5.08)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -36102,7 +36102,7 @@
 			(pin input line
 				(at -6.35 0 0)
 				(length 5.08)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -36120,7 +36120,7 @@
 			(pin input line
 				(at 7.62 0 180)
 				(length 3.81)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -36163,7 +36163,7 @@
 			(pin input line
 				(at -6.35 0 0)
 				(length 5.08)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -36181,7 +36181,7 @@
 			(pin input line
 				(at 7.62 0 180)
 				(length 3.81)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -36346,7 +36346,7 @@
 			(pin input line
 				(at -6.35 0 0)
 				(length 5.08)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -36364,7 +36364,7 @@
 			(pin input line
 				(at 7.62 0 180)
 				(length 5.08)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -36396,7 +36396,7 @@
 			(pin input line
 				(at -6.35 0 0)
 				(length 5.08)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -36414,7 +36414,7 @@
 			(pin input line
 				(at 7.62 0 180)
 				(length 5.08)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -36615,7 +36615,7 @@
 			(pin input line
 				(at -6.35 0 0)
 				(length 5.08)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -36633,7 +36633,7 @@
 			(pin input line
 				(at 7.62 0 180)
 				(length 5.08)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -36713,7 +36713,7 @@
 			(pin input line
 				(at -6.35 0 0)
 				(length 5.08)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -36731,7 +36731,7 @@
 			(pin input line
 				(at 7.62 0 180)
 				(length 5.08)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -37030,7 +37030,7 @@
 			(pin output line
 				(at 12.7 0 180)
 				(length 7.62)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.016 1.016)
@@ -37084,7 +37084,7 @@
 			(pin power_in line
 				(at 0 -8.89 90)
 				(length 6.35)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.016 1.016)
@@ -37102,7 +37102,7 @@
 			(pin power_in line
 				(at 0 8.89 270)
 				(length 6.35)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.016 1.016)
@@ -37158,7 +37158,7 @@
 			(pin output line
 				(at 12.7 0 180)
 				(length 7.62)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.016 1.016)
@@ -37253,7 +37253,7 @@
 			(pin power_in line
 				(at 0 -8.89 90)
 				(length 6.35)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.016 1.016)
@@ -37271,7 +37271,7 @@
 			(pin power_in line
 				(at -2.54 -8.89 90)
 				(length 5.0038)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.016 1.016)
@@ -37289,7 +37289,7 @@
 			(pin power_in line
 				(at 2.54 8.89 270)
 				(length 7.5946)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.016 1.016)
@@ -37307,7 +37307,7 @@
 			(pin power_in line
 				(at -2.54 8.89 270)
 				(length 5.0038)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.016 1.016)
@@ -37325,7 +37325,7 @@
 			(pin power_in line
 				(at 0 8.89 270)
 				(length 6.35)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.016 1.016)
@@ -37381,7 +37381,7 @@
 			(pin output line
 				(at 12.7 0 180)
 				(length 7.62)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.016 1.016)
@@ -37476,7 +37476,7 @@
 			(pin power_in line
 				(at 0 -8.89 90)
 				(length 6.35)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.016 1.016)
@@ -37494,7 +37494,7 @@
 			(pin power_in line
 				(at 0 8.89 270)
 				(length 6.35)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.016 1.016)
@@ -37550,7 +37550,7 @@
 			(pin output line
 				(at 12.7 0 180)
 				(length 7.62)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.016 1.016)
@@ -42410,7 +42410,7 @@
 			(pin output line
 				(at 19.05 0 180)
 				(length 7.62)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.016 1.016)
@@ -42428,7 +42428,7 @@
 			(pin output line
 				(at 9.525 8.89 270)
 				(length 7.62)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.016 1.016)
@@ -42446,7 +42446,7 @@
 			(pin output line
 				(at 0 0 0)
 				(length 7.62)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.016 1.016)
@@ -48290,7 +48290,7 @@
 		(symbol "IC-SPDIF-RX-OPTO_0_1"
 			(rectangle
 				(start 1.27 -2.54)
-				(end 10.16 -13.97)
+				(end 12.7 -13.97)
 				(stroke
 					(width 0)
 					(type solid)
@@ -48338,7 +48338,7 @@
 				)
 			)
 			(pin input line
-				(at 12.7 -7.62 180)
+				(at 15.24 -7.62 180)
 				(length 2.54)
 				(name "Vout"
 					(effects
@@ -49800,7 +49800,7 @@
 		)
 		(symbol "IC-VOL-CS3318_0_1"
 			(rectangle
-				(start 5.08 5.08)
+				(start 5.08 7.62)
 				(end 36.83 -66.04)
 				(stroke
 					(width 0)
@@ -50065,7 +50065,7 @@
 				)
 			)
 			(pin input line
-				(at 10.16 10.16 270)
+				(at 10.16 12.7 270)
 				(length 5.08)
 				(name "VA+"
 					(effects
@@ -50083,7 +50083,7 @@
 				)
 			)
 			(pin input line
-				(at 21.59 10.16 270)
+				(at 21.59 12.7 270)
 				(length 5.08)
 				(name "VA-"
 					(effects
@@ -50245,7 +50245,7 @@
 				)
 			)
 			(pin input line
-				(at 12.7 10.16 270)
+				(at 12.7 12.7 270)
 				(length 5.08)
 				(name "VA+"
 					(effects
@@ -50263,7 +50263,7 @@
 				)
 			)
 			(pin input line
-				(at 24.13 10.16 270)
+				(at 24.13 12.7 270)
 				(length 5.08)
 				(name "VA-"
 					(effects
@@ -50425,7 +50425,7 @@
 				)
 			)
 			(pin input line
-				(at 15.24 10.16 270)
+				(at 15.24 12.7 270)
 				(length 5.08)
 				(name "VA+"
 					(effects
@@ -50443,7 +50443,7 @@
 				)
 			)
 			(pin input line
-				(at 26.67 10.16 270)
+				(at 26.67 12.7 270)
 				(length 5.08)
 				(name "VA-"
 					(effects
@@ -50605,7 +50605,7 @@
 				)
 			)
 			(pin input line
-				(at 17.78 10.16 270)
+				(at 17.78 12.7 270)
 				(length 5.08)
 				(name "VA+"
 					(effects
@@ -50623,7 +50623,7 @@
 				)
 			)
 			(pin input line
-				(at 29.21 10.16 270)
+				(at 29.21 12.7 270)
 				(length 5.08)
 				(name "VA-"
 					(effects
@@ -61065,7 +61065,7 @@
 			(pin input line
 				(at 0 -5.08 0)
 				(length 3.302)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -61083,7 +61083,7 @@
 			(pin input line
 				(at 7.62 -10.16 90)
 				(length 3.302)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -61101,7 +61101,7 @@
 			(pin input line
 				(at 7.62 0 270)
 				(length 3.302)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -61257,7 +61257,7 @@
 			(pin input line
 				(at 0 -5.08 0)
 				(length 3.302)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -61275,7 +61275,7 @@
 			(pin input line
 				(at 7.62 -10.16 90)
 				(length 3.302)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -61293,7 +61293,7 @@
 			(pin input line
 				(at 7.62 0 270)
 				(length 3.302)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -61524,7 +61524,7 @@
 			(pin passive line
 				(at 0 6.35 270)
 				(length 2.54)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.524 1.524)
@@ -61542,7 +61542,7 @@
 			(pin passive line
 				(at 3.81 0 180)
 				(length 2.54)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.524 1.524)
@@ -61560,7 +61560,7 @@
 			(pin passive line
 				(at 0 -6.35 90)
 				(length 2.54)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.524 1.524)
@@ -61692,7 +61692,7 @@
 			(pin passive line
 				(at 0 6.35 270)
 				(length 2.54)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.524 1.524)
@@ -61710,7 +61710,7 @@
 			(pin passive line
 				(at 3.81 0 180)
 				(length 2.54)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.524 1.524)
@@ -61728,7 +61728,7 @@
 			(pin passive line
 				(at 0 -6.35 90)
 				(length 2.54)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.524 1.524)
@@ -61748,7 +61748,7 @@
 			(pin passive line
 				(at 0 -6.35 90)
 				(length 2.54)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.524 1.524)
@@ -61766,7 +61766,7 @@
 			(pin passive line
 				(at 3.81 0 180)
 				(length 2.54)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.524 1.524)
@@ -61784,7 +61784,7 @@
 			(pin passive line
 				(at 0 6.35 270)
 				(length 2.54)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.524 1.524)
@@ -61938,7 +61938,7 @@
 			(pin passive line
 				(at 0 6.35 270)
 				(length 2.54)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.524 1.524)
@@ -61956,7 +61956,7 @@
 			(pin passive line
 				(at 0 -6.35 90)
 				(length 2.54)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.524 1.524)
@@ -62246,7 +62246,7 @@
 			(pin passive line
 				(at 3.81 -7.62 90)
 				(length 2.54)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -62264,7 +62264,7 @@
 			(pin passive line
 				(at 1.27 7.62 270)
 				(length 2.54)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -62282,7 +62282,7 @@
 			(pin passive line
 				(at 6.35 7.62 270)
 				(length 2.54)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -62300,7 +62300,7 @@
 			(pin passive line
 				(at -6.35 -7.62 90)
 				(length 2.54)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -62318,7 +62318,7 @@
 			(pin passive line
 				(at -6.35 7.62 270)
 				(length 2.54)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -62472,7 +62472,7 @@
 			(pin passive line
 				(at 0 6.35 270)
 				(length 2.54)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.524 1.524)
@@ -62490,7 +62490,7 @@
 			(pin passive line
 				(at 0 -6.35 90)
 				(length 2.54)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.524 1.524)
@@ -62644,7 +62644,7 @@
 			(pin passive line
 				(at 0 6.35 270)
 				(length 2.54)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.524 1.524)
@@ -62662,7 +62662,7 @@
 			(pin passive line
 				(at 0 -6.35 90)
 				(length 2.54)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.524 1.524)
@@ -62816,7 +62816,7 @@
 			(pin passive line
 				(at 0 6.35 270)
 				(length 2.54)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.524 1.524)
@@ -62834,7 +62834,7 @@
 			(pin passive line
 				(at 0 -6.35 90)
 				(length 2.54)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.524 1.524)
@@ -62988,7 +62988,7 @@
 			(pin passive line
 				(at 0 6.35 270)
 				(length 2.54)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.524 1.524)
@@ -63006,7 +63006,7 @@
 			(pin passive line
 				(at 0 -6.35 90)
 				(length 2.54)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.524 1.524)
@@ -63160,7 +63160,7 @@
 			(pin passive line
 				(at 0 6.35 270)
 				(length 2.54)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.524 1.524)
@@ -63178,7 +63178,7 @@
 			(pin passive line
 				(at 0 -6.35 90)
 				(length 2.54)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.524 1.524)
@@ -63332,7 +63332,7 @@
 			(pin passive line
 				(at 0 6.35 270)
 				(length 2.54)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.524 1.524)
@@ -63350,7 +63350,7 @@
 			(pin passive line
 				(at 0 -6.35 90)
 				(length 2.54)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.524 1.524)
@@ -64742,7 +64742,7 @@
 			(pin input line
 				(at 5.08 -5.08 90)
 				(length 2.54)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -64760,7 +64760,7 @@
 			(pin input line
 				(at 0 0 0)
 				(length 3.302)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -64778,7 +64778,7 @@
 			(pin input line
 				(at 5.08 5.08 270)
 				(length 2.54)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -64922,7 +64922,7 @@
 			(pin input line
 				(at 5.08 5.08 270)
 				(length 2.54)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -64940,7 +64940,7 @@
 			(pin input line
 				(at 0 0 0)
 				(length 3.302)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -64958,7 +64958,7 @@
 			(pin input line
 				(at 5.08 -5.08 90)
 				(length 2.54)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -65102,7 +65102,7 @@
 			(pin input line
 				(at 5.08 -5.08 90)
 				(length 2.54)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -65120,7 +65120,7 @@
 			(pin input line
 				(at 5.08 5.08 270)
 				(length 2.54)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -65138,7 +65138,7 @@
 			(pin input line
 				(at 0 0 0)
 				(length 3.302)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -65292,7 +65292,7 @@
 			(pin input line
 				(at 5.08 -5.08 90)
 				(length 2.54)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -65310,7 +65310,7 @@
 			(pin input line
 				(at 0 0 0)
 				(length 3.302)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -65328,7 +65328,7 @@
 			(pin input line
 				(at 5.08 5.08 270)
 				(length 2.54)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -65348,7 +65348,7 @@
 			(pin input line
 				(at 5.08 5.08 270)
 				(length 2.54)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -65366,7 +65366,7 @@
 			(pin input line
 				(at 5.08 -5.08 90)
 				(length 2.54)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -65384,7 +65384,7 @@
 			(pin input line
 				(at 0 0 0)
 				(length 3.302)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -65516,7 +65516,7 @@
 			(pin input line
 				(at 0 0 0)
 				(length 3.302)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -65534,7 +65534,7 @@
 			(pin input line
 				(at 5.08 -5.08 90)
 				(length 2.54)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -65552,7 +65552,7 @@
 			(pin input line
 				(at 5.08 5.08 270)
 				(length 2.54)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -65696,7 +65696,7 @@
 			(pin input line
 				(at 5.08 -5.08 90)
 				(length 2.54)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -65714,7 +65714,7 @@
 			(pin input line
 				(at 5.08 5.08 270)
 				(length 2.54)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -65732,7 +65732,7 @@
 			(pin input line
 				(at 0 0 0)
 				(length 3.302)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -65876,7 +65876,7 @@
 			(pin input line
 				(at 5.08 -5.08 90)
 				(length 2.54)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -65894,7 +65894,7 @@
 			(pin input line
 				(at 5.08 5.08 270)
 				(length 2.54)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -65912,7 +65912,7 @@
 			(pin input line
 				(at 0 0 0)
 				(length 3.302)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -66056,7 +66056,7 @@
 			(pin input line
 				(at 0 0 0)
 				(length 3.302)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -66074,7 +66074,7 @@
 			(pin input line
 				(at 5.08 5.08 270)
 				(length 2.54)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -66092,7 +66092,7 @@
 			(pin input line
 				(at 5.08 -5.08 90)
 				(length 2.54)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -66236,7 +66236,7 @@
 			(pin input line
 				(at 5.08 -5.08 90)
 				(length 2.54)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -66254,7 +66254,7 @@
 			(pin input line
 				(at 5.08 5.08 270)
 				(length 2.54)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -66272,7 +66272,7 @@
 			(pin input line
 				(at 0 0 0)
 				(length 3.302)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -66404,7 +66404,7 @@
 			(pin input line
 				(at 0 0 0)
 				(length 3.302)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -66422,7 +66422,7 @@
 			(pin input line
 				(at 5.08 -5.08 90)
 				(length 2.54)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -66440,7 +66440,7 @@
 			(pin input line
 				(at 5.08 5.08 270)
 				(length 2.54)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -66572,7 +66572,7 @@
 			(pin input line
 				(at 5.08 -5.08 90)
 				(length 2.54)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -66590,7 +66590,7 @@
 			(pin input line
 				(at 0 0 0)
 				(length 3.302)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -66608,7 +66608,7 @@
 			(pin input line
 				(at 5.08 5.08 270)
 				(length 2.54)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -66752,7 +66752,7 @@
 			(pin input line
 				(at 0 0 0)
 				(length 3.302)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -66770,7 +66770,7 @@
 			(pin input line
 				(at 5.08 5.08 270)
 				(length 2.54)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -66788,7 +66788,7 @@
 			(pin input line
 				(at 5.08 -5.08 90)
 				(length 2.54)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -66920,7 +66920,7 @@
 			(pin input line
 				(at 0 0 0)
 				(length 3.302)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -66938,7 +66938,7 @@
 			(pin input line
 				(at 5.08 5.08 270)
 				(length 2.54)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -66956,7 +66956,7 @@
 			(pin input line
 				(at 5.08 -5.08 90)
 				(length 2.54)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -67100,7 +67100,7 @@
 			(pin input line
 				(at 5.08 -5.08 90)
 				(length 2.54)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -67118,7 +67118,7 @@
 			(pin input line
 				(at 0 0 0)
 				(length 3.302)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -67136,7 +67136,7 @@
 			(pin input line
 				(at 5.08 5.08 270)
 				(length 2.54)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -67280,7 +67280,7 @@
 			(pin input line
 				(at 5.08 5.08 270)
 				(length 2.54)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -67298,7 +67298,7 @@
 			(pin input line
 				(at 0 0 0)
 				(length 3.302)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -67316,7 +67316,7 @@
 			(pin input line
 				(at 5.08 -5.08 90)
 				(length 2.54)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -67460,7 +67460,7 @@
 			(pin input line
 				(at 5.08 -5.08 90)
 				(length 2.54)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -67478,7 +67478,7 @@
 			(pin input line
 				(at 5.08 5.08 270)
 				(length 2.54)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -67496,7 +67496,7 @@
 			(pin input line
 				(at 0 0 0)
 				(length 3.302)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -67650,7 +67650,7 @@
 			(pin input line
 				(at 5.08 -5.08 90)
 				(length 2.54)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -67668,7 +67668,7 @@
 			(pin input line
 				(at 0 0 0)
 				(length 3.302)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -67686,7 +67686,7 @@
 			(pin input line
 				(at 5.08 5.08 270)
 				(length 2.54)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -67706,7 +67706,7 @@
 			(pin input line
 				(at 5.08 5.08 270)
 				(length 2.54)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -67724,7 +67724,7 @@
 			(pin input line
 				(at 5.08 -5.08 90)
 				(length 2.54)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -67742,7 +67742,7 @@
 			(pin input line
 				(at 0 0 0)
 				(length 3.302)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -67874,7 +67874,7 @@
 			(pin input line
 				(at 0 0 0)
 				(length 3.302)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -67892,7 +67892,7 @@
 			(pin input line
 				(at 5.08 -5.08 90)
 				(length 2.54)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -67910,7 +67910,7 @@
 			(pin input line
 				(at 5.08 5.08 270)
 				(length 2.54)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -68042,7 +68042,7 @@
 			(pin input line
 				(at 0 0 0)
 				(length 3.302)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -68060,7 +68060,7 @@
 			(pin input line
 				(at 5.08 -5.08 90)
 				(length 2.54)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -68078,7 +68078,7 @@
 			(pin input line
 				(at 5.08 5.08 270)
 				(length 2.54)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -68222,7 +68222,7 @@
 			(pin input line
 				(at 5.08 -5.08 90)
 				(length 2.54)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -68240,7 +68240,7 @@
 			(pin input line
 				(at 5.08 5.08 270)
 				(length 2.54)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -68258,7 +68258,7 @@
 			(pin input line
 				(at 0 0 0)
 				(length 3.302)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -68402,7 +68402,7 @@
 			(pin input line
 				(at 5.08 -5.08 90)
 				(length 2.54)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -68420,7 +68420,7 @@
 			(pin input line
 				(at 5.08 5.08 270)
 				(length 2.54)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -68438,7 +68438,7 @@
 			(pin input line
 				(at 0 0 0)
 				(length 3.302)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -68582,7 +68582,7 @@
 			(pin input line
 				(at 0 0 0)
 				(length 3.302)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -68600,7 +68600,7 @@
 			(pin input line
 				(at 5.08 5.08 270)
 				(length 2.54)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -68618,7 +68618,7 @@
 			(pin input line
 				(at 5.08 -5.08 90)
 				(length 2.54)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -68762,7 +68762,7 @@
 			(pin input line
 				(at 5.08 -5.08 90)
 				(length 2.54)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -68780,7 +68780,7 @@
 			(pin input line
 				(at 5.08 5.08 270)
 				(length 2.54)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -68798,7 +68798,7 @@
 			(pin input line
 				(at 0 0 0)
 				(length 3.302)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -68942,7 +68942,7 @@
 			(pin input line
 				(at 0 0 0)
 				(length 3.302)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -68960,7 +68960,7 @@
 			(pin input line
 				(at 5.08 5.08 270)
 				(length 2.54)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -68978,7 +68978,7 @@
 			(pin input line
 				(at 5.08 -5.08 90)
 				(length 2.54)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -69122,7 +69122,7 @@
 			(pin input line
 				(at 0 0 0)
 				(length 3.302)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -69140,7 +69140,7 @@
 			(pin input line
 				(at 5.08 5.08 270)
 				(length 2.54)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -69158,7 +69158,7 @@
 			(pin input line
 				(at 5.08 -5.08 90)
 				(length 2.54)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -69290,7 +69290,7 @@
 			(pin input line
 				(at 0 0 0)
 				(length 3.302)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -69308,7 +69308,7 @@
 			(pin input line
 				(at 5.08 5.08 270)
 				(length 2.54)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -69326,7 +69326,7 @@
 			(pin input line
 				(at 5.08 -5.08 90)
 				(length 2.54)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)

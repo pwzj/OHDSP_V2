@@ -1,5 +1,5 @@
 """Generate KiCad 10 schematic symbols (IC boxes) as s-expression lists."""
-import copy
+import copy, math
 from sx import Q
 
 G = 2.54
@@ -39,8 +39,25 @@ def ic(name, left, right, bottom=(), top=(), ref='U', value=None, footprint='', 
     if width is None:
         w = max(((longest_l + longest_r) * 1.27 * 0.75 + 4 * G), (len(bottom) + 1) * G, (len(top) + 1) * G)
         width = G * 2 * int((w / (2 * G)) + 1)
-    h = (rows + 1) * G
     x0, x1 = -width / 2, width / 2
+    # rows of clearance above / below the side pins, so that upright top / bottom pin names miss the side names
+    nw = lambda s: 0.508 + len(s) * 1.27 * 0.95
+    first = lambda seq: G * round(-((len(seq) - 1) * G) / 2 / G)
+
+    def clearance(seq, dist):
+        pad = 0
+        for i, p in enumerate(seq):
+            x = first(seq) + i * G
+            for side in (left, right):
+                for r, q in enumerate(side):
+                    if p and q and (x - 0.8 < x0 + nw(q[1]) if side is left else x + 0.8 > x1 - nw(q[1])):
+                        pad = max(pad, math.ceil((nw(p[1]) + 1.0 - dist(r) * G) / G))
+        return pad
+
+    pad_t = clearance(top, lambda r: r + 1)
+    rows += pad_t + clearance(bottom, lambda r: rows - r)
+    left, right = [None] * pad_t + list(left), [None] * pad_t + list(right)
+    h = (rows + 1) * G
     y0 = G * int((h / 2) / G + 1)
     y1 = y0 - (rows + 1) * G
     body = ['rectangle', ['start', fmt(x0), fmt(y0)], ['end', fmt(x1), fmt(y1)],
@@ -53,9 +70,7 @@ def ic(name, left, right, bottom=(), top=(), ref='U', value=None, footprint='', 
         if p:
             pins.append(pin(p[0], p[1], p[2], x1 + G, y0 - (i + 1) * G, 180))
     for seq, ypos, rot in ((bottom, y1 - G, 90), (top, y0 + G, 270)):
-        n = len(seq)
-        start = -((n - 1) * G) / 2
-        start = G * round(start / G)
+        start = first(seq)
         for i, p in enumerate(seq):
             if p:
                 pins.append(pin(p[0], p[1], p[2], start + i * G, ypos, rot))
