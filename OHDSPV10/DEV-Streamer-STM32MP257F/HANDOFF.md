@@ -9,7 +9,7 @@ This file lets a new session (or a person) pick up the Streamer board without th
 | Repository | https://github.com/pwzj/OHDSP_V2.git (main checkout `F:\OHDSP-CLAUDE-DEV`, branch `main`) |
 | Working branch | `claude/streamer-schematics-cleanup-5aa80f` (worktree `F:\OHDSP-CLAUDE-DEV\.claude\worktrees\streamer-schematics-cleanup-5aa80f`) |
 | Board folder | `OHDSPV10/DEV-Streamer-STM32MP257F/` |
-| KiCad 10 project | `KiCad-Project/Streamer-STM32MP257F.kicad_pro` (root sheet plus 14 sub-sheets; the `.kicad_pcb` is still empty) |
+| KiCad 10 project | `KiCad-Project/Streamer-STM32MP257F.kicad_pro` (root sheet plus 14 sub-sheets; the `.kicad_pcb` is placed and routed, see `PCB-Layout.md`) |
 | Design decisions | `Design-Notes.md` (spec, I2S header, pin allocation, every sheet, power, libraries) |
 | Connector pinouts | `CONNECTORS.md` |
 | Generator scripts | `tools/kicad-gen/` (see §4) |

@@ -11,3 +11,5 @@ Scripts that built the first Streamer placement. Run from the repo root with KiC
 | `ev1_seeds.py <repo> <ev1.json>` | reads ST's EV1 board, writes its part positions to JSON |
 
 The netlist comes from `kicad-cli sch export netlist --format kicadsexpr`.
+
+`route/` holds the scripts that routed everything except the DDR4.
