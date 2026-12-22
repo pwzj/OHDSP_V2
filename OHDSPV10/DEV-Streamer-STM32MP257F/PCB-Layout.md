@@ -1,6 +1,6 @@
 # Streamer PCB layout notes
 
-Status 2026-12-22: outline, layer count and first placement of all 552 parts. **Nothing is routed.**
+Status 2026-12-22: outline, layer count and first placement of all 552 parts. **Only the DDR4 is routed.**
 
 ## Board
 
@@ -36,6 +36,22 @@ Widths were picked to suit both PCBWay 2116 and JLCPCB JLC06161H-3313, so either
 - Keep header traces 0.8 mm apart or more (coupling about 5-6 %; 17-18 % at 0.4 mm), wider for clocks.
 - Ribbon cable, ground-signal-ground at 1.27 mm pitch, by hand calculation: about 91 ohm for 26 AWG and 106 ohm for 28 AWG, with an assumed effective Er of 2. The V1 drawing specifies 26 AWG for 89 ohm.
 - 4 layers was rejected: AN5724 allows it for this package, but then all power rails share one layer, which breaks the reference plane for bottom-layer signals.
+
+## DDR4 routing
+
+Copied from ST's MB1936 and spread out for our thicker dielectric (`tools/kicad-pcb/ddr`). Data on F.Cu over In1 GND, address/command/clock on B.Cu over the In4 VDD_DDR area, terminators on the top side north of U201.
+
+| Group | Length mm (ST) | Largest change in matching from ST | AN5724 limit |
+|---|---|---|---|
+| Byte 0 to DQS0 | 21.1 (20.4) | 0.41 mm | ±1.42 mm |
+| Byte 1 to DQS1 | 37.8 (36.7) | 0.43 mm | ±1.42 mm |
+| Address/command to CLK | 24.3 (23.3) | 0.56 mm | ±3.55 mm |
+| DQS to CLK, byte 0 / byte 1 | -3.2 / 13.5 (-2.9 / 13.4) | 0.3 mm | ±12.06 mm |
+
+- ST's limits include the track lengths inside the MPU package, which are only in ST's "Examples of DDR memory routing" zip. Matching here is therefore checked against ST's own routed board, not against absolute limits. **Check with ST's spreadsheet before ordering.**
+- Median gap between tracks is 0.24 mm (2 x the dielectric height). About a quarter of the length is closer, mostly under the chips. ST asks for 3 x where possible.
+- 0.135 mm tracks, 0.10 mm where they pass between balls. Vias 0.5/0.2 mm, which meets PCBWay's 0.15 mm ring.
+- 8 pads of U1 are reduced from 0.32 to 0.275 mm so two tracks fit between them at 0.1 mm spacing.
 
 ## Floorplan (top view)
 
