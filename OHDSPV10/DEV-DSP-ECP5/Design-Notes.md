@@ -32,7 +32,7 @@ How sure each number is:
 |---|---|---|
 | Tiles | 16 | 8 |
 | Peak MAC rate at 48 kHz family [E] | 1.57 G/s (36×36) | 0.79 G/s |
-| SVF filters per 48 kHz sample, upper limit [E] | 4,096 | 2,048 |
+| SVF filters per 48 kHz sample, upper limit [E] | 3,264 | 1,632 |
 | Direct FIR taps per 48 kHz sample, shared [E] | 8,192 | 4,096 |
 | Audio I/O | 16 serial data lines, each in or out; up to 64 channels in and 64 out | same |
 | Sample rates | 44.1/48, 88.2/96, 176.4/192 kHz | same |
@@ -108,32 +108,37 @@ The FPGA loads itself, then loads the default project, from its own flash. Neith
 
 - The program runs once per sample from address 0 to `END`. There are no data-dependent branches, so run time is fixed and known when compiling.
 - `REP` repeats a block with automatically increasing addresses, so a bank of filters needs only one copy of the code.
-- Conditional behaviour uses `SEL`, `MIN` and `MAX`.
+- Conditional behaviour uses select, minimum and maximum operations, not branches.
 - Four accumulators let the compiler interleave independent channels and hide pipeline delay.
 - If a program overruns its frame, the tile outputs silence and raises a fault. The compiler must make this impossible.
 
 ### 5.3 Instruction word (36 bits)
 
+As used in the prototype, `hdl/tile.sv`:
+
 | Bits | Field | Meaning |
 |---|---|---|
-| 35–31 | `op` | operation |
+| 35 | `st` | store the result, rounded and saturated |
+| 34–31 | `op` | operation |
 | 30–29 | `acc` | accumulator 0–3 |
-| 28–20 | `dst` | destination, 9 bits (lower half of data RAM, or frame-bus output) |
-| 19–10 | `a` | data address |
-| 9–0 | `b` | coefficient or second data address |
+| 28–20 | `dst` | destination in data RAM; 480–511 are the bus outputs |
+| 19–10 | `a` | data address; 992–1023 are the bus inputs |
+| 9–0 | `b` | coefficient address |
 
-| Group | Operations |
+| Operations | Status |
 |---|---|
-| Multiply | `MUL`, `MAC`, `MSUB` (coefficient or data × data) |
-| Accumulator | `LDA`, `ADDA`, `SUBA`, `STA` (round + saturate), `STA2` (2×acc − data, the SVF state update) |
-| Simple | `MOV`, `ADD`, `SUB`, `ABS`, `NEG`, `MIN`, `MAX`, `SEL`, `SHL`, `SHR` |
-| Dynamics | `LOG2`, `EXP2`, `RECIP` (table + interpolation), `NOISE` |
-| Control | `REP`, `NOP`, `END` |
+| `LDA ADDA SUBA`: load, add or subtract data | working |
+| `MUL MAC MSUB MAC2`: coefficient in 2.34; `MAC2` doubles the product | working (`MSUB` not tested) |
+| `MULG MACG`: coefficient in 8.28 | working |
+| `RSB2`: 2 × accumulator − data, the SVF state update | working |
+| `MINA MAXA`: stores the smaller or larger of accumulator and data; the accumulator is unchanged | working |
+| `REP`: repeat a block, stepping addresses; `HALT` | working |
+| `LOG2 EXP2 RECIP NOISE`, shifts, select, data × data, `ABS` | still to add |
 
-- Data RAM has one read port, so data × data and two-operand simple operations take two cycles.
-- Coefficients can be 2.34 or 8.28. Multiply operations that do not store a result use a spare `dst` bit to select the format; `MUL` variants will need their own opcode or bit.
-
-The encoding is provisional. It will be frozen after gate G1, when the pipeline depth is known.
+- In a `REP` block, addresses step on each pass, except data addresses 0–15 (temporaries) and the bus buffers. `REP` must be followed by three `NOP`s.
+- There are no hardware interlocks. A stored value can be read 14 instructions later; the compiler must schedule for this.
+- One spare opcode is left, so the operations still to add need a wider opcode or a sub-code in the unused fields.
+- Fault handling for programs that overrun is not built yet.
 
 ### 5.4 Standard filter
 
@@ -150,7 +155,9 @@ y  = m0·x + m1·v1 + m2·v2
 
 This one structure gives low-pass, high-pass, band-pass, notch, all-pass, peak and shelf, depending on `m0`–`m2`.
 
-**Capacity [E].** A peak filter takes 5 multiplies, assumed to be 6 cycles with overhead. That allows 341 per tile from 2,048 cycles, but at 4 coefficients each the coefficient RAM limits it to **256 per tile**. This limit only applies when several channels are interleaved. One long chain on one channel has to wait for the pipeline, so it may only manage about 100 filters per tile.
+**Capacity.** Measured with the prototype instruction set (`sim/tile_test.py`), a peak filter takes 10 instructions. That allows **204 filters per tile** from 2,048 cycles, if enough independent channels are interleaved to hide the 14-cycle pipeline delay.
+
+A chain of filters on one channel must wait for each result. It takes 43 cycles per filter, so one long chain is limited to **47 filters per tile**. The compiler should always interleave channels.
 
 ## 6. Audio fabric
 
@@ -158,10 +165,10 @@ This one structure gives low-pass, high-pass, band-pass, notch, all-pass, peak a
 
 All blocks exchange audio through one time-shared 36-bit bus with **512 slots per frame**. A slot has one source and any number of listeners. 512 slots still fit at 192 kHz, where a frame is 512 cycles.
 
-**Each trip over the bus adds one sample of delay.** This rule affects the compiler most:
+**Each tile adds two samples of delay** (one to process, one to cross the bus; confirmed by `sim/bus_tb.sv`). Input to output through one tile is two samples, about 42 µs at 48 kHz. This rule affects the compiler most:
 
 - Within a tile, blocks add no delay.
-- A design split across tiles gains one sample per crossing.
+- A design split across tiles gains two samples per crossing.
 - The compiler must add matching delay to parallel paths before they are mixed, for example the bands of a crossover. The app shows total latency per output.
 - Feedback loops that cross tiles are allowed only through an explicit delay block.
 
@@ -318,7 +325,22 @@ The same messages run over USB, SPI1 and the external SPI header.
 | Command line | Build, simulate, load and test without the GUI |
 | GUI | Signal-chain view, node graph, filter plots, live tuning, meters, measurement import |
 
-**Proposed languages:** Rust for the compiler, simulator and command line; a web-based GUI in Tauri. A small Python model is the golden reference for the first tile. HDL is SystemVerilog, limited to what Yosys supports, and tested with Verilator and cocotb.
+**Languages (decided 2026-12-22):**
+
+| Part | Language |
+|---|---|
+| Compiler, simulator, command line, GUI | **C#** on .NET 10, with Avalonia for the GUI |
+| Parallel version of the simulator, then the compiler if it is still useful | **Rust** |
+| Golden reference for the tile | Python |
+| STM32 firmware | C |
+| FPGA | SystemVerilog, limited to what Yosys supports |
+
+**How the Rust version works.** It starts alongside the C# one, partly as a way to learn Rust, so it must never hold the project up:
+
+- C# is the version that ships. Rust follows one small piece at a time, in the order below.
+- Both read the same project files and must pass the same bit-exact test vectors, generated by the Python model. A disagreement shows a bug in one of them.
+- Order: (1) fixed-point round and saturate, (2) one filter, (3) the tile instruction set, (4) a whole multi-tile design, (5) the compiler.
+- Decision point after step 4: compare speed. If C# cannot simulate large designs in real time and Rust can, the app calls the Rust simulator as a library. Otherwise Rust stays a learning project.
 
 Example project (illustrative syntax):
 
@@ -413,6 +435,5 @@ FPGA I/O estimate: audio 28, SDRAM 39, SPI and IRQ 10, flash 6, S/PDIF 5, clocks
 1. **Licences.** Suggested: CERN-OHL-S for hardware and HDL, GPLv3 for the app, and a permissive licence for blocks, as they end up inside users' projects.
 2. **Name.** Needs a trademark check.
 3. **S/PDIF receiver with sample rate converter.** Choose a part that is in production. The SRC4392 is a candidate; availability not checked.
-4. **Languages.** Are Rust and Tauri acceptable, or would you prefer something you already use?
-5. **I2S header.** The Streamer's open question about V1 2×5 cable compatibility affects this board too.
-6. **Clock direction.** The Streamer and this board can both drive MCLK. Agree the default 0 Ω links so only one does.
+4. **I2S header.** The Streamer's open question about V1 2×5 cable compatibility affects this board too.
+5. **Clock direction.** The Streamer and this board can both drive MCLK. Agree the default 0 Ω links so only one does.
