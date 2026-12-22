@@ -21,6 +21,7 @@ sh = Sheet(lib, 'Streamer-STM32MP257F', f'/{ROOT_UUID}/{SHEET_UUID}', 'OHDSP_PWR
 RAILS = ['GND', '+5V', 'VIN_DC', 'VDDCPU', 'VDDCORE', 'VDDGPU', 'VDDIO', '+1V8', 'VDD_DDR', 'VPP_DDR', 'VTT_DDR',
          'VREF_DDR', '+3V3', 'VDDA1V8_AON', 'VDD3V3_USB', 'VDD_SDCARD', 'VDDIO_SDCARD', 'VDD_EMMC', 'VDD_LDO6']
 sh.power_nets = set(RAILS)
+sh.rail_nets = {'5V_BUCK', '5V_EXT'}
 sh.global_nets = {'I2C7_SCL', 'I2C7_SDA', 'PMIC_INTn', 'WAKEUPn', 'NRST', 'PWR_ON', 'PWR_CPU_ON', 'NRSTC1MS'}
 
 V1 = 'OHDSP_V1_Symbols:'
@@ -46,14 +47,13 @@ def row(x0, y, step, items, fn):
 
 # ------------------------------------------------------------------ titles
 sh.text('OHDSP V10 STREAMER - POWER (based on ST MB1936 / STM32MP257F-EV1)', 20, 15, 3)
-sh.text('DC INPUT 7-18 V  ->  ST1S40 5.2 V / 3 A BUCK', 20, 28)
-sh.text('5 V SELECT (JP101: 1-2 = external 5 V, 2-3 = on-board buck)', 20, 112)
-sh.text('STPMIC25APQR PMIC', 185, 28)
-sh.text('BUCK OUTPUTS', 285, 28)
-sh.text('LDO OUTPUTS / DDR', 285, 165)
-sh.text('PMIC INPUT DECOUPLING (+5V, one 10uF per BUCKxIN pin)', 20, 160)
-sh.text('PMIC CONTROL', 20, 210)
-sh.text('POWER FLAGS (ERC)', 20, 255)
+sh.text('DC INPUT 7-18 V', 20, 28, near='J101')
+sh.text('ST1S40 5.2 V / 3 A BUCK', 20, 28, near='U102')
+sh.text('5 V SELECT (JP101: 1-2 = external 5 V, 2-3 = on-board buck)', 20, 112, near='JP101')
+sh.text('5 V INPUT (ALTERNATIVE)', 20, 112, near='J102')
+sh.text('STPMIC25APQR PMIC', 185, 28, near='U101')
+sh.text('PMIC INPUT DECOUPLING (+5V, one 10uF per BUCKxIN pin)', 20, 160, 1.5, near='JP101')
+sh.text('POWER BUTTON', 20, 210, near='SW101')
 
 # ------------------------------------------------------------------ DC input + 5 V buck
 SCREW = {'Footprint': V1FP + 'CONN-SCREW-2WAY-5mm-5.08mm', 'MPN': '2-way 5.08 mm screw terminal'}
@@ -138,7 +138,7 @@ res('R106', 315.48, 232, '0R', '0402', 'RC0402JR-070RL', '+5V', 'LDO78IN')
 res('R107', 330.72, 232, '0R', '0402', 'RC0402JR-070RL', '+3V3', 'LDO78IN', dnp=True)
 cap(f'C{cref}', 345.96, 232, '1uF', '0402', 'GRM155R61E105KA12', 'LDO78IN', 'GND', '25V'); cref += 1
 cap(f'C{cref}', 361.2, 232, '4.7uF', '0603', 'GRM188R61C475KE11', 'PMIC_VBUS', 'GND', '16V'); cref += 1
-sh.text('R106 fitted: LDO7/8 from +5V. Fit R107 instead to run LDO7/8 from +3V3.', 285, 252, 1.5)
+sh.text('R106 fitted: LDO7/8 from +5V. Fit R107 instead to run LDO7/8 from +3V3.', 285, 252, 1.5, near='U101')
 
 # ------------------------------------------------------------------ PMIC input decoupling
 dec = [('10uF', '0603', 'GRM188R61A106KE69', '10V')] * 7 + [('1uF', '0402', 'GRM155R61E105KA12', '25V')] * 2 + \

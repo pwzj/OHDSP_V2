@@ -1,13 +1,13 @@
 # Handoff – OHDSP V10 Streamer (STM32MP257F)
 
-This file lets a new session (or a person) pick up the Streamer board without the earlier chat history. Last updated 2026-12-12.
+This file lets a new session (or a person) pick up the Streamer board without the earlier chat history. Last updated 2026-12-22.
 
 ## 1. Where things are
 
 | What | Where |
 |---|---|
 | Repository | https://github.com/pwzj/OHDSP_V2.git (main checkout `F:\OHDSP-CLAUDE-DEV`, branch `main`) |
-| Working branch | `claude/stm32mp257f-spotify-streamer-ffe463` (worktree `F:\OHDSP-CLAUDE-DEV\.claude\worktrees\stm32mp257f-spotify-streamer-ffe463`) |
+| Working branch | `claude/streamer-schematics-cleanup-5aa80f` (worktree `F:\OHDSP-CLAUDE-DEV\.claude\worktrees\streamer-schematics-cleanup-5aa80f`) |
 | Board folder | `OHDSPV10/DEV-Streamer-STM32MP257F/` |
 | KiCad 10 project | `KiCad-Project/Streamer-STM32MP257F.kicad_pro` (root sheet plus 14 sub-sheets; the `.kicad_pcb` is still empty) |
 | Design decisions | `Design-Notes.md` (spec, I2S header, pin allocation, every sheet, power, libraries) |
@@ -20,8 +20,8 @@ This file lets a new session (or a person) pick up the Streamer board without th
 
 **Git state at handoff**
 
-- `main` = 83ed8b7 "Pre-PCB: schematics redrawn". It contains the owner's licence commit cedcbdb, and it is pushed.
-- The branch was fast-forwarded to `main` (so it has the licence files). It then got one commit, "Streamer: handoff notes, connector reference, check script", which adds this file, `CONNECTORS.md`, `tools/kicad-gen/check.sh` and `.gitignore` entries. That commit is pushed on the branch only; `main` does not have it until it is merged.
+- `main` was at cec2f74 "Adding a template project" before the clean-up. It has everything from the earlier branch `claude/stm32mp257f-spotify-streamer-ffe463`.
+- The working branch starts from cec2f74 and holds the 2026-12-22 schematic clean-up (all 14 sub-sheets redrawn in the V1 style, `neat.py` reworked, `lint.py` added). It was merged into local `main` by fast-forward on 2026-12-22; check `git status` for whether `main` has been pushed.
 
 **Working rules from the owner**
 
@@ -69,6 +69,8 @@ This file lets a new session (or a person) pick up the Streamer board without th
 
 - ERC on the whole project: 0 errors, 0 warnings.
 - `verify.py` on all 14 sheets: no split or merged nets.
+- `lint.py` on all 15 sheets: 0 overlaps.
+- The 2026-12-22 clean-up changed the drawing only: the netlist (569 nets, 552 parts, values, footprints, fields) is identical to the one before it.
 
 ## 4. Scripts – read before running anything
 
@@ -109,6 +111,7 @@ The sheet scripts are the specification of each sheet: they hold every part, val
 |---|---|
 | `schgen.py` | `Sheet` / `Lib` classes: symbol loading, parts, labels, power symbols, no-connects, writing `.kicad_sch` |
 | `neat.py` | `NeatSheet(Sheet)`, the layout pass all sheet scripts use: wired passive clusters, decoupling banks, fan-outs, collision checks, packing, paper size. `NEAT_DEBUG=1` prints route fallbacks |
+| `lint.py [-v] <sheet.kicad_sch> ...` | read-only legibility check: text over text, wires or bodies, sideways power symbols. It estimates text sizes, so look at a render too |
 | `sx.py` | S-expression parser and helpers |
 | `symgen.py` | symbol builder used by the library scripts |
 | `rootsheet.py` | helper that adds sheet symbols to the root (called by the sheet scripts) |
@@ -139,12 +142,20 @@ Run these in Git Bash, from the repo root.
    sh tools/kicad-gen/check.sh Power_3V3 "pwr3v3"
    ```
 
-   Expect `ERC messages: 0 Errors 0 Warnings 0` and `split {} merged {}`. A full regeneration of all sheets takes about 30 s.
+   Expect `ERC messages: 0 Errors 0 Warnings 0` and `split {} merged {}`. Then check for overlaps (expect `total 0`):
+
+   ```sh
+   python tools/kicad-gen/lint.py -v OHDSPV10/DEV-Streamer-STM32MP257F/KiCad-Project/*.kicad_sch
+   ```
+
+   A full regeneration of all sheets takes about 30 s.
 
 **Coding conventions in the sheet scripts**
 
 - Nets in `power_nets` become power symbols.
+- Nets in `rail_nets` are supplies local to one sheet (e.g. `PI_3V3`). They are laid out like power rails but drawn as net labels.
 - Nets in `global_nets` become global labels.
+- `sh.text(..., near="U801")` keeps a note or heading with that part.
 - `'NC'` becomes a no-connect.
 - Anything else becomes a local label, and only where the net leaves its cluster.
 - Passives are R, C, L, D, F and FB with 2 pins. They attach to the anchor IC or connector pin they serve.
@@ -164,7 +175,7 @@ Run these in Git Bash, from the repo root.
    - Either specify a 12 V adapter or use a 3 A-hold PTC and a larger diode.
 7. **BUCK7 (+3V3 on the PMIC)** now feeds only its own output parts, after the split to Power_3V3. Disable it in PMIC NVM, or move loads back to it.
 8. **Board area is tight** for 100 × 100 mm. See `Design-Notes.md` §6.
-9. **Cosmetic:** `neat.py` attaches notes to the nearest block, so some notes sit away from their subject (for example the Ethernet strap notes). Fix these by hand.
+9. **Cosmetic:** some symbols have pin names that overlap inside the body, where bottom or top pins meet side pins (U101, U201, U702). Fix these in the symbol libraries, not on the sheets.
 10. **Still unconfirmed for STM32MP25:** SAI internal sync (`SYNCIN`). The 0 Ω links make the board work without it.
 
 ## 6. Suggested next steps

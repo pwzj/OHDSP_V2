@@ -41,6 +41,7 @@ HDR = {
 mpu = set()
 for h in HDR.values():
     mpu |= {n for n, _ in h['mclk'] + h['bclk'] + h['lrclk'] if not n.startswith('MCLK_BUF')} | set(h['sd'])
+sh.rail_nets = {'SPDIF_VCC'}
 sh.global_nets = mpu | {'I2S_H1_RSTn', 'I2S_H2_RSTn', 'I2S_H3_RSTn', 'AUDIOCLK', 'MCLK_SEL', 'SPDIFRX_IN0',
                         'H3_BCLK', 'H3_LRCLK', 'H3_SD0', 'H3_SD2'}
 
@@ -79,9 +80,9 @@ cap('C905', 360, Y + 25, 'SPDIF_VCC', '100nF', C100N)
 res('R907', 375, Y + 25, 'SPDIF_OUT', 'SPDIFRX_IN0', '33R', R33)
 
 # ---------------- headers ----------------
-sh.text('I2S headers (V2 2x8): odd pins GND; 2 MCLK, 4 LRCLK, 6 BCLK, 8-14 SD0-SD3, 16 /RST (open-drain, 10K pull-up).', 20, 102, 1.5)
-sh.text('Clock nets: each possible source joins a junction through its own 0R (fitted = solid, DNP = crossed); 33R to the header.', 20, 105.5, 1.5)
-sh.text('H3: SD0/SD1 = out (I2S3_SDO / I2S1_SDO), SD2/SD3 = in (I2S3_SDI / I2S1_SDI); I2S1 is a slave on H3 BCLK/LRCLK.', 20, 109, 1.5)
+sh.text('I2S headers (V2 2x8): odd pins GND; 2 MCLK, 4 LRCLK, 6 BCLK, 8-14 SD0-SD3, 16 /RST (open-drain, 10K pull-up).', 20, 102, 1.5, near='J901')
+sh.text('Clock nets: each possible source joins a junction through its own 0R (fitted = solid, DNP = crossed); 33R to the header.', 20, 105.5, 1.5, near='J901')
+sh.text('H3: SD0/SD1 = out (I2S3_SDO / I2S1_SDO), SD2/SD3 = in (I2S3_SDI / I2S1_SDI); I2S1 is a slave on H3 BCLK/LRCLK.', 20, 109, 1.5, near='J903')
 ref = 910
 for h, d in HDR.items():
     X0 = 25 + (h - 1) * 130

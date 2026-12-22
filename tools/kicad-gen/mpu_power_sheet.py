@@ -50,7 +50,6 @@ def res(ref, x, y, a, b, val='0R', size='0402', mpn='RC0402JR-070RL', dnp=False)
             fields={'Footprint': 'OHDSP-Passives:' + FP[('R', size)], 'MPN': mpn})
 
 sh.text('OHDSP V10 STREAMER - STM32MP257F POWER (U1 unit 7; rails and decoupling as ST MB1936 Power_MPU)', 20, 15, 3)
-sh.text('Supply balls', 40, 30)
 sh.part('OHDSP_IC_MCUs:STM32MP257FAI3', 'U1', 76.2, 50.8, MPU, unit=7, bus=True, side_labels=True,
         value='STM32MP257FAI3', fields={'Footprint': 'OHDSP-ICs-Semis:TFBGA436_STM'})
 
@@ -60,16 +59,15 @@ C100N = ('100nF', '0201', 'GRM033R61A104KE15', '10V')
 groups = [('VDDCPU', [C1U] * 7), ('VDDCORE', [C1U] * 6 + [C100N] * 3), ('VDDGPU', [C1U] * 6),
           ('VDDIO', [C1U] * 5 + [C100N] * 2), ('VDD_DDR', [C1U] * 8), ('+1V8', [C100N] * 8),
           ('VDDA1V8_AON', [C100N]), ('VDDIO_SDCARD', [C100N])]
-sh.text('DECOUPLING - place each cap at its ball on the underside of U1 (EV1 values)', 190, 30)
+sh.text('DECOUPLING - place each cap at its ball on the underside of U1 (EV1 values)', 190, 30, 1.5, near='U1')
 ref = 401
 for row, (net, parts) in enumerate(groups):
-    sh.text(net, 190, 42 + row * 19, 1.5)
     for i, p in enumerate(parts):
         cap(f'C{ref}', 215 + i * 15.24, 45 + row * 19, net, *p); ref += 1
 
 # ---- auxiliary supplies (EV1: 0 R links so each analog/PHY supply can be isolated or filtered)
 y0 = 203
-sh.text('AUXILIARY SUPPLIES (0R links as EV1)', 190, y0 - 10)
+sh.text('AUXILIARY SUPPLIES (0R links as EV1)', 190, y0 - 10, 1.5, near='U1')
 res('R401', 195, y0, '+1V8', 'MPU_VDDA18ADC')
 cap(f'C{ref}', 210, y0, 'MPU_VDDA18ADC', '2.2uF', '0201', 'GRM033R61A225KE47', '10V'); ref += 1
 cap(f'C{ref}', 222, y0, 'MPU_VDDA18ADC', *C100N); ref += 1
@@ -82,11 +80,11 @@ res('R404', 318, y0, 'VDDCORE', 'MPU_VDDCOMBOPHY', size='0603', mpn='RC0603JR-07
 for i in range(3):
     cap(f'C{ref}', 333 + i * 12, y0, 'MPU_VDDCOMBOPHY', *C100N); ref += 1
 cap(f'C{ref}', 380, y0, 'MPU_V08CAP', '4.7uF', '0201', 'GRM035R60J475ME15'); ref += 1
-sh.text('V08CAP: internal 0.8 V regulator cap, no other load', 365, y0 + 12, 1.27)
+sh.text('V08CAP: internal 0.8 V regulator cap, no other load', 365, y0 + 12, 1.5, near='U1')
 
 # ---- VBAT: diode-OR of VDDIO and an optional backup cell (EV1 D6 / CN12)
 y1 = 243
-sh.text('VBAT (RTC/backup domain): VDDIO or optional coin cell / supercap on J401 (DNP)', 190, y1 - 10)
+sh.text('VBAT (RTC/backup domain): VDDIO or optional coin cell / supercap on J401 (DNP)', 190, y1 - 10, 1.5, near='D401')
 res('R405', 195, y1, 'VDDIO', 'VBAT_MAIN')
 sh.part('OHDSP_Discretes:BAT54C', 'D401', 225, y1, {1: 'VBAT_MAIN', 2: 'VBAT_CELL', 3: 'VBAT'},
         value='BAT54CFILM', fields={'MPN': 'BAT54CFILM'})

@@ -24,6 +24,7 @@ sh.power_nets = {'GND', '+3V3_AUX'}
 MPU_NETS = ['ETH1_TX_CTL', 'ETH1_GTX_CLK', 'ETH1_TXD0', 'ETH1_TXD1', 'ETH1_TXD2', 'ETH1_TXD3', 'ETH1_RX_CTL',
             'ETH1_RX_CLK', 'ETH1_RXD0', 'ETH1_RXD1', 'ETH1_RXD2', 'ETH1_RXD3', 'ETH1_CLK125', 'ETH1_CLK',
             'ETH1_MDC', 'ETH1_MDIO', 'ETH1_PHY_INTn', 'ETH1_PHY_RSTn']
+sh.rail_nets = {'ETH_DVDD33', 'ETH_AVDD33', 'ETH_1V0', 'ETH_AVDD10', 'ETH_DVDD10'}
 sh.global_nets = set(MPU_NETS)
 V1 = 'OHDSP_V1_Symbols:'
 FP = {'R0201': 'OHDSP-Passives:R_0201_0603Metric', 'R0402': 'OHDSP-Passives:R_0402_1005Metric',
@@ -58,7 +59,7 @@ sh.part('OHDSP_IC_Interface:RTL8211F-CG', 'U801', PX, PY, PHY, value='RTL8211F-C
         fields={'MPN': 'RTL8211F-CG (Realtek)'})
 
 # ---- RGMII series resistors (22R at the source end, as EV1)
-sh.text('RGMII: 22R series at each source (TX at the MPU end, RX/CLK125 at the PHY end). Route as 50 ohm, length-matched.', 20, 26, 1.5)
+sh.text('RGMII: 22R series at each source (TX at the MPU end, RX/CLK125 at the PHY end). Route as 50 ohm, length-matched.', 20, 26, 1.5, near='U801')
 TX = [('R801', 'ETH1_GTX_CLK', 'PHY_TXC'), ('R802', 'ETH1_TX_CTL', 'PHY_TXCTL'), ('R803', 'ETH1_TXD0', 'PHY_TXD0'),
       ('R804', 'ETH1_TXD1', 'PHY_TXD1'), ('R805', 'ETH1_TXD2', 'PHY_TXD2'), ('R806', 'ETH1_TXD3', 'PHY_TXD3')]
 RX = [('R807', 'ETH1_RX_CLK', 'PHY_RXC'), ('R808', 'ETH1_RX_CTL', 'PHY_RXCTL'), ('R809', 'ETH1_RXD0', 'PHY_RXD0'),
@@ -67,18 +68,18 @@ for i, (r, a, b) in enumerate(TX + RX):
     res(r, 25 + i * 16, 55, a, b, '22R', R22, size='0201')
 res('R813', 25, 110, 'PHY_CLKOUT', 'PHY_CLK125', '22R', R22, size='0201')
 res('R814', 41, 110, 'PHY_CLK125', 'ETH1_CLK125', '0R', R0)
-sh.text('CLKOUT 125 MHz -> ETH1_CLK125 (PH9).', 20, 132, 1.25)
+sh.text('CLKOUT 125 MHz -> ETH1_CLK125 (PH9).', 20, 132, 1.5, near='U801')
 
 # ---- MDIO / interrupt / reset
 res('R815', 80, 110, 'ETH1_MDC', 'ETH_DVDD33', '1K5', R1K5)
 res('R816', 96, 110, 'ETH1_MDIO', 'ETH_DVDD33', '1K5', R1K5)
 res('R817', 112, 110, 'ETH1_PHY_INTn', 'ETH_DVDD33', '1K5', R1K5)
 res('R818', 128, 110, 'ETH1_PHY_RSTn', 'ETH_DVDD33', '10K', 'RC0402FR-0710KL')
-sh.text('PHYRSTB from PJ9 (hold low >= 10 ms after power-up; Linux reset-gpios).', 80, 132, 1.25)
+sh.text('PHYRSTB from PJ9 (hold low >= 10 ms after power-up; Linux reset-gpios).', 80, 132, 1.5, near='U801')
 
 # ---- 25 MHz reference: crystal fitted, MPU ETH1_CLK option
 XX, XY = 45, 170
-sh.text('25 MHz: crystal fitted (R819/R820). Option: fit R821 and omit X801/R819/R820 to clock the PHY from ETH1_CLK (PF3).', 20, XY - 20, 1.25)
+sh.text('25 MHz: crystal fitted (R819/R820). Option: fit R821 and omit X801/R819/R820 to clock the PHY from ETH1_CLK (PF3).', 20, XY - 20, 1.5, near='X801')
 sh.part('OHDSP_Discretes:Crystal_GND24', 'X801', XX, XY + 10, {1: 'XTAL_A', 3: 'XTAL_B', 2: 'GND', 4: 'GND'},
         value='25MHz', fields={'MPN': 'NX3225GA-25MHZ-EXS00A-CG06750 (NDK)'})
 cap('C801', XX - 25, XY + 30, 'XTAL_A', '10pF', C10P, volt='50V')
@@ -90,8 +91,8 @@ res('R822', XX + 50, XY + 60, 'PHY_RSET', 'GND', '2K49 1%', 'RC0402FR-072K49L')
 
 # ---- config straps (on the MPU-side RX nets, as EV1): PHYAD=001, PLL on, TX/RX delay enabled
 SX, SY = 25, 290
-sh.text('Straps: PHYAD[2:0] = 001 (RXD3 up, RXC/RXCTL down), PLLOFF = 0 (RXD2 down), TXDLY = RXDLY = 1 (RXD1/RXD0 up).', SX, SY - 25, 1.5)
-sh.text('Fit one of each up/down pair. Linux phy-mode "rgmii-id" overrides the delay straps anyway.', SX, SY - 21.5, 1.5)
+sh.text('Straps: PHYAD[2:0] = 001 (RXD3 up, RXC/RXCTL down), PLLOFF = 0 (RXD2 down), TXDLY = RXDLY = 1 (RXD1/RXD0 up).', SX, SY - 25, 1.5, near='U801')
+sh.text('Fit one of each up/down pair. Linux phy-mode "rgmii-id" overrides the delay straps anyway.', SX, SY - 21.5, 1.5, near='U801')
 STRAP = [('ETH1_RXD3', True), ('ETH1_RX_CLK', False), ('ETH1_RX_CTL', False), ('ETH1_RXD2', False),
          ('ETH1_RXD1', True), ('ETH1_RXD0', True)]
 n = 823
@@ -101,7 +102,7 @@ for i, (net, up) in enumerate(STRAP):
 # n == 835
 # LED / LDO straps + LEDs (EV1: LED0 pull-up, LED1 pull-down, LED2 pull-down + green LED)
 LX, LY = 270, 290
-sh.text('LED0/LED1 set CFG_LDO (3.3 V RGMII I/O, as EV1); LED polarity follows the strap.', LX, LY - 25, 1.5)
+sh.text('LED0/LED1 set CFG_LDO (3.3 V RGMII I/O, as EV1); LED polarity follows the strap.', LX, LY - 25, 1.5, near='U801')
 res('R835', LX, LY, 'PHY_LED0', 'ETH_DVDD33', '4K7', R4K7)
 res('R836', LX + 16, LY, 'PHY_LED1', 'GND', '4K7', R4K7)
 res('R837', LX + 32, LY, 'PHY_LED2', 'GND', '4K7', R4K7)
@@ -122,7 +123,7 @@ sh.text('MDI: 100 ohm differential pairs, keep the PHY close to the jack.', JX -
 
 # ---- PHY supplies (EV1: ferrites from 3V3, internal switching regulator for 1.0 V)
 YY = 360
-sh.text('Supplies: +3V3_AUX (dedicated buck) via ferrites; 1.0 V from the PHY switching regulator (REG_OUT -> 4.7 uH), 0R to AVDD10 / DVDD10.', 20, YY - 22, 1.5)
+sh.text('Supplies: +3V3_AUX (dedicated buck) via ferrites; 1.0 V from the PHY switching regulator (REG_OUT -> 4.7 uH), 0R to AVDD10 / DVDD10.', 20, YY - 22, 1.5, near='U801')
 FB = 'OHDSP-Passives:L_0603_1608Metric'
 ind('L801', 25, YY, '+3V3_AUX', 'ETH_DVDD33', '100R@100MHz', FB, 'BLM18EG101TN1D (Murata)')
 ind('L802', 45, YY, '+3V3_AUX', 'ETH_AVDD33', '100R@100MHz', FB, 'BLM18EG101TN1D (Murata)')

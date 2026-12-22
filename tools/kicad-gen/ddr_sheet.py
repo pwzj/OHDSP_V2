@@ -71,10 +71,10 @@ def res(ref, x, y, val, size, mpn, a, b):
 sh.text('OHDSP V10 STREAMER - DDR4 (1 x MT40A1G16, 16-bit, byte lanes 0/1; mapping from ST MB1936 U29)', 20, 15, 3)
 sh.text('STM32MP257F DDR PHY (U1 unit 6)', 35, 35)
 sh.text('DDR4 SDRAM 2 GB x16', 165, 35)
-sh.text('ADDRESS / COMMAND TERMINATION TO VTT (56R, as EV1)', 260, 35)
-sh.text('ZQ / RESET / CLOCK / VREF', 260, 128)
-sh.text('DECOUPLING (place at DDR4 balls)', 35, 192)
-sh.text('Lanes 2/3 (DQ16-31, DQM2/3, DQS2/3) left unconnected for 16-bit mode - confirm against ST DDR guidelines.', 35, 185, 1.5)
+sh.text('Address / command termination to VTT: 56R, as EV1.', 260, 35, 1.5, near='U1')
+sh.text('MPU VREF TEST POINT', 260, 128, near='TP201')
+sh.text('Decoupling: place at the DDR4 balls.', 35, 192, 1.5, near='U201')
+sh.text('Lanes 2/3 (DQ16-31, DQM2/3, DQS2/3) left unconnected for 16-bit mode - confirm against ST DDR guidelines.', 35, 185, 1.5, near='U1')
 
 sh.part('OHDSP_IC_MCUs:STM32MP257FAI3', 'U1', 45.72, 50.8, MPU, unit=6, value='STM32MP257FAI3',
         fields={'Footprint': 'OHDSP-ICs-Semis:TFBGA436_STM'})

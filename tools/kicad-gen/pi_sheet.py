@@ -20,6 +20,7 @@ lib = Lib({'OHDSP_V1_Symbols': LIBS + 'OHDSP_V1_Converted/OHDSP_V1_Symbols.kicad
 sh = Sheet(lib, 'Streamer-STM32MP257F', f'/{ROOT_UUID}/{SHEET_UUID}', 'OHDSP_PWR_V10')
 sh.power_nets = {'GND', '+5V', '+3V3_AUX'}
 PI = sorted(n for n, _ in ALLOC.values() if n.startswith('PI_'))
+sh.rail_nets = {'PI_5V', 'PI_3V3'}
 sh.global_nets = set(PI) | {'H3_BCLK', 'H3_LRCLK', 'H3_SD0', 'H3_SD2'}
 V1 = 'OHDSP_V1_Symbols:'
 FP = {'R0402': 'OHDSP-Passives:R_0402_1005Metric', 'R0805': 'OHDSP-Passives:R_0805_2012Metric',

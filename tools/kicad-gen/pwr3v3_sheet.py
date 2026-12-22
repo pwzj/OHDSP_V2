@@ -42,7 +42,7 @@ sh.text('Input: VIN_DC (R13x1 fitted). If the board runs from 5 V only (JP101 = 
 def buck(n, y, out, en_note):
     """n = 1 or 2 -> refs U130n, R13n1.., C13n1.. ; out = output rail."""
     p = f'B{n}_'
-    sh.text(f'U130{n}: {out}   ({en_note})', 20, y - 12, 2)
+    sh.text(f'U130{n}: {out}   ({en_note})', 20, y - 12, 2, near=f'U130{n}')
     res(f'R13{n}1', 25, y + 5, '0R', '0805', 'RC0805JR-070RL', 'VIN_DC', p + 'VIN')
     res(f'R13{n}2', 40, y + 5, '0R', '0805', 'RC0805JR-070RL', '+5V', p + 'VIN', dnp=True)
     cap(f'C13{n}1', 55, y + 5, '10uF', '0805', 'CC0805KRX5R8BB106', p + 'VIN', '25V')
@@ -69,8 +69,8 @@ en = buck(1, Y1, '+3V3_M2', 'EN = M2_PWR_EN, PH3; 100K pull-down = off at reset'
 res('R1305', 300, Y1 + 5, '1K', '0402', 'RC0402FR-071KL', 'M2_PWR_EN', en)
 res('R1306', 315, Y1 + 5, '100K', '0402', 'RC0402FR-07100KL', en, 'GND')
 res('R1307', 330, Y1 + 5, '0R', '0402', 'RC0402JR-070RL', 'VDDIO', en, dnp=True)
-sh.text('Fit R1307 (and omit R1305) to power the card whenever VDDIO is up.', 295, Y1 + 25, 1.25)
-sh.text('Linux: regulator-fixed on PH3 (startup delay ~5 ms), used as the M.2 slot vpcie3v3 supply.', 295, Y1 + 28.5, 1.25)
+sh.text('Fit R1307 (and omit R1305) to power the card whenever VDDIO is up.', 295, Y1 + 25, 1.5, near='U1301')
+sh.text('Linux: regulator-fixed on PH3 (startup delay ~5 ms), used as the M.2 slot vpcie3v3 supply.', 295, Y1 + 28.5, 1.5, near='U1301')
 
 # ---- U1302: aux rail, follows VDDIO (sequenced after the MPU I/O supply, off with it)
 Y2 = 150
@@ -78,7 +78,7 @@ en = buck(2, Y2, '+3V3_AUX', 'EN follows VDDIO: on after the PMIC brings up MPU 
 res('R1308', 300, Y2 + 5, '10K', '0402', 'RC0402FR-0710KL', 'VDDIO', en)
 cap('C1308', 315, Y2 + 5, '100nF', '0402', 'CC0402KRX7R7BB104', en, '50V')
 res('R1309', 330, Y2 + 5, '100K', '0402', 'RC0402FR-07100KL', en, 'GND')
-sh.text('Ties the aux loads (Ethernet PHY, audio clocks, Pi HATs) to the MPU I/O domain: no back-powering of MPU pins.', 295, Y2 + 25, 1.25)
+sh.text('Ties the aux loads (Ethernet PHY, audio clocks, Pi HATs) to the MPU I/O domain: no back-powering of MPU pins.', 295, Y2 + 25, 1.5, near='U1302')
 
 # ---- budget note
 sh.text('BUDGET (VIN_DC): 5 V buck <= 15 W (PMIC rails, USB-A 0.5 A, Pi 5 V pins) + 3V3_M2 <= 6.6 W + 3V3_AUX <= 4 W typ.', 20, 215, 1.5)

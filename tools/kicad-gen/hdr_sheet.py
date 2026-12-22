@@ -46,7 +46,7 @@ for i, (j, p) in enumerate(SPI):
     sh.part(V1 + 'R', f'R{r}', x + 30, y - 15, {1: f'{p}_MISO', 2: f'{j}_MISO'}, value='33R',
             fields={'Footprint': R0402}); r += 1
     sh.part(V1 + 'R', f'R{r}', x + 45, y - 15, {1: 'VDDIO', 2: rst}, value='10K', fields={'Footprint': R0402}); r += 1
-    sh.text(f'{j}: {p}, RST={RST[j]}', x - 15, y - 25, 1.5)
+    sh.text(f'{j}: {p}, RST={RST[j]}', x - 15, y - 25, 2, near=j)
 
 for i, (j, p) in enumerate(I2C):
     x, y = 50 + i * 90, 150
@@ -57,10 +57,10 @@ for i, (j, p) in enumerate(I2C):
     sh.part(V1 + 'R', f'R{r}', x + 30, y - 15, {1: 'VDDIO', 2: f'{p}_SDA'}, value='2K2', fields={'Footprint': R0402}); r += 1
     sh.part(V1 + 'R', f'R{r}', x + 45, y - 15, {1: 'VDDIO', 2: f'{p}_SCL'}, value='2K2', fields={'Footprint': R0402}); r += 1
     sh.part(V1 + 'R', f'R{r}', x + 60, y - 15, {1: 'VDDIO', 2: rst}, value='10K', fields={'Footprint': R0402}); r += 1
-    sh.text(f'{j}: {p}, RST={RST[j]}', x - 15, y - 25, 1.5)
+    sh.text(f'{j}: {p}, RST={RST[j]}', x - 15, y - 25, 2, near=j)
 
 sh.part(V1 + 'R', f'R{r}', 50, 215, {1: 'VDDIO', 2: MUTE}, value='10K', fields={'Footprint': R0402})
-sh.text('CTRL_MUTE pull-up (muted until Linux drives PI0)', 60, 215, 1.5)
+sh.text('CTRL_MUTE pull-up (muted until Linux drives PI0)', 60, 215, 1.5, near='J301')
 
 # global labels for nets that leave this sheet (to MPU)
 sh.write(PRJ + 'Headers.kicad_sch', FILE_UUID)

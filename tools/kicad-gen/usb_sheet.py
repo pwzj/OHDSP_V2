@@ -20,6 +20,7 @@ lib = Lib({'OHDSP_V1_Symbols': LIBS + 'OHDSP_V1_Converted/OHDSP_V1_Symbols.kicad
            'OHDSP_Connectors': LIBS + 'OHDSP_Connectors/OHDSP_Connectors.kicad_sym'})
 sh = Sheet(lib, 'Streamer-STM32MP257F', f'/{ROOT_UUID}/{SHEET_UUID}', 'OHDSP_PWR_V10')
 sh.power_nets = {'GND', '+5V', 'VDDIO'}
+sh.rail_nets = {'USBH_VBUS', 'USBC_VBUS'}
 sh.global_nets = {'USBH_DP', 'USBH_DM', 'USB3DR_DP', 'USB3DR_DM', 'UCPD1_CC1', 'UCPD1_CC2', 'USB_VBUS_SENSE',
                   'USBH_PWR_EN', 'USBH_OCn', 'LED_STATUS', 'LED_USER', 'USER_BTNn'}
 V1 = 'OHDSP_V1_Symbols:'

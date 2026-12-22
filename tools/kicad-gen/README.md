@@ -2,7 +2,7 @@
 
 > **WARNING: most scripts here overwrite files.** Every `*_sheet.py` rewrites its whole `.kicad_sch`. `rootlayout.py`, `buildlibs.py` and `stocklibs.py` rewrite the root sheet or libraries. Once a sheet has been edited by hand in KiCad, do not run its generator again. To make that impossible, delete or move this folder; git history keeps it. The full destructive / safe list is in `OHDSPV10/DEV-Streamer-STM32MP257F/HANDOFF.md` §4.
 >
-> Safe (they write nothing in the project): `schgen.py`, `neat.py`, `sx.py`, `symgen.py`, `rootsheet.py`, `gpio_alloc.py`, `verify.py`, `check.sh`.
+> Safe (they write nothing in the project): `schgen.py`, `neat.py`, `sx.py`, `symgen.py`, `rootsheet.py`, `gpio_alloc.py`, `verify.py`, `check.sh`, `lint.py`.
 
 Scripts used to build the V10 libraries and the Streamer Power sheet. Run them with Python 3 and KiCad 10's `kicad-cli`.
 
@@ -27,6 +27,8 @@ Scripts used to build the V10 libraries and the Streamer Power sheet. Run them w
   - adds a net label only where a net leaves its cluster (another cluster or another sheet);
   - collision-checks every placement against the bounding boxes of everything already drawn, then packs the blocks bottom-left on the smallest paper size that fits (A3 upwards). Notes travel with the nearest block.
   `kicad-sch-api` and `kicad-skip` were tried for this. Both parse the sheets, but neither places parts or routes around obstacles, so the layout is done here.
+- `neat.py` rules since 2026-12-22, modelled on the V1 CoreOne sheets: GND pins join on one bus with one symbol, rails always point up and GND down, pull-ups and pull-downs hang as a comb from a shared bus, and series resistors sit in line with the value in the body. `rail_nets` marks sheet-local supplies, and `sh.text(..., near=ref)` ties a note to a part.
+- `lint.py [-v] <sheet.kicad_sch> ...` (added 2026-12-22) reports text over text, wires or bodies, and sideways power symbols. Read-only. Expect `total 0`.
 - `schgen.py` `bus=True` only joins unbroken runs of same-rail pins (fixed 2026-12-11: earlier versions could bus past a pin of another rail and short it).
 - `verify.py power_expected.json` checks a netlist exported to `pwr.net` (`kicad-cli sch export netlist --format kicadsexpr`) against the generator's intended connections.
 - `check.sh <SheetName> "<expected prefixes>"` (added 2026-12-12) runs ERC on the whole project, exports the netlist, runs `verify.py` for each prefix, and renders the sheet to PNG. It writes only git-ignored scratch files in this folder. Example: `sh tools/kicad-gen/check.sh Audio "audio"`.

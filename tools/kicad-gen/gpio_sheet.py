@@ -38,7 +38,7 @@ assert not missing, missing
 
 sh.text('Bank voltages: VDD/VDDIO3/VDDIO4 = 3.3 V (ports A-D, F-K, Z); VDDIO1 = VDDIO_SDCARD (SDMMC1, 3.3/1.8 V); '
         'VDDIO2 = 1.8 V (port E SDMMC2 eMMC).', 20, 150, 1.5)
-sh.text('Free for later use: see Design-Notes section 4 (59 GPIO incl. all of PZ).', 20, 155, 1.5)
+sh.text('Free for later use: see Design-Notes section 4 (24 GPIO).', 20, 155, 1.5)
 
 sh.write(PRJ + 'MPU_GPIO.kicad_sch', FILE_UUID)
 json.dump({f'{a}.{b}': n for (a, b), n in sh.expected.items() if n != 'NC'}, open(HERE + '/gpio_expected.json', 'w'), indent=0)

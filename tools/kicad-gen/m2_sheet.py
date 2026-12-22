@@ -22,6 +22,7 @@ lib = Lib({'OHDSP_V1_Symbols': LIBS + 'OHDSP_V1_Converted/OHDSP_V1_Symbols.kicad
            'OHDSP_IC_MCUs': LIBS + 'OHDSP_IC_MCUs/OHDSP_IC_MCUs.kicad_sym'})
 sh = Sheet(lib, 'Streamer-STM32MP257F', f'/{ROOT_UUID}/{SHEET_UUID}', 'OHDSP_PWR_V10')
 sh.power_nets = {'GND', '+3V3_AUX', '+3V3_M2'}
+sh.rail_nets = {'CLK_VDD'}
 sh.global_nets = {'USBH_DP', 'USBH_DM', 'USB3DR_DP', 'USB3DR_DM', 'UCPD1_CC1', 'UCPD1_CC2',
                   'PCIE_CLKREQn', 'PCIE_PERSTn', 'PCIE_WAKEn', 'M2_W_DISABLE1n', 'M2_W_DISABLE2n',
                   'M2_UART_TX', 'M2_UART_RX', 'M2_UART_RTS', 'M2_UART_CTS'}
@@ -56,7 +57,7 @@ sh.text('PHY bias resistors (EV1 R285/R274/R287): place next to the balls.', 140
 sh.text('USB3DR runs USB2-only (peripheral port) so the COMBOPHY is free for PCIe.', 140, 104, 1.5)
 cap('C701', 150, 75, 'COMBO_TXP', '100nF', C100N0201, 'PCIE_TXP', '0201')
 cap('C702', 163, 75, 'COMBO_TXN', '100nF', C100N0201, 'PCIE_TXN', '0201')
-sh.text('Host TX AC caps (EV1 C97/C98). RX caps are on the card.', 140, 108, 1.5)
+sh.text('Host TX AC caps (EV1 C97/C98). RX caps are on the card.', 140, 108, 1.5, near='U1')
 
 # ---- 100 MHz HCSL refclk (EV1 U33 + 0R options)
 X, Y = 30, 150
@@ -110,7 +111,7 @@ res('R722', X + 85, Y + 20, 'M2_SUSCLK', 'GND', '10K', R10K, dnp=True)
 sh.text('SUSCLK 32 kHz optional (R722 DNP placeholder).', X + 50, Y + 33, 1.25)
 # BT UART with 0R straight / crossover option (module-referenced pin names)
 UX, UY = X - 90, Y + 25
-sh.text('UART: fitted = card UART_TXD -> MPU RX. Swap to R727-R730 if the card names pins host-side.', UX, UY + 62, 1.5)
+sh.text('UART: fitted = card UART_TXD -> MPU RX. Swap to R727-R730 if the card names pins host-side.', UX, UY + 62, 1.5, near='J701')
 res('R723', UX, UY + 5, 'M2_UART_TXD', 'M2_UART_RX', '0R', R0)
 res('R724', UX + 13, UY + 5, 'M2_UART_RXD', 'M2_UART_TX', '0R', R0)
 res('R725', UX + 26, UY + 5, 'M2_UART_CTS_P', 'M2_UART_RTS', '0R', R0)

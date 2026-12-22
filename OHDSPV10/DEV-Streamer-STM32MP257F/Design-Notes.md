@@ -453,7 +453,7 @@ PMIC BUCK7 (+3V3) and the 5 V buck are shared with the MPU and PMIC. The Wi-Fi c
 
 ## 5b. Schematic drawing style (2026-12-12)
 
-The generated sheets are drawn by `tools/kicad-gen/neat.py`. Passives sit next to the pins they serve and are joined by real wires. Net labels appear only where a net leaves its cluster or the sheet. Paper sizes: Power and Ethernet A1; DDR and MPU_Power A2; all others A3. Regenerating a sheet overwrites hand edits.
+The generated sheets are drawn by `tools/kicad-gen/neat.py`. Passives sit next to the pins they serve and are joined by real wires. Net labels appear only where a net leaves its cluster or the sheet. GND pins share one bus and one symbol, rails point up and GND points down, as on the V1 CoreOne sheets. Paper sizes: Power, MPU_Power and Ethernet A2; all others A3. Regenerating a sheet overwrites hand edits.
 
 ## 6. Layout notes for 100 × 100 mm
 
