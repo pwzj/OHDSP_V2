@@ -380,7 +380,7 @@ This is EV1's `Ethernet1` circuit, taken from the PCB pad nets because the schem
 - **USB-A host (J1001):** USBH_HS through a TPS2051C 0.5 A switch.
   - EN on USBH_PWR_EN (PJ3) with a 100 k pull-down; /FLT on USBH_OCn (PJ4) with a 10 k pull-up.
   - 100 µF + 100 nF on VBUS, USBLC6-2SC6 ESD.
-- **USB-C device (J1002, GCT USB4105):** USB3DR, USB 2.0 lines only.
+- **USB-C device (J1002, GCT USB4110):** USB3DR, USB 2.0 lines only.
   - 5.1 kΩ Rd on CC1/CC2. 0 Ω links to the MPU's UCPD1_CC pins are DNP.
   - VBUS is sensed through 56 k / 100 k on USB_VBUS_SENSE (PF10). It does **not** power the board.
   - USBLC6-2SC6 ESD.
@@ -478,7 +478,7 @@ All parts used by this project now come from `kicad-libs-v10`. The project's lib
 | `OHDSP_Connectors/OHDSP_Connectors.kicad_sym` | **New:** Micro_SD_Card_Det_Hirose_DM3AT, Bus_M.2_Socket_E, USB_A, USB_C_Receptacle_USB2.0_16P (KiCad stock, flattened); RJ45_Magjack_48F-01GYDXNL (generated). |
 | `OHDSP_Discretes/OHDSP_Discretes.kicad_sym` | **New:** BAT54C (SOT-23-3), SW_DIP_x04, TPD4E05U06DQA, USBLC6-2SC6, TPS2051CDBV, Crystal_GND24 (all KiCad stock). Rebuilt by `tools/kicad-gen/stocklibs.py`. |
 | `OHDSP_IC_MCUs/OHDSP_IC_MCUs.kicad_sym` | STM32MP257FAI3 (yours; review below). |
-| `Footprints/OHDSP-Electromech.pretty` | **New:** connectors and switches copied from KiCad 10 stock (2×5 1.27 mm SMD header, 4-way DIP switch, Hirose DM3AT microSD, Würth USB-A, GCT USB4105 USB-C) plus the 48F-01GYDXNL magjack extracted from EV1. |
+| `Footprints/OHDSP-Electromech.pretty` | **New:** connectors and switches copied from KiCad 10 stock (2×5 1.27 mm SMD header, 4-way DIP switch, Hirose DM3AT microSD, Würth USB-A, GCT USB4110 and USB4105 USB-C) plus the 48F-01GYDXNL magjack extracted from EV1. |
 | `Footprints/OHDSP-V1-Footprints.pretty` | All 192 V1 footprints converted with `kicad-cli fp upgrade`. |
 | `Footprints/OHDSP-ICs-Semis.pretty` | TFBGA436 (yours), plus **ST_VQFN-56-1EP_6.5x6.5mm_P0.4mm** (STPMIC25) and **ST_VFQFPN-8-1EP_4x4mm_P0.8mm** (ST1S40), both extracted from ST's EV1 production PCB, plus **Micron_FBGA-96_7.5x13mm_P0.8mm** (DDR4, from EV1 U29), **Microchip_DSC557_QFN-14_3.2x2.5mm** (from EV1 U33), **Realtek_QFN-40-1EP_5x5mm_P0.4mm** (from EV1 U39), and the KiCad stock LFBGA-153 (eMMC), USON-10 (TPD4E05U06), SOT-23-3/5/6. The extracted footprints now have F.CrtYd courtyards. |
 | `Footprints/OHDSP-Passives.pretty` | 0201–1206 R/C, Kemet B tantalum, 8 × 10.5 electrolytic, 1812 fuse and 0603 LED copied from KiCad 10 stock; Murata DFE201610E / DFE252012F and Würth WE-LQS 5040 inductors extracted from EV1. |

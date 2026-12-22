@@ -368,7 +368,7 @@
 			(pin_names
 				(offset 1.016)
 			)
-			(property "MPN" "USB4105-GF-A (GCT)"
+			(property "MPN" "USB4110-GF-A (GCT)"
 				(at 0 0 0)
 				(hide yes)
 				(effects
@@ -402,7 +402,7 @@
 					)
 				)
 			)
-			(property "Footprint" "OHDSP-Electromech:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal"
+			(property "Footprint" "OHDSP-Electromech:USB_C_Receptacle_GCT_USB4110"
 				(at 3.81 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -5210,7 +5210,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "OHDSP-Electromech:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal"
+		(property "Footprint" "OHDSP-Electromech:USB_C_Receptacle_GCT_USB4110"
 			(at 259.08 55.88 0)
 			(show_name no)
 			(do_not_autoplace no)

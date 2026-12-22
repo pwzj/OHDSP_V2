@@ -60,6 +60,7 @@ copy_fp('Package_TO_SOT_SMD.pretty/SOT-23-5.kicad_mod', 'OHDSP-ICs-Semis')
 copy_fp('Package_TO_SOT_SMD.pretty/SOT-23-6.kicad_mod', 'OHDSP-ICs-Semis')
 copy_fp('Connector_USB.pretty/USB_A_Wuerth_614004134726_Horizontal.kicad_mod', 'OHDSP-Electromech')
 copy_fp('Connector_USB.pretty/USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal.kicad_mod', 'OHDSP-Electromech')
+copy_fp('Connector_USB.pretty/USB_C_Receptacle_GCT_USB4110.kicad_mod', 'OHDSP-Electromech')
 copy_fp('Inductor_SMD.pretty/L_0603_1608Metric.kicad_mod', 'OHDSP-Passives')
 copy_fp('Inductor_SMD.pretty/L_1210_3225Metric.kicad_mod', 'OHDSP-Passives')
 
@@ -83,8 +84,8 @@ conn = header() + [
          extra={'MPN': 'TBD: M.2 Key E socket, e.g. TE 2199230-4 / Amphenol MDT420E01001 (vendor footprint needed)'}),
     flat('Connector', 'USB_A', footprint='OHDSP-Electromech:USB_A_Wuerth_614004134726_Horizontal', value='USB-A',
          extra={'MPN': '614004134726 (Wurth)'}),
-    flat('Connector', 'USB_C_Receptacle_USB2.0_16P', footprint='OHDSP-Electromech:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal',
-         value='USB-C', extra={'MPN': 'USB4105-GF-A (GCT)'}),
+    flat('Connector', 'USB_C_Receptacle_USB2.0_16P', footprint='OHDSP-Electromech:USB_C_Receptacle_GCT_USB4110',
+         value='USB-C', extra={'MPN': 'USB4110-GF-A (GCT)'}),
     ic('RJ45_Magjack_48F-01GYDXNL',
        [('1', 'TD1+', P), ('2', 'TD1-', P), ('3', 'TD2+', P), ('4', 'TD2-', P), ('7', 'TD3+', P), ('8', 'TD3-', P),
         ('9', 'TD4+', P), ('10', 'TD4-', P), None, ('5', 'CT', P), ('6', 'CT', P)],

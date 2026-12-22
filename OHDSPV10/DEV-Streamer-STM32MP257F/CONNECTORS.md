@@ -195,7 +195,7 @@ Power comes through a TPS2051C switch (USBH_PWR_EN, USBH_OCn), with USBLC6 ESD p
 | 3 | USBH_DP |
 | 4, SH | GND |
 
-### J1002 – USB-C device (USB 2.0), GCT USB4105
+### J1002 – USB-C device (USB 2.0), GCT USB4110
 This port does not power the board. VBUS is only sensed, through a 56 k / 100 k divider. ESD protection is a USBLC6.
 
 | Pin | Net |

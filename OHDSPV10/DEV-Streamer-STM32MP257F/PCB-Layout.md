@@ -111,7 +111,7 @@ Placement and pad changes made for routing:
 3. **STPMIC25 footprint corrected:** pads 15, 16, 44 and 56 and the eight corner tabs had lost a 90° rotation when extracted from EV1, which shorted neighbouring supply pins. It now matches EV1. The tabs now carry the number of the corner pin they touch; confirm that against ST's package drawing. The other ten footprints extracted from EV1 match it. `extract_fp.py` has not been fixed.
 4. A Pi HAT covers part of the MPU, so a heatsink there needs a tall stacking header.
 5. microSD is on the top edge, close to its MPU pins, not on the external edge.
-6. DRC errors left: 4 USB-C pad-to-peg hole clearances of 0.194 mm (stock footprint; rule 0.25 mm), and 2 solder-mask notes where the M.2 screw post meets the ground pour, which is harmless. Silkscreen still needs tidying (about 170 warnings).
+6. DRC errors left: 4 USB-C (J1002, now GCT USB4110) pad-to-peg hole clearances of 0.194 mm (stock footprint; rule 0.25 mm), and 2 solder-mask notes where the M.2 screw post meets the ground pour, which is harmless. Silkscreen still needs tidying (about 170 warnings).
 7. Decide on RGMII length tuning, and check the supply currents above against ST's figures for your use.
 8. KiCad finds J801's keep-out areas far outside the board, so its footprint does not protect the area it should. Check against the socket drawing.
 
