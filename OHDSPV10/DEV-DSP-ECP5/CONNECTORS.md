@@ -29,17 +29,9 @@ The V2 pinout, the same as the Streamer. **Odd pins are GND.**
 
 A V1 2×5 cable does not fit this pinout: V1 has GND on pin 10, V2 has SD1.
 
-### S/PDIF
-
-| Ref | Function |
-|---|---|
-| J1001 | Coaxial in, RCA |
-| J1002 | Coaxial out, RCA |
-| U1002 / U1003 | Optical in / optical out |
-
 ## Control
 
-### J1101 – SPI host in, 2×6 boxed
+### J1001 – SPI host in, 2×6 boxed
 
 This board is the slave. Odd pins are GND.
 
@@ -52,38 +44,22 @@ This board is the slave. Odd pins are GND.
 | 10 | RST | in | test point only |
 | 12 | MUTE | in | test point only |
 
-### J1102 – I2C, 2×4 boxed
+### J1002 – I2C, 2×4 boxed
 
 Odd pins are GND. 2 SDA, 4 SCL (2.2 kΩ pull-ups), 6 /RST, 8 MUTE (high = muted).
 
-### J1103 – display, 2×5
-
-| Pin | Signal | Pin | Signal |
-|---|---|---|---|
-| 1 | GND | 2 | +3V3 |
-| 3 | GND | 4 | DISP_SCK |
-| 5 | GND | 6 | DISP_MOSI |
-| 7 | DISP_MISO | 8 | DISP_CS |
-| 9 | CONV_RSTN | 10 | DISP_DC |
-
-### J1104 – analogue inputs, 1×8
-
-1 +3V3 (through 100 Ω), 2–7 AUX1–AUX6, 8 GND. 0–3.3 V.
-
-### J1105 – encoder and infrared, 1×6
-
-1 +3V3, 2 ENC_A, 3 ENC_B, 4 ENC_SW, 5 IR_IN, 6 GND.
-
-### J1106 – expansion, 2×6
+### J1003 – expansion, 2×6
 
 | Pin | Signal | Pin | Signal |
 |---|---|---|---|
 | 1 | EXP0 (A17) | 2 | EXP1 (A16) |
-| 3 | EXP2 (B17) | 4 | EXP3 (B16) |
+| 3 | EXP2 (A18) | 4 | EXP3 (B17) |
 | 5 | GND | 6 | GND |
-| 7 | EXP4 (B18) | 8 | EXP5 (A15) |
-| 9 | EXP6 (C17) | 10 | EXP7 (B15) |
+| 7 | EXP4 (B16) | 8 | EXP5 (B18) |
+| 9 | EXP6 (A15) | 10 | EXP7 (C17) |
 | 11 | +3V3 | 12 | +3V3 |
+
+S/PDIF, display, analogue inputs, encoder and infrared are left for a later board.
 
 ## USB and debug
 
@@ -92,7 +68,8 @@ Odd pins are GND. 2 SDA, 4 SCL (2.2 kΩ pull-ups), 6 /RST, 8 MUTE (high = muted)
 | J701 | USB-C, device only | does not power the board |
 | J702 | STM32 SWD, 10-pin 1.27 mm | as Streamer J501, without the JTAG signals |
 | J703 | STM32 debug UART, 1×3 | 1 GND, 2 TX, 3 RX. As Streamer J502 |
+| J704 | FPGA serial, 1×3, for a 3.3 V USB serial adapter | 1 GND, 2 FPGA receives, 3 FPGA sends. Power the board first |
 | J401 | FPGA JTAG, 1×6 | 1 +3V3, 2 TCK, 3 TDI, 4 TDO, 5 TMS, 6 GND |
 | SW701 / SW702 | STM32 reset / boot | |
 
-J1103 to J1106 and J401 are new pinouts for this board and can still change.
+J1003, J704 and J401 are new pinouts for this board and can still change.

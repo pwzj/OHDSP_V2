@@ -7,17 +7,17 @@ Control,host_csn,D6,0,in,UP,,,
 Control,aud_mute,D7,0,out,NONE,8,,high = muted; 2.2k pull-up keeps it muted while the FPGA loads
 Control,exp[0],A17,1,io,DOWN,8,,expansion header
 Control,exp[1],A16,1,io,DOWN,8,,expansion header
-Control,exp[2],B17,1,io,DOWN,8,,expansion header
-Control,exp[3],B16,1,io,DOWN,8,,expansion header
-Control,exp[4],B18,1,io,DOWN,8,,expansion header
-Control,exp[5],A15,1,io,DOWN,8,,expansion header
-Control,exp[6],C17,1,io,DOWN,8,,expansion header
-Control,exp[7],B15,1,io,DOWN,8,,expansion header
+Control,exp[2],A18,1,io,DOWN,8,,expansion header
+Control,exp[3],B17,1,io,DOWN,8,,expansion header
+Control,exp[4],B16,1,io,DOWN,8,,expansion header
+Control,exp[5],B18,1,io,DOWN,8,,expansion header
+Control,exp[6],A15,1,io,DOWN,8,,expansion header
+Control,exp[7],C17,1,io,DOWN,8,,expansion header
 Control,led[0],D3,7,out,NONE,4,,
-Control,led[1],E3,7,out,NONE,4,,
-Control,led[2],C4,7,out,NONE,4,,
-Control,led[3],E4,7,out,NONE,4,,
-Controller,mcu_rx,N1,6,in,UP,,,from STM32 PA9
+Control,led[1],C3,7,out,NONE,4,,
+Control,led[2],D2,7,out,NONE,4,,
+Control,led[3],E3,7,out,NONE,4,,
+Controller,mcu_rx,N1,6,in,UP,,,"from STM32 PA9, or the serial header"
 Controller,mcu_tx,M1,6,out,UP,4,,to STM32 PA10
 Controller,mcu_irq,N2,6,out,UP,4,,to STM32 PC6
 Controller,mcu_mute_req,P1,6,in,UP,,,from STM32 PC7
@@ -94,11 +94,3 @@ SDRAM,sdram_dq[12],N17,3,io,NONE,4,,
 SDRAM,sdram_dq[13],R17,3,io,NONE,4,,
 SDRAM,sdram_dq[14],U19,3,io,NONE,4,,
 SDRAM,sdram_dq[15],M17,3,io,NONE,4,,
-SPDIF,spdif_coax_o,A18,1,out,NONE,12,,
-SPDIF,spdif_opt_o,B19,1,out,NONE,4,,
-SPDIF,src_bck,C1,7,out,NONE,4,,SRC4392 port A clock
-SPDIF,src_lrck,B1,7,out,NONE,4,,
-SPDIF,src_sdo,C2,7,in,NONE,,,SRC4392 SDOUTA: received audio
-SPDIF,src_sdi,D1,7,out,NONE,4,,SRC4392 SDINA: spare
-SPDIF,src_lockn,D2,7,in,NONE,,,SRC4392 LOCK
-SPDIF,src_rdyn,C3,7,in,NONE,,,SRC4392 RDY

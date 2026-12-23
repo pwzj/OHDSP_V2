@@ -1,6 +1,6 @@
 # Handoff – Tile DSP (ECP5 + STM32G0B1)
 
-This file lets a new session, or a person, continue without the earlier chat history. Update it at the end of each working session. Last updated 2026-12-22.
+This file lets a new session, or a person, continue without the earlier chat history. Update it at the end of each working session. Last updated 2026-12-23.
 
 ## 1. In short
 
@@ -11,11 +11,13 @@ An open audio DSP to replace the V1 DSP-ADAU1452 board and SigmaStudio. Many sma
 | DSP tiles, bus, host link (HDL) | Working in simulation, bit-exact |
 | FPGA builds | 16 tiles on the 85F and 12 on the 45F meet timing, as ULX3S images |
 | PC tool (C#, command line) | Working against the simulated FPGA |
-| ULX3S development board version | Images build. **Never run on a real board; the owner does not have one yet** |
+| ULX3S development board version | Images build. Never run on a real board. Now optional: see §4 |
+| First hardware | **Our own revision A: small, four layers.** Design guide written |
 | Schematic guide, FPGA and STM32 pin plans | Written, FPGA pins checked with the tools |
 | Schematic, PCB | Not started |
+| FPGA image for revision A | Pin plan only; no top-level design yet |
 | STM32 firmware | Not started |
-| FIR, delay (SDRAM), TDM, S/PDIF logic | Not started |
+| FIR, delay (SDRAM), TDM logic | Not started |
 | Mixing, delays and limiters in the PC tool; GUI | Not started |
 | Rust version | Not started |
 
@@ -47,7 +49,7 @@ Useful elsewhere in the repository:
 | `kicad-libs-v10/` | Shared KiCad libraries |
 | `OHDSP-V1-REL/OHDSP/DSP-ADAU1452/` | The V1 board this replaces |
 
-**Git state.** `main` is at `1b9f90d`, which includes the ULX3S version. The work was done in the worktree `.claude/worktrees/adau1452-fpga-opensource-ba918f`, branch `claude/adau1452-fpga-opensource-ba918f`. This file, the schematic documents and the revision A pin plan were added after that commit: run `git status` and `git log` to see whether they have been committed and pushed.
+**Git state.** `main` had everything up to `05447c1`, plus the commit that made this update (2026-12-23). The work was done in the worktree `.claude/worktrees/adau1452-fpga-opensource-ba918f`, branch `claude/adau1452-fpga-opensource-ba918f`. Run `git log` for anything newer.
 
 ## 3. Tools on this PC
 
@@ -86,7 +88,8 @@ Each place-and-route run needs about 1.5 GB of memory. `build.py` runs two at on
 | Separate STM32G0B1 controller | owner, from options offered |
 | C# for the main software; Rust in parallel, to help the owner learn it | owner |
 | Buffer the host link instead of reading in one clock | owner's idea; it fixed the slowest path |
-| ULX3S as the first real board | owner chose a development board; the ULX3S was our suggestion |
+| **Build our own small four-layer board first**, instead of buying a ULX3S (2026-12-23) | owner, because of the development board's cost |
+| What revision A leaves out: S/PDIF, display, encoder, infrared, analogue inputs | our proposal; the owner asked for the documents to be updated to it |
 | Tiles, 36-bit audio, state-variable filters, frame bus | ours; reasons in Design-Notes.md §1–§6 |
 | Schematic parts and pins | ours, **not yet reviewed by the owner** |
 
@@ -105,6 +108,7 @@ Each place-and-route run needs about 1.5 GB of memory. `build.py` runs two at on
 - Signals that go to many registers across the chip need a register of their own. This limited the first ULX3S builds.
 - Icarus Verilog accepts `output logic a = 0, b = 0`; Yosys does not. Run synthesis as well as simulation.
 - For the design to use the flash after loading, the pin file needs `MASTER_SPI_PORT=DISABLE`. The ULX3S file has `ENABLE`, so change it there if that board is ever to store projects.
+- `ecppack` crashes on this PC **without** `--compress`, sometimes after writing a good file and sometimes before. With it, 60 of 60 test runs were clean. Always use it.
 - The board template's `new_board.py` refuses to write into a folder that exists.
 
 ## 6. What has not been proven
@@ -113,14 +117,15 @@ Each place-and-route run needs about 1.5 GB of memory. `build.py` runs two at on
 - The speeds are the tools' worst-case estimates.
 - The FPGA's working current is unknown.
 - 21,000 tile outputs match the reference; gate G2 asks for 1 million samples.
-- The SDRAM, S/PDIF and revision A pins are planned, with no logic written for them.
+- The SDRAM and TDM pins are planned, with no logic written for them.
+- That revision A fits on four layers.
 - Lattice's current strap and hardware notes could not be read. The values used are from the 2014 note.
 
 ## 7. Next steps
 
-**A. Draw the schematic**
+**A. Draw revision A.** The owner has not yet said to start the schematic: ask first.
 
-1. Have the owner review the parts and features in Schematic-Design.md.
+1. Have the owner review the parts in Schematic-Design.md §3.
 2. Copy the missing symbols and footprints into `kicad-libs-v10` (its §3).
 3. From the repository root, create the project in a new folder:
 
@@ -129,23 +134,24 @@ Each place-and-route run needs about 1.5 GB of memory. `build.py` runs two at on
    ```
 
 4. Draw in this order: power, FPGA supplies and flash, controller, clocks, I2S headers, then the rest.
-5. Work through the checklist and open items in its §13.
+5. Compare power, straps, flash and JTAG with the ULX3S's open schematic.
 
-**B. Prove it on a development board** (gate G3, needed before ordering a PCB)
+**B. Before ordering it.** The full checklist is in Schematic-Design.md §13. The large items:
 
-1. The owner gets a ULX3S with the 85F, and I2S converters.
-2. Follow Getting-Started-ULX3S.md.
-3. Measure the FPGA's core current while running 16 tiles, then finish the 1.1 V supply design.
+1. Trial layout of the FPGA, SDRAM and 1.1 V supply on four layers.
+2. Lattice's current hardware notes, FPGA-TN-02038 and FPGA-TN-02039. They did not download automatically; the owner may be able to get them from Lattice's website.
+3. Core current from Lattice's power calculator.
+4. `hdl/boards/reva.sv`: this board's top level, with `build.py` support and a pin-to-pin test. Start from `ulx3s.sv`. The clock is ×4 from 24.576 or 22.5792 MHz.
 
 **C. Software, no hardware needed**
 
-1. Mixing, delays and limiters. Offered to the owner, not answered yet. Limiters need new tile instructions.
+1. Mixing, delays and limiters. Offered to the owner, not started. Limiters need new tile instructions.
 2. Run the 1 million sample test (gate G2).
 3. Start the Rust version with fixed-point rounding and saturation. Needs permission to install Rust.
-4. STM32 firmware can start on a Nucleo-G0B1RE.
+4. STM32 firmware can start on a Nucleo-G0B1RE. Revision A works without it, through the serial header.
 
 **Questions for the owner**
 
-- Is S/PDIF input with a rate converter wanted on revision A? The chip costs about $17.
-- Is 32 MB of SDRAM wanted now, before its logic exists? It adds cost and layout work, but could not be added later.
+- 85F or 45F on the first boards?
+- Any parts to swap in Schematic-Design.md §3?
 - Name, and licences for the HDL and software (Design-Notes.md §17).

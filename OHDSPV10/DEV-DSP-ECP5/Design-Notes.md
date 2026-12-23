@@ -1,6 +1,6 @@
 # OHDSP V10 – Tile DSP (ECP5 + STM32G0B1) – Specification
 
-Status: draft 2, 2026-12-22. The tiles, frame bus, host link and PC tool work in simulation (§18). An image for a ready-made board builds, but nothing has run on hardware. No STM32 firmware or schematic exists yet; [Schematic-Design.md](Schematic-Design.md) is the guide for drawing one. New here? Start with [HANDOFF.md](HANDOFF.md). "Tile DSP" is a working name.
+Status: draft 3, 2026-12-23. The tiles, frame bus, host link and PC tool work in simulation (§18). An image for a ready-made board builds, but nothing has run on hardware. No STM32 firmware or schematic exists yet; [Schematic-Design.md](Schematic-Design.md) is the guide for drawing one. New here? Start with [HANDOFF.md](HANDOFF.md). "Tile DSP" is a working name.
 
 An open audio DSP board, programmed from an open Windows application. The V1 DSP-ADAU1452 is the performance benchmark. This design does not copy its architecture, instruction set, register map or software.
 
@@ -25,6 +25,7 @@ How sure each number is:
 | D7 | No soft CPU in the FPGA | The STM32 does that job; saves RAM and logic |
 | D8 | One clock domain first; external converter chip for asynchronous inputs | Sample rate conversion is the hardest block (§6.3) |
 | D9 | Bit-exact simulator before hardware | It is the reference that the HDL is tested against |
+| D10 | Build a small four-layer board of our own as the first hardware, without waiting for a ready-made one (2026-12-23) | The money goes into our own board. Mistakes in FPGA logic can be fixed by loading a new image; only power, start-up wiring, clocks and pinout are fixed in copper |
 
 ## 2. Targets
 
@@ -319,15 +320,19 @@ Each block consists of a description, its tile code, a coefficient calculator an
 |---|---|---|
 | 0 | Install OSS CAD Suite; build one MAC, then one tile, then 16 | **G1 (passed, §18):** 16 tiles place and route on the 85F at ≥ 98.304 MHz, with 10 % margin |
 | 1 | Python reference model and assembler; one tile in HDL | **G2:** HDL output matches the model bit for bit over 1 million samples |
-| 2 | ULX3S or similar 85F board with an I2S codec | **G3:** stereo EQ runs for 24 h without a fault; measured noise matches the converter's limit |
+| 2 | OHDSP board, revision A: small, four layers (§14), with I2S converters. A ULX3S is an optional alternative | **G3:** stereo EQ runs for 24 h without a fault; measured noise matches the converter's limit |
 | 3 | Compiler, simulator, command line; Nucleo-G0B1RE as controller | **G4:** a 2-in, 8-out crossover builds from a text file and can be tuned live |
-| 4 | OHDSP board, revision A | **G5:** passes the bring-up tests; both FPGA sizes fit |
+| 4 | OHDSP board, revision B: the full feature set | **G5:** passes the bring-up tests; both FPGA sizes fit |
 | 5 | GUI, dynamics, presets | |
 | 6 | Long convolution; on-chip sample rate converter research | |
 
-If G1 fails, the first options are fewer tiles, a deeper pipeline, or a faster speed grade. Do not start the PCB before G3.
+If G1 fails, the first options are fewer tiles, a deeper pipeline, or a faster speed grade. See the note below before ordering a PCB.
+
+**Ordering revision A before G3 (changed 2026-12-23).** Earlier drafts said not to start a PCB before G3. Revision A is now the board that G3 is tested on, so the pre-order checklist in [Schematic-Design.md](Schematic-Design.md) §13 takes its place. The cost of this choice: if revision A does not start, there is no known-good board to compare it with. Do not order revision B before G3.
 
 ## 14. Board outline
+
+The table shows the full feature set, planned for revision B. **Revision A leaves out S/PDIF, analogue inputs, encoder, IR and the display header.**
 
 | Item | Proposal |
 |---|---|
@@ -351,9 +356,9 @@ If G1 fails, the first options are fewer tiles, a deeper pipeline, or a faster s
 - **The 3.3 V rail must come up before 1.1 V or 2.5 V**, because the FPGA loads from flash as soon as those are good [V].
 - Circuits, part numbers and power-up order are in [Schematic-Design.md](Schematic-Design.md) §4.
 - Estimate core current properly from the G1 build before choosing the regulator.
-- Six layers is a sensible starting point for this BGA with SDRAM. The Streamer's design rules can be reused.
+- Revision A aims for four layers. A trial layout of the FPGA, SDRAM and 1.1 V supply must confirm it; six layers is the fallback.
 
-FPGA I/O: 103 of 203 used. The pin plan is [FPGA-Pins-RevA.csv](FPGA-Pins-RevA.csv), checked with the tools on both FPGAs.
+FPGA I/O on revision A: 95 of 203 used. The pin plan is [FPGA-Pins-RevA.csv](FPGA-Pins-RevA.csv), checked with the tools on both FPGAs.
 
 ## 15. Sources
 
@@ -372,6 +377,8 @@ FPGA I/O: 103 of 203 used. The pin plan is [FPGA-Pins-RevA.csv](FPGA-Pins-RevA.c
 |---|---|---|
 | Later features (FIR, SDRAM, ports) slow the clock | Fewer filters | Rerun §18 after each one; keep the floorplan |
 | nextpnr sometimes hangs or fails to finish routing | Builds need watching | Time limit, watchdog and several seeds |
+| Revision A does not start, with no known-good board to compare | Slow fault-finding | Supply links, test points, JTAG and serial headers; compare the circuits with the open ULX3S design; fit one or two boards first |
+| Four layers are not enough | Redesign for six | Trial layout before ordering |
 | Block RAM runs short | Fewer tiles or taps | Track it from the first full build |
 | Compiler cannot split designs well | Unused capacity | Start with one tile, then manual placement, then automatic |
 | Bus latency confuses users | Combing or crossover errors | Automatic latency matching; show latency in the app |

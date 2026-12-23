@@ -2,7 +2,16 @@
 
 Everything needed to draw the schematic. The reasons behind the architecture are in [Design-Notes.md](Design-Notes.md); connector pinouts are in [CONNECTORS.md](CONNECTORS.md).
 
-Status 2026-12-22: ready to start drawing. No schematic exists yet, and the design has not run on any hardware. **Design-Notes.md §13 says not to order a PCB before the design has run on a development board (gate G3).** Drawing the schematic now is fine.
+Status 2026-12-23: ready to start drawing. No schematic exists yet, and the design has not run on any hardware.
+
+**Revision A is a small, four-layer first board that doubles as the development board.** It is meant to be built without testing on a ready-made board first (Design-Notes.md, decision D10). §13 lists what must be done before ordering it.
+
+| On revision A | Left for a later board |
+|---|---|
+| FPGA, flash, 32 MB SDRAM | S/PDIF in and out, with its rate converter |
+| Power, both audio clocks | Display header |
+| STM32, USB-C | Encoder, infrared, analogue inputs |
+| Four I2S headers, SPI host, I2C, 8 expansion pins | |
 
 How sure each item is:
 
@@ -14,7 +23,7 @@ How sure each item is:
 ## 1. Rules that are easy to miss
 
 1. **The 3.3 V supply must be up before the 1.1 V or 2.5 V supply.** The FPGA loads itself from flash as soon as its core and auxiliary supplies are good, so the flash must be working by then [D]. A supervisor chip does this (§4).
-2. **Signals that leave the board go to FPGA banks 0 and 1 only.** The left and right banks can be overloaded or damaged if another powered board drives them while this one is off [D]. The pin plan already does this.
+2. **Signals that leave the board go to FPGA banks 0 and 1 only.** The left and right banks can be overloaded or damaged if another powered board drives them while this one is off [D]. The pin plan already does this. The one exception is the serial header J704 (§8).
 3. **Audio clocks to the converters never pass through the FPGA.** They go from oscillator to buffer to header.
 4. **`AUD_MUTE` needs a 2.2 kΩ pull-up, not 10 kΩ.** While loading, the FPGA pulls its pins down with up to 150 µA [D]. With 10 kΩ, that could leave the line at only 1.8 V.
 5. **Do not connect the FPGA balls marked RESERVED to anything** [D].
@@ -29,15 +38,14 @@ Follow the V10 template: page N uses references N00–N99.
 |---|---|---|---|
 | 1 | root | – | sheet symbols |
 | 2 | `Power_Input` | 2xx | DC input, protection, 5 V buck, 5 V select |
-| 3 | `Power_Rails` | 3xx | 3.3 V, 1.1 V, 2.5 V, 1.8 V, clean 3.3 V, supervisor |
+| 3 | `Power_Rails` | 3xx | 3.3 V, 1.1 V, 2.5 V, clean 3.3 V, supervisor, supply links |
 | 4 | `FPGA_Power_Config` | 4xx | supply balls, decoupling, flash, straps, JTAG |
 | 5 | `FPGA_IO` | 5xx | all FPGA I/O to net labels |
 | 6 | `SDRAM` | 6xx | 32 MB SDRAM |
-| 7 | `Controller` | 7xx | STM32G0B1, USB-C, SWD, debug UART |
+| 7 | `Controller` | 7xx | STM32G0B1, USB-C, SWD, debug UART, serial header |
 | 8 | `Clocks` | 8xx | oscillators, buffers |
 | 9 | `I2S_Headers` | 9xx | four 2×8 headers |
-| 10 | `SPDIF` | 10xx | receiver with rate converter, inputs, outputs |
-| 11 | `Control` | 11xx | SPI host, I2C, display, analogue, encoder, IR, expansion, LEDs |
+| 10 | `Control` | 10xx | SPI host, I2C, expansion, LEDs |
 
 ## 3. Main parts
 
@@ -48,23 +56,21 @@ Follow the V10 template: page N uses references N00–N99.
 | Flash | W25Q128JVSIQ, 16 MB | `Memory_Flash:W25Q128JVS` / `SOIC-8_5.3x5.3mm_P1.27mm` | |
 | SDRAM | 16M × 16, 3.3 V, TSOP-54, 166 MHz grade | `Memory_RAM:MT48LC16M16A2TG` (standard pinout) / `TSOP-II-54_22.2x10.16mm_P0.8mm` | Candidates: AS4C16M16SA-6TCN, IS42S16160J-6TLI. LCSC marks W9825G6KH-6 "not recommended for new designs" |
 | Bucks ×3 | ST1S40IPUR | `OHDSP_IC_Power:ST1S40IPUR` | Already in our library and on the Streamer |
-| 2.5 V, 1.8 V LDO | TLV75725PDBV, TLV75718PDBV | `Regulator_Linear` / SOT-23-5 | |
+| 2.5 V LDO | TLV75725PDBV | `Regulator_Linear` / SOT-23-5 | |
 | Clean 3.3 V LDO | LP5907MFX-3.3 | `Regulator_Linear` / SOT-23-5 | 5.5 V maximum input [D] |
 | Supervisor | TPS3839 with a 2.63 V or 2.93 V threshold | `Power_Supervisor:TPS3839DBZ` / SOT-23 | **Confirm the exact part number and output type** |
-| S/PDIF + rate converter | SRC4392IPFBR | `Audio:SRC4392xPFB` / `TQFP-48_7x7mm_P0.5mm` | About $17 each. RS lists the tray version (no R) as discontinued; check before committing |
 | Clock buffers ×2 | NB3L553 | `OHDSP_V1_Symbols:IC-CLK-FANOUT-NB3L553` | As V1 and Streamer |
 | Oscillators | 22.5792 and 24.576 MHz, 3.3 V CMOS | `OHDSP_V1_Symbols:XTAL-OSC-4PIN` | **Must have a true tri-state output enable.** Part not chosen; also open on the Streamer |
 | USB-C | GCT USB4110 | footprint in `OHDSP-Electromech` | As Streamer |
 | USB ESD | USBLC6-2SC6 | `OHDSP_Discretes` | |
 
-**Libraries.** The template only accepts parts from `kicad-libs-v10`. Copy these in first: FPGA, STM32, flash, SDRAM, SRC4392, TLV757, LP5907 and TPS3839, with their footprints.
+**Libraries.** The template only accepts parts from `kicad-libs-v10`. Copy these in first: FPGA, STM32, flash, SDRAM, TLV757, LP5907 and TPS3839, with their footprints.
 
 ## 4. Power
 
 ```
-7–18 V DC ─► PTC, diode ─► buck ─► 5 V select ─► +5V ─┬─► buck ─► +3V3 ─┬─► supervisor ─► enables +1V1 and +2V5
-                      5 V DC (V1 PSU) ───┘            │                  ├─► LDO ─► +2V5 (FPGA auxiliary)
-                                                      ├─► buck ─► +1V1   └─► LDO ─► +1V8 (SRC4392 core)
+7–18 V DC ─► PTC, diode ─► buck ─► 5 V select ─► +5V ─┬─► buck ─► link ─► +3V3 ─┬─► supervisor ─► enables 1.1 V and 2.5 V
+                      5 V DC (V1 PSU) ───┘            ├─► buck ─► link ─► +1V1  └─► LDO ─► link ─► +2V5 (FPGA auxiliary)
                                                       └─► LDO ─► +3.3VA (oscillators, clock buffers)
 ```
 
@@ -75,13 +81,12 @@ USB does not power the board. All these rail names already exist in `OHDSP_PWR_V
 | Rail | Limits | First sizing [E] | Source |
 |---|---|---|---|
 | +5V | | 2.2 A | ST1S40, 3 A |
-| +3V3 | 3.135–3.465 V (S/PDIF chip: 3.0–3.6 V) | 1 A | ST1S40, 3 A |
+| +3V3 | 3.135–3.465 V | 1 A | ST1S40, 3 A |
 | +1V1 | **1.045–1.155 V** [D] | 2 A | ST1S40, 3 A |
 | +2V5 | 2.375–2.625 V [D] | 0.2 A | TLV75725, 1 A |
-| +1V8 | 1.65–1.95 V [D] | 0.1 A | TLV75718, 1 A |
 | +3.3VA | 3.0–3.6 V | 0.1 A | LP5907, 250 mA |
 
-The FPGA core draws 212 mA before doing any work (85F, typical) [D]. **The working current is unknown.** Measure it on the ULX3S, or estimate it with Lattice's power calculator, before laying out the PCB.
+The FPGA core draws 212 mA before doing any work (85F, typical) [D]. **The working current is unknown.** Estimate it with Lattice's power calculator before laying out the PCB. The 3 A buck leaves room, but the copper and the FPGA's cooling depend on it. Revision A can then measure the real value (see the links below).
 
 ### Buck circuits
 
@@ -102,6 +107,20 @@ All three use the Streamer's circuit: 3.3 µH WE-LQS 5040, 2 × 10 µF + 100 nF 
 2. The supervisor waits until +3V3 passes its threshold, then about 200 ms more [D], and releases `PWR_OK`.
 3. `PWR_OK` enables +1V1 and +2V5. Put 100 kΩ from `PWR_OK` to GND, so both stay off before the supervisor works.
 4. The FPGA loads from flash.
+
+### Supply links
+
+Each of the three FPGA supplies reaches its rail through one link next to its regulator. **Leave the links unfitted at the factory**, so a wrong supply cannot destroy the FPGA. [E]
+
+| Link | Part | Notes |
+|---|---|---|
+| R390 | 0 Ω 1206 | 3.3 V |
+| R391 | **5 mΩ 1206**, with a test point at each end | 1.1 V. Also measures core current: 5 mV per amp |
+| R392 | 0 Ω 0805 | 2.5 V |
+
+- Take each regulator's feedback and output capacitors on the **regulator side** of its link. If feedback came from the far side, an open link would send the output to full voltage.
+- At 2 A the 1.1 V link drops 10 mV. That fits inside the limits, but only with the 0.1 % resistors.
+- The supervisor watches the rail side of R390.
 
 `PWR_OK` also drops if +3V3 sags, which restarts the FPGA cleanly.
 
@@ -171,16 +190,16 @@ Shared by the STM32 and a header. The STM32 keeps its pins high-impedance when n
 
 ## 6. FPGA I/O (`FPGA_IO`)
 
-The full list is in **[FPGA-Pins-RevA.csv](FPGA-Pins-RevA.csv)**: 103 signals with ball, bank, direction and drive strength. The matching tool constraints are in `hdl/boards/reva.lpf`.
+The full list is in **[FPGA-Pins-RevA.csv](FPGA-Pins-RevA.csv)**: 95 signals with ball, bank, direction and drive strength. The matching tool constraints are in `hdl/boards/reva.lpf`.
 
 | Bank | Side | Used / available | Signals |
 |---|---|---|---|
 | 0 | top | 18 / 27 | I2S 1 and 2, SPI host, mute, external clock |
-| 1 | top | 22 / 33 | I2S 3 and 4, S/PDIF out, expansion |
+| 1 | top | 20 / 33 | I2S 3 and 4, expansion |
 | 2 | right | 21 / 32 | SDRAM clock, address, control |
 | 3 | right | 18 / 33 | SDRAM data |
 | 6 | left | 9 / 33 | audio clock, STM32 |
-| 7 | left | 10 / 32 | S/PDIF receiver, LEDs |
+| 7 | left | 4 / 32 | LEDs |
 | 8 | bottom | 5 / 13 | flash |
 
 **Checked with the tools [T]:** a test design using every pin routes and packs on both the 85F and 45F, and all four I2S bit clocks can be used as real clocks.
@@ -202,6 +221,8 @@ Unused I/O: no-connect flags. The FPGA pulls them down by itself [D].
 - **No SDRAM controller has been written.** Pins and part are chosen, but nothing has tested them.
 
 ## 8. Controller (`Controller`)
+
+**Not fitted on revision A:** `AUX1`–`AUX6`, `IR_IN`, `DISP_*` and `ENC_*`. Give those pins no-connect flags. They stay in the table so that a later board keeps the same firmware pins.
 
 This table replaces the provisional list in earlier versions of Design-Notes.md. The alternate functions match KiCad's STM32 pin data. Confirm them once in ST's CubeMX.
 
@@ -248,7 +269,9 @@ This table replaces the provisional list in earlier versions of Design-Notes.md.
 | 45, 46 | PB6, PB7 | `I2C_SCL`, `I2C_SDA` | 2.2 kΩ to +3V3 |
 | 47, 48 | PB8, PB9 | `DBG_TX`, `DBG_RX` | USART3 |
 
-- **Every pin is used.** Anything extra must replace a signal; the spare fast link (4 pins) is the first to give up.
+- **On the full design every pin is used.** Revision A leaves 15 free.
+- **Serial header (J704).** Lets a 3.3 V USB serial adapter talk to the FPGA before any STM32 firmware exists; the PC tool then works as it does on a ULX3S. Put **2.2 kΩ in series with STM32 PA9**, with the header on the FPGA side through 330 Ω, so the adapter wins if both drive the line. FPGA `mcu_tx` goes to PA10 and, through 330 Ω, to the header. [E]
+- Power the board before plugging in the serial adapter: these FPGA pins are on the left side (rule 2).
 - No crystal: the STM32 trims its clock from USB. Audio does not depend on it.
 - USB-C: 5.1 kΩ from each CC pin to GND.
 - **The FPGA alone drives `AUD_MUTE`.** The STM32 can only ask for mute, so a crashed STM32 cannot stop the audio.
@@ -265,8 +288,8 @@ Copy the Streamer's circuit (its Design-Notes.md §4i) [S]:
 |---|---|
 | 1–4 | I2S headers 1–4, each through a fitted 0 Ω link and 33 Ω |
 | 5 | FPGA `mclk`, ball G2 |
-| 6 | SRC4392 MCLK, pin 25 |
-| 7, 8 | test points |
+| 6 | test point |
+| 7, 8 | not connected |
 
 - The FPGA makes its internal clock with ×4: 98.304 or 90.3168 MHz. The same settings suit both oscillators.
 - **External clock option:** header 1's MCLK pin also goes to FPGA `mclk_ext` (ball A6) through a 0 Ω link that is *not* fitted. Fit it, and remove header 1's buffer link, to run the DSP from another board's clock. The other headers would then still carry this board's own clock.
@@ -281,79 +304,84 @@ Four V2 2×8 headers; pinout in CONNECTORS.md.
 - **This board and the Streamer can both drive MCLK.** Remove the MCLK link at one end before joining them.
 - Add ESD protection if cables leave the case [E].
 
-## 11. S/PDIF
+## 11. S/PDIF (later board)
 
-### SRC4392
+Not on revision A. The expansion header has enough pins to try it on a small add-on board. Keep these findings:
 
-| Pins | Connect |
-|---|---|
-| 9 VCC | +3V3 through 2.2–10 Ω or a ferrite, 10 µF + 100 nF [D] |
-| 33 VDD33, 42 VIO | +3V3, 100 nF each, 10 µF |
-| 17 VDD18 | +1V8, 100 nF, 10 µF |
-| 44 BGND | to pin 10 AGND, then to the ground plane [D] |
-| 18 CPM | +3V3, which selects I2C [D] |
-| 19 A0, 21 A1 | GND |
-| 20 SCL, 22 SDA | `I2C_SCL`, `I2C_SDA` |
-| 24 RST | `CONV_RSTN` |
-| 25 MCLK | clock buffer output 6 |
-| 13 RXCKI, 14 MUTE | GND. Use MCLK as the receiver's reference clock |
-| 37 BCKA, 38 LRCKA | FPGA `src_bck`, `src_lrck` (the FPGA is master) |
-| 40 SDOUTA | FPGA `src_sdo` |
-| 39 SDINA | FPGA `src_sdi`, spare |
-| 11 LOCK, 15 RDY | FPGA `src_lockn`, `src_rdyn` |
-| 46 SDINB | GND |
-| 47, 48 LRCKB, BCKB | 10 kΩ to GND |
-| 23 INT | 10 kΩ to +3V3, test point |
-| All others | no connection, or test points |
+- The SRC4392IPFBR (about $17) combines a receiver with a sample rate converter. RS lists the tray version (no R) as discontinued.
+- It needs 1.8 V as well as 3.3 V, and I2C set-up by the STM32 before it passes any audio [D].
+- Tie BGND (44) to AGND (10), then to the ground plane. CPM (18) high selects I2C. Its MCLK can come from our clock buffer [D].
+- Coaxial in: 75 Ω to GND, then 100 nF to RX+, with RX− to GND through 100 nF [D].
+- Coaxial out from the FPGA: 240 Ω in series, 110 Ω to GND, 100 nF. About 0.5 V into 75 Ω [E].
 
-The chip starts up powered down with its registers at default [D], so there is **no S/PDIF input until the STM32 has set it up over I2C**.
-
-### Inputs and outputs
-
-| Path | Circuit |
-|---|---|
-| Coaxial in | 75 Ω to GND at the socket, 100 nF to RX1+; RX1− to GND through 100 nF [D] |
-| Optical in | 3.3 V TOSLINK receiver to RX2+, following Figure 85 of the data sheet for RX2− |
-| Coaxial out | FPGA `spdif_coax_o` → 240 Ω → output, 110 Ω to GND, 100 nF in series. About 0.5 V into 75 Ω [E] |
-| Optical out | FPGA `spdif_opt_o` → 3.3 V TOSLINK transmitter |
-
-The V1 library has `IC-SPDIF-RX-OPTO` and `IC-SPDIF-TX-OPTO`. Confirm that parts at 3.3 V are still made. An isolation transformer on the coaxial sockets is a worthwhile option.
+The full pin table is in git history, commit `05447c1`.
 
 ## 12. Control and user connections
 
 - **SPI host in, 2×6:** this board is the *slave*. FPGA `host_sck`, `host_mosi`, `host_miso`, `host_csn`, 33 Ω on MISO. RST and MUTE: bring to test points on revision A.
-- **I2C, 2×4:** shared with the SRC4392. `CONV_RSTN` on RST, `AUD_MUTE` on MUTE.
+- **I2C, 2×4:** for external converters. `CONV_RSTN` on RST, `AUD_MUTE` on MUTE.
 - **Mute:** `AUD_MUTE` is high when muted, as on V1. 2.2 kΩ to +3V3.
-- **Analogue ×6:** 1 kΩ in series, 100 nF to GND and a clamp diode pair to +3V3 and GND at each pin. 0–3.3 V, suits 10 kΩ potentiometers.
-- **Encoder:** 10 kΩ pull-ups and 10 nF on each line.
 - **LEDs:** 4 on the FPGA, 2 on the STM32, 1 on +3V3; 1 kΩ each.
 - **Expansion:** 8 FPGA pins, 33 Ω each.
 
-## 13. Before sending the schematic to layout
+## 13. PCB, checks and first power-up
+
+### PCB
+
+| Item | Choice |
+|---|---|
+| Layers | Four: signals, ground, power, signals [E] |
+| Size | 100 × 100 mm at most; smaller if the headers allow |
+| FPGA fan-out | 0.8 mm ball pitch. Via and track sizes to match the chosen factory's standard process |
+| Assembly | Factory-fitted, because of the BGA. Fit one or two boards first |
+
+Four layers looks possible because only 95 of 203 I/O pins are used, but **this has not been proven by a layout**. Two places decide it:
+
+- **1.1 V to the 20 core balls.** They sit in the middle of the FPGA. The power layer needs a wide 1.1 V area there, with 2.5 V and 3.3 V around it.
+- **The SDRAM.** Its 39 signals need unbroken ground beneath them. Do not let them cross gaps in the power layer without ground next to them.
+
+Placement: SDRAM on the FPGA's right, flash below, I2S headers above, STM32 and clocks on the left. Keep the clock parts away from the bucks and the SDRAM.
+
+### Before layout
 
 - [ ] ERC clean, and the netlist checked with the template's `verify.py`
 - [ ] FPGA balls in the netlist match FPGA-Pins-RevA.csv exactly
 - [ ] `python hdl/boards/reva_pins.py --check` passes
 - [ ] Every RESERVED ball has a no-connect flag
-- [ ] 2.2 kΩ on `AUD_MUTE`; 0.1 % resistors on +1V1
-- [ ] Core current measured or estimated
-- [ ] Items marked *check* or *confirm* here are closed
-- [ ] Gate G3 passed before ordering boards
+- [ ] 2.2 kΩ on `AUD_MUTE`; 0.1 % resistors on 1.1 V
+- [ ] Power, straps, flash and JTAG compared with the ULX3S's open schematic, which uses the same FPGA package
 
-**Open items**
+### Before ordering
 
-1. Lattice FPGA-TN-02038 and FPGA-TN-02039: confirm straps, DONE and flash wiring.
+- [ ] Trial layout of the FPGA, SDRAM and 1.1 V supply fits four layers. If not, use six
+- [ ] Lattice FPGA-TN-02038 and FPGA-TN-02039 read, and straps, DONE and flash confirmed
+- [ ] Core current estimated with Lattice's power calculator
+- [ ] A complete FPGA image built for this board, not only the pin test: DSP, host link, I2S ports and this board's clock
+- [ ] That image tested through its pins in simulation, as `sim/board_test.py` does for the ULX3S
+- [ ] Every *check* or *confirm* item here closed
+
+### First power-up
+
+Test points: every regulator output and rail, `PWR_OK`, INITN, DONE, PROGRAMN, MCLK and one BCLK.
+
+1. All links open. Check 5 V, then 3.3 V at the regulator, then +3.3VA.
+2. Fit R390 (3.3 V). `PWR_OK` should go high after about 0.2 s. Check 1.1 V and 2.5 V at their regulators.
+3. Power off. Fit R391 and R392. Power on with a current limit and watch the core current.
+4. Read the FPGA's ID over JTAG, then load an image over JTAG into the FPGA's memory. Neither the flash nor the STM32 is needed.
+5. Connect a serial adapter to J704 and run `tiledsp info`.
+6. Then try, in order: loading from flash, clocks, I2S, STM32, SDRAM.
+
+### Open items
+
+1. Lattice's current hardware notes (above).
 2. Core current of the 85F at full load.
 3. Oscillator part with a tri-state output enable.
 4. TPS3839 part number and output type.
-5. TOSLINK parts at 3.3 V.
-6. SDRAM part choice, then its data sheet against the KiCad symbol.
-7. SRC4392 supply and price; decide whether to make S/PDIF input optional.
-8. NB3L553 data sheet: it could not be opened. The circuit relies on the V1 and Streamer designs.
-9. Boxed 2×8 header footprint. `CONN_DIL_2X8_BOX_1MM` is now in the library; check it before use.
-10. FIR, delay (SDRAM), TDM and S/PDIF output logic are not written, so these pins are planned but untested.
-
-**Layout notes:** 100 × 100 mm, six layers. SDRAM on the FPGA's right, flash below, I2S headers above, STM32 and clocks on the left. Keep the clock parts away from the bucks and the SDRAM.
+5. SDRAM part choice, then its data sheet against the KiCad symbol.
+6. NB3L553 data sheet: it could not be opened. The circuit relies on the V1 and Streamer designs.
+7. Boxed 2×8 header footprint. `CONN_DIL_2X8_BOX_1MM` is now in the library; check it before use.
+8. Fit the 85F or the 45F on the first boards. The 85F has room for FIR and delay; the 45F may be cheaper, and holds 12 tiles.
+9. SDRAM and TDM logic is not written, so those pins are planned but untested.
 
 ## 14. Sources
 
@@ -364,6 +392,6 @@ The V1 library has `IC-SPDIF-RX-OPTO` and `IC-SPDIF-TX-OPTO`. Confirm that parts
 | Project Trellis pin database, OSS CAD Suite 2026-12-21 | FPGA balls, banks and clock pins |
 | KiCad 10 libraries | FPGA supply balls, chip pin numbers |
 | ST DS13560 (STM32G0B1) and ST1S40 data sheets | pins, reset behaviour, buck limits |
-| TI SRC4392 (SBFS029D), TLV757P, LP5907 data sheets | S/PDIF wiring, regulators |
+| TI SRC4392 (SBFS029D), TLV757P, LP5907 data sheets | regulators; S/PDIF for a later board |
 | Streamer `Design-Notes.md` | headers, clocks, bucks, USB |
 | Distributor web pages, seen 2026-12-22 | stock, price and status. Undated and sometimes contradictory: check again |

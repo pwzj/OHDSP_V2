@@ -37,17 +37,13 @@ put("mclk_ext", "A6", "in", "I2S_Headers", "clock from I2S header 1, link not fi
 near([("host_sck", "in", "SPI from the Streamer"), ("host_mosi", "in", ""), ("host_miso", "out", "high-impedance when not selected"), ("host_csn", "in", "")],
      [0], "A4", "Control", pull="UP")
 near([("aud_mute", "out", "high = muted; 2.2k pull-up keeps it muted while the FPGA loads")], [0], "A4", "Control", drive=8)
-near([("spdif_coax_o", "out", "")], [1], "A19", "SPDIF", drive=12)
-near([("spdif_opt_o", "out", "")], [1], "A19", "SPDIF", drive=4)
 near([(f"exp[{i}]", "io", "expansion header") for i in range(8)], [1], "A17", "Control", pull="DOWN")
 
 # On-board signals
 put("mclk", "G2", "in", "Clocks", "22.5792 or 24.576 MHz. Same pin as the ULX3S clock")
-near([("mcu_rx", "in", "from STM32 PA9"), ("mcu_tx", "out", "to STM32 PA10"), ("mcu_irq", "out", "to STM32 PC6"), ("mcu_mute_req", "in", "from STM32 PC7"),
+near([("mcu_rx", "in", "from STM32 PA9, or the serial header"), ("mcu_tx", "out", "to STM32 PA10"), ("mcu_irq", "out", "to STM32 PC6"), ("mcu_mute_req", "in", "from STM32 PC7"),
       ("mcu_sck", "in", "spare fast link, STM32 PA5"), ("mcu_miso", "out", "STM32 PA6"), ("mcu_mosi", "in", "STM32 PA7"), ("mcu_csn", "in", "STM32 PA15")],
      [6], "N1", "Controller", pull="UP", drive=4)
-near([("src_bck", "out", "SRC4392 port A clock"), ("src_lrck", "out", ""), ("src_sdo", "in", "SRC4392 SDOUTA: received audio"), ("src_sdi", "out", "SRC4392 SDINA: spare"),
-      ("src_lockn", "in", "SRC4392 LOCK"), ("src_rdyn", "in", "SRC4392 RDY")], [7], "C1", "SPDIF", drive=4)
 near([(f"led[{i}]", "out", "") for i in range(4)], [7], "D3", "Control", drive=4)
 
 near([("sdram_clk", "out", "drive with an output register, 33R in series")], [2], "G20", "SDRAM", drive=8)
@@ -108,7 +104,7 @@ def check():
                             "--textcfg", f"t{dev}.cfg", "--seed", "1"], cwd=d, capture_output=True, text=True)
         bad = [l for l in r.stderr.splitlines() if "ERROR" in l or ("Warning" in l and "requency" not in l)]
         glob_ = [l.split("promoting clock net ")[1].split(" to")[0] for l in r.stderr.splitlines() if "promoting clock net" in l]
-        packed = r.returncode == 0 and subprocess.run(["ecppack", f"t{dev}.cfg", f"t{dev}.bit"], cwd=d).returncode == 0
+        packed = r.returncode == 0 and subprocess.run(["ecppack", "--compress", f"t{dev}.cfg", f"t{dev}.bit"], cwd=d).returncode == 0
         clocks = all(f"i2s{k}_bclk" in " ".join(glob_) for k in range(1, 5)); packed &= clocks; ok &= packed; print(f"LFE5U-{dev}F: {'ok, routed and packed' if packed else 'FAILED'}; global clocks: {', '.join(glob_)}"); print("\n".join(bad[:8] or ([] if packed else r.stderr.splitlines()[-12:])))
     sys.exit(not ok)
 write()
