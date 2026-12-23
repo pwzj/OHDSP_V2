@@ -14,7 +14,8 @@ An open audio DSP to replace the V1 DSP-ADAU1452 board and SigmaStudio. Many sma
 | ULX3S development board version | Images build. Never run on a real board. Now optional: see §4 |
 | First hardware | **Our own revision A: small, four layers.** Design guide written |
 | Schematic guide, FPGA and STM32 pin plans | Written, FPGA pins checked with the tools |
-| Schematic, PCB | Not started |
+| Revision A schematic | Drawn, all nine sheets, checks clean; not reviewed by the owner |
+| PCB | Not started |
 | FPGA image for revision A | Pin plan only; no top-level design yet |
 | STM32 firmware | Not started |
 | FIR, delay (SDRAM), TDM logic | Not started |
@@ -124,18 +125,10 @@ Each place-and-route run needs about 1.5 GB of memory. `build.py` runs two at on
 
 ## 7. Next steps
 
-**A. Draw revision A.** The owner has not yet said to start the schematic: ask first.
+**A. Review revision A.** The schematic was drawn on 2026-12-23 in `OHDSPV10/DEV-DSP-ECP5-RevA/`; its [HANDOFF.md](../DEV-DSP-ECP5-RevA/HANDOFF.md) has the sheets, checks and open items.
 
-1. Have the owner review the parts in Schematic-Design.md §3.
-2. Copy the missing symbols and footprints into `kicad-libs-v10` (its §3).
-3. From the repository root, create the project in a new folder:
-
-   ```sh
-   python OHDSPV10/TEMPLATE-Board/gen/new_board.py DEV-DSP-ECP5-RevA DSP-ECP5-RevA "OHDSP V10 Tile DSP"
-   ```
-
-4. Draw in this order: power, FPGA supplies and flash, controller, clocks, I2S headers, then the rest.
-5. Compare power, straps, flash and JTAG with the ULX3S's open schematic.
+1. The owner reviews the schematic and the parts in Schematic-Design.md §3.
+2. Compare power, straps, flash and JTAG with the ULX3S's open schematic.
 
 **B. Before ordering it.** The full checklist is in Schematic-Design.md §13. The large items:
 

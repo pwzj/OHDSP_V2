@@ -1,0 +1,8734 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "36d8729a-6846-4cae-8851-9d39e93fff72")
+	(paper "A3")
+	(title_block
+		(title "OHDSP V10 Tile DSP - I2S_Headers")
+		(date "2026-12-23")
+		(rev "A")
+		(company "OHDSP")
+	)
+	(lib_symbols
+		(symbol "OHDSP_PWR_V10:+3V3"
+			(power global)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "+3V3"
+				(at 0 3.556 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "power-flag symbol +3.3V"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "Power Flag Symbol"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "+3V3_0_1"
+				(polyline
+					(pts
+						(xy -0.762 1.27)
+						(xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54)
+						(xy 0.762 1.27)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0)
+						(xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "+3V3_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(hide yes)
+					(name "+3V3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "OHDSP_PWR_V10:GND"
+			(power global)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "GND"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "GROUND power-flag symbol"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "Power Flag Symbol"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "GND_0_1"
+				(polyline
+					(pts
+						(xy 0 0)
+						(xy 0 -1.27)
+						(xy 1.27 -1.27)
+						(xy 0 -2.54)
+						(xy -1.27 -1.27)
+						(xy 0 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "GND_1_1"
+				(pin power_in line
+					(at 0 0 270)
+					(length 0)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "OHDSP_V1_Symbols:CONN_02X08"
+			(pin_names
+				(offset 0.0254)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "P"
+				(at 0 11.43 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "CONN_02X08"
+				(at 0 -1.27 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at -20.32 -22.86 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.524 1.524)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at -20.32 -22.86 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.524 1.524)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description_1" "Text description"
+				(at 0 -11.43 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.016 1.016)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Pin_Header_Straight_2X20 Pin_Header_Angled_2X20 Socket_Strip_Straight_2X20 Socket_Strip_Angled_2X20"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "CONN_02X08_0_1"
+				(rectangle
+					(start -2.54 10.16)
+					(end 2.54 -10.16)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -2.54 9.017)
+					(end -1.27 8.763)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -2.54 6.477)
+					(end -1.27 6.223)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -2.54 3.937)
+					(end -1.27 3.683)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -2.54 1.397)
+					(end -1.27 1.143)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -2.54 -1.143)
+					(end -1.27 -1.397)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -2.54 -3.683)
+					(end -1.27 -3.937)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -2.54 -6.223)
+					(end -1.27 -6.477)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -2.54 -8.763)
+					(end -1.27 -9.017)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 1.27 9.017)
+					(end 2.54 8.763)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 1.27 6.477)
+					(end 2.54 6.223)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 1.27 3.937)
+					(end 2.54 3.683)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 1.27 1.397)
+					(end 2.54 1.143)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 1.27 -1.143)
+					(end 2.54 -1.397)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 1.27 -3.683)
+					(end 2.54 -3.937)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 1.27 -6.223)
+					(end 2.54 -6.477)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 1.27 -8.763)
+					(end 2.54 -9.017)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "CONN_02X08_1_1"
+				(pin passive line
+					(at -6.35 8.89 0)
+					(length 3.81)
+					(name "P1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 6.35 8.89 180)
+					(length 3.81)
+					(name "P2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -6.35 6.35 0)
+					(length 3.81)
+					(name "P3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 6.35 6.35 180)
+					(length 3.81)
+					(name "P4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -6.35 3.81 0)
+					(length 3.81)
+					(name "P5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 6.35 3.81 180)
+					(length 3.81)
+					(name "P6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -6.35 1.27 0)
+					(length 3.81)
+					(name "P7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 6.35 1.27 180)
+					(length 3.81)
+					(name "P8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -6.35 -1.27 0)
+					(length 3.81)
+					(name "P9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 6.35 -1.27 180)
+					(length 3.81)
+					(name "P10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -6.35 -3.81 0)
+					(length 3.81)
+					(name "P11"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "11"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 6.35 -3.81 180)
+					(length 3.81)
+					(name "P12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -6.35 -6.35 0)
+					(length 3.81)
+					(name "P13"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "13"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 6.35 -6.35 180)
+					(length 3.81)
+					(name "P14"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "14"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -6.35 -8.89 0)
+					(length 3.81)
+					(name "P15"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "15"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 6.35 -8.89 180)
+					(length 3.81)
+					(name "P16"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "16"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "OHDSP_V1_Symbols:R"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at -2.032 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.016 1.016)
+					)
+				)
+			)
+			(property "Value" "R"
+				(at 0.1778 0.0254 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.016 1.016)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at -1.778 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 0.762 0.762)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at -2.032 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 0.762 0.762)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Power" "mW"
+				(at 2.54 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.016 1.016)
+					)
+				)
+			)
+			(property "Description_1" "Text description"
+				(at 6.223 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.016 1.016)
+					)
+				)
+			)
+			(property "Size" "Size"
+				(at 4.445 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.016 1.016)
+					)
+				)
+			)
+			(property "Tolerance" "1%"
+				(at 8.255 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.016 1.016)
+					)
+				)
+			)
+			(property "ki_fp_filters" "R? SM0603 SM0805 R?-* SM1206"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "R_0_1"
+				(rectangle
+					(start -1.016 3.81)
+					(end 1.016 -3.81)
+					(stroke
+						(width 0.3048)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "R_1_1"
+				(pin passive line
+					(at 0 6.35 270)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -6.35 90)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(symbol
+		(lib_id "OHDSP_V1_Symbols:CONN_02X08")
+		(at 25.4 80.01 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "5201874b-38c4-4a6b-b12f-4ec93b09658d")
+		(property "Reference" "J901"
+			(at 19.05 66.04 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "I2S 1"
+			(at 19.05 93.98 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "OHDSP-V1-Footprints:CONN_DIL_2X8_BOX_1MM"
+			(at 25.4 80.01 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" ""
+			(at 25.4 80.01 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" ""
+			(at 25.4 80.01 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "MPN" "2x8 2.54 mm boxed header"
+			(at 25.4 80.01 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "6f31b512-7c02-42b7-9fd3-85d8248c2ebc")
+		)
+		(pin "2"
+			(uuid "b1dda561-421c-4034-b101-9ddc954b70f7")
+		)
+		(pin "3"
+			(uuid "91d2d955-1764-4234-99c6-efc651a9adaf")
+		)
+		(pin "4"
+			(uuid "327f0c2b-8b10-4608-8a94-d609a8b04818")
+		)
+		(pin "5"
+			(uuid "decf36a3-4b88-4099-a8f4-0b0edc62e071")
+		)
+		(pin "6"
+			(uuid "cd7834ce-1bc7-4f0f-b0b7-f667714af8b9")
+		)
+		(pin "7"
+			(uuid "ce0889d5-cc3b-458c-9ce8-8be388f2b937")
+		)
+		(pin "8"
+			(uuid "7540dd0c-8c71-4a9f-98e7-83986bb5c862")
+		)
+		(pin "9"
+			(uuid "7ddbf994-97d4-4375-b726-83467959857a")
+		)
+		(pin "10"
+			(uuid "a207df19-0329-47ad-aa14-74ef524517af")
+		)
+		(pin "11"
+			(uuid "159d9c55-8fb6-4a55-be95-0761d390f655")
+		)
+		(pin "12"
+			(uuid "a560da04-e9a3-449e-a589-e266db8c1e1e")
+		)
+		(pin "13"
+			(uuid "8a782c59-afd5-414a-9027-b7da407d2f10")
+		)
+		(pin "14"
+			(uuid "357e449e-f6c2-4a56-b03d-5c48d9cb353b")
+		)
+		(pin "15"
+			(uuid "af536b62-d307-42d8-86b4-f982f93de851")
+		)
+		(pin "16"
+			(uuid "b0e82ddd-dfb9-4f70-b7ad-2b4ac1ad7036")
+		)
+		(instances
+			(project "DSP-ECP5-RevA"
+				(path "/92d0eb50-90e6-47ae-8d74-f675947cb161/92f3c864-31f0-4a76-b8bb-4bd72186fe8e"
+					(reference "J901")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 19.05 71.12)
+			(xy 16.51 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "788ad775-f82c-4fad-861a-dd1d114de858")
+	)
+	(wire
+		(pts
+			(xy 19.05 73.66)
+			(xy 16.51 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f5fc8987-095d-469b-aa29-23d721e71cdd")
+	)
+	(wire
+		(pts
+			(xy 19.05 76.2)
+			(xy 16.51 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b7035183-db9a-4994-a8df-6279331c7332")
+	)
+	(wire
+		(pts
+			(xy 19.05 78.74)
+			(xy 16.51 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b2d3e4ca-6aa3-4137-b281-f853ee7a6a55")
+	)
+	(wire
+		(pts
+			(xy 19.05 81.28)
+			(xy 16.51 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4e110890-d83c-478f-8bd2-b80d0e1ed4e4")
+	)
+	(wire
+		(pts
+			(xy 19.05 83.82)
+			(xy 16.51 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d19c1fa5-8b4c-464c-af06-03615fa681b3")
+	)
+	(wire
+		(pts
+			(xy 19.05 86.36)
+			(xy 16.51 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "11c35136-acec-4f9d-acc2-28c2436dcf4d")
+	)
+	(wire
+		(pts
+			(xy 19.05 88.9)
+			(xy 16.51 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0b867a8b-d21d-4ee4-9b5e-a4dc645ccc7d")
+	)
+	(wire
+		(pts
+			(xy 16.51 71.12)
+			(xy 16.51 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a2332e2d-3c5e-4b41-b4a6-080e3fcd4045")
+	)
+	(wire
+		(pts
+			(xy 16.51 73.66)
+			(xy 16.51 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "18d92065-7827-4141-b69f-343dfab55a5b")
+	)
+	(wire
+		(pts
+			(xy 16.51 76.2)
+			(xy 16.51 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0c2827e7-cd6a-4622-bd8e-3a7c491931e0")
+	)
+	(wire
+		(pts
+			(xy 16.51 78.74)
+			(xy 16.51 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ae7f4949-0960-41af-a77c-5604134d20bc")
+	)
+	(wire
+		(pts
+			(xy 16.51 81.28)
+			(xy 16.51 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dde218d2-0cb4-4d60-af5b-b2d99ffcb8be")
+	)
+	(wire
+		(pts
+			(xy 16.51 83.82)
+			(xy 16.51 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1eef8f7a-11ca-4d39-a9df-ba14716a9015")
+	)
+	(wire
+		(pts
+			(xy 16.51 86.36)
+			(xy 16.51 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2bcafecc-56bb-44fb-8708-0e55a5f7fb84")
+	)
+	(symbol
+		(lib_id "OHDSP_PWR_V10:GND")
+		(at 16.51 88.9 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "a0b96e49-cfc3-4304-9177-8d86c5ec7ffe")
+		(property "Reference" "#PWR001"
+			(at 19.05 86.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "GND"
+			(at 16.51 93.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 16.51 88.9 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" ""
+			(at 16.51 88.9 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" "GROUND power-flag symbol"
+			(at 16.51 88.9 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "7c293576-1471-486e-ada7-7012c4eeab15")
+		)
+		(instances
+			(project "DSP-ECP5-RevA"
+				(path "/92d0eb50-90e6-47ae-8d74-f675947cb161/92f3c864-31f0-4a76-b8bb-4bd72186fe8e"
+					(reference "#PWR001")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 31.75 71.12)
+			(xy 34.29 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f16d6764-5539-40e0-be3e-1efbe5cccf30")
+	)
+	(wire
+		(pts
+			(xy 31.75 73.66)
+			(xy 34.29 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "455e0594-cd25-45fc-acab-038717debfb9")
+	)
+	(wire
+		(pts
+			(xy 31.75 76.2)
+			(xy 34.29 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2582065e-e718-43d6-9025-3ddbd8b2076d")
+	)
+	(wire
+		(pts
+			(xy 31.75 78.74)
+			(xy 34.29 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9408da18-00e1-4642-8da5-efa630410f3c")
+	)
+	(wire
+		(pts
+			(xy 31.75 81.28)
+			(xy 34.29 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d9942a13-537c-473f-913b-44b0b5d6cd6d")
+	)
+	(wire
+		(pts
+			(xy 31.75 83.82)
+			(xy 34.29 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8863ca3c-cd20-4062-8fc7-6ad955bb7cc3")
+	)
+	(wire
+		(pts
+			(xy 31.75 86.36)
+			(xy 34.29 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "255d71b7-111b-4999-97c4-26943bf4fafb")
+	)
+	(wire
+		(pts
+			(xy 31.75 88.9)
+			(xy 34.29 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1113f69b-282b-498e-9742-75d49cccb2c3")
+	)
+	(wire
+		(pts
+			(xy 34.29 71.12)
+			(xy 36.83 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1efb6514-920d-4c73-8860-0240bda10144")
+	)
+	(wire
+		(pts
+			(xy 36.83 71.12)
+			(xy 36.83 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cf71bcfb-554e-457c-82ff-00c70555a3a7")
+	)
+	(wire
+		(pts
+			(xy 36.83 43.18)
+			(xy 39.37 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "acb73d9c-9db1-4f66-b9f2-47eaef5a5e93")
+	)
+	(wire
+		(pts
+			(xy 39.37 43.18)
+			(xy 41.91 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f7a5e727-ab4e-4cd3-a664-3532fe5c68d1")
+	)
+	(symbol
+		(lib_id "OHDSP_V1_Symbols:R")
+		(at 48.26 43.18 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "6ae3ea1d-b72d-4398-8e1b-4ca18292bf53")
+		(property "Reference" "R902"
+			(at 48.26 40.864 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "33R"
+			(at 48.26 45.496 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "OHDSP-Passives:R_0402_1005Metric"
+			(at 48.26 43.18 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" ""
+			(at 48.26 43.18 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" ""
+			(at 48.26 43.18 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "MPN" "RC0402FR-0733RL"
+			(at 48.26 43.18 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "555edb3a-b95a-4c5e-9f4a-7b2bf867e1e8")
+		)
+		(pin "2"
+			(uuid "b7c44131-a82a-4620-8e3c-80e1596ac8ea")
+		)
+		(instances
+			(project "DSP-ECP5-RevA"
+				(path "/92d0eb50-90e6-47ae-8d74-f675947cb161/92f3c864-31f0-4a76-b8bb-4bd72186fe8e"
+					(reference "R902")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 54.61 43.18)
+			(xy 57.15 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4e52d927-d876-4f71-98b2-6cfa1575b772")
+	)
+	(wire
+		(pts
+			(xy 57.15 43.18)
+			(xy 59.69 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1d8a7a88-512e-417f-b043-aa4d74f1bb76")
+	)
+	(symbol
+		(lib_id "OHDSP_V1_Symbols:R")
+		(at 66.04 43.18 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9334902f-04a0-40a2-adbc-2a34be6f91e9")
+		(property "Reference" "R901"
+			(at 66.04 40.864 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0R"
+			(at 66.04 45.496 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "OHDSP-Passives:R_0402_1005Metric"
+			(at 66.04 43.18 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" ""
+			(at 66.04 43.18 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" ""
+			(at 66.04 43.18 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "MPN" "RC0402JR-070RL"
+			(at 66.04 43.18 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "acbfc822-6511-4025-86be-6e055d062111")
+		)
+		(pin "2"
+			(uuid "f62618c0-c204-4169-b3ce-9604645c11eb")
+		)
+		(instances
+			(project "DSP-ECP5-RevA"
+				(path "/92d0eb50-90e6-47ae-8d74-f675947cb161/92f3c864-31f0-4a76-b8bb-4bd72186fe8e"
+					(reference "R901")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 72.39 43.18)
+			(xy 74.93 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1cf3775f-9156-4796-a4f9-ef164c2bf93a")
+	)
+	(global_label "MCLK_BUF1"
+		(shape bidirectional)
+		(at 77.47 43.18 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "442a2696-c86f-4a1a-8313-121d4188c6e9")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 77.47 43.18 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 74.93 43.18)
+			(xy 77.47 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bc6703d6-adc4-491c-8230-e9c90a3aa827")
+	)
+	(wire
+		(pts
+			(xy 39.37 50.8)
+			(xy 41.91 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b3dbed7d-6e0e-49e1-aedb-32ba60363ee6")
+	)
+	(symbol
+		(lib_id "OHDSP_V1_Symbols:R")
+		(at 48.26 50.8 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(uuid "ff30b86e-3463-4ead-b3ff-b1999fb0ff00")
+		(property "Reference" "R933"
+			(at 48.26 48.484 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0R"
+			(at 48.26 53.116 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "OHDSP-Passives:R_0402_1005Metric"
+			(at 48.26 50.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" ""
+			(at 48.26 50.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" ""
+			(at 48.26 50.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "MPN" "RC0402JR-070RL"
+			(at 48.26 50.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "b80459fd-f81b-4aa5-8502-e45bf5baa32d")
+		)
+		(pin "2"
+			(uuid "57748693-c3f5-4993-9ec7-c80b2d4dea92")
+		)
+		(instances
+			(project "DSP-ECP5-RevA"
+				(path "/92d0eb50-90e6-47ae-8d74-f675947cb161/92f3c864-31f0-4a76-b8bb-4bd72186fe8e"
+					(reference "R933")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 54.61 50.8)
+			(xy 57.15 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6aa94602-8749-49f5-926a-178b689499eb")
+	)
+	(global_label "MCLK_EXT"
+		(shape bidirectional)
+		(at 59.69 50.8 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "25c18afb-e808-4bcd-b0a6-c58e913c7f8c")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 59.69 50.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 57.15 50.8)
+			(xy 59.69 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f7e16653-9d66-483e-a718-d98901452b5e")
+	)
+	(wire
+		(pts
+			(xy 39.37 43.18)
+			(xy 39.37 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "13159169-f087-4595-bb3c-2a56ff80b49d")
+	)
+	(junction
+		(at 39.37 43.18)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "fad30016-baf5-4ca0-9f26-dcb0da106f62")
+	)
+	(wire
+		(pts
+			(xy 34.29 73.66)
+			(xy 39.37 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b4ec14d5-8ea9-4d92-97b3-bb612af1557b")
+	)
+	(wire
+		(pts
+			(xy 39.37 73.66)
+			(xy 39.37 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2df7aa11-3cd1-499b-a764-5b5f6ffe8ada")
+	)
+	(wire
+		(pts
+			(xy 39.37 58.42)
+			(xy 41.91 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9eaef110-2830-48a3-8a25-88f0844f2495")
+	)
+	(symbol
+		(lib_id "OHDSP_V1_Symbols:R")
+		(at 48.26 58.42 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f5243c64-ca64-4a15-b843-6304b19450f1")
+		(property "Reference" "R903"
+			(at 48.26 56.104 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "33R"
+			(at 48.26 60.736 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "OHDSP-Passives:R_0402_1005Metric"
+			(at 48.26 58.42 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" ""
+			(at 48.26 58.42 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" ""
+			(at 48.26 58.42 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "MPN" "RC0402FR-0733RL"
+			(at 48.26 58.42 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "d7cbad09-eeec-4490-a01a-44c20854150a")
+		)
+		(pin "2"
+			(uuid "e051e52d-1278-40ca-b532-cca3c8e7ce62")
+		)
+		(instances
+			(project "DSP-ECP5-RevA"
+				(path "/92d0eb50-90e6-47ae-8d74-f675947cb161/92f3c864-31f0-4a76-b8bb-4bd72186fe8e"
+					(reference "R903")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 54.61 58.42)
+			(xy 57.15 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "964c9eed-99c4-475b-8dce-7f4386d6af18")
+	)
+	(global_label "I2S1_LRCK"
+		(shape bidirectional)
+		(at 59.69 58.42 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "a30302c7-4458-4679-ade0-5bd6b2667710")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 59.69 58.42 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 57.15 58.42)
+			(xy 59.69 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "facf6f2d-891a-4925-8ce4-acffaa7c8c49")
+	)
+	(wire
+		(pts
+			(xy 34.29 76.2)
+			(xy 41.91 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "90a7acb0-eeee-41f7-8a58-02008bd225da")
+	)
+	(wire
+		(pts
+			(xy 41.91 76.2)
+			(xy 41.91 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a8fa291c-c4d4-4521-8edc-17530838d507")
+	)
+	(wire
+		(pts
+			(xy 41.91 66.04)
+			(xy 44.45 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2ba0f7d5-d5e9-4cbe-a472-e886e8f29aed")
+	)
+	(symbol
+		(lib_id "OHDSP_V1_Symbols:R")
+		(at 50.8 66.04 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "11e8181a-b432-4c50-b258-2811d9c5bcc3")
+		(property "Reference" "R904"
+			(at 50.8 63.724 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "33R"
+			(at 50.8 68.356 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "OHDSP-Passives:R_0402_1005Metric"
+			(at 50.8 66.04 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" ""
+			(at 50.8 66.04 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" ""
+			(at 50.8 66.04 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "MPN" "RC0402FR-0733RL"
+			(at 50.8 66.04 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "6d472ac5-7099-43e9-b2f4-d9ae385b3caf")
+		)
+		(pin "2"
+			(uuid "d0169a09-b468-44e5-a1da-4d7be9691f17")
+		)
+		(instances
+			(project "DSP-ECP5-RevA"
+				(path "/92d0eb50-90e6-47ae-8d74-f675947cb161/92f3c864-31f0-4a76-b8bb-4bd72186fe8e"
+					(reference "R904")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 57.15 66.04)
+			(xy 59.69 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1b7d7318-e5f4-479b-888e-f8e1745cbce6")
+	)
+	(global_label "I2S1_BCLK"
+		(shape bidirectional)
+		(at 62.23 66.04 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "69c54bf5-d6ab-4703-94c1-29ce8e74868d")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 62.23 66.04 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 59.69 66.04)
+			(xy 62.23 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "71032990-20ce-4e41-858e-7448fa79ba3d")
+	)
+	(wire
+		(pts
+			(xy 34.29 78.74)
+			(xy 44.45 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7ae4b880-f903-4ab9-a8c6-2fda263b29e4")
+	)
+	(wire
+		(pts
+			(xy 44.45 78.74)
+			(xy 44.45 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b447dc62-58d6-4f06-bb08-d67349efed5a")
+	)
+	(wire
+		(pts
+			(xy 44.45 73.66)
+			(xy 46.99 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "72981979-ccda-49d2-a622-7282ce41f3f3")
+	)
+	(symbol
+		(lib_id "OHDSP_V1_Symbols:R")
+		(at 53.34 73.66 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "2f303a48-2dff-4097-aac6-d068e7be5e83")
+		(property "Reference" "R905"
+			(at 53.34 71.344 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "33R"
+			(at 53.34 75.976 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "OHDSP-Passives:R_0402_1005Metric"
+			(at 53.34 73.66 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" ""
+			(at 53.34 73.66 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" ""
+			(at 53.34 73.66 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "MPN" "RC0402FR-0733RL"
+			(at 53.34 73.66 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "2497b719-3562-45b1-a355-b2ef5f342819")
+		)
+		(pin "2"
+			(uuid "fc79d7ec-d705-480c-86d0-9625e9dcb5c2")
+		)
+		(instances
+			(project "DSP-ECP5-RevA"
+				(path "/92d0eb50-90e6-47ae-8d74-f675947cb161/92f3c864-31f0-4a76-b8bb-4bd72186fe8e"
+					(reference "R905")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 59.69 73.66)
+			(xy 62.23 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3c2d19ea-4f9d-44dd-a260-8b9d7beffea9")
+	)
+	(global_label "I2S1_SD0"
+		(shape bidirectional)
+		(at 64.77 73.66 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "87fcf1b2-5bdb-4cd0-9d29-1534fb1beabd")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 64.77 73.66 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 62.23 73.66)
+			(xy 64.77 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5aa6f404-9a1a-46e3-893c-9bc0ea28e97f")
+	)
+	(wire
+		(pts
+			(xy 34.29 88.9)
+			(xy 36.83 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "81bfe6a6-912b-43fd-8883-4e7262b44689")
+	)
+	(wire
+		(pts
+			(xy 36.83 88.9)
+			(xy 36.83 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4f065427-4758-44a2-bfd7-2fa9c8460310")
+	)
+	(global_label "CONV_RSTN"
+		(shape bidirectional)
+		(at 39.37 104.14 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "b6cf43da-1d2f-4da9-afaf-6c38ec12fdd9")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 39.37 104.14 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 36.83 104.14)
+			(xy 57.15 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b5b7c3b5-9b10-4d23-9f96-51482ddf353a")
+	)
+	(symbol
+		(lib_id "OHDSP_V1_Symbols:R")
+		(at 63.5 104.14 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "02c29a81-0cbc-48da-80ed-a30621e480c8")
+		(property "Reference" "R934"
+			(at 63.5 101.824 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10K"
+			(at 63.5 106.456 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "OHDSP-Passives:R_0402_1005Metric"
+			(at 63.5 104.14 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" ""
+			(at 63.5 104.14 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" ""
+			(at 63.5 104.14 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "MPN" "RC0402FR-0710KL"
+			(at 63.5 104.14 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "a1a0f123-a7f3-41dd-a2a3-bfae8618da83")
+		)
+		(pin "2"
+			(uuid "d605759c-b41c-43ef-bc5f-31d09fa0c1c5")
+		)
+		(instances
+			(project "DSP-ECP5-RevA"
+				(path "/92d0eb50-90e6-47ae-8d74-f675947cb161/92f3c864-31f0-4a76-b8bb-4bd72186fe8e"
+					(reference "R934")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 69.85 104.14)
+			(xy 72.39 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fbbdd3e3-5256-415f-ac87-76cec7dcd03b")
+	)
+	(symbol
+		(lib_id "OHDSP_PWR_V10:+3V3")
+		(at 72.39 104.14 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "a2554401-d458-41fc-aa55-d69e75ff7c0d")
+		(property "Reference" "#PWR004"
+			(at 74.93 101.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 75.39 104.14 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 72.39 104.14 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" ""
+			(at 72.39 104.14 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" "power-flag symbol +3.3V"
+			(at 72.39 104.14 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "72c8f270-4ef4-4fc7-86d5-4a9f8b55fc30")
+		)
+		(instances
+			(project "DSP-ECP5-RevA"
+				(path "/92d0eb50-90e6-47ae-8d74-f675947cb161/92f3c864-31f0-4a76-b8bb-4bd72186fe8e"
+					(reference "#PWR004")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 34.29 86.36)
+			(xy 39.37 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7bfbf072-0812-4d65-839a-72b05553865f")
+	)
+	(wire
+		(pts
+			(xy 39.37 86.36)
+			(xy 39.37 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "795137c2-0954-42d9-8dd9-451251936fee")
+	)
+	(wire
+		(pts
+			(xy 39.37 96.52)
+			(xy 41.91 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "381bdfda-912a-4da2-b197-cd85da880743")
+	)
+	(symbol
+		(lib_id "OHDSP_V1_Symbols:R")
+		(at 48.26 96.52 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "47a14355-0f5c-4955-90ef-01838f1cbaee")
+		(property "Reference" "R908"
+			(at 48.26 94.204 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "33R"
+			(at 48.26 98.836 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "OHDSP-Passives:R_0402_1005Metric"
+			(at 48.26 96.52 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" ""
+			(at 48.26 96.52 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" ""
+			(at 48.26 96.52 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "MPN" "RC0402FR-0733RL"
+			(at 48.26 96.52 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "09bcd066-1156-4999-9750-d1877fec58f6")
+		)
+		(pin "2"
+			(uuid "a8735117-b902-46db-809e-71d68c1d89c5")
+		)
+		(instances
+			(project "DSP-ECP5-RevA"
+				(path "/92d0eb50-90e6-47ae-8d74-f675947cb161/92f3c864-31f0-4a76-b8bb-4bd72186fe8e"
+					(reference "R908")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 54.61 96.52)
+			(xy 57.15 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3304d97e-52fc-483c-a1e2-ca651abe6c5a")
+	)
+	(global_label "I2S1_SD3"
+		(shape bidirectional)
+		(at 59.69 96.52 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "e81c7e01-ff05-41ae-be94-05c4aa896c0e")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 59.69 96.52 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 57.15 96.52)
+			(xy 59.69 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "be2df528-24c5-4dd3-9eeb-5112a27df52e")
+	)
+	(wire
+		(pts
+			(xy 34.29 83.82)
+			(xy 41.91 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "11012ec7-3a3e-40f4-b4c0-f8c866e97a55")
+	)
+	(wire
+		(pts
+			(xy 41.91 83.82)
+			(xy 41.91 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "da6c3f05-4995-4d71-9ad1-13e67c4d51f5")
+	)
+	(wire
+		(pts
+			(xy 41.91 88.9)
+			(xy 44.45 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "879e9425-4412-4935-8d0d-7a28ed46f959")
+	)
+	(symbol
+		(lib_id "OHDSP_V1_Symbols:R")
+		(at 50.8 88.9 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b6757d2e-1832-4633-864a-dae3a555b954")
+		(property "Reference" "R907"
+			(at 50.8 86.584 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "33R"
+			(at 50.8 91.216 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "OHDSP-Passives:R_0402_1005Metric"
+			(at 50.8 88.9 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" ""
+			(at 50.8 88.9 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" ""
+			(at 50.8 88.9 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "MPN" "RC0402FR-0733RL"
+			(at 50.8 88.9 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "16bd3f60-10ef-49eb-a637-149dcb14e9f2")
+		)
+		(pin "2"
+			(uuid "dcc59f5c-2842-4fe2-a50f-cc04f1cb891c")
+		)
+		(instances
+			(project "DSP-ECP5-RevA"
+				(path "/92d0eb50-90e6-47ae-8d74-f675947cb161/92f3c864-31f0-4a76-b8bb-4bd72186fe8e"
+					(reference "R907")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 57.15 88.9)
+			(xy 59.69 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "51f61f02-d0ee-4cc9-b191-a367ed21e808")
+	)
+	(global_label "I2S1_SD2"
+		(shape bidirectional)
+		(at 62.23 88.9 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "bbcc96bf-45b7-4031-b23d-9c14c9cf3209")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 62.23 88.9 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 59.69 88.9)
+			(xy 62.23 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3a6fd230-3c7e-4f43-a213-7e2d2abd1efb")
+	)
+	(wire
+		(pts
+			(xy 34.29 81.28)
+			(xy 46.99 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1f0e7635-f52f-4e98-b3af-ba45c969e2a3")
+	)
+	(wire
+		(pts
+			(xy 46.99 81.28)
+			(xy 49.53 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "952da304-029c-4abe-b0d8-f43dc9c90d66")
+	)
+	(symbol
+		(lib_id "OHDSP_V1_Symbols:R")
+		(at 55.88 81.28 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f16cc4e6-acde-45ee-ba49-62ca4e98feca")
+		(property "Reference" "R906"
+			(at 55.88 78.964 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "33R"
+			(at 55.88 83.596 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "OHDSP-Passives:R_0402_1005Metric"
+			(at 55.88 81.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" ""
+			(at 55.88 81.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" ""
+			(at 55.88 81.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "MPN" "RC0402FR-0733RL"
+			(at 55.88 81.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "cad6f14a-8245-4e18-a711-b8aa3e90ebc3")
+		)
+		(pin "2"
+			(uuid "5fec4890-4519-45d3-9b6c-4f75151e1b89")
+		)
+		(instances
+			(project "DSP-ECP5-RevA"
+				(path "/92d0eb50-90e6-47ae-8d74-f675947cb161/92f3c864-31f0-4a76-b8bb-4bd72186fe8e"
+					(reference "R906")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 62.23 81.28)
+			(xy 64.77 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dabb7e9c-bec6-4c0d-8c9e-ac363dee3dbf")
+	)
+	(global_label "I2S1_SD1"
+		(shape bidirectional)
+		(at 67.31 81.28 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "9d60669b-902d-4db5-83b5-f9793a0e4cd1")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 67.31 81.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 64.77 81.28)
+			(xy 67.31 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8360dba4-682d-47a8-8ff7-089ee8e97cb1")
+	)
+	(text "I2S 1. Remove R901 before joining a board that also drives MCLK (the Streamer does)."
+		(exclude_from_sim no)
+		(at 14.9479 37.1338 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.3)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "6d72575f-1ee5-4b61-968c-f8d52e0e167b")
+	)
+	(text "To run from another board's clock: remove R901, fit R933. Put every 33R close to the FPGA."
+		(exclude_from_sim no)
+		(at 14.9479 34.1338 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.3)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "f933147f-03ea-4220-804f-4168b11b87b7")
+	)
+	(symbol
+		(lib_id "OHDSP_V1_Symbols:CONN_02X08")
+		(at 146.05 63.5 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b96897d7-783a-4650-8089-d06ce48af38f")
+		(property "Reference" "J902"
+			(at 139.7 49.53 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "I2S 2"
+			(at 139.7 77.47 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "OHDSP-V1-Footprints:CONN_DIL_2X8_BOX_1MM"
+			(at 146.05 63.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" ""
+			(at 146.05 63.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" ""
+			(at 146.05 63.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "MPN" "2x8 2.54 mm boxed header"
+			(at 146.05 63.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "0131e24f-a520-4a1e-8103-cf2930947c91")
+		)
+		(pin "2"
+			(uuid "528843e7-1d70-4639-a375-52134aed0cf2")
+		)
+		(pin "3"
+			(uuid "4625ff1d-cf4e-4a60-bf85-0b446ee5b98c")
+		)
+		(pin "4"
+			(uuid "00b60276-4b9f-46f0-a478-79d95cd3881f")
+		)
+		(pin "5"
+			(uuid "e55b8031-5b87-4f3d-a55b-6577ac39a306")
+		)
+		(pin "6"
+			(uuid "aaa2746e-1f0e-4f8a-951b-7c316448b357")
+		)
+		(pin "7"
+			(uuid "e7f625ff-1a8f-4ffe-ba79-2f4f54871d92")
+		)
+		(pin "8"
+			(uuid "2c416f4b-fee7-4aed-8bd9-f95c8e1a32a2")
+		)
+		(pin "9"
+			(uuid "af118692-6252-4a26-80a1-10ee02c033cf")
+		)
+		(pin "10"
+			(uuid "c0ea92aa-254e-450a-ba9d-fe8234f443d0")
+		)
+		(pin "11"
+			(uuid "41176209-c4e0-4e25-8e1f-9ed5236d9faa")
+		)
+		(pin "12"
+			(uuid "38dfff7e-afec-41e9-a379-00ffeaf6da8e")
+		)
+		(pin "13"
+			(uuid "94a51e51-9855-4e17-acf9-efdb7abb45d1")
+		)
+		(pin "14"
+			(uuid "a8f9f58d-c27d-4933-9115-baa5211521dc")
+		)
+		(pin "15"
+			(uuid "b1228215-7948-4609-9ea6-d8eea309abb4")
+		)
+		(pin "16"
+			(uuid "c13b89c9-0067-47dc-a5bb-673a8a2e6d98")
+		)
+		(instances
+			(project "DSP-ECP5-RevA"
+				(path "/92d0eb50-90e6-47ae-8d74-f675947cb161/92f3c864-31f0-4a76-b8bb-4bd72186fe8e"
+					(reference "J902")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 139.7 54.61)
+			(xy 137.16 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "efc397e9-7d5b-48ec-a213-b98f0cfbcbab")
+	)
+	(wire
+		(pts
+			(xy 139.7 57.15)
+			(xy 137.16 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a9854695-bb7d-4ef4-9a4d-c5c7671cf393")
+	)
+	(wire
+		(pts
+			(xy 139.7 59.69)
+			(xy 137.16 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f00dbeb2-9094-4b6a-a5a1-eae661c988e8")
+	)
+	(wire
+		(pts
+			(xy 139.7 62.23)
+			(xy 137.16 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3a70cff5-ea8b-4dd5-9d31-c1ab7883cf6b")
+	)
+	(wire
+		(pts
+			(xy 139.7 64.77)
+			(xy 137.16 64.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f86d50fb-36ca-41fc-a4c6-a29fda1a1abf")
+	)
+	(wire
+		(pts
+			(xy 139.7 67.31)
+			(xy 137.16 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8fac0409-6b67-4a0a-ac02-5a99cbfd9c52")
+	)
+	(wire
+		(pts
+			(xy 139.7 69.85)
+			(xy 137.16 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "33c08a57-be44-4f77-a01c-bb7915119ef1")
+	)
+	(wire
+		(pts
+			(xy 139.7 72.39)
+			(xy 137.16 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "62fb1a45-2bfa-4c1e-b28d-8ab53c490692")
+	)
+	(wire
+		(pts
+			(xy 137.16 54.61)
+			(xy 137.16 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f57ae88e-a530-4d4d-b74e-e52ef1afef63")
+	)
+	(wire
+		(pts
+			(xy 137.16 57.15)
+			(xy 137.16 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b0961ce5-6591-433e-9fce-529ba7bf2130")
+	)
+	(wire
+		(pts
+			(xy 137.16 59.69)
+			(xy 137.16 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f938d0fc-e228-4c72-8f8d-1a8a3af7d4d4")
+	)
+	(wire
+		(pts
+			(xy 137.16 62.23)
+			(xy 137.16 64.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "805860e5-c949-4929-9f2c-473bfe296e21")
+	)
+	(wire
+		(pts
+			(xy 137.16 64.77)
+			(xy 137.16 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "71229389-7823-4c4e-8125-ae3d48dfaa33")
+	)
+	(wire
+		(pts
+			(xy 137.16 67.31)
+			(xy 137.16 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8b901151-0923-4c7f-86bd-885259f85e1c")
+	)
+	(wire
+		(pts
+			(xy 137.16 69.85)
+			(xy 137.16 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f9f1e934-60a9-4f04-9b3b-e64f961fef2c")
+	)
+	(symbol
+		(lib_id "OHDSP_PWR_V10:GND")
+		(at 137.16 72.39 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "d05ae86a-f3b4-4767-818f-49abbcaf395e")
+		(property "Reference" "#PWR011"
+			(at 139.7 69.85 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "GND"
+			(at 137.16 76.59 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 137.16 72.39 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" ""
+			(at 137.16 72.39 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" "GROUND power-flag symbol"
+			(at 137.16 72.39 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "0399754b-e6d4-41cb-bf53-90efceb4cee3")
+		)
+		(instances
+			(project "DSP-ECP5-RevA"
+				(path "/92d0eb50-90e6-47ae-8d74-f675947cb161/92f3c864-31f0-4a76-b8bb-4bd72186fe8e"
+					(reference "#PWR011")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 152.4 72.39)
+			(xy 154.94 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1f24197b-85c2-4687-97ae-3cc4afce6158")
+	)
+	(global_label "CONV_RSTN"
+		(shape bidirectional)
+		(at 154.94 72.39 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "675b6e1d-5331-4f58-8d8b-59abdb6577c1")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 154.94 72.39 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 152.4 54.61)
+			(xy 154.94 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "80967f3a-d442-417d-a127-48e6912374cb")
+	)
+	(wire
+		(pts
+			(xy 152.4 57.15)
+			(xy 154.94 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "10859265-b0d9-4a2b-9502-89f6083543a4")
+	)
+	(wire
+		(pts
+			(xy 152.4 59.69)
+			(xy 154.94 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "84ad4050-3def-49a7-bc2b-fdc3a1ead457")
+	)
+	(wire
+		(pts
+			(xy 152.4 62.23)
+			(xy 154.94 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cc658673-5b63-4d6d-b732-b880be4a55b3")
+	)
+	(wire
+		(pts
+			(xy 152.4 64.77)
+			(xy 154.94 64.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "86e20f06-510e-4955-9bcd-fe28fb5d582b")
+	)
+	(wire
+		(pts
+			(xy 152.4 67.31)
+			(xy 154.94 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0d33fead-6867-4724-a21e-98ad71ebdb97")
+	)
+	(wire
+		(pts
+			(xy 152.4 69.85)
+			(xy 154.94 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6c3a5972-171b-4885-a52f-c2712a03cf52")
+	)
+	(wire
+		(pts
+			(xy 154.94 54.61)
+			(xy 170.18 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ae7505da-98e9-4c47-81e4-e518f3dbb68d")
+	)
+	(wire
+		(pts
+			(xy 170.18 54.61)
+			(xy 170.18 39.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "95520a5b-dc11-4d81-8d57-d46fa16346e9")
+	)
+	(wire
+		(pts
+			(xy 170.18 39.37)
+			(xy 172.72 39.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c2211742-ac95-418c-9780-a2ff9219fd22")
+	)
+	(symbol
+		(lib_id "OHDSP_V1_Symbols:R")
+		(at 179.07 39.37 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "96bbf2f7-29be-4825-9434-3ebdffacb83b")
+		(property "Reference" "R910"
+			(at 179.07 37.054 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "33R"
+			(at 179.07 41.686 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "OHDSP-Passives:R_0402_1005Metric"
+			(at 179.07 39.37 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" ""
+			(at 179.07 39.37 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" ""
+			(at 179.07 39.37 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "MPN" "RC0402FR-0733RL"
+			(at 179.07 39.37 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "90dfea72-fb71-4f65-8cef-fd867974bc03")
+		)
+		(pin "2"
+			(uuid "fa8b287b-d0be-4230-b3a4-3fa352ab0156")
+		)
+		(instances
+			(project "DSP-ECP5-RevA"
+				(path "/92d0eb50-90e6-47ae-8d74-f675947cb161/92f3c864-31f0-4a76-b8bb-4bd72186fe8e"
+					(reference "R910")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 185.42 39.37)
+			(xy 187.96 39.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "23208e70-8e08-4e03-b989-e4f01932eb33")
+	)
+	(wire
+		(pts
+			(xy 187.96 39.37)
+			(xy 190.5 39.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9bfe8b27-58fc-4190-b1b1-9c53d05b3fc4")
+	)
+	(symbol
+		(lib_id "OHDSP_V1_Symbols:R")
+		(at 196.85 39.37 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "95152de4-27d2-4be2-a046-95335d412f2a")
+		(property "Reference" "R909"
+			(at 196.85 37.054 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0R"
+			(at 196.85 41.686 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "OHDSP-Passives:R_0402_1005Metric"
+			(at 196.85 39.37 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" ""
+			(at 196.85 39.37 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" ""
+			(at 196.85 39.37 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "MPN" "RC0402JR-070RL"
+			(at 196.85 39.37 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "75f6d0d2-21ff-4e7a-b18e-36e6b1cb270c")
+		)
+		(pin "2"
+			(uuid "0cfc8c9f-cc54-4f11-b38a-ff563f198a19")
+		)
+		(instances
+			(project "DSP-ECP5-RevA"
+				(path "/92d0eb50-90e6-47ae-8d74-f675947cb161/92f3c864-31f0-4a76-b8bb-4bd72186fe8e"
+					(reference "R909")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 203.2 39.37)
+			(xy 205.74 39.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "63639af0-2675-49a5-a0cb-3cbd48e7cd46")
+	)
+	(global_label "MCLK_BUF2"
+		(shape bidirectional)
+		(at 208.28 39.37 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "30a82ef1-d0e5-44cc-aed8-3cc3fae14c28")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 208.28 39.37 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 205.74 39.37)
+			(xy 208.28 39.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a5a7ebf7-4d1f-46c8-a047-c9662d359fc2")
+	)
+	(wire
+		(pts
+			(xy 154.94 57.15)
+			(xy 172.72 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "94b004a3-3174-40a0-86bb-a604b5e212b1")
+	)
+	(wire
+		(pts
+			(xy 172.72 57.15)
+			(xy 172.72 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ad8902b4-30e2-4124-90ba-b8c0d7d99c24")
+	)
+	(wire
+		(pts
+			(xy 172.72 46.99)
+			(xy 175.26 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "67b8467d-4617-4e95-88e9-c4557a1fffd2")
+	)
+	(symbol
+		(lib_id "OHDSP_V1_Symbols:R")
+		(at 181.61 46.99 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "fdc23884-7e65-488f-b87c-402566fe2f3c")
+		(property "Reference" "R911"
+			(at 181.61 44.674 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "33R"
+			(at 181.61 49.306 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "OHDSP-Passives:R_0402_1005Metric"
+			(at 181.61 46.99 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" ""
+			(at 181.61 46.99 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" ""
+			(at 181.61 46.99 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "MPN" "RC0402FR-0733RL"
+			(at 181.61 46.99 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "fc57a5d3-877c-496a-8a27-22ba5eac100f")
+		)
+		(pin "2"
+			(uuid "bd0273ba-d6c9-4236-aaa8-66d84afd0364")
+		)
+		(instances
+			(project "DSP-ECP5-RevA"
+				(path "/92d0eb50-90e6-47ae-8d74-f675947cb161/92f3c864-31f0-4a76-b8bb-4bd72186fe8e"
+					(reference "R911")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 187.96 46.99)
+			(xy 190.5 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cb972295-f68c-42c9-8e12-15cf9b102792")
+	)
+	(global_label "I2S2_LRCK"
+		(shape bidirectional)
+		(at 193.04 46.99 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "9a562f1b-aca8-49f5-80c1-426dd9ea4473")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 193.04 46.99 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 190.5 46.99)
+			(xy 193.04 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cbfa57ef-29b8-43bd-aa0b-3f4dceead453")
+	)
+	(wire
+		(pts
+			(xy 154.94 59.69)
+			(xy 175.26 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7844afdd-2c77-49cb-a9c3-8090842227dd")
+	)
+	(wire
+		(pts
+			(xy 175.26 59.69)
+			(xy 175.26 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "82aadc0d-bd5b-40f3-8039-5369b8d320b5")
+	)
+	(wire
+		(pts
+			(xy 175.26 54.61)
+			(xy 177.8 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "677becac-7340-481c-a21f-008f990150b0")
+	)
+	(symbol
+		(lib_id "OHDSP_V1_Symbols:R")
+		(at 184.15 54.61 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1251d4df-3f2e-45dc-92de-0ef9d1d3ae3c")
+		(property "Reference" "R912"
+			(at 184.15 52.294 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "33R"
+			(at 184.15 56.926 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "OHDSP-Passives:R_0402_1005Metric"
+			(at 184.15 54.61 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" ""
+			(at 184.15 54.61 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" ""
+			(at 184.15 54.61 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "MPN" "RC0402FR-0733RL"
+			(at 184.15 54.61 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "8ab16b66-4fff-4e58-bd1c-c8bd1119f914")
+		)
+		(pin "2"
+			(uuid "d32b7e0f-74b6-4878-aaaf-e003be1d764b")
+		)
+		(instances
+			(project "DSP-ECP5-RevA"
+				(path "/92d0eb50-90e6-47ae-8d74-f675947cb161/92f3c864-31f0-4a76-b8bb-4bd72186fe8e"
+					(reference "R912")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 190.5 54.61)
+			(xy 193.04 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b6e5c16c-10ad-46e4-bbf1-aa5cdac89acc")
+	)
+	(global_label "I2S2_BCLK"
+		(shape bidirectional)
+		(at 195.58 54.61 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "84271e7d-b686-4766-a6ee-235f6ae8d6e2")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 195.58 54.61 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 193.04 54.61)
+			(xy 195.58 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7b3e7150-4e71-4abe-8b78-80dca23a01b6")
+	)
+	(wire
+		(pts
+			(xy 154.94 69.85)
+			(xy 170.18 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ef63333a-d958-4b94-b016-70a30246f6ef")
+	)
+	(wire
+		(pts
+			(xy 170.18 69.85)
+			(xy 170.18 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a7fabe27-fc13-433a-8a7c-a24b52ceefd1")
+	)
+	(wire
+		(pts
+			(xy 170.18 85.09)
+			(xy 172.72 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5aad1d72-5561-41f4-a09d-9adcc25bb191")
+	)
+	(symbol
+		(lib_id "OHDSP_V1_Symbols:R")
+		(at 179.07 85.09 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "2aa080e0-e9af-41c1-9648-3298e0f9fd0a")
+		(property "Reference" "R916"
+			(at 179.07 82.774 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "33R"
+			(at 179.07 87.406 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "OHDSP-Passives:R_0402_1005Metric"
+			(at 179.07 85.09 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" ""
+			(at 179.07 85.09 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" ""
+			(at 179.07 85.09 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "MPN" "RC0402FR-0733RL"
+			(at 179.07 85.09 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "b927daf7-95f8-4522-9b17-58ff790ed19f")
+		)
+		(pin "2"
+			(uuid "a4c4321b-09b7-433a-b520-0306e5501a3b")
+		)
+		(instances
+			(project "DSP-ECP5-RevA"
+				(path "/92d0eb50-90e6-47ae-8d74-f675947cb161/92f3c864-31f0-4a76-b8bb-4bd72186fe8e"
+					(reference "R916")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 185.42 85.09)
+			(xy 187.96 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a0204753-dab7-427e-8fb6-39cebe9c6485")
+	)
+	(global_label "I2S2_SD3"
+		(shape bidirectional)
+		(at 190.5 85.09 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "44707248-7107-4cab-80a4-45daf121cc26")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 190.5 85.09 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 187.96 85.09)
+			(xy 190.5 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aebc0f48-81da-4c2d-aab5-b4472a99f364")
+	)
+	(wire
+		(pts
+			(xy 154.94 67.31)
+			(xy 172.72 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8942654d-ba2a-4492-9749-2ef524a8891a")
+	)
+	(wire
+		(pts
+			(xy 172.72 67.31)
+			(xy 172.72 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "18029183-4f46-4db2-b8ac-bea81e516c78")
+	)
+	(wire
+		(pts
+			(xy 172.72 77.47)
+			(xy 175.26 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9a0aa9ca-0e17-4ff0-b6d0-8ef43af21fe2")
+	)
+	(symbol
+		(lib_id "OHDSP_V1_Symbols:R")
+		(at 181.61 77.47 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7ce23c3b-b147-4a62-9724-19f40149cb50")
+		(property "Reference" "R915"
+			(at 181.61 75.154 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "33R"
+			(at 181.61 79.786 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "OHDSP-Passives:R_0402_1005Metric"
+			(at 181.61 77.47 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" ""
+			(at 181.61 77.47 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" ""
+			(at 181.61 77.47 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "MPN" "RC0402FR-0733RL"
+			(at 181.61 77.47 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "9ee25a37-8e29-4001-9366-a59a75f478f7")
+		)
+		(pin "2"
+			(uuid "323744ad-6892-42d9-806b-fee256eb880e")
+		)
+		(instances
+			(project "DSP-ECP5-RevA"
+				(path "/92d0eb50-90e6-47ae-8d74-f675947cb161/92f3c864-31f0-4a76-b8bb-4bd72186fe8e"
+					(reference "R915")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 187.96 77.47)
+			(xy 190.5 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ce7bd439-cce0-495e-ad4a-f48a0578892b")
+	)
+	(global_label "I2S2_SD2"
+		(shape bidirectional)
+		(at 193.04 77.47 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "8a81e640-3c1e-4dea-95d0-05cf9f1459aa")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 193.04 77.47 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 190.5 77.47)
+			(xy 193.04 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "37dc0676-386f-4a5f-8939-99f74b45bd04")
+	)
+	(wire
+		(pts
+			(xy 154.94 64.77)
+			(xy 175.26 64.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c06080b3-0357-47a9-8dd3-449b0116156a")
+	)
+	(wire
+		(pts
+			(xy 175.26 64.77)
+			(xy 175.26 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9856c597-beee-4c49-b38d-c6ac0074214e")
+	)
+	(wire
+		(pts
+			(xy 175.26 69.85)
+			(xy 177.8 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "942f19b2-1015-4b00-a213-5a22d23925ee")
+	)
+	(symbol
+		(lib_id "OHDSP_V1_Symbols:R")
+		(at 184.15 69.85 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "cba1c03d-0493-40d6-b0b9-1a544930ac82")
+		(property "Reference" "R914"
+			(at 184.15 67.534 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "33R"
+			(at 184.15 72.166 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "OHDSP-Passives:R_0402_1005Metric"
+			(at 184.15 69.85 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" ""
+			(at 184.15 69.85 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" ""
+			(at 184.15 69.85 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "MPN" "RC0402FR-0733RL"
+			(at 184.15 69.85 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "332a82fb-d7d6-4494-805e-ad78a476c4c8")
+		)
+		(pin "2"
+			(uuid "67a52870-3f80-4c6a-9768-92b384c12e81")
+		)
+		(instances
+			(project "DSP-ECP5-RevA"
+				(path "/92d0eb50-90e6-47ae-8d74-f675947cb161/92f3c864-31f0-4a76-b8bb-4bd72186fe8e"
+					(reference "R914")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 190.5 69.85)
+			(xy 193.04 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9f307e04-13f8-4bf1-a7b5-a4066c9e19d6")
+	)
+	(global_label "I2S2_SD1"
+		(shape bidirectional)
+		(at 195.58 69.85 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "e7967930-a64f-4739-82c0-c612da301507")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 195.58 69.85 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 193.04 69.85)
+			(xy 195.58 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6ba52883-37bf-452e-a1df-5a186283f385")
+	)
+	(wire
+		(pts
+			(xy 154.94 62.23)
+			(xy 177.8 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a813bbe6-a11e-45cf-b902-d5ec39b83732")
+	)
+	(wire
+		(pts
+			(xy 177.8 62.23)
+			(xy 180.34 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1e0e23b9-41a2-4190-8565-a6ac581166ee")
+	)
+	(symbol
+		(lib_id "OHDSP_V1_Symbols:R")
+		(at 186.69 62.23 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "38a63665-408e-4a96-9a2e-f9a714b5c9d4")
+		(property "Reference" "R913"
+			(at 186.69 59.914 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "33R"
+			(at 186.69 64.546 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "OHDSP-Passives:R_0402_1005Metric"
+			(at 186.69 62.23 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" ""
+			(at 186.69 62.23 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" ""
+			(at 186.69 62.23 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "MPN" "RC0402FR-0733RL"
+			(at 186.69 62.23 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "a0e6bd59-af6f-4874-aea8-bceeb99ed5ef")
+		)
+		(pin "2"
+			(uuid "8beab801-be86-4e86-a276-5c93f56e37d3")
+		)
+		(instances
+			(project "DSP-ECP5-RevA"
+				(path "/92d0eb50-90e6-47ae-8d74-f675947cb161/92f3c864-31f0-4a76-b8bb-4bd72186fe8e"
+					(reference "R913")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 193.04 62.23)
+			(xy 195.58 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1a47d3d1-b46d-4398-bbf7-978e9e75d653")
+	)
+	(global_label "I2S2_SD0"
+		(shape bidirectional)
+		(at 198.12 62.23 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "af23168b-df1f-46ce-93c3-d792e123c36c")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 198.12 62.23 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 195.58 62.23)
+			(xy 198.12 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "45ea83aa-dbfd-4d4d-b857-fdd329efe101")
+	)
+	(text "I2S 2. Remove R909 before joining a board that also drives MCLK (the Streamer does)."
+		(exclude_from_sim no)
+		(at 135.5979 33.3237 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.3)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "ed146896-90ae-46b4-81b4-b518374f6357")
+	)
+	(symbol
+		(lib_id "OHDSP_V1_Symbols:CONN_02X08")
+		(at 260.35 63.5 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c1dacf5f-ac02-4610-91f6-43d6a469a0ca")
+		(property "Reference" "J903"
+			(at 254 49.53 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "I2S 3"
+			(at 254 77.47 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "OHDSP-V1-Footprints:CONN_DIL_2X8_BOX_1MM"
+			(at 260.35 63.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" ""
+			(at 260.35 63.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" ""
+			(at 260.35 63.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "MPN" "2x8 2.54 mm boxed header"
+			(at 260.35 63.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "570d8623-df48-4023-b0ac-3e1457492ea0")
+		)
+		(pin "2"
+			(uuid "70838c88-ddc8-4c15-9b75-79cd9e0a4a73")
+		)
+		(pin "3"
+			(uuid "247078fe-c8c3-4a83-9460-bdd6976ff794")
+		)
+		(pin "4"
+			(uuid "2a5ddb17-fc57-4dd7-be47-5c0ff0ea5748")
+		)
+		(pin "5"
+			(uuid "0ce7c897-cdd6-4cbb-be8f-a1e8d7876a66")
+		)
+		(pin "6"
+			(uuid "acc918e2-ba97-45a0-8c6f-66a5988966f7")
+		)
+		(pin "7"
+			(uuid "4d495678-b2b6-4ce2-811c-d789271838c7")
+		)
+		(pin "8"
+			(uuid "a956c550-c26a-4a5f-a37d-c872f6322486")
+		)
+		(pin "9"
+			(uuid "5480f7c2-8d97-43f4-81c9-9256d0cc7c19")
+		)
+		(pin "10"
+			(uuid "f275eeb4-fd40-4d79-9da4-3f78ef1b9788")
+		)
+		(pin "11"
+			(uuid "f6372e44-2ee7-4b4f-8d49-05164d08eb60")
+		)
+		(pin "12"
+			(uuid "1a95ef5c-1064-4344-b3a1-f76c36525289")
+		)
+		(pin "13"
+			(uuid "76a3184c-f9ae-49c5-a60a-a1e56ea61976")
+		)
+		(pin "14"
+			(uuid "01096795-4f88-45bf-990c-2822e7eb16f6")
+		)
+		(pin "15"
+			(uuid "5a9f291d-9c34-4f41-99df-fe1c2daf8138")
+		)
+		(pin "16"
+			(uuid "99dd1339-4370-43f2-ac0d-99e08e1e1dc3")
+		)
+		(instances
+			(project "DSP-ECP5-RevA"
+				(path "/92d0eb50-90e6-47ae-8d74-f675947cb161/92f3c864-31f0-4a76-b8bb-4bd72186fe8e"
+					(reference "J903")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 254 54.61)
+			(xy 251.46 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c8ae2f72-74ad-409d-ad14-ae4080903a85")
+	)
+	(wire
+		(pts
+			(xy 254 57.15)
+			(xy 251.46 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "73048087-6420-4167-9199-b22e2f8aa246")
+	)
+	(wire
+		(pts
+			(xy 254 59.69)
+			(xy 251.46 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "58bef271-3afa-40c5-b799-6239e444f4cf")
+	)
+	(wire
+		(pts
+			(xy 254 62.23)
+			(xy 251.46 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b6a4eb8c-f6da-444c-b43b-043ab12f5c50")
+	)
+	(wire
+		(pts
+			(xy 254 64.77)
+			(xy 251.46 64.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f195a902-1035-4a42-a183-4c296cc6b8c6")
+	)
+	(wire
+		(pts
+			(xy 254 67.31)
+			(xy 251.46 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "50f3e368-ea4d-4d9d-90a2-0060cce3fffe")
+	)
+	(wire
+		(pts
+			(xy 254 69.85)
+			(xy 251.46 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a3aedd90-e5ff-4ac9-b0d6-1f09f022178f")
+	)
+	(wire
+		(pts
+			(xy 254 72.39)
+			(xy 251.46 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "01a819f8-0607-4fb3-bd9d-e62c9eccce6d")
+	)
+	(wire
+		(pts
+			(xy 251.46 54.61)
+			(xy 251.46 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c4dbd17d-36ba-491c-9f9e-4948db81e5f9")
+	)
+	(wire
+		(pts
+			(xy 251.46 57.15)
+			(xy 251.46 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "713a770d-c605-4a4f-9319-a142669c87f2")
+	)
+	(wire
+		(pts
+			(xy 251.46 59.69)
+			(xy 251.46 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "87ce44d1-c510-420b-b962-4dbda0f93aee")
+	)
+	(wire
+		(pts
+			(xy 251.46 62.23)
+			(xy 251.46 64.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8d31d12e-3ff2-4836-85cb-53b82a36b6db")
+	)
+	(wire
+		(pts
+			(xy 251.46 64.77)
+			(xy 251.46 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "902a4c92-d4ed-402b-a459-290075581d33")
+	)
+	(wire
+		(pts
+			(xy 251.46 67.31)
+			(xy 251.46 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ff3daa3c-acb6-44f0-85e3-4e24a1f1d1bd")
+	)
+	(wire
+		(pts
+			(xy 251.46 69.85)
+			(xy 251.46 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0e669498-8752-4f1e-9523-b4b5f21d5e62")
+	)
+	(symbol
+		(lib_id "OHDSP_PWR_V10:GND")
+		(at 251.46 72.39 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "bd6fa06e-9734-480c-a888-38d969aa125d")
+		(property "Reference" "#PWR012"
+			(at 254 69.85 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "GND"
+			(at 251.46 76.59 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 251.46 72.39 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" ""
+			(at 251.46 72.39 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" "GROUND power-flag symbol"
+			(at 251.46 72.39 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "aa813bb2-a1b1-4968-abc6-7b745029fe69")
+		)
+		(instances
+			(project "DSP-ECP5-RevA"
+				(path "/92d0eb50-90e6-47ae-8d74-f675947cb161/92f3c864-31f0-4a76-b8bb-4bd72186fe8e"
+					(reference "#PWR012")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 266.7 72.39)
+			(xy 269.24 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0085bfef-6222-4f9c-ae24-2b134c53eb32")
+	)
+	(global_label "CONV_RSTN"
+		(shape bidirectional)
+		(at 269.24 72.39 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "b0d12e02-a63a-4cf0-9a27-5b1705e4ec9b")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 269.24 72.39 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 266.7 54.61)
+			(xy 269.24 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b3a7e011-a5ad-4f4b-bcc4-ba38f8f3f1ea")
+	)
+	(wire
+		(pts
+			(xy 266.7 57.15)
+			(xy 269.24 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "722bb6cb-96b0-4139-9f24-4cc67409f277")
+	)
+	(wire
+		(pts
+			(xy 266.7 59.69)
+			(xy 269.24 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52bd60f7-f855-4189-9a6c-e60ba9d2a2ab")
+	)
+	(wire
+		(pts
+			(xy 266.7 62.23)
+			(xy 269.24 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6405b8a9-609f-4801-ae3d-816cf87c503c")
+	)
+	(wire
+		(pts
+			(xy 266.7 64.77)
+			(xy 269.24 64.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a01b6640-dc48-4ba4-82df-ddd0920aa6d3")
+	)
+	(wire
+		(pts
+			(xy 266.7 67.31)
+			(xy 269.24 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e68a65b5-e804-44c7-9a03-a76fc59708f3")
+	)
+	(wire
+		(pts
+			(xy 266.7 69.85)
+			(xy 269.24 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6f5070f7-cea7-4cf8-ac1f-1e2939f6bb57")
+	)
+	(wire
+		(pts
+			(xy 269.24 54.61)
+			(xy 284.48 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7bf90851-dad7-44b4-9cfb-51b133fbafa5")
+	)
+	(wire
+		(pts
+			(xy 284.48 54.61)
+			(xy 284.48 39.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "16f63d08-3ad1-41c7-928b-1186903cabc0")
+	)
+	(wire
+		(pts
+			(xy 284.48 39.37)
+			(xy 287.02 39.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d0a9b5ef-487a-4f31-9e42-75b157e5de46")
+	)
+	(symbol
+		(lib_id "OHDSP_V1_Symbols:R")
+		(at 293.37 39.37 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "02d1772d-ec1f-499e-85bc-d6687bb11500")
+		(property "Reference" "R918"
+			(at 293.37 37.054 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "33R"
+			(at 293.37 41.686 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "OHDSP-Passives:R_0402_1005Metric"
+			(at 293.37 39.37 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" ""
+			(at 293.37 39.37 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" ""
+			(at 293.37 39.37 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "MPN" "RC0402FR-0733RL"
+			(at 293.37 39.37 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "e10cb522-7db0-4344-b3cf-3e178316026e")
+		)
+		(pin "2"
+			(uuid "e19646d4-e17b-4e4d-8f7f-417ab1ae26c0")
+		)
+		(instances
+			(project "DSP-ECP5-RevA"
+				(path "/92d0eb50-90e6-47ae-8d74-f675947cb161/92f3c864-31f0-4a76-b8bb-4bd72186fe8e"
+					(reference "R918")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 299.72 39.37)
+			(xy 302.26 39.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9b4fcda5-adae-46f2-8a57-4f23328e53bb")
+	)
+	(wire
+		(pts
+			(xy 302.26 39.37)
+			(xy 304.8 39.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "74532491-c896-4905-9a71-271edac52f3b")
+	)
+	(symbol
+		(lib_id "OHDSP_V1_Symbols:R")
+		(at 311.15 39.37 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "cd92d387-5cc6-4981-9883-a2004d2289fa")
+		(property "Reference" "R917"
+			(at 311.15 37.054 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0R"
+			(at 311.15 41.686 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "OHDSP-Passives:R_0402_1005Metric"
+			(at 311.15 39.37 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" ""
+			(at 311.15 39.37 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" ""
+			(at 311.15 39.37 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "MPN" "RC0402JR-070RL"
+			(at 311.15 39.37 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "2d0f1ae2-58f7-401f-b5bd-afcc9110643a")
+		)
+		(pin "2"
+			(uuid "9b8811a1-0ba8-4912-9161-101e22e853fc")
+		)
+		(instances
+			(project "DSP-ECP5-RevA"
+				(path "/92d0eb50-90e6-47ae-8d74-f675947cb161/92f3c864-31f0-4a76-b8bb-4bd72186fe8e"
+					(reference "R917")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 317.5 39.37)
+			(xy 320.04 39.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b23d721b-f087-40e7-8c01-e37643932727")
+	)
+	(global_label "MCLK_BUF3"
+		(shape bidirectional)
+		(at 322.58 39.37 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "5700f42d-a4db-46c1-8adc-a003cdc141ed")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 322.58 39.37 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 320.04 39.37)
+			(xy 322.58 39.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a35b5d09-6eda-4201-b0ad-7c8606ab0060")
+	)
+	(wire
+		(pts
+			(xy 269.24 57.15)
+			(xy 287.02 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c6b8d163-8722-40c7-a1b1-9072be504213")
+	)
+	(wire
+		(pts
+			(xy 287.02 57.15)
+			(xy 287.02 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "469f2828-e3ab-4c0f-8d75-2a5e8eb4ba74")
+	)
+	(wire
+		(pts
+			(xy 287.02 46.99)
+			(xy 289.56 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7be2766c-70d4-408e-80bc-61c77453df4c")
+	)
+	(symbol
+		(lib_id "OHDSP_V1_Symbols:R")
+		(at 295.91 46.99 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "829fcccc-8e75-449f-9263-ab0feb657d93")
+		(property "Reference" "R919"
+			(at 295.91 44.674 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "33R"
+			(at 295.91 49.306 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "OHDSP-Passives:R_0402_1005Metric"
+			(at 295.91 46.99 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" ""
+			(at 295.91 46.99 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" ""
+			(at 295.91 46.99 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "MPN" "RC0402FR-0733RL"
+			(at 295.91 46.99 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "efb1466c-fea2-4b16-9f8e-34a982179453")
+		)
+		(pin "2"
+			(uuid "4716ea25-f2b5-4859-ae46-c497210fc647")
+		)
+		(instances
+			(project "DSP-ECP5-RevA"
+				(path "/92d0eb50-90e6-47ae-8d74-f675947cb161/92f3c864-31f0-4a76-b8bb-4bd72186fe8e"
+					(reference "R919")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 302.26 46.99)
+			(xy 304.8 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "35b2e776-dee7-4ea5-9ada-8e98845453a0")
+	)
+	(global_label "I2S3_LRCK"
+		(shape bidirectional)
+		(at 307.34 46.99 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "cede634b-f7e2-4a31-8b1d-7d0a5c55392d")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 307.34 46.99 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 304.8 46.99)
+			(xy 307.34 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8c6775ab-61f9-409e-a3c4-fc692e44d2a6")
+	)
+	(wire
+		(pts
+			(xy 269.24 59.69)
+			(xy 289.56 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "90e122e9-4d5a-4b47-9f2c-40a1b17d993d")
+	)
+	(wire
+		(pts
+			(xy 289.56 59.69)
+			(xy 289.56 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1d483050-4c3d-47da-a16f-ebe0d160f021")
+	)
+	(wire
+		(pts
+			(xy 289.56 54.61)
+			(xy 292.1 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6bc18e6b-60b1-401f-8f97-cc6bbae306ba")
+	)
+	(symbol
+		(lib_id "OHDSP_V1_Symbols:R")
+		(at 298.45 54.61 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "af5188c7-034d-4f9a-a645-a3ac3ab7a044")
+		(property "Reference" "R920"
+			(at 298.45 52.294 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "33R"
+			(at 298.45 56.926 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "OHDSP-Passives:R_0402_1005Metric"
+			(at 298.45 54.61 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" ""
+			(at 298.45 54.61 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" ""
+			(at 298.45 54.61 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "MPN" "RC0402FR-0733RL"
+			(at 298.45 54.61 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "a31decd2-962f-4220-8a05-8373a5ee5f9a")
+		)
+		(pin "2"
+			(uuid "63022f3d-f8a1-4883-91df-7db52fb5cb35")
+		)
+		(instances
+			(project "DSP-ECP5-RevA"
+				(path "/92d0eb50-90e6-47ae-8d74-f675947cb161/92f3c864-31f0-4a76-b8bb-4bd72186fe8e"
+					(reference "R920")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 304.8 54.61)
+			(xy 307.34 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e88325ce-0f7c-4c13-ac3a-6465b024c5c1")
+	)
+	(global_label "I2S3_BCLK"
+		(shape bidirectional)
+		(at 309.88 54.61 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "1b3a23f1-8252-4060-abd4-5aff9ca0eaf6")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 309.88 54.61 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 307.34 54.61)
+			(xy 309.88 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0172e78e-028d-4006-9e8b-8d82fa57398a")
+	)
+	(wire
+		(pts
+			(xy 269.24 69.85)
+			(xy 284.48 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aaec8baa-19ef-4878-8d29-9db642362744")
+	)
+	(wire
+		(pts
+			(xy 284.48 69.85)
+			(xy 284.48 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f4885224-a472-4315-942b-31f9ff698b84")
+	)
+	(wire
+		(pts
+			(xy 284.48 85.09)
+			(xy 287.02 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "14bb2a7a-3eed-46bd-bfd8-0a662c593a11")
+	)
+	(symbol
+		(lib_id "OHDSP_V1_Symbols:R")
+		(at 293.37 85.09 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "6ad6438a-d38e-4f63-814f-80de400b231c")
+		(property "Reference" "R924"
+			(at 293.37 82.774 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "33R"
+			(at 293.37 87.406 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "OHDSP-Passives:R_0402_1005Metric"
+			(at 293.37 85.09 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" ""
+			(at 293.37 85.09 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" ""
+			(at 293.37 85.09 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "MPN" "RC0402FR-0733RL"
+			(at 293.37 85.09 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "01b20887-410c-47f4-92b5-756aef4ba406")
+		)
+		(pin "2"
+			(uuid "0846a9ed-940f-42d2-98af-859821710c33")
+		)
+		(instances
+			(project "DSP-ECP5-RevA"
+				(path "/92d0eb50-90e6-47ae-8d74-f675947cb161/92f3c864-31f0-4a76-b8bb-4bd72186fe8e"
+					(reference "R924")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 299.72 85.09)
+			(xy 302.26 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "07989eac-4396-402f-810e-ef7ad1d04a1d")
+	)
+	(global_label "I2S3_SD3"
+		(shape bidirectional)
+		(at 304.8 85.09 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "5c842a03-1b94-4c08-a9a8-8cd35ddc8570")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 304.8 85.09 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 302.26 85.09)
+			(xy 304.8 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "62306e4f-64f5-4d88-9565-9058503cd148")
+	)
+	(wire
+		(pts
+			(xy 269.24 67.31)
+			(xy 287.02 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d98e246b-a783-4476-b9d7-2ef829d0e36f")
+	)
+	(wire
+		(pts
+			(xy 287.02 67.31)
+			(xy 287.02 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8a78c83e-888a-4b5e-a267-5a8704e42530")
+	)
+	(wire
+		(pts
+			(xy 287.02 77.47)
+			(xy 289.56 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4c76e780-bc82-46f5-8598-fafe91f21ea2")
+	)
+	(symbol
+		(lib_id "OHDSP_V1_Symbols:R")
+		(at 295.91 77.47 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c1e7cda6-1c6a-4a8f-8461-c02205a88f2e")
+		(property "Reference" "R923"
+			(at 295.91 75.154 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "33R"
+			(at 295.91 79.786 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "OHDSP-Passives:R_0402_1005Metric"
+			(at 295.91 77.47 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" ""
+			(at 295.91 77.47 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" ""
+			(at 295.91 77.47 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "MPN" "RC0402FR-0733RL"
+			(at 295.91 77.47 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "52b5807e-91a2-45fe-9137-a86031a9bb8f")
+		)
+		(pin "2"
+			(uuid "82fa26fa-d46d-41ea-b742-bb5c7cf265dd")
+		)
+		(instances
+			(project "DSP-ECP5-RevA"
+				(path "/92d0eb50-90e6-47ae-8d74-f675947cb161/92f3c864-31f0-4a76-b8bb-4bd72186fe8e"
+					(reference "R923")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 302.26 77.47)
+			(xy 304.8 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "47d8c293-702e-4ddf-b3f7-35d46e8c8380")
+	)
+	(global_label "I2S3_SD2"
+		(shape bidirectional)
+		(at 307.34 77.47 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "4aeeb719-685d-4c55-8e0a-d85902ca02b3")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 307.34 77.47 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 304.8 77.47)
+			(xy 307.34 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6ff3c517-3f10-4285-9d2a-e19a1923e0d9")
+	)
+	(wire
+		(pts
+			(xy 269.24 64.77)
+			(xy 289.56 64.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ea56c02a-6f5d-47a7-bc9d-01b393e43ae0")
+	)
+	(wire
+		(pts
+			(xy 289.56 64.77)
+			(xy 289.56 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c7f4b8ba-dbf7-4b1a-b91c-47d7fd0f5709")
+	)
+	(wire
+		(pts
+			(xy 289.56 69.85)
+			(xy 292.1 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d9f78693-54a7-44e3-9ce8-532f170094db")
+	)
+	(symbol
+		(lib_id "OHDSP_V1_Symbols:R")
+		(at 298.45 69.85 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ef7e0e58-8963-4d1d-b432-94f061244ba1")
+		(property "Reference" "R922"
+			(at 298.45 67.534 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "33R"
+			(at 298.45 72.166 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "OHDSP-Passives:R_0402_1005Metric"
+			(at 298.45 69.85 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" ""
+			(at 298.45 69.85 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" ""
+			(at 298.45 69.85 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "MPN" "RC0402FR-0733RL"
+			(at 298.45 69.85 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "a04f0fa1-0796-49bd-89df-d2723587bdc0")
+		)
+		(pin "2"
+			(uuid "531f0b39-b590-4122-8ad2-4066f4973a64")
+		)
+		(instances
+			(project "DSP-ECP5-RevA"
+				(path "/92d0eb50-90e6-47ae-8d74-f675947cb161/92f3c864-31f0-4a76-b8bb-4bd72186fe8e"
+					(reference "R922")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 304.8 69.85)
+			(xy 307.34 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ce7343ce-b528-4b55-a75d-7f4f37b2317b")
+	)
+	(global_label "I2S3_SD1"
+		(shape bidirectional)
+		(at 309.88 69.85 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "6dacf7cf-c4b3-4c20-975c-2fe4c643c4ba")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 309.88 69.85 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 307.34 69.85)
+			(xy 309.88 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "af354f5d-ab4f-4794-a9e7-46f15e6663ba")
+	)
+	(wire
+		(pts
+			(xy 269.24 62.23)
+			(xy 292.1 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "02625bd7-a648-4f74-9baa-ace514a27afa")
+	)
+	(wire
+		(pts
+			(xy 292.1 62.23)
+			(xy 294.64 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2791b854-24f3-4ab4-8318-1ad064f47463")
+	)
+	(symbol
+		(lib_id "OHDSP_V1_Symbols:R")
+		(at 300.99 62.23 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "2f158f36-2ba7-494d-ba46-115b277e6b01")
+		(property "Reference" "R921"
+			(at 300.99 59.914 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "33R"
+			(at 300.99 64.546 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "OHDSP-Passives:R_0402_1005Metric"
+			(at 300.99 62.23 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" ""
+			(at 300.99 62.23 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" ""
+			(at 300.99 62.23 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "MPN" "RC0402FR-0733RL"
+			(at 300.99 62.23 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "01f5b99e-2725-4130-946d-30db98d95e06")
+		)
+		(pin "2"
+			(uuid "275797ce-891b-4646-964f-239b6968eae6")
+		)
+		(instances
+			(project "DSP-ECP5-RevA"
+				(path "/92d0eb50-90e6-47ae-8d74-f675947cb161/92f3c864-31f0-4a76-b8bb-4bd72186fe8e"
+					(reference "R921")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 307.34 62.23)
+			(xy 309.88 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "49e16bfa-7c74-425f-8731-e8fba29b5015")
+	)
+	(global_label "I2S3_SD0"
+		(shape bidirectional)
+		(at 312.42 62.23 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "426801b2-ea53-42f5-a44a-3c20cc80ac1a")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 312.42 62.23 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 309.88 62.23)
+			(xy 312.42 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "267ddfcf-5167-4478-8d02-b55e56641243")
+	)
+	(text "I2S 3. Remove R917 before joining a board that also drives MCLK (the Streamer does)."
+		(exclude_from_sim no)
+		(at 249.8979 33.3237 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.3)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "a240b766-8b82-43c5-b63f-ada491f6bd83")
+	)
+	(symbol
+		(lib_id "OHDSP_V1_Symbols:CONN_02X08")
+		(at 146.05 130.81 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8fb7c2bd-4ac6-451a-8a2f-f235e8329c55")
+		(property "Reference" "J904"
+			(at 139.7 116.84 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "I2S 4"
+			(at 139.7 144.78 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "OHDSP-V1-Footprints:CONN_DIL_2X8_BOX_1MM"
+			(at 146.05 130.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" ""
+			(at 146.05 130.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" ""
+			(at 146.05 130.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "MPN" "2x8 2.54 mm boxed header"
+			(at 146.05 130.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "283cfa9a-1ddf-48eb-810a-07ba8949fc59")
+		)
+		(pin "2"
+			(uuid "491bcee4-9646-4a5a-b0b1-133db7f5c620")
+		)
+		(pin "3"
+			(uuid "b8987bd8-948b-4302-a505-980d116fa583")
+		)
+		(pin "4"
+			(uuid "e202de65-b27c-438f-8778-6e16fdfcbd1c")
+		)
+		(pin "5"
+			(uuid "fe54e2d2-0425-483d-bdd6-31dbdf634735")
+		)
+		(pin "6"
+			(uuid "b8bb2868-a660-4a47-959f-e55b5ba95fe1")
+		)
+		(pin "7"
+			(uuid "cbc78141-0b38-4a7f-9b63-d4ef71e806a3")
+		)
+		(pin "8"
+			(uuid "eb6b8974-fa01-4cd9-baf2-e5c143e8d3e2")
+		)
+		(pin "9"
+			(uuid "e349a2ae-6fa6-4b11-b5b6-59797c5c6447")
+		)
+		(pin "10"
+			(uuid "f8f341d5-167b-476c-999d-c13324a4b9b3")
+		)
+		(pin "11"
+			(uuid "07414731-b99e-4706-9e31-016ba66f0753")
+		)
+		(pin "12"
+			(uuid "c9ed0c1d-216c-44f9-b24b-e0737daa96ab")
+		)
+		(pin "13"
+			(uuid "b22c0dbe-6836-4edc-b3b8-b2dddb360374")
+		)
+		(pin "14"
+			(uuid "74949256-ca30-4a5e-bef8-680a09b3688c")
+		)
+		(pin "15"
+			(uuid "bd721f36-4749-4177-ab34-40c12be207a1")
+		)
+		(pin "16"
+			(uuid "626afa6f-581a-4a6d-962e-bafb4ce435ec")
+		)
+		(instances
+			(project "DSP-ECP5-RevA"
+				(path "/92d0eb50-90e6-47ae-8d74-f675947cb161/92f3c864-31f0-4a76-b8bb-4bd72186fe8e"
+					(reference "J904")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 139.7 121.92)
+			(xy 137.16 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b8d8a27a-75b5-436c-9018-0f23c2237bdd")
+	)
+	(wire
+		(pts
+			(xy 139.7 124.46)
+			(xy 137.16 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "064bdea2-680a-46fd-b913-10803659e327")
+	)
+	(wire
+		(pts
+			(xy 139.7 127)
+			(xy 137.16 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1cae445a-693d-4ddf-9a17-c6ead9a6b238")
+	)
+	(wire
+		(pts
+			(xy 139.7 129.54)
+			(xy 137.16 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0210e23e-0b63-4cf7-8777-9b6a518eac9c")
+	)
+	(wire
+		(pts
+			(xy 139.7 132.08)
+			(xy 137.16 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1b08f928-1673-4911-9271-0943375fed34")
+	)
+	(wire
+		(pts
+			(xy 139.7 134.62)
+			(xy 137.16 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "deaa314f-ded4-47d8-9e46-bfda751dc9f7")
+	)
+	(wire
+		(pts
+			(xy 139.7 137.16)
+			(xy 137.16 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7ba921ba-4a90-46a7-85e1-c9eee8a2825b")
+	)
+	(wire
+		(pts
+			(xy 139.7 139.7)
+			(xy 137.16 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7c71bd58-805f-406b-a6f8-3177483ce966")
+	)
+	(wire
+		(pts
+			(xy 137.16 121.92)
+			(xy 137.16 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4dc47f0b-c80a-4eb9-af0f-8669ac8cf8e3")
+	)
+	(wire
+		(pts
+			(xy 137.16 124.46)
+			(xy 137.16 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5121789a-3d21-49ae-abfc-c58f317aab62")
+	)
+	(wire
+		(pts
+			(xy 137.16 127)
+			(xy 137.16 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "974f558e-8927-4bae-a8c5-77112cc41fdf")
+	)
+	(wire
+		(pts
+			(xy 137.16 129.54)
+			(xy 137.16 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9b0a5f5b-80f6-4f7e-8d0c-8cf1756ff294")
+	)
+	(wire
+		(pts
+			(xy 137.16 132.08)
+			(xy 137.16 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "560847e3-1b9e-4e91-945e-e8fa062d99f8")
+	)
+	(wire
+		(pts
+			(xy 137.16 134.62)
+			(xy 137.16 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9fe67a0b-6b76-4b5a-b982-6b7c2c14b007")
+	)
+	(wire
+		(pts
+			(xy 137.16 137.16)
+			(xy 137.16 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f8547b09-c131-407a-81d4-000d04f31dc5")
+	)
+	(symbol
+		(lib_id "OHDSP_PWR_V10:GND")
+		(at 137.16 139.7 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "0b4152ab-54dc-4601-a2eb-f66e572d75e3")
+		(property "Reference" "#PWR013"
+			(at 139.7 137.16 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "GND"
+			(at 137.16 143.9 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 137.16 139.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" ""
+			(at 137.16 139.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" "GROUND power-flag symbol"
+			(at 137.16 139.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "1969b5f4-7a44-4cbc-94c0-38c2aa8f8031")
+		)
+		(instances
+			(project "DSP-ECP5-RevA"
+				(path "/92d0eb50-90e6-47ae-8d74-f675947cb161/92f3c864-31f0-4a76-b8bb-4bd72186fe8e"
+					(reference "#PWR013")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 152.4 139.7)
+			(xy 154.94 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6a89caf4-e50e-43e0-bca2-9ab8ec671f9c")
+	)
+	(global_label "CONV_RSTN"
+		(shape bidirectional)
+		(at 154.94 139.7 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "e763b4ca-1e32-4c6b-9b97-8e72bed7e762")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 154.94 139.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 152.4 121.92)
+			(xy 154.94 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1aeae54e-c3ef-4748-a617-6b462c916870")
+	)
+	(wire
+		(pts
+			(xy 152.4 124.46)
+			(xy 154.94 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ca95e667-c141-4ec3-ba19-1a1afdb8818f")
+	)
+	(wire
+		(pts
+			(xy 152.4 127)
+			(xy 154.94 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7f890aa4-3345-451a-a955-3b835f5348c4")
+	)
+	(wire
+		(pts
+			(xy 152.4 129.54)
+			(xy 154.94 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1b7e8fd7-2532-4c86-a6f3-a22eafd32958")
+	)
+	(wire
+		(pts
+			(xy 152.4 132.08)
+			(xy 154.94 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "349254ec-ee57-4ada-8e69-89be949a7f8f")
+	)
+	(wire
+		(pts
+			(xy 152.4 134.62)
+			(xy 154.94 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fd7ea704-ecf8-421e-b085-072f82f3142b")
+	)
+	(wire
+		(pts
+			(xy 152.4 137.16)
+			(xy 154.94 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d8e1f463-1d27-410c-8175-5eb7adc2e6b7")
+	)
+	(wire
+		(pts
+			(xy 154.94 121.92)
+			(xy 170.18 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5c8366cb-173e-4ea8-943c-588f634711bd")
+	)
+	(wire
+		(pts
+			(xy 170.18 121.92)
+			(xy 170.18 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bd7ebbbe-8a1e-4598-bb43-fba905672c96")
+	)
+	(wire
+		(pts
+			(xy 170.18 106.68)
+			(xy 172.72 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a694a299-caa2-4b05-bf91-d4ac1de640b9")
+	)
+	(symbol
+		(lib_id "OHDSP_V1_Symbols:R")
+		(at 179.07 106.68 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3f01709a-5adf-4634-b603-a39b7afd39e7")
+		(property "Reference" "R926"
+			(at 179.07 104.364 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "33R"
+			(at 179.07 108.996 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "OHDSP-Passives:R_0402_1005Metric"
+			(at 179.07 106.68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" ""
+			(at 179.07 106.68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" ""
+			(at 179.07 106.68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "MPN" "RC0402FR-0733RL"
+			(at 179.07 106.68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "074b0783-0ad3-4708-8c15-c4d5546e44cb")
+		)
+		(pin "2"
+			(uuid "41e1a754-19b1-41f5-9a24-3b6d2417db9a")
+		)
+		(instances
+			(project "DSP-ECP5-RevA"
+				(path "/92d0eb50-90e6-47ae-8d74-f675947cb161/92f3c864-31f0-4a76-b8bb-4bd72186fe8e"
+					(reference "R926")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 185.42 106.68)
+			(xy 187.96 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d2075c06-66a7-49fe-ae4f-88dceaf6d6d5")
+	)
+	(wire
+		(pts
+			(xy 187.96 106.68)
+			(xy 190.5 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b1806d3e-030e-4d6e-bb70-ef3eb4f824dd")
+	)
+	(symbol
+		(lib_id "OHDSP_V1_Symbols:R")
+		(at 196.85 106.68 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b625c186-bdc6-40cc-be2d-d9716b5d8fc2")
+		(property "Reference" "R925"
+			(at 196.85 104.364 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0R"
+			(at 196.85 108.996 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "OHDSP-Passives:R_0402_1005Metric"
+			(at 196.85 106.68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" ""
+			(at 196.85 106.68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" ""
+			(at 196.85 106.68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "MPN" "RC0402JR-070RL"
+			(at 196.85 106.68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "73193141-6d10-4f35-ba76-7228eed19d83")
+		)
+		(pin "2"
+			(uuid "363d7446-4352-4e58-8ac9-e0b1e47494f1")
+		)
+		(instances
+			(project "DSP-ECP5-RevA"
+				(path "/92d0eb50-90e6-47ae-8d74-f675947cb161/92f3c864-31f0-4a76-b8bb-4bd72186fe8e"
+					(reference "R925")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 203.2 106.68)
+			(xy 205.74 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cb30d920-1e55-4ff8-b666-d6d95f83b1de")
+	)
+	(global_label "MCLK_BUF4"
+		(shape bidirectional)
+		(at 208.28 106.68 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "b10411eb-1e24-4eff-abc6-a5e7ec691945")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 208.28 106.68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 205.74 106.68)
+			(xy 208.28 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1ccc9682-718b-4812-8d65-12a93ad1eb81")
+	)
+	(wire
+		(pts
+			(xy 154.94 124.46)
+			(xy 172.72 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cc5eb6b1-e0e5-46ca-84fa-72dbf5859155")
+	)
+	(wire
+		(pts
+			(xy 172.72 124.46)
+			(xy 172.72 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0cce0626-3fdf-48e1-9fee-b4657aaeb687")
+	)
+	(wire
+		(pts
+			(xy 172.72 114.3)
+			(xy 175.26 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cdbbaacf-6a59-4b62-9157-2e2dbc68d3ed")
+	)
+	(symbol
+		(lib_id "OHDSP_V1_Symbols:R")
+		(at 181.61 114.3 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "46de36d2-3e0f-4d67-9a43-b0c4d5a7c5f6")
+		(property "Reference" "R927"
+			(at 181.61 111.984 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "33R"
+			(at 181.61 116.616 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "OHDSP-Passives:R_0402_1005Metric"
+			(at 181.61 114.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" ""
+			(at 181.61 114.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" ""
+			(at 181.61 114.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "MPN" "RC0402FR-0733RL"
+			(at 181.61 114.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "d2fe4573-a704-4836-aaf6-8a666915c243")
+		)
+		(pin "2"
+			(uuid "354e074f-e91a-4dba-8a81-71430a02e4ee")
+		)
+		(instances
+			(project "DSP-ECP5-RevA"
+				(path "/92d0eb50-90e6-47ae-8d74-f675947cb161/92f3c864-31f0-4a76-b8bb-4bd72186fe8e"
+					(reference "R927")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 187.96 114.3)
+			(xy 190.5 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dffb9bc6-6b0d-4cc6-87b2-0a6b07a3f7c9")
+	)
+	(global_label "I2S4_LRCK"
+		(shape bidirectional)
+		(at 193.04 114.3 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "693943e1-451f-482d-a1cf-dc953c7aaf0c")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 193.04 114.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 190.5 114.3)
+			(xy 193.04 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "803d103d-e10d-4d19-a0a2-0a92bea7dbf5")
+	)
+	(wire
+		(pts
+			(xy 154.94 127)
+			(xy 175.26 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aa25cc7b-0f2b-43f7-8e8a-ddf5838872e3")
+	)
+	(wire
+		(pts
+			(xy 175.26 127)
+			(xy 175.26 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "50373e6f-0d6b-4791-8894-86903d18dfc6")
+	)
+	(wire
+		(pts
+			(xy 175.26 121.92)
+			(xy 177.8 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6027cc8b-230a-4527-9ee9-1bcc79cf72dc")
+	)
+	(symbol
+		(lib_id "OHDSP_V1_Symbols:R")
+		(at 184.15 121.92 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "99122884-7590-42a3-8e9e-5e8acf3f1fda")
+		(property "Reference" "R928"
+			(at 184.15 119.604 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "33R"
+			(at 184.15 124.236 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "OHDSP-Passives:R_0402_1005Metric"
+			(at 184.15 121.92 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" ""
+			(at 184.15 121.92 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" ""
+			(at 184.15 121.92 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "MPN" "RC0402FR-0733RL"
+			(at 184.15 121.92 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "d0fd9306-920b-454b-975d-8429992a206b")
+		)
+		(pin "2"
+			(uuid "898eb107-e71f-4f6b-867e-c155a7208adb")
+		)
+		(instances
+			(project "DSP-ECP5-RevA"
+				(path "/92d0eb50-90e6-47ae-8d74-f675947cb161/92f3c864-31f0-4a76-b8bb-4bd72186fe8e"
+					(reference "R928")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 190.5 121.92)
+			(xy 193.04 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "654a6487-0545-48ba-8aa0-2ca25f7ab05a")
+	)
+	(global_label "I2S4_BCLK"
+		(shape bidirectional)
+		(at 195.58 121.92 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "60229db4-f98c-4d65-aeb1-65cac252040a")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 195.58 121.92 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 193.04 121.92)
+			(xy 195.58 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "73f7c51d-b2e1-4625-8d6b-dbe041a6537f")
+	)
+	(wire
+		(pts
+			(xy 154.94 137.16)
+			(xy 170.18 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b372ff8e-87a7-4dd7-a2f7-e8072f710f7f")
+	)
+	(wire
+		(pts
+			(xy 170.18 137.16)
+			(xy 170.18 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "905d3338-becb-46d0-9313-3d1dacc964fb")
+	)
+	(wire
+		(pts
+			(xy 170.18 152.4)
+			(xy 172.72 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4c4b8372-314c-4416-8cba-2c3ec0fd528a")
+	)
+	(symbol
+		(lib_id "OHDSP_V1_Symbols:R")
+		(at 179.07 152.4 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3b263889-6b74-4884-bb89-7309c77239a4")
+		(property "Reference" "R932"
+			(at 179.07 150.084 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "33R"
+			(at 179.07 154.716 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "OHDSP-Passives:R_0402_1005Metric"
+			(at 179.07 152.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" ""
+			(at 179.07 152.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" ""
+			(at 179.07 152.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "MPN" "RC0402FR-0733RL"
+			(at 179.07 152.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "d46d9c86-ad77-42f9-9adc-9a51063690cf")
+		)
+		(pin "2"
+			(uuid "26c15912-8f01-4515-a9ce-8e103beaeb64")
+		)
+		(instances
+			(project "DSP-ECP5-RevA"
+				(path "/92d0eb50-90e6-47ae-8d74-f675947cb161/92f3c864-31f0-4a76-b8bb-4bd72186fe8e"
+					(reference "R932")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 185.42 152.4)
+			(xy 187.96 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0bb6e71b-8989-4c36-ac6f-940a922f607c")
+	)
+	(global_label "I2S4_SD3"
+		(shape bidirectional)
+		(at 190.5 152.4 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "aafc4717-6aa3-49b0-8b75-3a5b55230411")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 190.5 152.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 187.96 152.4)
+			(xy 190.5 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bd9686c6-de25-4f22-8b30-0a5739d87c17")
+	)
+	(wire
+		(pts
+			(xy 154.94 134.62)
+			(xy 172.72 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3513caf0-5489-4f21-8cf6-4754131a4048")
+	)
+	(wire
+		(pts
+			(xy 172.72 134.62)
+			(xy 172.72 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "73858e08-26fb-4832-9d38-57cc6327201a")
+	)
+	(wire
+		(pts
+			(xy 172.72 144.78)
+			(xy 175.26 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "294a7898-6173-4ba3-b1a9-22382312061b")
+	)
+	(symbol
+		(lib_id "OHDSP_V1_Symbols:R")
+		(at 181.61 144.78 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9e509998-885d-45d0-94cc-53ed1d00a116")
+		(property "Reference" "R931"
+			(at 181.61 142.464 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "33R"
+			(at 181.61 147.096 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "OHDSP-Passives:R_0402_1005Metric"
+			(at 181.61 144.78 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" ""
+			(at 181.61 144.78 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" ""
+			(at 181.61 144.78 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "MPN" "RC0402FR-0733RL"
+			(at 181.61 144.78 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "897f378d-0875-481c-8667-3cc03bad985a")
+		)
+		(pin "2"
+			(uuid "c28818a9-dc7a-498d-b187-9282cc6f765f")
+		)
+		(instances
+			(project "DSP-ECP5-RevA"
+				(path "/92d0eb50-90e6-47ae-8d74-f675947cb161/92f3c864-31f0-4a76-b8bb-4bd72186fe8e"
+					(reference "R931")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 187.96 144.78)
+			(xy 190.5 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2e08134b-159b-4321-9e7d-f2640b4d4a28")
+	)
+	(global_label "I2S4_SD2"
+		(shape bidirectional)
+		(at 193.04 144.78 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "bc063cfb-800f-4508-a3a9-bad5323f9be8")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 193.04 144.78 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 190.5 144.78)
+			(xy 193.04 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4cd0368e-9250-47a3-9430-de3fa3fdd234")
+	)
+	(wire
+		(pts
+			(xy 154.94 132.08)
+			(xy 175.26 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d91725f3-11ad-4a55-bde3-871b16d2bb77")
+	)
+	(wire
+		(pts
+			(xy 175.26 132.08)
+			(xy 175.26 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e7c45d71-d1b0-43f4-a5f9-38edfb08185d")
+	)
+	(wire
+		(pts
+			(xy 175.26 137.16)
+			(xy 177.8 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "77327299-02ab-48d8-b611-b23cdaf981f4")
+	)
+	(symbol
+		(lib_id "OHDSP_V1_Symbols:R")
+		(at 184.15 137.16 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a2ada10f-c0c5-4cf8-8e1a-da97dc19ec27")
+		(property "Reference" "R930"
+			(at 184.15 134.844 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "33R"
+			(at 184.15 139.476 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "OHDSP-Passives:R_0402_1005Metric"
+			(at 184.15 137.16 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" ""
+			(at 184.15 137.16 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" ""
+			(at 184.15 137.16 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "MPN" "RC0402FR-0733RL"
+			(at 184.15 137.16 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "9d36b8ab-98f2-423a-b8cb-097d2ca21f3d")
+		)
+		(pin "2"
+			(uuid "c80645a7-ad09-4413-b0f6-160fde58e560")
+		)
+		(instances
+			(project "DSP-ECP5-RevA"
+				(path "/92d0eb50-90e6-47ae-8d74-f675947cb161/92f3c864-31f0-4a76-b8bb-4bd72186fe8e"
+					(reference "R930")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 190.5 137.16)
+			(xy 193.04 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b4cac241-317a-4bb7-9e41-a654e793cebc")
+	)
+	(global_label "I2S4_SD1"
+		(shape bidirectional)
+		(at 195.58 137.16 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "62c359b8-6846-476d-8de6-6034c8942468")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 195.58 137.16 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 193.04 137.16)
+			(xy 195.58 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "37d54cf2-5e35-4605-b3ca-73d6b74fd8ea")
+	)
+	(wire
+		(pts
+			(xy 154.94 129.54)
+			(xy 177.8 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "378fbc61-22fc-4e65-977f-7c5bf5a65878")
+	)
+	(wire
+		(pts
+			(xy 177.8 129.54)
+			(xy 180.34 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1e907385-2403-4faa-bd68-9e762029f1d0")
+	)
+	(symbol
+		(lib_id "OHDSP_V1_Symbols:R")
+		(at 186.69 129.54 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "613658f3-df9b-42f7-8d86-1390a4f344f8")
+		(property "Reference" "R929"
+			(at 186.69 127.224 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "33R"
+			(at 186.69 131.856 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "OHDSP-Passives:R_0402_1005Metric"
+			(at 186.69 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" ""
+			(at 186.69 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" ""
+			(at 186.69 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "MPN" "RC0402FR-0733RL"
+			(at 186.69 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "2cc1170f-f97e-4f8b-9ee5-db28a0d39ed0")
+		)
+		(pin "2"
+			(uuid "f10979cb-f83e-418a-9ec1-734e724738b1")
+		)
+		(instances
+			(project "DSP-ECP5-RevA"
+				(path "/92d0eb50-90e6-47ae-8d74-f675947cb161/92f3c864-31f0-4a76-b8bb-4bd72186fe8e"
+					(reference "R929")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 193.04 129.54)
+			(xy 195.58 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c279f9aa-1e59-4468-a245-5213190c1267")
+	)
+	(global_label "I2S4_SD0"
+		(shape bidirectional)
+		(at 198.12 129.54 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "80ad9e86-eac2-4d56-aed7-844e2a4da179")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 198.12 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 195.58 129.54)
+			(xy 198.12 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "44a43c3e-1989-4528-9e4a-e603c6f86710")
+	)
+	(text "I2S 4. Remove R925 before joining a board that also drives MCLK (the Streamer does)."
+		(exclude_from_sim no)
+		(at 135.5979 100.6337 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.3)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "9a8e2f3e-43c8-419d-9399-6106c650a202")
+	)
+	(text "I2S HEADERS 1 TO 4"
+		(exclude_from_sim no)
+		(at 15 18 0)
+		(effects
+			(font
+				(size 3 3)
+				(thickness 0.3)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "ebdd5270-22e3-46ec-b8b2-adb13eb211ac")
+	)
+	(embedded_fonts no)
+)

@@ -1,0 +1,22 @@
+{
+ "file:Clocks": "3871ad9b-9fe1-41de-99df-9eafb5dbb7de",
+ "file:Control": "19b23791-8452-427a-8d28-a1302f015291",
+ "file:Controller": "3f2f2131-3d8b-4872-90e0-9ab2e90fc491",
+ "file:FPGA_IO": "1daebb42-08ba-40c1-8944-bc3712261f16",
+ "file:FPGA_Power_Config": "90f0e8cc-e547-44f9-aecd-d68f8276654d",
+ "file:I2S_Headers": "36d8729a-6846-4cae-8851-9d39e93fff72",
+ "file:Power_Input": "d782bcfc-d90f-4e9b-8446-559ab8e8cb8b",
+ "file:Power_Rails": "ad4ed332-eeea-4ac2-9c9d-79da14dd9645",
+ "file:SDRAM": "494eacb0-de2a-4748-bf2d-5b0975513ea5",
+ "root": "92d0eb50-90e6-47ae-8d74-f675947cb161",
+ "root:title": "737267ae-6ce2-43df-94b4-24807f1595d8",
+ "sheet:Clocks": "11f5060d-a89b-496d-a3ec-3e09707b34ea",
+ "sheet:Control": "ecbef55e-5c17-4e69-aa9e-21937fb97142",
+ "sheet:Controller": "2bc8b827-426f-4cb7-b372-238b3c71cda6",
+ "sheet:FPGA_IO": "14870af9-26d7-4810-9fbb-2e614d84ff9e",
+ "sheet:FPGA_Power_Config": "0f257307-48da-453f-bcd4-84227db6dc1f",
+ "sheet:I2S_Headers": "92f3c864-31f0-4a76-b8bb-4bd72186fe8e",
+ "sheet:Power_Input": "1491f38e-093a-474a-bf57-6011bb79744d",
+ "sheet:Power_Rails": "b7ca5037-f40d-48bd-bde2-1c0daaa35623",
+ "sheet:SDRAM": "0c187c77-dd14-4d5f-b90c-6b3ff70b72c1"
+}

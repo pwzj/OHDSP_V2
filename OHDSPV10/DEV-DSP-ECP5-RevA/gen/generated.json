@@ -1,0 +1,12 @@
+{
+ "KiCad-Project/Clocks.kicad_sch": "da889dce4e708c76706b1b5d54487161c6c81d1212b7fef2e3feff0d499f77a8",
+ "KiCad-Project/Control.kicad_sch": "5460ad06c290af09017b084db8ee7b291ec8d9b27bbedd0c82382a38162f1bca",
+ "KiCad-Project/Controller.kicad_sch": "c6817f0d55601a3de1472871f94250428ed05270780b9b82f33af8977add79da",
+ "KiCad-Project/DSP-ECP5-RevA.kicad_sch": "1de3c15e9c472a3fa3243858cda47480bf4811d90be1d0b16b75530a7439bcd3",
+ "KiCad-Project/FPGA_IO.kicad_sch": "7f6af47ca03ed94f02e003f766a10c88d9e9525d643ae5e4b30f0f1526198416",
+ "KiCad-Project/FPGA_Power_Config.kicad_sch": "245dc665a185f072591009582c72e866f89c7e07416416157b50151673cafdf3",
+ "KiCad-Project/I2S_Headers.kicad_sch": "5a1a60b98ab8064432a199701f99304122f6a4188e3d15aa8ce14a30eccd1640",
+ "KiCad-Project/Power_Input.kicad_sch": "f5393bc87760ea9a2b4062ee32d24e40bbf57cabf6bc4981cfa7e227daec29d0",
+ "KiCad-Project/Power_Rails.kicad_sch": "8a2605172c9c319da80e3c8f121ca52fc811a7d09bc7d0bc020eadd675a166da",
+ "KiCad-Project/SDRAM.kicad_sch": "704f3a8d0123916065346cb9c3a56e8f347a48aae85537090e133088cf63c1eb"
+}

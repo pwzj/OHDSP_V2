@@ -2,7 +2,7 @@
 
 Everything needed to draw the schematic. The reasons behind the architecture are in [Design-Notes.md](Design-Notes.md); connector pinouts are in [CONNECTORS.md](CONNECTORS.md).
 
-Status 2026-12-23: ready to start drawing. No schematic exists yet, and the design has not run on any hardware.
+Status 2026-12-23: the schematic is drawn, in [../DEV-DSP-ECP5-RevA/](../DEV-DSP-ECP5-RevA/). The design has not run on any hardware.
 
 **Revision A is a small, four-layer first board that doubles as the development board.** It is meant to be built without testing on a ready-made board first (Design-Notes.md, decision D10). §13 lists what must be done before ordering it.
 
@@ -58,13 +58,13 @@ Follow the V10 template: page N uses references N00–N99.
 | Bucks ×3 | TPS62933DRLR | `Regulator_Switching:TPS62933` / `Package_TO_SOT_SMD:SOT-583-8` | Wider input and more accurate than the ST1S40 (§4) |
 | 2.5 V LDO | TLV75725PDBV | `Regulator_Linear` / SOT-23-5 | |
 | Clean 3.3 V LDO | LP5907MFX-3.3 | `Regulator_Linear` / SOT-23-5 | 5.5 V maximum input [D] |
-| Supervisor | TPS3839 with a 2.63 V or 2.93 V threshold | `Power_Supervisor:TPS3839DBZ` / SOT-23 | **Confirm the exact part number and output type** |
+| Supervisor | TPS3839K33DBZR | `Power_Supervisor:TPS3839DBZ` / SOT-23 | 2.93 V falling, 200 ms, push-pull [D] |
 | Clock buffers ×2 | NB3L553 | `OHDSP_V1_Symbols:IC-CLK-FANOUT-NB3L553` | As V1 and Streamer |
-| Oscillators | 22.5792 and 24.576 MHz, 3.3 V CMOS | `OHDSP_V1_Symbols:XTAL-OSC-4PIN` | **Must have a true tri-state output enable.** Part not chosen; also open on the Streamer |
+| Oscillators | 22.5792 and 24.576 MHz, 3.3 V CMOS | `OHDSP_V1_Symbols:XTAL-OSC-4PIN` | SiT8008BI-22-33E. "E" = output high-impedance when disabled; "2" = 3.2 × 2.5 mm [D] |
 | USB-C | GCT USB4110 | footprint in `OHDSP-Electromech` | As Streamer |
 | USB ESD | USBLC6-2SC6 | `OHDSP_Discretes` | |
 
-**Libraries.** The template only accepts parts from `kicad-libs-v10`. Copy these in first: FPGA, STM32, flash, SDRAM, TPS62933 and its inductors, TLV757, LP5907 and TPS3839, with their footprints.
+**Libraries.** The template only accepts parts from `kicad-libs-v10`. All of these were added on 2026-12-23 by `tools/kicad-gen/addstock_tiledsp.py`.
 
 ## 4. Power
 
@@ -398,11 +398,11 @@ Placement: SDRAM on the FPGA's right, flash below, I2S headers above, STM32 and 
 
 ### Before layout
 
-- [ ] ERC clean, and the netlist checked with the template's `verify.py`
-- [ ] FPGA balls in the netlist match FPGA-Pins-RevA.csv exactly
+- [x] ERC clean, and the netlist checked with the template's `verify.py`
+- [x] FPGA balls in the netlist match FPGA-Pins-RevA.csv exactly
 - [ ] `python hdl/boards/reva_pins.py --check` passes
-- [ ] Every RESERVED ball has a no-connect flag
-- [ ] 2.2 kΩ on `AUD_MUTE`; 0.1 % resistors on 1.1 V; 1 kΩ pull-**up** on CCLK
+- [x] Every RESERVED ball left open (the symbol marks them "no connect")
+- [x] 2.2 kΩ on `AUD_MUTE`; 0.1 % resistors on 1.1 V; 1 kΩ pull-**up** on CCLK
 - [x] More accurate 1.1 V buck chosen (§4)
 - [ ] All three buck circuits checked in TI's design tool
 - [ ] Power, straps, flash and JTAG compared with the ULX3S's open schematic, which uses the same FPGA package
@@ -431,8 +431,8 @@ Test points: every regulator output and rail, `PWR_OK`, INITN, DONE, PROGRAMN, M
 
 1. Bucks: check all three circuits in TI's design tool (§4).
 2. Core current of the 85F at full load.
-3. Oscillator part with a tri-state output enable.
-4. TPS3839 part number and output type.
+3. ~~Oscillator part~~ chosen, §3.
+4. ~~TPS3839 part number~~ chosen, §3.
 5. SDRAM part choice, then its data sheet against the KiCad symbol.
 6. NB3L553 data sheet: it could not be opened. The circuit relies on the V1 and Streamer designs.
 7. Boxed 2×8 header footprint. `CONN_DIL_2X8_BOX_1MM` is now in the library; check it before use.
