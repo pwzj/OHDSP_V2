@@ -139,7 +139,7 @@ Each place-and-route run needs about 1.5 GB of memory. `build.py` runs two at on
 **B. Before ordering it.** The full checklist is in Schematic-Design.md §13. The large items:
 
 1. Trial layout of the FPGA, SDRAM and 1.1 V supply on four layers.
-2. Lattice's current hardware notes, FPGA-TN-02038 and FPGA-TN-02039. They did not download automatically; the owner may be able to get them from Lattice's website.
+2. Choose a more accurate 1.1 V buck (Schematic-Design.md §4). Lattice's hardware notes were checked on 2026-12-23; they changed the CCLK pull, flash speed and decoupling.
 3. Core current from Lattice's power calculator.
 4. `hdl/boards/reva.sv`: this board's top level, with `build.py` support and a pin-to-pin test. Start from `ulx3s.sv`. The clock is ×4 from 24.576 or 22.5792 MHz.
 

@@ -26,7 +26,7 @@ How sure each item is:
 2. **Signals that leave the board go to FPGA banks 0 and 1 only.** The left and right banks can be overloaded or damaged if another powered board drives them while this one is off [D]. The pin plan already does this. The one exception is the serial header J704 (§8).
 3. **Audio clocks to the converters never pass through the FPGA.** They go from oscillator to buffer to header.
 4. **`AUD_MUTE` needs a 2.2 kΩ pull-up, not 10 kΩ.** While loading, the FPGA pulls its pins down with up to 150 µA [D]. With 10 kΩ, that could leave the line at only 1.8 V.
-5. **Do not connect the FPGA balls marked RESERVED to anything** [D].
+5. **Do not connect the FPGA balls marked RESERVED to anything** [D]. **CCLK needs a 1 kΩ pull-up, not a pull-down** [D] (§5).
 6. **Never put a needed pull-up signal on STM32 pins PA8, PB15, PD0 or PD2.** They can have a pull-down at reset [D]. An earlier pin list had the FPGA's INITN on PD0, which could have stopped the FPGA from loading. §8 fixes this.
 7. **Set the STM32's boot-selector option bit at first programming**, or the BOOT0 button does nothing [D].
 
@@ -55,7 +55,8 @@ Follow the V10 template: page N uses references N00–N99.
 | Controller | STM32G0B1CET6 | `MCU_ST_STM32G0:STM32G0B1CETx` / `LQFP-48_7x7mm_P0.5mm` | **Not** the part ending in N, which has different pins |
 | Flash | W25Q128JVSIQ, 16 MB | `Memory_Flash:W25Q128JVS` / `SOIC-8_5.3x5.3mm_P1.27mm` | |
 | SDRAM | 16M × 16, 3.3 V, TSOP-54, 166 MHz grade | `Memory_RAM:MT48LC16M16A2TG` (standard pinout) / `TSOP-II-54_22.2x10.16mm_P0.8mm` | Candidates: AS4C16M16SA-6TCN, IS42S16160J-6TLI. LCSC marks W9825G6KH-6 "not recommended for new designs" |
-| Bucks ×3 | ST1S40IPUR | `OHDSP_IC_Power:ST1S40IPUR` | Already in our library and on the Streamer |
+| Bucks, 5 V and 3.3 V | ST1S40IPUR | `OHDSP_IC_Power:ST1S40IPUR` | Already in our library and on the Streamer |
+| Buck, 1.1 V | **not chosen**; ±1 % reference, 3 A, enable pin | | The ST1S40 is not accurate enough (§4) |
 | 2.5 V LDO | TLV75725PDBV | `Regulator_Linear` / SOT-23-5 | |
 | Clean 3.3 V LDO | LP5907MFX-3.3 | `Regulator_Linear` / SOT-23-5 | 5.5 V maximum input [D] |
 | Supervisor | TPS3839 with a 2.63 V or 2.93 V threshold | `Power_Supervisor:TPS3839DBZ` / SOT-23 | **Confirm the exact part number and output type** |
@@ -82,7 +83,7 @@ USB does not power the board. All these rail names already exist in `OHDSP_PWR_V
 |---|---|---|---|
 | +5V | | 2.2 A | ST1S40, 3 A |
 | +3V3 | 3.135–3.465 V | 1 A | ST1S40, 3 A |
-| +1V1 | **1.045–1.155 V** [D] | 2 A | ST1S40, 3 A |
+| +1V1 | **1.045–1.155 V** [D] | 2 A | to be chosen, 3 A |
 | +2V5 | 2.375–2.625 V [D] | 0.2 A | TLV75725, 1 A |
 | +3.3VA | 3.0–3.6 V | 0.1 A | LP5907, 250 mA |
 
@@ -90,7 +91,7 @@ The FPGA core draws 212 mA before doing any work (85F, typical) [D]. **The worki
 
 ### Buck circuits
 
-All three use the Streamer's circuit: 3.3 µH WE-LQS 5040, 2 × 10 µF + 100 nF in, 2 × 47 µF out, 100 pF feed-forward not fitted [S]. The feedback voltage is 0.8 V [D].
+The 5 V and 3.3 V bucks, and 1.1 V if the ST1S40 is kept, use the Streamer's circuit: 3.3 µH WE-LQS 5040, 2 × 10 µF + 100 nF in, 2 × 47 µF out, 100 pF feed-forward not fitted [S]. The feedback voltage is 0.8 V [D].
 
 | Rail | Top resistor | Bottom resistor | Result | Enable |
 |---|---|---|---|---|
@@ -98,7 +99,17 @@ All three use the Streamer's circuit: 3.3 µH WE-LQS 5040, 2 × 10 µF + 100 nF 
 | +3V3 | 36 k | 11.5 k | 3.30 V [S] | +5V |
 | +1V1 | **7.5 k, 0.1 %** | **20 k, 0.1 %** | 1.100 V | `PWR_OK` |
 
-- The ST1S40's reference is ±3 % over temperature [D] and the FPGA allows ±5 %. Use 0.1 % resistors on +1V1 to keep the rest for ripple.
+- **The ST1S40 is a poor fit for +1V1: choose a more accurate buck, with a ±1 % reference.** The FPGA allows ±5 % *including noise*, and Lattice recommends no more than 3 % for the whole regulator circuit [D]. The ST1S40 uses about 3.9 %:
+
+  | Error | ST1S40 | Buck with ±1 % reference |
+  |---|---|---|
+  | Reference over temperature | 3 % [D] | 1 % |
+  | Load regulation | 0.5 % typical [D] | about 0.5 % |
+  | 0.1 % feedback resistors | 0.05 % | 0.05 % |
+  | 2 mΩ link at 2 A | 0.36 % | 0.36 % |
+  | **Total** | **3.9 %** | **1.9 %** |
+
+  The resistor values in the table above are for the ST1S40; redo them for the new part. The +3V3 and 5 V bucks can stay as they are.
 - Check the +1V1 output for stability: the Streamer never ran this part at 1.1 V. ST's own example is 1.2 V with 1.5 µH and 47 µF [D].
 
 ### Power-up order
@@ -115,11 +126,11 @@ Each of the three FPGA supplies reaches its rail through one link next to its re
 | Link | Part | Notes |
 |---|---|---|
 | R390 | 0 Ω 1206 | 3.3 V |
-| R391 | **5 mΩ 1206**, with a test point at each end | 1.1 V. Also measures core current: 5 mV per amp |
+| R391 | **2 mΩ 1206**, with a test point at each end | 1.1 V. Also measures core current: 2 mV per amp |
 | R392 | 0 Ω 0805 | 2.5 V |
 
 - Take each regulator's feedback and output capacitors on the **regulator side** of its link. If feedback came from the far side, an open link would send the output to full voltage.
-- At 2 A the 1.1 V link drops 10 mV. That fits inside the limits, but only with the 0.1 % resistors.
+- At 2 A the 1.1 V link drops 4 mV. Do not use a larger value: the drop counts against the 3 % above.
 - The supervisor watches the rail side of R390.
 
 `PWR_OK` also drops if +3V3 sags, which restarts the FPGA cleanly.
@@ -142,13 +153,19 @@ Take the ball numbers from the KiCad symbol.
 | VCCIO0, 1, 2, 3, 6, 7, 8 | 18 in total | +3V3, all banks |
 | RESERVED | W4, W5, W8, W9, W10, W11, W13, W14, W17, W18 | **nothing** (no-connect flags) |
 
-Lattice's checklist asks for "proper decoupling" but gives no values. Starting point [E]:
+The RESERVED balls are transmitter outputs on the LFE5UM version, which Lattice says to leave open. The transceiver supply and input balls that must be grounded are already GND in the LFE5U symbol [D].
+
+Lattice's values (FPGA-TN-02038, table 3.1) [D]:
 
 | Rail | At the balls | Nearby |
 |---|---|---|
-| +1V1 | 10 × 100 nF, 4 × 1 µF | 2 × 22 µF |
-| +2V5 | 4 × 100 nF, 1 × 1 µF | 10 µF |
-| +3V3, each bank | 2 × 100 nF, 1 × 1 µF | 2 × 22 µF shared |
+| +1V1 | 20 × 100 nF, one per ball | 3 × 10 µF |
+| +2V5 (VCCAUX) | 4 × 100 nF, one per ball | 10 µF, fed through a 120 Ω ferrite bead |
+| +3V3, all banks | 18 × 100 nF, one per ball | 10 µF per bank; **22 µF on banks 2 and 3**, which drive the SDRAM |
+
+- X5R or X7R, rated 6.3 V or more on +3V3. 100 nF in 0201 or 0402.
+- That is 42 small capacitors, mostly under the FPGA on the bottom layer. Include them in the trial layout (§13).
+- The ferrite bead goes on the FPGA side of R392, with a DC resistance of 0.1 Ω or less.
 
 ### Straps and configuration pins
 
@@ -159,23 +176,31 @@ Lattice's checklist asks for "proper decoupling" but gives no values. Starting p
 | CFG_0 | U4 | GND |
 | PROGRAMN | W3 | 4.7 kΩ to +3V3; STM32 PC14 (open-drain); test point |
 | INITN | V3 | 4.7 kΩ to +3V3; STM32 PC15 (open-drain); test point |
-| DONE | Y3 | 4.7 kΩ to +3V3 [E]; STM32 PC13; test point |
-| CCLK | U3 | flash CLK through 33 Ω; 4.7 kΩ to GND |
+| DONE | Y3 | 4.7 kΩ to +3V3; STM32 PC13; test point |
+| CCLK | U3 | flash CLK through 33 Ω at the FPGA; **1 kΩ to +3V3** at the flash |
 
-CFG 010 selects loading from SPI flash. These values are from Lattice's TN1269 (2014) [D]. **Check them against the current FPGA-TN-02038 and FPGA-TN-02039**, which could not be read.
+CFG 010 selects loading from SPI flash. Checked on 2026-12-23 against FPGA-TN-02038 v2.1 and FPGA-TN-02039 v2.6 [D]. The 2014 note used earlier had a pull-down on CCLK, and both current notes ask for a pull-up.
+
+**Rules for the STM32 firmware** [D]:
+
+- Do not pull PROGRAMN low until all supplies are stable, nor while INITN is still low from an earlier restart.
+- Holding INITN or DONE low stops the FPGA from starting. Leave both as inputs in normal use.
+- INITN stays low when the flash is blank. That is normal on a new board.
 
 ### Flash
 
 | W25Q128JV pin | Signal | FPGA ball | Extra |
 |---|---|---|---|
 | 1 /CS | `FLASH_CSN` | R2 | 4.7 kΩ to +3V3 |
-| 2 IO1 | `FLASH_MISO` | V2 | |
+| 2 IO1 | `FLASH_MISO` | V2 | 10 kΩ to +3V3 |
 | 3 IO2 | `FLASH_WPN` | Y2 | 10 kΩ to +3V3 |
-| 5 IO0 | `FLASH_MOSI` | W2 | |
-| 6 CLK | `FLASH_CLK` | U3 (CCLK) | 33 Ω at the FPGA |
+| 5 IO0 | `FLASH_MOSI` | W2 | 10 kΩ to +3V3 |
+| 6 CLK | `FLASH_CLK` | U3 (CCLK) | 33 Ω at the FPGA, 1 kΩ to +3V3 at the flash |
 | 7 IO3 | `FLASH_HOLDN` | W1 | 10 kΩ to +3V3 |
 
-After loading, the design reaches the flash clock only through the FPGA's `USRMCLK` block. That needs `MASTER_SPI_PORT=DISABLE`, which `reva.lpf` sets [T].
+After loading, the design reaches the flash clock only through the FPGA's `USRMCLK` block. That needs `MASTER_SPI_PORT=DISABLE`, which `reva.lpf` sets [T]. Its `USRMCLKTS` input must come from a signal, not a constant [D].
+
+**Loading speed: 19.4 MHz**, set in `reva.lpf`; a 1.24 MB image takes about 0.5 s. The earlier 62 MHz was too fast: the FPGA needs data 5 ns before the clock edge [D], which leaves the flash only about 3 ns to answer [E]. Images also load with the flash's slow read command (03h) by default [D].
 
 ### JTAG
 
@@ -283,6 +308,7 @@ Copy the Streamer's circuit (its Design-Notes.md §4i) [S]:
 - Two oscillators, enabled alternately by `MCLK_SEL` and an NC7SZU04 inverter. Low selects 22.5792 MHz.
 - Each output through 33 Ω to `MCLK_MUX`, which feeds both NB3L553 buffers.
 - Everything on this sheet runs from +3.3VA.
+- Feed each oscillator through its own 600 Ω ferrite bead, with 1 µF and 100 nF at its supply pin [D].
 
 | Buffer output | Goes to |
 |---|---|
@@ -348,13 +374,14 @@ Placement: SDRAM on the FPGA's right, flash below, I2S headers above, STM32 and 
 - [ ] FPGA balls in the netlist match FPGA-Pins-RevA.csv exactly
 - [ ] `python hdl/boards/reva_pins.py --check` passes
 - [ ] Every RESERVED ball has a no-connect flag
-- [ ] 2.2 kΩ on `AUD_MUTE`; 0.1 % resistors on 1.1 V
+- [ ] 2.2 kΩ on `AUD_MUTE`; 0.1 % resistors on 1.1 V; 1 kΩ pull-**up** on CCLK
+- [ ] More accurate 1.1 V buck chosen (§4)
 - [ ] Power, straps, flash and JTAG compared with the ULX3S's open schematic, which uses the same FPGA package
 
 ### Before ordering
 
 - [ ] Trial layout of the FPGA, SDRAM and 1.1 V supply fits four layers. If not, use six
-- [ ] Lattice FPGA-TN-02038 and FPGA-TN-02039 read, and straps, DONE and flash confirmed
+- [x] Lattice FPGA-TN-02038 and FPGA-TN-02039 read, and straps, DONE and flash confirmed (2026-12-23)
 - [ ] Core current estimated with Lattice's power calculator
 - [ ] A complete FPGA image built for this board, not only the pin test: DSP, host link, I2S ports and this board's clock
 - [ ] That image tested through its pins in simulation, as `sim/board_test.py` does for the ULX3S
@@ -373,7 +400,7 @@ Test points: every regulator output and rail, `PWR_OK`, INITN, DONE, PROGRAMN, M
 
 ### Open items
 
-1. Lattice's current hardware notes (above).
+1. **1.1 V buck:** a part with a ±1 % reference, 3 A, 5 V input (§4).
 2. Core current of the 85F at full load.
 3. Oscillator part with a tri-state output enable.
 4. TPS3839 part number and output type.
@@ -388,7 +415,8 @@ Test points: every regulator output and rail, `PWR_OK`, INITN, DONE, PROGRAMN, M
 | Document | Used for |
 |---|---|
 | Lattice FPGA-DS-02012 **v3.4**, September 2025 | supplies, power-up order, ramp limits, pin rules, currents |
-| Lattice TN1269, March 2014 (old) | strap and JTAG resistors |
+| Lattice FPGA-TN-02038 **v2.1**, September 2025 | straps, JTAG, decoupling, regulator accuracy |
+| Lattice FPGA-TN-02039 **v2.6**, October 2026 | loading from flash, start-up pins |
 | Project Trellis pin database, OSS CAD Suite 2026-12-21 | FPGA balls, banks and clock pins |
 | KiCad 10 libraries | FPGA supply balls, chip pin numbers |
 | ST DS13560 (STM32G0B1) and ST1S40 data sheets | pins, reset behaviour, buck limits |
