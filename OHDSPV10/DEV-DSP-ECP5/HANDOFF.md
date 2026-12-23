@@ -45,7 +45,7 @@ Useful elsewhere in the repository:
 | Path | What |
 |---|---|
 | `OHDSPV10/TEMPLATE-Board/` | V10 KiCad template and schematic generator |
-| `OHDSPV10/DEV-Streamer-STM32MP257F/` | Source of the bucks, clock circuit and header pinouts |
+| `OHDSPV10/DEV-Streamer-STM32MP257F/` | Source of the clock circuit and header pinouts |
 | `kicad-libs-v10/` | Shared KiCad libraries |
 | `OHDSP-V1-REL/OHDSP/DSP-ADAU1452/` | The V1 board this replaces |
 
@@ -89,6 +89,7 @@ Each place-and-route run needs about 1.5 GB of memory. `build.py` runs two at on
 | C# for the main software; Rust in parallel, to help the owner learn it | owner |
 | Buffer the host link instead of reading in one clock | owner's idea; it fixed the slowest path |
 | **Build our own small four-layer board first**, instead of buying a ULX3S (2026-12-23) | owner, because of the development board's cost |
+| TPS62933 for all three bucks, instead of the Streamer's ST1S40 (2026-12-23) | owner, from our proposal |
 | What revision A leaves out: S/PDIF, display, encoder, infrared, analogue inputs | our proposal; the owner asked for the documents to be updated to it |
 | Tiles, 36-bit audio, state-variable filters, frame bus | ours; reasons in Design-Notes.md §1–§6 |
 | Schematic parts and pins | ours, **not yet reviewed by the owner** |
@@ -139,7 +140,7 @@ Each place-and-route run needs about 1.5 GB of memory. `build.py` runs two at on
 **B. Before ordering it.** The full checklist is in Schematic-Design.md §13. The large items:
 
 1. Trial layout of the FPGA, SDRAM and 1.1 V supply on four layers.
-2. Choose a more accurate 1.1 V buck (Schematic-Design.md §4). Lattice's hardware notes were checked on 2026-12-23; they changed the CCLK pull, flash speed and decoupling.
+2. Check the three buck circuits in TI's design tool and choose the 6.8 µH inductor (Schematic-Design.md §4). Lattice's hardware notes were checked on 2026-12-23; they changed the CCLK pull, flash speed and decoupling.
 3. Core current from Lattice's power calculator.
 4. `hdl/boards/reva.sv`: this board's top level, with `build.py` support and a pin-to-pin test. Start from `ulx3s.sv`. The clock is ×4 from 24.576 or 22.5792 MHz.
 

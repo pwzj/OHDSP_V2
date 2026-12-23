@@ -55,8 +55,7 @@ Follow the V10 template: page N uses references N00–N99.
 | Controller | STM32G0B1CET6 | `MCU_ST_STM32G0:STM32G0B1CETx` / `LQFP-48_7x7mm_P0.5mm` | **Not** the part ending in N, which has different pins |
 | Flash | W25Q128JVSIQ, 16 MB | `Memory_Flash:W25Q128JVS` / `SOIC-8_5.3x5.3mm_P1.27mm` | |
 | SDRAM | 16M × 16, 3.3 V, TSOP-54, 166 MHz grade | `Memory_RAM:MT48LC16M16A2TG` (standard pinout) / `TSOP-II-54_22.2x10.16mm_P0.8mm` | Candidates: AS4C16M16SA-6TCN, IS42S16160J-6TLI. LCSC marks W9825G6KH-6 "not recommended for new designs" |
-| Bucks, 5 V and 3.3 V | ST1S40IPUR | `OHDSP_IC_Power:ST1S40IPUR` | Already in our library and on the Streamer |
-| Buck, 1.1 V | **not chosen**; ±1 % reference, 3 A, enable pin | | The ST1S40 is not accurate enough (§4) |
+| Bucks ×3 | TPS62933DRLR | `Regulator_Switching:TPS62933` / `Package_TO_SOT_SMD:SOT-583-8` | Wider input and more accurate than the ST1S40 (§4) |
 | 2.5 V LDO | TLV75725PDBV | `Regulator_Linear` / SOT-23-5 | |
 | Clean 3.3 V LDO | LP5907MFX-3.3 | `Regulator_Linear` / SOT-23-5 | 5.5 V maximum input [D] |
 | Supervisor | TPS3839 with a 2.63 V or 2.93 V threshold | `Power_Supervisor:TPS3839DBZ` / SOT-23 | **Confirm the exact part number and output type** |
@@ -65,7 +64,7 @@ Follow the V10 template: page N uses references N00–N99.
 | USB-C | GCT USB4110 | footprint in `OHDSP-Electromech` | As Streamer |
 | USB ESD | USBLC6-2SC6 | `OHDSP_Discretes` | |
 
-**Libraries.** The template only accepts parts from `kicad-libs-v10`. Copy these in first: FPGA, STM32, flash, SDRAM, TLV757, LP5907 and TPS3839, with their footprints.
+**Libraries.** The template only accepts parts from `kicad-libs-v10`. Copy these in first: FPGA, STM32, flash, SDRAM, TPS62933 and its inductors, TLV757, LP5907 and TPS3839, with their footprints.
 
 ## 4. Power
 
@@ -81,9 +80,9 @@ USB does not power the board. All these rail names already exist in `OHDSP_PWR_V
 
 | Rail | Limits | First sizing [E] | Source |
 |---|---|---|---|
-| +5V | | 2.2 A | ST1S40, 3 A |
-| +3V3 | 3.135–3.465 V | 1 A | ST1S40, 3 A |
-| +1V1 | **1.045–1.155 V** [D] | 2 A | to be chosen, 3 A |
+| +5V | | 2.2 A | TPS62933, 3 A |
+| +3V3 | 3.135–3.465 V | 1 A | TPS62933, 3 A |
+| +1V1 | **1.045–1.155 V** [D] | 2 A | TPS62933, 3 A |
 | +2V5 | 2.375–2.625 V [D] | 0.2 A | TLV75725, 1 A |
 | +3.3VA | 3.0–3.6 V | 0.1 A | LP5907, 250 mA |
 
@@ -91,26 +90,53 @@ The FPGA core draws 212 mA before doing any work (85F, typical) [D]. **The worki
 
 ### Buck circuits
 
-The 5 V and 3.3 V bucks, and 1.1 V if the ST1S40 is kept, use the Streamer's circuit: 3.3 µH WE-LQS 5040, 2 × 10 µF + 100 nF in, 2 × 47 µF out, 100 pF feed-forward not fitted [S]. The feedback voltage is 0.8 V [D].
+All three bucks are the **TPS62933DRLR**: 3.8–30 V input, 3 A [D]. It replaces the Streamer's ST1S40 for two reasons:
 
-| Rail | Top resistor | Bottom resistor | Result | Enable |
-|---|---|---|---|---|
-| 5 V | 110 k | 20 k | 5.2 V [S] | VIN |
-| +3V3 | 36 k | 11.5 k | 3.30 V [S] | +5V |
-| +1V1 | **7.5 k, 0.1 %** | **20 k, 0.1 %** | 1.100 V | `PWR_OK` |
+- The ST1S40's 18 V maximum input [D] leaves no margin on our 7–18 V supply.
+- It is not accurate enough for +1V1 (table below).
 
-- **The ST1S40 is a poor fit for +1V1: choose a more accurate buck, with a ±1 % reference.** The FPGA allows ±5 % *including noise*, and Lattice recommends no more than 3 % for the whole regulator circuit [D]. The ST1S40 uses about 3.9 %:
+| | 5 V | +3V3 | +1V1 |
+|---|---|---|---|
+| Input | VIN_DC | +5V | +5V |
+| Output | 5.2 V | 3.30 V | 1.100 V |
+| Top / bottom resistor | 110 k / 20 k | 36 k / 11.5 k | **7.5 k / 20 k, 0.1 %** |
+| RT pin, speed [D] | open, 500 kHz | GND, 1.2 MHz | GND, 1.2 MHz |
+| Inductor | 6.8 µH [D], **part not chosen** | 2.2 µH [D], Würth 74438357022 | 1.5 µH [E], Würth 74438357015 |
+| Output capacitance, effective | 20 µF or more [D]: 3 × 22 µF, 16 V | 30 µF or more [D]: 3 × 22 µF, 10 V | 2 × 47 µF fitted [E] |
+| Enable | 300 k from VIN_DC, 82 k to GND: on at 5.4 V, off at 4.8 V | 240 k from +5V, 91 k to GND: on at 4.2 V, off at 3.75 V | `PWR_OK` |
+| Ripple current, worst case | 1.1 A | 0.5 A | 0.5 A |
 
-  | Error | ST1S40 | Buck with ±1 % reference |
-  |---|---|---|
-  | Reference over temperature | 3 % [D] | 1 % |
-  | Load regulation | 0.5 % typical [D] | about 0.5 % |
-  | 0.1 % feedback resistors | 0.05 % | 0.05 % |
-  | 2 mΩ link at 2 A | 0.36 % | 0.36 % |
-  | **Total** | **3.9 %** | **1.9 %** |
+| Pin, all three | Connect |
+|---|---|
+| 1 RT | as above |
+| 2 EN | as above. **5.5 V maximum: never wire it straight to VIN_DC** [D] |
+| 3 VIN | 2 × 10 µF + 100 nF, one 10 µF and the 100 nF right at the pin. 25 V parts or better on the 5 V buck |
+| 4 GND | ground plane |
+| 5 SW | inductor |
+| 6 BST | 100 nF to SW [D] |
+| 7 SS | 33 nF to GND: 4.8 ms start. Do not leave open [D] |
+| 8 FB | divider; 10 pF across the top resistor, not fitted |
 
-  The resistor values in the table above are for the ST1S40; redo them for the new part. The +3V3 and 5 V bucks can stay as they are.
-- Check the +1V1 output for stability: the Streamer never ran this part at 1.1 V. ST's own example is 1.2 V with 1.5 µH and 47 µF [D].
+- **Inductors must carry 5.8 A without saturating**, the chip's highest current limit [D].
+- EN pulls itself up and turns the chip on if left open [D]. That is why `PWR_OK` has a 100 kΩ pull-down.
+- The 5 V buck runs at 500 kHz because 1.2 MHz would reach the chip's limit with a 7 V input.
+- **Heat:** the package is small and has no thermal pad. Give each chip wide copper on GND, VIN and SW, with ground vias; the 5 V buck needs it most.
+- **TI's component table starts at 3.3 V, so the 1.1 V values are ours.** Check them in TI's design tool, and test the load response on the first board.
+- The **TPS62933F** has the same pins and keeps a constant switching frequency at light load. Try it if noise at light load is a problem.
+- Alternatives for +1V1 only: Richtek RT6253BHGJ6F (different pins, new symbol needed), or TPS62903 (about ±0.9 % reference [D], leadless).
+
+### Accuracy of +1V1
+
+The FPGA allows ±5 % *including noise*, and Lattice recommends no more than 3 % for the whole regulator circuit [D].
+
+| Error | TPS62933 | ST1S40, for comparison |
+|---|---|---|
+| Reference | 1.5 % at 0–85 °C, 2 % at −40–150 °C (chip temperature) [D] | 3 % over temperature [D] |
+| Load regulation | 0.5 % allowed [E] | 0.5 % typical [D] |
+| 0.1 % feedback resistors | 0.05 % | 0.05 % |
+| Feedback pin leakage | 0.1 % | not included |
+| 2 mΩ link at 2 A | 0.36 % | 0.36 % |
+| **Total** | **2.5 %** (3.0 % at the extremes) | **3.9 %** |
 
 ### Power-up order
 
@@ -137,7 +163,7 @@ Each of the three FPGA supplies reaches its rail through one link next to its re
 
 | Check | Limit [D] | This design |
 |---|---|---|
-| Ramp speed, all supplies | 0.01–10 V/ms, rising steadily | Bucks: about 1 ms soft start, so 3.3 V/ms at most on the FPGA rails. TLV757: 550 µs typical, 4.5 V/ms |
+| Ramp speed, all supplies | 0.01–10 V/ms, rising steadily | Bucks: 4.8 ms soft start, so +3V3 at 0.69 V/ms and +1V1 at 0.23 V/ms. TLV757: 550 µs typical, 4.5 V/ms |
 | +3V3 against flash | above the flash's input-high level first | supervisor threshold is above 2.31 V (0.7 × 3.3 V) |
 
 ## 5. FPGA supplies, straps and flash (`FPGA_Power_Config`)
@@ -375,7 +401,8 @@ Placement: SDRAM on the FPGA's right, flash below, I2S headers above, STM32 and 
 - [ ] `python hdl/boards/reva_pins.py --check` passes
 - [ ] Every RESERVED ball has a no-connect flag
 - [ ] 2.2 kΩ on `AUD_MUTE`; 0.1 % resistors on 1.1 V; 1 kΩ pull-**up** on CCLK
-- [ ] More accurate 1.1 V buck chosen (§4)
+- [x] More accurate 1.1 V buck chosen (§4)
+- [ ] 6.8 µH inductor chosen for the 5 V buck, and all three buck circuits checked in TI's design tool
 - [ ] Power, straps, flash and JTAG compared with the ULX3S's open schematic, which uses the same FPGA package
 
 ### Before ordering
@@ -400,7 +427,7 @@ Test points: every regulator output and rail, `PWR_OK`, INITN, DONE, PROGRAMN, M
 
 ### Open items
 
-1. **1.1 V buck:** a part with a ±1 % reference, 3 A, 5 V input (§4).
+1. Bucks: choose the 6.8 µH inductor (about 6 A saturation or more), and check all three circuits in TI's design tool (§4).
 2. Core current of the 85F at full load.
 3. Oscillator part with a tri-state output enable.
 4. TPS3839 part number and output type.
@@ -419,7 +446,8 @@ Test points: every regulator output and rail, `PWR_OK`, INITN, DONE, PROGRAMN, M
 | Lattice FPGA-TN-02039 **v2.6**, October 2026 | loading from flash, start-up pins |
 | Project Trellis pin database, OSS CAD Suite 2026-12-21 | FPGA balls, banks and clock pins |
 | KiCad 10 libraries | FPGA supply balls, chip pin numbers |
-| ST DS13560 (STM32G0B1) and ST1S40 data sheets | pins, reset behaviour, buck limits |
+| ST DS13560 (STM32G0B1) and ST1S40 data sheets | pins, reset behaviour, buck comparison |
+| TI TPS62933 (SLUSEA4D), August 2022 | all three bucks |
 | TI SRC4392 (SBFS029D), TLV757P, LP5907 data sheets | regulators; S/PDIF for a later board |
-| Streamer `Design-Notes.md` | headers, clocks, bucks, USB |
+| Streamer `Design-Notes.md` | headers, clocks, USB |
 | Distributor web pages, seen 2026-12-22 | stock, price and status. Undated and sometimes contradictory: check again |
