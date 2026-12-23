@@ -101,7 +101,7 @@ All three bucks are the **TPS62933DRLR**: 3.8–30 V input, 3 A [D]. It replaces
 | Output | 5.2 V | 3.30 V | 1.100 V |
 | Top / bottom resistor | 110 k / 20 k | 36 k / 11.5 k | **7.5 k / 20 k, 0.1 %** |
 | RT pin, speed [D] | open, 500 kHz | GND, 1.2 MHz | GND, 1.2 MHz |
-| Inductor | 6.8 µH [D], **part not chosen** | 2.2 µH [D], Würth 74438357022 | 1.5 µH [E], Würth 74438357015 |
+| Inductor | 6.8 µH [D], Würth 74439346068 | 2.2 µH [D], Würth 74438357022 | 1.5 µH [E], Würth 74438357015 |
 | Output capacitance, effective | 20 µF or more [D]: 3 × 22 µF, 16 V | 30 µF or more [D]: 3 × 22 µF, 10 V | 2 × 47 µF fitted [E] |
 | Enable | 300 k from VIN_DC, 82 k to GND: on at 5.4 V, off at 4.8 V | 240 k from +5V, 91 k to GND: on at 4.2 V, off at 3.75 V | `PWR_OK` |
 | Ripple current, worst case | 1.1 A | 0.5 A | 0.5 A |
@@ -117,7 +117,9 @@ All three bucks are the **TPS62933DRLR**: 3.8–30 V input, 3 A [D]. It replaces
 | 7 SS | 33 nF to GND: 4.8 ms start. Do not leave open [D] |
 | 8 FB | divider; 10 pF across the top resistor, not fitted |
 
-- **Inductors must carry 5.8 A without saturating**, the chip's highest current limit [D].
+- **Inductors must stay useful up to 5.8 A**, the chip's highest current limit [D]. Compare parts by the current at which they lose 30 % of their inductance.
+- **5 V inductor:** the 74439346068 reaches 11.3 A at 30 % loss, with 19.4 mΩ at most, so it wastes only about 0.1 W at 2.2 A [D]. It is 6.65 × 6.45 mm and **5.8 mm tall**. Footprint `Inductor_SMD:L_Wuerth_XHMI-6060`. Keep vias and sensitive tracks out from under it [D].
+- Smaller or cheaper choices for the 5 V inductor, each with its own footprint: Würth 74438367068 (5.4 mm, 3.1 mm tall, 7.7 A, 48 mΩ, about 0.24 W), or Sunlord MWSA0603S-6R8MT (6 A, 48 mΩ), which leaves almost no current margin.
 - EN pulls itself up and turns the chip on if left open [D]. That is why `PWR_OK` has a 100 kΩ pull-down.
 - The 5 V buck runs at 500 kHz because 1.2 MHz would reach the chip's limit with a 7 V input.
 - **Heat:** the package is small and has no thermal pad. Give each chip wide copper on GND, VIN and SW, with ground vias; the 5 V buck needs it most.
@@ -402,7 +404,7 @@ Placement: SDRAM on the FPGA's right, flash below, I2S headers above, STM32 and 
 - [ ] Every RESERVED ball has a no-connect flag
 - [ ] 2.2 kΩ on `AUD_MUTE`; 0.1 % resistors on 1.1 V; 1 kΩ pull-**up** on CCLK
 - [x] More accurate 1.1 V buck chosen (§4)
-- [ ] 6.8 µH inductor chosen for the 5 V buck, and all three buck circuits checked in TI's design tool
+- [ ] All three buck circuits checked in TI's design tool
 - [ ] Power, straps, flash and JTAG compared with the ULX3S's open schematic, which uses the same FPGA package
 
 ### Before ordering
@@ -427,7 +429,7 @@ Test points: every regulator output and rail, `PWR_OK`, INITN, DONE, PROGRAMN, M
 
 ### Open items
 
-1. Bucks: choose the 6.8 µH inductor (about 6 A saturation or more), and check all three circuits in TI's design tool (§4).
+1. Bucks: check all three circuits in TI's design tool (§4).
 2. Core current of the 85F at full load.
 3. Oscillator part with a tri-state output enable.
 4. TPS3839 part number and output type.
@@ -448,6 +450,7 @@ Test points: every regulator output and rail, `PWR_OK`, INITN, DONE, PROGRAMN, M
 | KiCad 10 libraries | FPGA supply balls, chip pin numbers |
 | ST DS13560 (STM32G0B1) and ST1S40 data sheets | pins, reset behaviour, buck comparison |
 | TI TPS62933 (SLUSEA4D), August 2022 | all three bucks |
+| Würth 74439346068, 74438367068 data sheets | 5 V inductor |
 | TI SRC4392 (SBFS029D), TLV757P, LP5907 data sheets | regulators; S/PDIF for a later board |
 | Streamer `Design-Notes.md` | headers, clocks, USB |
 | Distributor web pages, seen 2026-12-22 | stock, price and status. Undated and sometimes contradictory: check again |
