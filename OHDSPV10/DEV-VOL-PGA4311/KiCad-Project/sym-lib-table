@@ -1,0 +1,13 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "OHDSP_V1_Symbols") (type "KiCad") (uri "${KIPRJMOD}/../../../kicad-libs-v10/OHDSP_V1_Converted/OHDSP_V1_Symbols.kicad_sym") (options "") (descr "OHDSP V1 symbols converted to KiCad 10"))
+	(lib (name "OHDSP_PWR_V10") (type "KiCad") (uri "${KIPRJMOD}/../../../kicad-libs-v10/OHDSP_PWR_V10/OHDSP_PWR_V10.kicad_sym") (options "") (descr "Power rail symbols"))
+	(lib (name "OHDSP_IC_Power") (type "KiCad") (uri "${KIPRJMOD}/../../../kicad-libs-v10/OHDSP_IC_Power/OHDSP_IC_Power.kicad_sym") (options "") (descr "PMICs and regulators"))
+	(lib (name "OHDSP_IC_MCUs") (type "KiCad") (uri "${KIPRJMOD}/../../../kicad-libs-v10/OHDSP_IC_MCUs/OHDSP_IC_MCUs.kicad_sym") (options "") (descr "MPUs / MCUs"))
+	(lib (name "OHDSP_IC_Memory") (type "KiCad") (uri "${KIPRJMOD}/../../../kicad-libs-v10/OHDSP_IC_Memory/OHDSP_IC_Memory.kicad_sym") (options "") (descr "DRAM / flash"))
+	(lib (name "OHDSP_IC_Clock") (type "KiCad") (uri "${KIPRJMOD}/../../../kicad-libs-v10/OHDSP_IC_Clock/OHDSP_IC_Clock.kicad_sym") (options "") (descr "Clock generators"))
+	(lib (name "OHDSP_IC_Interface") (type "KiCad") (uri "${KIPRJMOD}/../../../kicad-libs-v10/OHDSP_IC_Interface/OHDSP_IC_Interface.kicad_sym") (options "") (descr "Interface ICs"))
+	(lib (name "OHDSP_IC_Audio") (type "KiCad") (uri "${KIPRJMOD}/../../../kicad-libs-v10/OHDSP_IC_Audio/OHDSP_IC_Audio.kicad_sym") (options "") (descr "Audio ICs"))
+	(lib (name "OHDSP_Discretes") (type "KiCad") (uri "${KIPRJMOD}/../../../kicad-libs-v10/OHDSP_Discretes/OHDSP_Discretes.kicad_sym") (options "") (descr "Diodes, transistors"))
+	(lib (name "OHDSP_Connectors") (type "KiCad") (uri "${KIPRJMOD}/../../../kicad-libs-v10/OHDSP_Connectors/OHDSP_Connectors.kicad_sym") (options "") (descr "Connectors"))
+)
