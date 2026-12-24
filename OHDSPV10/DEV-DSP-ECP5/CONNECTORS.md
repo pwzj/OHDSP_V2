@@ -19,12 +19,12 @@ The V2 pinout, the same as the Streamer. **Odd pins are GND.**
 | Pin | Signal | J901 ball | J902 ball | J903 ball | J904 ball |
 |---|---|---|---|---|---|
 | 2 | MCLK | clock buffer | clock buffer | clock buffer | clock buffer |
-| 4 | LRCLK | B9 | D10 | A12 | D13 |
+| 4 | LRCLK | A8 | E10 | A15 | D14 |
 | 6 | BCLK | A10 | B11 | B12 | D11 |
-| 8 | SD0 | A8 | D9 | B13 | E13 |
-| 10 | SD1 | C10 | C8 | A13 | D14 |
-| 12 | SD2 | B8 | E10 | C13 | C14 |
-| 14 | SD3 | C9 | D8 | A14 | E14 |
+| 8 | SD0 | B8 | D10 | B13 | B19 |
+| 10 | SD1 | A7 | C10 | A14 | C15 |
+| 12 | SD2 | C8 | C9 | A13 | A18 |
+| 14 | SD3 | C7 | B9 | A12 | A16 |
 | 16 | /RST | buffer | buffer | buffer | buffer |
 
 Each header's /RST has its own buffer output and 1 kΩ, all driven together by the FPGA (ball B6).
@@ -38,9 +38,9 @@ Odd pins are GND. One data line each, in or out. This board supplies the clocks.
 | Pin | Signal | J905 ball | J906 ball | J907 ball | J908 ball |
 |---|---|---|---|---|---|
 | 2 | MCLK | clock buffer | clock buffer | clock buffer | clock buffer |
-| 4 | LRCLK | E9 | E7 | D15 | E15 |
+| 4 | LRCLK | D8 | D6 | E15 | E13 |
 | 6 | BCLK | B10 | A9 | D12 | E12 |
-| 8 | SD | E8 | E6 | C15 | D16 |
+| 8 | SD | C6 | D7 | D13 | E14 |
 | 10 | /RST or GND | R946 / R947 | R953 / R954 | R960 / R961 | R967 / R968 |
 
 Pin 10 is reset as built: the first resistor (1 kΩ) is fitted. For GND, as on the V1 DSP-ADAU1452, remove it and fit the second (0 Ω).
@@ -63,10 +63,10 @@ This board is the slave. Odd pins are GND.
 
 | Pin | Signal | Direction | Ball |
 |---|---|---|---|
-| 2 | MISO | out | C7 |
-| 4 | SCLK | in | C6 |
-| 6 | MOSI | in | A7 |
-| 8 | CS | in | D6 |
+| 2 | MISO | out | E6 |
+| 4 | SCLK | in | E7 |
+| 6 | MOSI | in | D9 |
+| 8 | CS | in | E8 |
 | 10 | RST | in | test point only |
 | 12 | MUTE | in | test point only |
 
@@ -78,11 +78,11 @@ Odd pins are GND. 2 SDA, 4 SCL (2.2 kΩ pull-ups), 6 /RST, 8 MUTE (high = muted)
 
 | Pin | Signal | Pin | Signal |
 |---|---|---|---|
-| 1 | EXP0 (A17) | 2 | EXP1 (A16) |
-| 3 | EXP2 (A18) | 4 | EXP3 (B17) |
+| 1 | EXP0 (A17) | 2 | EXP1 (B15) |
+| 3 | EXP2 (B17) | 4 | EXP3 (B18) |
 | 5 | GND | 6 | GND |
-| 7 | EXP4 (B16) | 8 | EXP5 (B18) |
-| 9 | EXP6 (A15) | 10 | EXP7 (C17) |
+| 7 | EXP4 (C16) | 8 | EXP5 (C17) |
+| 9 | EXP6 (D15) | 10 | EXP7 (D16) |
 | 11 | +3V3 | 12 | +3V3 |
 
 S/PDIF, display, analogue inputs, encoder and infrared are left for a later board.

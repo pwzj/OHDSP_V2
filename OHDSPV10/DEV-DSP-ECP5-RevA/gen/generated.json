@@ -1,12 +1,12 @@
 {
- "KiCad-Project/Clocks.kicad_sch": "fe5cf1f1047061b4abe5802d3a628dddc9428a0587163319fa51bd5c4623d937",
- "KiCad-Project/Control.kicad_sch": "a807549aaa8a8b5cce6d55d382cbd8afbd0ff385f44aecf5295b4acd61befb2a",
- "KiCad-Project/Controller.kicad_sch": "c612372406fd1727c93781b5a4280e5387b85bd3d91b7756619989a5efda4d84",
- "KiCad-Project/DSP-ECP5-RevA.kicad_sch": "1de3c15e9c472a3fa3243858cda47480bf4811d90be1d0b16b75530a7439bcd3",
- "KiCad-Project/FPGA_IO.kicad_sch": "2dc582d270c9def15afc6d2bdb21c842c114be248f1163106482683cd4458b46",
- "KiCad-Project/FPGA_Power_Config.kicad_sch": "69b8db34010dfca00b877e9e28160b67947ad4ec6b957295b156bfadb627eb37",
- "KiCad-Project/I2S_Headers.kicad_sch": "c4a780d238226fe4415ca685b3bacb10f2f1ad526fd21cbb97825d404cadd13c",
- "KiCad-Project/Power_Input.kicad_sch": "422b7938b9c769e6cd2b8523b2d98e60b53b9bd4e23cb5cc54e2160f3bfe8bb2",
- "KiCad-Project/Power_Rails.kicad_sch": "2e4e6c696faac469c6d93e47632b424f98abb9ae4d263eb36ab43bb73cceaa59",
- "KiCad-Project/SDRAM.kicad_sch": "a2605b94ba267053dc5bc8a615734323299301f3a27caac23d754c396a0d2a33"
+ "KiCad-Project/Clocks.kicad_sch": "c1c90b4e2ce59dd3a3e3bfb154fb92c240b9b43921d478e498848fa365f4e473",
+ "KiCad-Project/Control.kicad_sch": "24dec3da06a8a19e159086c056eac9f10ce98fcdcaeef914b4f691ddcf02c5d8",
+ "KiCad-Project/Controller.kicad_sch": "bc947c3228a3b4193259038aef2e8470e84752976a871d615a503535fb5678b8",
+ "KiCad-Project/DSP-ECP5-RevA.kicad_sch": "c7af33173961853ce5542ffc3a5336193c1cb34795a0abf69df48ebc2cc0c08e",
+ "KiCad-Project/FPGA_IO.kicad_sch": "6ee97e75cd64dd4a0d4ee20e8d33dc74a11568f612b1039a2a03b49ac8eb2911",
+ "KiCad-Project/FPGA_Power_Config.kicad_sch": "6fedaeae37cca93692103a8347d0d7b4100e880cb52995610b732e181157c2da",
+ "KiCad-Project/I2S_Headers.kicad_sch": "6343414a4c2997ce1fa35f01634c3d0fb6bceb371f589c075611e83bc00a47c4",
+ "KiCad-Project/Power_Input.kicad_sch": "9b8cbb8fbc12ba6160c9d6b49db24fbcce48c413dcaa088ad60a725e4318d145",
+ "KiCad-Project/Power_Rails.kicad_sch": "e06960d7038620dabe41d5ad158e7127712f2beb023a9e890d04a6908603f3d5",
+ "KiCad-Project/SDRAM.kicad_sch": "79eaeccd163643bfed5f622b3e3746288407862170c6cade32225019ea86a674"
 }

@@ -258,6 +258,8 @@ The full list is in **[FPGA-Pins-RevA.csv](FPGA-Pins-RevA.csv)**: 108 signals wi
 
 **Checked with the tools [T]:** a test design using every pin routes and packs on both the 85F and 45F, and the bit clocks of I2S 1–4 can be used as real clocks. I2S 5–8 have no dedicated clock pin: this board supplies their clocks.
 
+**Pins chosen by the layout.** `hdl/boards/reva_layout_pins.json`, written by the board's `pcb/pinopt.py`, overrides the choices in `reva_pins.py`.
+
 **Moving pins.** Do it freely to make the PCB easier, but:
 
 - stay within the same bank;
@@ -391,7 +393,7 @@ The full pin table is in git history, commit `05447c1`.
 | FPGA fan-out | 0.8 mm ball pitch. Via and track sizes to match the chosen factory's standard process |
 | Assembly | Factory-fitted, because of the BGA. Fit one or two boards first |
 
-Four layers looks possible because only 108 of 203 I/O pins are used, but **this has not been proven by a layout**. Two places decide it:
+Four layers looks possible because only 108 of 203 I/O pins are used, and the first layout confirms it: every connection routes ([PCB-Layout.md](../DEV-DSP-ECP5-RevA/PCB-Layout.md)). Two places decide it:
 
 - **1.1 V to the 20 core balls.** They sit in the middle of the FPGA. The power layer needs a wide 1.1 V area there, with 2.5 V and 3.3 V around it.
 - **The SDRAM.** Its 39 signals need unbroken ground beneath them. Do not let them cross gaps in the power layer without ground next to them.
@@ -402,7 +404,7 @@ Placement: SDRAM on the FPGA's right, flash below, I2S headers above, STM32 and 
 
 - [x] ERC clean, and the netlist checked with the template's `verify.py`
 - [x] FPGA balls in the netlist match FPGA-Pins-RevA.csv exactly
-- [ ] `python hdl/boards/reva_pins.py --check` passes
+- [x] `python hdl/boards/reva_pins.py --check` passes, with the pins chosen by the layout
 - [x] Every RESERVED ball left open (the symbol marks them "no connect")
 - [x] 2.2 kΩ on `AUD_MUTE`; 0.1 % resistors on 1.1 V; 1 kΩ pull-**up** on CCLK
 - [x] More accurate 1.1 V buck chosen (§4)
@@ -411,7 +413,7 @@ Placement: SDRAM on the FPGA's right, flash below, I2S headers above, STM32 and 
 
 ### Before ordering
 
-- [ ] Trial layout of the FPGA, SDRAM and 1.1 V supply fits four layers. If not, use six
+- [x] Trial layout fits four layers at 100 × 100 mm (2026-12-23, [PCB-Layout.md](../DEV-DSP-ECP5-RevA/PCB-Layout.md)). Its open items must be closed too
 - [x] Lattice FPGA-TN-02038 and FPGA-TN-02039 read, and straps, DONE and flash confirmed (2026-12-23)
 - [ ] Core current estimated with Lattice's power calculator
 - [ ] A complete FPGA image built for this board, not only the pin test: DSP, host link, I2S ports and this board's clock

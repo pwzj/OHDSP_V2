@@ -18,14 +18,18 @@ P85, P45 = load("LFE5U-85F"), load("LFE5U-45F")
 COMMON = {b: m for b, m in P85.items() if b in P45 and P45[b]["bank"] == m["bank"] and P45[b].get("function") == m.get("function")}
 xy = lambda b: (int(b[1:]), "ABCDEFGHJKLMNPRTUVWY".index(b[0]))
 
+# Balls chosen by the PCB layout (DEV-DSP-ECP5-RevA/pcb/pinopt.py). They take priority over the choices below
+LJ = os.path.join(HERE, "reva_layout_pins.json"); LAYOUT = json.load(open(LJ)) if os.path.exists(LJ) else {}
 plan = []                                                 # name, ball, direction, pull, drive, sheet, note
 def put(name, ball, d, sheet, note="", pull="NONE", drive=8):
+    ball = LAYOUT.get(name, ball)
     assert ball in COMMON, f"{ball} is not the same on both FPGAs"
     assert ball not in [p[1] for p in plan], f"{ball} used twice"; plan.append((name, ball, d, pull, drive, sheet, note))
 def near(names, banks, ref, sheet, **k):
     """Puts signals on the free ordinary pins closest to a ball"""
     for n, d, note in names:
-        free = [b for b, m in COMMON.items() if m["bank"] in banks and not m.get("function") and b not in [p[1] for p in plan]]
+        if n in LAYOUT: put(n, LAYOUT[n], d, sheet, note, **k); continue
+        free = [b for b, m in COMMON.items() if m["bank"] in banks and not m.get("function") and b not in [p[1] for p in plan] and b not in LAYOUT.values()]
         x0, y0 = xy(ref); put(n, min(free, key=lambda b: ((xy(b)[0]-x0)**2 + (xy(b)[1]-y0)**2, b)), d, sheet, note, **k)
 
 # Off-board signals sit on banks 0 and 1. The left and right banks must not be driven while this board is off (data sheet 3.6)

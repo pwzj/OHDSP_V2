@@ -12,3 +12,6 @@ The design guide, with sources, is [../DEV-DSP-ECP5/Schematic-Design.md](../DEV-
 | 2026-12-23 | Four V1-style 2×5 I2S headers added, with a third clock buffer | Owner's request; V1 boards and cables plug straight in |
 | 2026-12-23 | I2S resets from one FPGA pin through an SN74LVC244A, one output and 1 kΩ per header | On the shared line used before, one shorted or unpowered board held every converter in reset |
 | 2026-12-23 | Pin 10 of the 2×5 headers selectable by resistor: reset (fitted) or GND | The V1 DSP-ADAU1452 has GND there. CoreOne-xCORE200 2.1 has a data line there, so never use the GND setting with it |
+| 2026-12-23 | PCB: 100 × 100 mm, four layers | Everything fits and routes, so 150 × 100 mm is not needed |
+| 2026-12-23 | FPGA pins chosen by the layout, inside their banks | Straight-line crossings fell from 321 to about 90; before that the memory and headers did not route |
+| 2026-12-23 | J1003 (expansion) sits inside the board, not at an edge | It is next to its FPGA pins and frees the bottom edge |

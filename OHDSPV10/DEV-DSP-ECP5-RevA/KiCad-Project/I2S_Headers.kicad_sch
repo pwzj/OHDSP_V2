@@ -6,7 +6,7 @@
 	(paper "A3")
 	(title_block
 		(title "OHDSP V10 Tile DSP - I2S_Headers")
-		(date "2026-12-23")
+		(date "2026-12-24")
 		(rev "A")
 		(company "OHDSP")
 	)
@@ -2090,7 +2090,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "2aa03742-f04d-432c-b19e-7439e95598aa")
+		(uuid "a7cc380f-39f6-4d34-a277-d85019756e6e")
 		(property "Reference" "J901"
 			(at 19.05 66.04 0)
 			(show_name no)
@@ -2162,52 +2162,52 @@
 			)
 		)
 		(pin "1"
-			(uuid "08f0b4bd-617d-4ffb-ab99-d37bcb41c838")
+			(uuid "189ba60a-418a-42e5-a1ee-0eb0f0236236")
 		)
 		(pin "2"
-			(uuid "3b5f7b4f-41a3-4b49-9e39-2534883f2480")
+			(uuid "cbf483dc-080c-4a5c-b430-cf736aa65649")
 		)
 		(pin "3"
-			(uuid "17fb7eb0-a5ea-41aa-8938-e5cf696a35d4")
+			(uuid "151cd493-4411-4488-9693-9c09baf76afe")
 		)
 		(pin "4"
-			(uuid "4cecfb80-df3e-4816-b370-95af37dc0f40")
+			(uuid "cf29eb73-0724-4022-a98e-9a55a4876592")
 		)
 		(pin "5"
-			(uuid "a6a7d29c-192a-4f4b-a924-a66036899964")
+			(uuid "f7aa18c6-ee1c-4598-a6f9-9287ec3806e2")
 		)
 		(pin "6"
-			(uuid "115a2cc2-60c5-4b6f-82d1-ab034a0326c6")
+			(uuid "1c860622-5dfc-4bc3-b6f7-6ee90168636d")
 		)
 		(pin "7"
-			(uuid "5b34bdae-13e9-48cf-9880-f4c9ad8ee1e1")
+			(uuid "0dd40474-ef36-4f96-b4b7-2854a76ca0ea")
 		)
 		(pin "8"
-			(uuid "1d1c0578-1a4f-4303-a1ec-4df3be2cfd77")
+			(uuid "7deda7ad-fcce-477e-9eae-ef40312af38d")
 		)
 		(pin "9"
-			(uuid "40ce3f22-792e-459d-ab15-c340ace7462a")
+			(uuid "fe79ef3b-cdcd-480f-9962-6d56dec2b4a1")
 		)
 		(pin "10"
-			(uuid "631f4149-8b31-4d46-af89-28063ba7fef1")
+			(uuid "f92e534c-3cc3-438d-be8a-778c8aa5e101")
 		)
 		(pin "11"
-			(uuid "2d864a48-beaa-459a-bea3-adc805a2abb0")
+			(uuid "980c410a-9b47-4812-8eeb-0c976b06ed0e")
 		)
 		(pin "12"
-			(uuid "a2e02474-9528-4da3-bb98-8e3bc35bcecc")
+			(uuid "c16bed38-aa27-4409-9070-4efeaa74dac1")
 		)
 		(pin "13"
-			(uuid "086954d5-b57f-4124-bee7-dcda53970ba2")
+			(uuid "4f6b082c-53bb-4711-939f-4d72bd2aaf70")
 		)
 		(pin "14"
-			(uuid "b0a47d56-4fe8-44ab-8a7f-c64d94e6b56f")
+			(uuid "e09d82d1-9da2-41a5-8f7f-b7887bcb9c55")
 		)
 		(pin "15"
-			(uuid "03094697-18e5-46aa-9bb9-1fb2c3b4272f")
+			(uuid "fb08ac65-3686-4c36-81b0-22d27d014720")
 		)
 		(pin "16"
-			(uuid "da8a6356-dac5-4241-8ddf-e8758a7b2a61")
+			(uuid "d42cdabc-2e16-4c1c-b5de-2afc6dad2c2e")
 		)
 		(instances
 			(project "DSP-ECP5-RevA"
@@ -2227,7 +2227,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "2e7d50eb-6ea1-40ec-994b-6a0e6dc2f7dd")
+		(uuid "e003c526-3dea-4402-81b5-b4efc393cf5d")
 	)
 	(wire
 		(pts
@@ -2238,7 +2238,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "33284ba5-caa9-4fdb-ac5c-9973f3251198")
+		(uuid "90b97a4c-9fbd-4c2f-90fc-8adbd70c5ff4")
 	)
 	(wire
 		(pts
@@ -2249,7 +2249,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "7883a993-463f-4e91-bcf0-a99999874513")
+		(uuid "0ab9a5fa-bd37-47d9-869f-e07af24308b4")
 	)
 	(wire
 		(pts
@@ -2260,7 +2260,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "04d86458-a1bb-4807-811e-9ca0c361eec5")
+		(uuid "835a04ee-d69a-4e10-a044-ccc9494a7018")
 	)
 	(wire
 		(pts
@@ -2271,7 +2271,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "2aaad7ea-a326-448c-a46e-2e36cb048a7b")
+		(uuid "53443bb2-17d0-4d4e-8519-a5129c0d8c73")
 	)
 	(wire
 		(pts
@@ -2282,7 +2282,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "b3103b08-068c-474e-a7c3-653695ce2770")
+		(uuid "78917b63-6ecd-48b5-bfcc-aa3184eedd1a")
 	)
 	(wire
 		(pts
@@ -2293,7 +2293,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "67d07dd2-301f-42c1-b4b4-070fe1a296d0")
+		(uuid "db7f769b-3278-491c-98d0-aa10ab87c4e9")
 	)
 	(wire
 		(pts
@@ -2304,7 +2304,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "b70a6903-2fe4-472a-895c-7207908c0156")
+		(uuid "b109bfd6-380d-43d7-8f29-4cfbc07ddf7b")
 	)
 	(wire
 		(pts
@@ -2315,7 +2315,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "b0c119b4-2f03-4639-ad33-2acabd433978")
+		(uuid "2385b001-48ed-4eea-b228-d1c04b1d43f8")
 	)
 	(wire
 		(pts
@@ -2326,7 +2326,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "3d32287f-54bb-4e3d-bf53-813bdf798990")
+		(uuid "428fc487-55ca-4473-8a22-8a678864fea6")
 	)
 	(wire
 		(pts
@@ -2337,7 +2337,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "759e3be8-1e23-433f-b283-838a7c58a268")
+		(uuid "fe3ab122-c759-4d3f-ad44-90a511dfc545")
 	)
 	(wire
 		(pts
@@ -2348,7 +2348,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "227a1da1-c679-4257-9730-1487f7585ca9")
+		(uuid "f1326689-8b82-43e0-8250-ae819e076339")
 	)
 	(wire
 		(pts
@@ -2359,7 +2359,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "1fd45dbb-74d3-431e-b414-6518d5120436")
+		(uuid "842be058-0a86-4520-aae6-9d178096b2cd")
 	)
 	(wire
 		(pts
@@ -2370,7 +2370,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "94a43511-d230-4354-b4c6-f6cca2221579")
+		(uuid "9b6fc8cc-d479-4fbe-b80a-0cb0f7900441")
 	)
 	(wire
 		(pts
@@ -2381,7 +2381,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "fc121af1-a33a-4846-84d5-10ce9d9334db")
+		(uuid "0b077ab5-4079-412d-bf4f-c3f78b906565")
 	)
 	(symbol
 		(lib_id "OHDSP_PWR_V10:GND")
@@ -2393,7 +2393,7 @@
 		(on_board no)
 		(in_pos_files no)
 		(dnp no)
-		(uuid "14cfad03-79c1-4239-86cc-20bfeba6290c")
+		(uuid "5c9e69f3-d7e3-4804-827f-ef0399806074")
 		(property "Reference" "#PWR001"
 			(at 19.05 86.36 0)
 			(show_name no)
@@ -2453,7 +2453,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "28d4da4f-4a51-450a-b0c7-8151e188d1f4")
+			(uuid "7c76d2c3-f8d0-4015-9ad6-f6b74379f23f")
 		)
 		(instances
 			(project "DSP-ECP5-RevA"
@@ -2473,7 +2473,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "dd00a67e-5a52-4580-ad0f-a585c1458154")
+		(uuid "889974f6-a6c0-4014-8c9c-99c604ba4914")
 	)
 	(wire
 		(pts
@@ -2484,7 +2484,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "aa961dbb-90ca-4813-a863-8f94dfff9cab")
+		(uuid "2c4502a0-bb8b-4aa6-b821-7a9bf34dc094")
 	)
 	(wire
 		(pts
@@ -2495,7 +2495,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "c3bdc4a3-4d7a-4b53-83eb-fe2dc6230ec9")
+		(uuid "ea841efc-ffc2-4cb9-bafa-188d47abad61")
 	)
 	(wire
 		(pts
@@ -2506,7 +2506,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "710c5a1b-ecf2-4113-8021-47530ab71615")
+		(uuid "19ae05d5-15e1-41ea-86ee-e448f1852659")
 	)
 	(wire
 		(pts
@@ -2517,7 +2517,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "c33d301e-c126-495c-8ea7-ad3cad0d6ab9")
+		(uuid "175dc43b-cdaa-40bc-b6b5-62fcf9e8521f")
 	)
 	(wire
 		(pts
@@ -2528,7 +2528,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "da0110ab-6cec-4bea-8332-2d148c437c5a")
+		(uuid "5aa3a28d-17c0-4e70-a001-7625b0e64943")
 	)
 	(wire
 		(pts
@@ -2539,7 +2539,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "a7a3bf8f-f51c-431c-a944-434bdae62197")
+		(uuid "f1d3a73e-4784-4e17-90e7-591cd20d81a3")
 	)
 	(wire
 		(pts
@@ -2550,7 +2550,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "531f2f73-0cf2-43bc-a03d-d7f44dbe1325")
+		(uuid "54f39e3d-f281-4409-8814-c685c63cf028")
 	)
 	(wire
 		(pts
@@ -2561,7 +2561,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "6964cf26-82dd-47b3-9df1-07a3bb73620e")
+		(uuid "d033dd61-3d35-4e3a-81c4-00911c39b563")
 	)
 	(wire
 		(pts
@@ -2572,7 +2572,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "d76d8c13-4514-4213-afcc-9c3ed45967b1")
+		(uuid "3ccdb75f-c627-408f-a472-b90d77b515b6")
 	)
 	(wire
 		(pts
@@ -2583,7 +2583,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "7ab20bf1-cffd-471b-968b-22be7db97a02")
+		(uuid "68f6d057-7ace-446b-a1da-98edd031a6df")
 	)
 	(wire
 		(pts
@@ -2594,7 +2594,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "1c3fa40f-520c-4f31-b667-118b2657f011")
+		(uuid "a3654599-2195-48ee-8ef4-e9669c5bc345")
 	)
 	(symbol
 		(lib_id "OHDSP_V1_Symbols:R")
@@ -2606,7 +2606,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "d1d2f51f-8aca-48d5-9e2d-f16f52fa3a0f")
+		(uuid "67278e87-82ea-4752-b70e-733873829e8b")
 		(property "Reference" "R902"
 			(at 48.26 40.864 90)
 			(show_name no)
@@ -2676,10 +2676,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "e0b08d29-2ff7-4862-b71f-4919f9d92e25")
+			(uuid "7ac864ca-5d73-4d40-a3db-9bf9a57afa96")
 		)
 		(pin "2"
-			(uuid "2d6c7975-c694-4234-8e01-9ca16caa06cb")
+			(uuid "77cbd6fe-ab02-4db7-932f-062d9ab19737")
 		)
 		(instances
 			(project "DSP-ECP5-RevA"
@@ -2699,7 +2699,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "c0d5c83d-5faa-46ba-a79f-f1ba2943d972")
+		(uuid "9fd0e4ef-7da2-4f50-8556-c37a7cfc69c1")
 	)
 	(wire
 		(pts
@@ -2710,7 +2710,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "dba34e0e-174d-4f1d-8fea-673b6c3864b0")
+		(uuid "331e3017-658a-4572-bad1-d4cecbd2d7c3")
 	)
 	(symbol
 		(lib_id "OHDSP_V1_Symbols:R")
@@ -2722,7 +2722,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "89785859-621d-4d3c-9e31-61d43614024e")
+		(uuid "03bf032d-966c-4184-9d62-5b92f484a081")
 		(property "Reference" "R901"
 			(at 66.04 40.864 90)
 			(show_name no)
@@ -2792,10 +2792,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "96c7e6d3-5be0-4303-ae3c-c0ab327ae3f2")
+			(uuid "923616b5-ce13-4e2a-8702-da57a7f538b3")
 		)
 		(pin "2"
-			(uuid "1b4512f6-3a25-4444-9cb3-8997d549107c")
+			(uuid "237ec11a-8d0e-4df3-b5a6-68fc2d92435e")
 		)
 		(instances
 			(project "DSP-ECP5-RevA"
@@ -2815,7 +2815,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "e6ed0100-e87d-4543-8079-8f22346707e2")
+		(uuid "79769038-76dd-4a0c-9794-d605de5f293b")
 	)
 	(global_label "MCLK_BUF1"
 		(shape bidirectional)
@@ -2827,7 +2827,7 @@
 			)
 			(justify left)
 		)
-		(uuid "8740f5e0-f0b5-48ff-8867-2da9e0436647")
+		(uuid "32d7785b-786f-47b3-8373-db0748453668")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 77.47 43.18 0)
 			(show_name no)
@@ -2850,7 +2850,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "8b141e9c-c256-410d-8b90-036e1d02a4a1")
+		(uuid "f6e604b0-1b10-496b-8707-89e93f0a0d26")
 	)
 	(wire
 		(pts
@@ -2861,7 +2861,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "866e8469-7200-4ebd-86db-383f1aeee390")
+		(uuid "072ff378-44c1-4082-a059-bff4f7f68986")
 	)
 	(symbol
 		(lib_id "OHDSP_V1_Symbols:R")
@@ -2873,7 +2873,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp yes)
-		(uuid "d98e172e-9819-4531-a248-e6c3e221db0d")
+		(uuid "76218732-3a57-4834-87a2-c1b590b1a8ad")
 		(property "Reference" "R933"
 			(at 48.26 48.484 90)
 			(show_name no)
@@ -2943,10 +2943,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "aa942970-e70c-41a7-aa4e-447bce644b27")
+			(uuid "a269cae9-8bad-43e0-bd33-a3e79f85d37f")
 		)
 		(pin "2"
-			(uuid "2b785530-c0fb-464d-9677-076975863c2c")
+			(uuid "5094816e-fef5-4eb9-bfd3-3257ff3863f5")
 		)
 		(instances
 			(project "DSP-ECP5-RevA"
@@ -2966,7 +2966,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "e2392ce6-be10-4ce7-9b5c-b62c9626064b")
+		(uuid "5fe44170-0ceb-45c0-90d2-8ccd39bfccae")
 	)
 	(global_label "MCLK_EXT"
 		(shape bidirectional)
@@ -2978,7 +2978,7 @@
 			)
 			(justify left)
 		)
-		(uuid "ab4b3dd5-525e-4866-9313-0bf00666257b")
+		(uuid "99702285-2052-4368-86fd-487f1b020ef2")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 59.69 50.8 0)
 			(show_name no)
@@ -3001,7 +3001,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "260ed27a-0de3-4536-86f8-a80cd9fe9376")
+		(uuid "975d4b05-842f-41c3-b90a-6960e91bf0d9")
 	)
 	(wire
 		(pts
@@ -3012,13 +3012,13 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "ad4b571a-afd4-4140-80be-6d91e430c2ab")
+		(uuid "63d94227-3129-4319-967b-fbdfcdf3c7c6")
 	)
 	(junction
 		(at 39.37 43.18)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "bf49cd14-261e-4af1-8f8e-3e87a1ada3a3")
+		(uuid "9068343a-32fc-47cd-9999-9490767dbc92")
 	)
 	(wire
 		(pts
@@ -3029,7 +3029,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "a93d1a85-5da0-4bed-bfc7-e2c00423deb4")
+		(uuid "279444d1-5d8b-4f36-bf0c-4bd95cbb8d29")
 	)
 	(wire
 		(pts
@@ -3040,7 +3040,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "40193ce0-2b69-4f9d-a5df-14c7b03bce6d")
+		(uuid "b87765a1-9d72-46ee-885a-691aca8a9224")
 	)
 	(wire
 		(pts
@@ -3051,7 +3051,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "a9089a76-6ff1-49d0-95aa-d548e07592ee")
+		(uuid "71002d68-8ed9-4fa9-a34c-4393f8b2e2a0")
 	)
 	(symbol
 		(lib_id "OHDSP_V1_Symbols:R")
@@ -3063,7 +3063,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "a0b6af3c-9ddc-403d-98e2-eb37f3108e24")
+		(uuid "e9b50d42-ab32-48ac-9502-ea990fa44738")
 		(property "Reference" "R903"
 			(at 48.26 56.104 90)
 			(show_name no)
@@ -3133,10 +3133,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "817aad8c-b02a-4ef5-bb83-fd69541d60a7")
+			(uuid "f75a681a-545e-46f8-8c2a-62cb8c7393d9")
 		)
 		(pin "2"
-			(uuid "212eda8c-083f-4a00-879e-23f4dd8e2aa6")
+			(uuid "13ea0454-7037-410d-bd4c-aa91af158430")
 		)
 		(instances
 			(project "DSP-ECP5-RevA"
@@ -3156,7 +3156,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "8466834c-239d-46e6-8cca-915f2fe19245")
+		(uuid "e9023661-8d51-4d69-83b6-c9c09fff5824")
 	)
 	(global_label "I2S1_LRCK"
 		(shape bidirectional)
@@ -3168,7 +3168,7 @@
 			)
 			(justify left)
 		)
-		(uuid "c8049e60-feac-428e-a824-17423ddd0633")
+		(uuid "d8bbefef-8ad6-403f-b4b5-41af45362655")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 59.69 58.42 0)
 			(show_name no)
@@ -3191,7 +3191,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "4b95a916-3513-48be-b9b9-d4ea1dfa5810")
+		(uuid "d27b39f9-67a4-4bb4-aa6a-bb1903ced7da")
 	)
 	(wire
 		(pts
@@ -3202,7 +3202,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "784b6bb0-e19f-4770-84c6-6cfa051bd3c1")
+		(uuid "c719c7ee-db52-41c1-bf01-b7f7472e7b86")
 	)
 	(wire
 		(pts
@@ -3213,7 +3213,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "153e0fa7-f971-4f11-8f98-c5b8f4e53e04")
+		(uuid "6ee60449-f7dc-4f51-a51d-f1592c4a47a3")
 	)
 	(wire
 		(pts
@@ -3224,7 +3224,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "4875c179-68e2-4415-b169-76ec47e9c74a")
+		(uuid "2483007b-eb21-4b39-9fc3-ecfec8556deb")
 	)
 	(symbol
 		(lib_id "OHDSP_V1_Symbols:R")
@@ -3236,7 +3236,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "978d74bd-7f9b-432a-9cb0-e26a0362f632")
+		(uuid "04ba7abf-f61e-45bb-b050-5127b38a1b7d")
 		(property "Reference" "R904"
 			(at 50.8 63.724 90)
 			(show_name no)
@@ -3306,10 +3306,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "0826927b-069c-414d-bc8b-57583482c568")
+			(uuid "7e90174d-f672-4f5d-ba78-3c3c8bef83af")
 		)
 		(pin "2"
-			(uuid "52665178-3235-432a-8d7f-e0c82f0aeebf")
+			(uuid "c836b3a8-61c4-46d7-b7d0-c991322d4c60")
 		)
 		(instances
 			(project "DSP-ECP5-RevA"
@@ -3329,7 +3329,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "cfe82f77-d23c-4613-af02-4132a2186490")
+		(uuid "f9774aa7-dcff-48d2-8786-5171ad29ddd2")
 	)
 	(global_label "I2S1_BCLK"
 		(shape bidirectional)
@@ -3341,7 +3341,7 @@
 			)
 			(justify left)
 		)
-		(uuid "3490e72f-0898-401a-90be-ab49eacc6b88")
+		(uuid "432a67ce-b6a9-455c-81df-3621e759dd35")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 62.23 66.04 0)
 			(show_name no)
@@ -3364,7 +3364,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "43fe692a-d999-4dc3-a738-82c0a73208f0")
+		(uuid "d5eb7d54-b9fa-4544-955e-2b635a477217")
 	)
 	(wire
 		(pts
@@ -3375,7 +3375,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "2f22598b-4711-42b9-91f6-ed03167a872b")
+		(uuid "b1852334-722c-4a32-9c61-950ee008540e")
 	)
 	(wire
 		(pts
@@ -3386,7 +3386,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "624571a9-b8e1-40c8-a3da-a1571d72f99d")
+		(uuid "c6683f41-946e-40ea-a9da-316abf193a3c")
 	)
 	(wire
 		(pts
@@ -3397,7 +3397,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "12e51b47-8bd6-40c4-bb2f-ef0c6788da21")
+		(uuid "72a7179f-0c11-4f89-8da0-470f6c0a159d")
 	)
 	(symbol
 		(lib_id "OHDSP_V1_Symbols:R")
@@ -3409,7 +3409,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "2faa2766-8b2a-4aa7-8ab6-c859f6e3df6c")
+		(uuid "4ec0d288-0dd9-4cad-b296-28d2da57fdc5")
 		(property "Reference" "R905"
 			(at 53.34 71.344 90)
 			(show_name no)
@@ -3479,10 +3479,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "3d843a98-dc6d-4d6a-a486-7a43de4713bb")
+			(uuid "5f9ee9ed-f34b-4082-aa0e-fad8c477c8d3")
 		)
 		(pin "2"
-			(uuid "eeead2c8-ee99-46e4-b374-ced76c97beb9")
+			(uuid "d3e6241c-dc7d-404a-9fa3-3768613cb402")
 		)
 		(instances
 			(project "DSP-ECP5-RevA"
@@ -3502,7 +3502,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "3962a271-020f-41b2-8f9b-c2576271db69")
+		(uuid "6d0c4b33-b02e-4e77-9dc6-6622965650cc")
 	)
 	(global_label "I2S1_SD0"
 		(shape bidirectional)
@@ -3514,7 +3514,7 @@
 			)
 			(justify left)
 		)
-		(uuid "cf21698f-9583-4983-829c-fde4e58d8ea6")
+		(uuid "d1879627-ad13-4369-832d-4054572518d8")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 64.77 73.66 0)
 			(show_name no)
@@ -3537,7 +3537,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "bda1883d-bc78-4d33-9a53-08859291fda7")
+		(uuid "c98f142a-51be-486e-a52b-6dc9d1ddd92e")
 	)
 	(wire
 		(pts
@@ -3548,7 +3548,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "998a80ae-af97-4d86-9416-4dd05a746955")
+		(uuid "bee38d07-7db0-4c01-b383-af0c392e5010")
 	)
 	(wire
 		(pts
@@ -3559,7 +3559,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "1e4e6567-0c40-4d3d-b82e-8443e104d37d")
+		(uuid "08b22c3e-5fef-4bf6-80c2-d36d3070158b")
 	)
 	(wire
 		(pts
@@ -3570,7 +3570,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "23d959c8-ecf0-4515-971f-b2f0ae53afbf")
+		(uuid "024e715e-41b0-4d2e-bbd3-92df471aa61e")
 	)
 	(symbol
 		(lib_id "OHDSP_V1_Symbols:R")
@@ -3582,7 +3582,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "ff18cb7b-8c27-47e6-99a5-57712ee3e97b")
+		(uuid "179db3ef-8ebd-4e2d-ad54-052a63b30fdd")
 		(property "Reference" "R934"
 			(at 45.72 101.824 90)
 			(show_name no)
@@ -3652,10 +3652,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "a0f12cd2-8d5d-470c-bd54-4424a343eeee")
+			(uuid "82c08e7f-5fe4-456f-8c23-5bdf7e068f04")
 		)
 		(pin "2"
-			(uuid "4dd8dd19-2f46-48be-9087-5124d42c52e2")
+			(uuid "a6ec5ad4-6023-4032-bb93-bca9a7e2f4d6")
 		)
 		(instances
 			(project "DSP-ECP5-RevA"
@@ -3675,7 +3675,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "7d19673e-14eb-472f-9672-fa8e1fd970d2")
+		(uuid "35222fe2-d427-4157-b631-bda5035467ac")
 	)
 	(label "RSTN_BUF1"
 		(at 54.61 104.14 0)
@@ -3685,7 +3685,7 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "d948078e-71a0-4a97-acee-a83bb8f7e9b1")
+		(uuid "98023178-ba6d-4d71-8325-8b8e2bed3e42")
 	)
 	(wire
 		(pts
@@ -3696,7 +3696,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "3802847a-8394-4ea3-ae20-27d4d951d773")
+		(uuid "d6c1ae5e-099a-45bd-853a-1b2257c58405")
 	)
 	(wire
 		(pts
@@ -3707,7 +3707,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "414a6b1e-3ec9-4552-a13f-e8896dfe17f4")
+		(uuid "ce4a117d-c0cd-4055-a7c8-4cb3792e7c03")
 	)
 	(wire
 		(pts
@@ -3718,7 +3718,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "a522e348-d385-4080-a49d-bfa9e24d155d")
+		(uuid "fe3ccfca-06b2-4b9b-bc66-f95e9adb55ae")
 	)
 	(symbol
 		(lib_id "OHDSP_V1_Symbols:R")
@@ -3730,7 +3730,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "b0ccc213-dde1-4fd5-818b-aa333120f30d")
+		(uuid "435ac376-88e0-450c-b952-fddd0727547e")
 		(property "Reference" "R908"
 			(at 48.26 94.204 90)
 			(show_name no)
@@ -3800,10 +3800,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "fdd818ec-ed20-4543-9cdd-b3ddddfb59ec")
+			(uuid "83c80064-d74c-45ca-bb53-558c536e1318")
 		)
 		(pin "2"
-			(uuid "41c1f431-e390-40ef-902c-3339d260b90f")
+			(uuid "7a381412-164e-4ba0-85bd-5190ed58598f")
 		)
 		(instances
 			(project "DSP-ECP5-RevA"
@@ -3823,7 +3823,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "2bface09-47a1-4a55-95a9-b88a1edfa381")
+		(uuid "e45c65a9-74c0-4535-80ba-94698b693567")
 	)
 	(global_label "I2S1_SD3"
 		(shape bidirectional)
@@ -3835,7 +3835,7 @@
 			)
 			(justify left)
 		)
-		(uuid "f5c11af8-9fec-4815-a4b7-a1e87dc0b809")
+		(uuid "349ec475-40b4-4257-8770-3e61513819ec")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 59.69 96.52 0)
 			(show_name no)
@@ -3858,7 +3858,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "99428a81-acce-4787-9bd2-757d53c68ce1")
+		(uuid "cc9b0ca9-543e-4718-80a9-3b21c532d315")
 	)
 	(wire
 		(pts
@@ -3869,7 +3869,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "63deb8da-5c6a-4857-a6b7-2a83ab713e36")
+		(uuid "cf5f126c-fb4e-4ec6-af68-8d238ea1081c")
 	)
 	(wire
 		(pts
@@ -3880,7 +3880,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "d1db8ba3-6670-4b67-a25d-b77efd67a5b8")
+		(uuid "eb1acf3a-d25b-45b7-b6a6-f5c6df4ea141")
 	)
 	(wire
 		(pts
@@ -3891,7 +3891,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "37f37ec0-53f8-4f0c-8ab2-393c69b6736d")
+		(uuid "01b4a2f1-cf8b-4057-a4d0-2d70be5b48c4")
 	)
 	(symbol
 		(lib_id "OHDSP_V1_Symbols:R")
@@ -3903,7 +3903,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "91c26786-65fc-46d5-90b3-f4996a8f52f1")
+		(uuid "521c6812-8957-42a1-a710-0364785e0b8b")
 		(property "Reference" "R907"
 			(at 50.8 86.584 90)
 			(show_name no)
@@ -3973,10 +3973,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "2442f147-98b3-45f2-b94a-fdd98605aa67")
+			(uuid "a97c2ed9-641b-4654-90d4-394569a29b65")
 		)
 		(pin "2"
-			(uuid "b8a2693a-6ac4-44f5-a14c-de2e1e91870f")
+			(uuid "6fe3a39c-8d97-4198-b2e0-4c89d67eaaa3")
 		)
 		(instances
 			(project "DSP-ECP5-RevA"
@@ -3996,7 +3996,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "93ade335-8972-450d-96d1-c749556695b8")
+		(uuid "af9ed450-eea9-4950-b5e4-43f8e2fa59cd")
 	)
 	(global_label "I2S1_SD2"
 		(shape bidirectional)
@@ -4008,7 +4008,7 @@
 			)
 			(justify left)
 		)
-		(uuid "3fe54e2d-0533-48f1-ad88-a27d96e601ed")
+		(uuid "43d6fc61-649c-4041-bb17-f0fda1d4c135")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 62.23 88.9 0)
 			(show_name no)
@@ -4031,7 +4031,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "74a5474f-f1c1-4aa7-8242-3d86a91a773c")
+		(uuid "efdc6c8e-df66-4b8a-9dc8-2aa064914e3e")
 	)
 	(wire
 		(pts
@@ -4042,7 +4042,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "a4d03c9b-ab78-4538-aa28-7fd8fbb875c2")
+		(uuid "f353acd3-9fb6-4536-bd83-8bb4e37999fe")
 	)
 	(wire
 		(pts
@@ -4053,7 +4053,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "630da0a3-0180-4edb-8615-bb0a6dc4dc2a")
+		(uuid "c4d74b59-6935-4584-929f-aba1c4ed9312")
 	)
 	(symbol
 		(lib_id "OHDSP_V1_Symbols:R")
@@ -4065,7 +4065,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "561f36aa-9c23-4663-9153-b7fbe908d91f")
+		(uuid "ea1cc8a9-4aec-4d99-a666-ec578cbae652")
 		(property "Reference" "R906"
 			(at 55.88 78.964 90)
 			(show_name no)
@@ -4135,10 +4135,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "28ce738f-ef43-4de5-86e8-8504c456056c")
+			(uuid "d6ef82dd-8880-48cc-9721-9eebea4e1d90")
 		)
 		(pin "2"
-			(uuid "9813ffed-9d2d-4d50-a3e8-4570a6d31148")
+			(uuid "1fc11c89-3e6e-455f-8b0f-4d1ecb923c54")
 		)
 		(instances
 			(project "DSP-ECP5-RevA"
@@ -4158,7 +4158,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "2b1a20ea-b1a0-4968-8e6f-38953261c2d5")
+		(uuid "e011916f-c2c6-45ee-bcd6-ebd2e95aab6e")
 	)
 	(global_label "I2S1_SD1"
 		(shape bidirectional)
@@ -4170,7 +4170,7 @@
 			)
 			(justify left)
 		)
-		(uuid "dc1d1eed-07b1-45db-8ca7-05a9a7eb90d3")
+		(uuid "93ec069e-0b07-4b8b-94d4-699a9bd0a813")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 67.31 81.28 0)
 			(show_name no)
@@ -4193,7 +4193,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "7f54386b-069e-4aae-887c-119658ce9fc4")
+		(uuid "5b465480-b55d-4764-9af4-873757308c0d")
 	)
 	(text "I2S 1. Remove R901 before joining a board that also drives MCLK (the Streamer does)."
 		(exclude_from_sim no)
@@ -4206,7 +4206,7 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "11f32be0-5bdb-4fa3-a632-85e798d43453")
+		(uuid "ef3f4161-a98d-4deb-af35-4a13a030a5f1")
 	)
 	(text "To run from another board's clock: remove R901, fit R933. Put every 33R close to the FPGA."
 		(exclude_from_sim no)
@@ -4219,7 +4219,7 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "e65204b5-7949-4400-a2b2-70b38bfec283")
+		(uuid "e6fb622b-cbdc-4836-907b-a157fcdc802e")
 	)
 	(symbol
 		(lib_id "OHDSP_V1_Symbols:CONN_02X08")
@@ -4231,7 +4231,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "5f8d8e37-f6dd-4777-ac89-be5ea4f4e82d")
+		(uuid "9f401eda-6bc4-41d2-826b-ca04f6867a03")
 		(property "Reference" "J902"
 			(at 139.7 54.61 0)
 			(show_name no)
@@ -4303,52 +4303,52 @@
 			)
 		)
 		(pin "1"
-			(uuid "fc185e9a-8be6-4aeb-9369-544526d46498")
+			(uuid "1c9e082c-e74e-4fa2-ab35-74594439ef3a")
 		)
 		(pin "2"
-			(uuid "c8460560-c807-48dd-9f3e-99de1923623c")
+			(uuid "1b6edc5e-bcf7-41fe-8d08-900f24fadbdb")
 		)
 		(pin "3"
-			(uuid "19bba33c-94a8-4bc4-a2cc-abf4d191ca4b")
+			(uuid "2504ab84-3ed7-49cc-8c2a-701c3c3f2723")
 		)
 		(pin "4"
-			(uuid "9a71ff25-86e1-487f-a1d7-c20ce5ca9c5f")
+			(uuid "35144d3e-c9a6-466d-99fe-ade2de9b1b75")
 		)
 		(pin "5"
-			(uuid "e40f2100-3265-44a7-9d6a-00ec847400db")
+			(uuid "3dd7a8f4-b89c-4a60-8e45-19c6df68099c")
 		)
 		(pin "6"
-			(uuid "fb07c995-bebe-45f6-802a-d4afbd2ed3e2")
+			(uuid "bf30d0fe-0efd-426d-995a-4fff05233265")
 		)
 		(pin "7"
-			(uuid "d76c3b7a-1810-4089-b0ed-005ae53f35d9")
+			(uuid "2c911b5e-2da7-48b7-9738-4f39f2e6140c")
 		)
 		(pin "8"
-			(uuid "b405e7a1-0473-4a5c-aae6-ca2c07ff010a")
+			(uuid "883bdcbc-d800-4c52-95be-2f7731e2471d")
 		)
 		(pin "9"
-			(uuid "527326f8-e100-4620-8aca-81925951deca")
+			(uuid "e08debb8-feea-4806-b6d3-c6a1bfdd8933")
 		)
 		(pin "10"
-			(uuid "8d2ec61a-f2f5-4e86-b4dd-ef7502e0b7c8")
+			(uuid "54262ca9-ce00-43b0-8e31-886c0ad8b396")
 		)
 		(pin "11"
-			(uuid "16cb60a1-4e36-4e54-9826-6bd081dfa078")
+			(uuid "1e6037f1-275f-430d-8e99-801a8fd51bc4")
 		)
 		(pin "12"
-			(uuid "337d902b-50dc-49ba-8d8d-42d682f51b7b")
+			(uuid "f805ab29-e5e6-406f-ae68-b4994ca3808d")
 		)
 		(pin "13"
-			(uuid "86decdb2-d8d9-4ce5-ad48-c4cdabe67453")
+			(uuid "98960404-da6d-4274-9867-fe952a5143ff")
 		)
 		(pin "14"
-			(uuid "a41826c3-b205-4d0e-ad67-b802d6ea0e46")
+			(uuid "99eea352-5eab-4abf-bfb7-72d898f2a298")
 		)
 		(pin "15"
-			(uuid "64553ccb-5603-4e5c-84af-fe3b226a9711")
+			(uuid "2be19a76-a757-467d-b617-6b06875934e0")
 		)
 		(pin "16"
-			(uuid "0b7d7e60-1ff4-4686-9f71-dd6693027283")
+			(uuid "b73edf35-d48d-494f-a9bd-80c5f3bf4839")
 		)
 		(instances
 			(project "DSP-ECP5-RevA"
@@ -4368,7 +4368,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "056ee40d-6cbd-41d9-bdce-b8746a3ec5fd")
+		(uuid "eb662a5f-8bb6-43ce-b3a7-b4e642968a56")
 	)
 	(wire
 		(pts
@@ -4379,7 +4379,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "1aa51ca2-6a21-431a-97ae-7631be9b8fcb")
+		(uuid "1998e53e-5317-4974-ae46-671b81289ab9")
 	)
 	(wire
 		(pts
@@ -4390,7 +4390,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "40183e79-22af-4ecb-8238-3ca5eba00b00")
+		(uuid "de8565dc-531a-435c-985b-78bbab345a28")
 	)
 	(wire
 		(pts
@@ -4401,7 +4401,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "d32c4fd5-ffe9-426f-b63a-5e47c7faee76")
+		(uuid "4a6a2e02-4a02-4426-9ef9-9ff10ad39be2")
 	)
 	(wire
 		(pts
@@ -4412,7 +4412,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "395f862e-534a-4d3e-853f-3eb363d332fd")
+		(uuid "8c624694-dd10-46d2-9d8c-c49dd8b07862")
 	)
 	(wire
 		(pts
@@ -4423,7 +4423,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "5249b467-a9a5-4af1-9c0e-e459f30b1028")
+		(uuid "b91a5c0a-204b-4a8c-8c1b-1759ac818536")
 	)
 	(wire
 		(pts
@@ -4434,7 +4434,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "5163c259-53b4-49db-a05b-ac0d2a8428bd")
+		(uuid "419a202e-5f36-40a7-bc55-b61884886e0a")
 	)
 	(wire
 		(pts
@@ -4445,7 +4445,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "3683e557-ab39-4cec-88d8-674b86943675")
+		(uuid "25102905-c794-4f25-9004-ab88cf1d4cb8")
 	)
 	(wire
 		(pts
@@ -4456,7 +4456,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "52818968-ff20-4b20-8e86-bbde431f556f")
+		(uuid "80317d12-de55-47d6-8dbe-71aa50571032")
 	)
 	(wire
 		(pts
@@ -4467,7 +4467,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "fa864309-0492-4734-9d46-2fae23fb820b")
+		(uuid "5688791f-4bd3-4ed1-9361-9f3063ad593f")
 	)
 	(wire
 		(pts
@@ -4478,7 +4478,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "94d8ae9f-2455-48a4-8056-c680c6bf5791")
+		(uuid "fbd30904-6479-4393-b0bb-f827716ba89a")
 	)
 	(wire
 		(pts
@@ -4489,7 +4489,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "9d0e66e6-ef97-49b1-a715-3d8d70e65b98")
+		(uuid "7debe93d-2f64-407e-8624-6b46b40d22ca")
 	)
 	(wire
 		(pts
@@ -4500,7 +4500,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "88d4a933-231d-418d-a177-8cd547c2c6ca")
+		(uuid "9e97d71c-5891-47bf-ab06-43d1f027c4c1")
 	)
 	(wire
 		(pts
@@ -4511,7 +4511,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "0ba74a9a-ed23-4bea-8620-b52c7931bb40")
+		(uuid "f68d4df4-9f59-4a9b-bb51-2b240f37ad87")
 	)
 	(wire
 		(pts
@@ -4522,7 +4522,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "4948d3dd-467a-4ecc-8bc6-094c9e3ca4af")
+		(uuid "55bdd5fe-3e67-41c4-ab51-6dd2bf046aa5")
 	)
 	(symbol
 		(lib_id "OHDSP_PWR_V10:GND")
@@ -4534,7 +4534,7 @@
 		(on_board no)
 		(in_pos_files no)
 		(dnp no)
-		(uuid "8bb5eccb-6891-48bf-8cc6-7e882c2f01e0")
+		(uuid "3b43124f-721c-434d-af3d-b2793eb29346")
 		(property "Reference" "#PWR002"
 			(at 139.7 74.93 0)
 			(show_name no)
@@ -4594,7 +4594,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "003faff9-8aca-4448-8459-e3ca34c0f50a")
+			(uuid "03ef05e0-48a3-4854-b70d-8b264b3f3160")
 		)
 		(instances
 			(project "DSP-ECP5-RevA"
@@ -4614,7 +4614,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "375e897e-f84b-47c4-886e-612d17f812fc")
+		(uuid "d3ccca76-9650-4fb1-9c0b-72184b2081a4")
 	)
 	(wire
 		(pts
@@ -4625,7 +4625,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "95a662d8-fd67-4aa7-8609-197035a1d4b5")
+		(uuid "f3b04e7f-5845-4005-bef6-a3bffe68cff6")
 	)
 	(wire
 		(pts
@@ -4636,7 +4636,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "f71378d7-1501-4af0-bde6-17597272d2ce")
+		(uuid "c02f91ab-956a-4778-b53c-d9b2902f2df0")
 	)
 	(wire
 		(pts
@@ -4647,7 +4647,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "a88f221b-78eb-411d-b97f-6cdba590eb1b")
+		(uuid "375098a5-bac5-443e-aad9-6cb02b67067d")
 	)
 	(wire
 		(pts
@@ -4658,7 +4658,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "2eab05dd-1ee8-441f-a642-771c895374be")
+		(uuid "52fe894a-5091-4928-9e5f-d7966c119ca8")
 	)
 	(wire
 		(pts
@@ -4669,7 +4669,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "8605befd-bbfc-4495-876f-436e7ab7dd03")
+		(uuid "2f107406-1d4a-47ec-95bb-93a709124650")
 	)
 	(wire
 		(pts
@@ -4680,7 +4680,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "4a9d7d88-7d69-4d97-8dcc-c2b9687cf9b2")
+		(uuid "3aea81da-fe26-4c8f-91d3-70d7f0cff269")
 	)
 	(wire
 		(pts
@@ -4691,7 +4691,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "ce98782d-95e4-410e-864b-f3bd412be17e")
+		(uuid "b9c289af-b024-404c-8333-d2cafb0cf858")
 	)
 	(wire
 		(pts
@@ -4702,7 +4702,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "3de38a6a-e452-497e-b48d-2baf0b234659")
+		(uuid "5e9a831e-10ae-4190-8641-e5dc164d80a5")
 	)
 	(wire
 		(pts
@@ -4713,7 +4713,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "0be555b1-74de-4e48-a873-7a5dc176725f")
+		(uuid "b40bf2ed-ac9f-4824-86b7-ef9d7cbc30b6")
 	)
 	(wire
 		(pts
@@ -4724,7 +4724,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "39b93ecc-bb4f-47e8-918a-cc5e2ba73705")
+		(uuid "694ea3b7-44a7-441e-b52f-c5d9f9a052c3")
 	)
 	(symbol
 		(lib_id "OHDSP_V1_Symbols:R")
@@ -4736,7 +4736,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "5bd3aa49-1c79-4273-8fdc-d4fca023127a")
+		(uuid "2acaa30d-dda4-427b-9cbb-5b28dc31ce13")
 		(property "Reference" "R910"
 			(at 166.37 37.054 90)
 			(show_name no)
@@ -4806,10 +4806,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "f99dad25-8571-46c8-96b9-691ee8808f28")
+			(uuid "725c7d96-d162-4009-91a1-85f6d66202d5")
 		)
 		(pin "2"
-			(uuid "df01f09d-0cd9-4454-960c-7ad31e9397c3")
+			(uuid "19c20d2f-ee06-440d-a3e3-4ce5e001c427")
 		)
 		(instances
 			(project "DSP-ECP5-RevA"
@@ -4829,7 +4829,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "3e4dd902-061e-4851-8d6f-8d6ca85b95e8")
+		(uuid "e28335fd-fbac-4dd0-a809-e0116e3d54b1")
 	)
 	(wire
 		(pts
@@ -4840,7 +4840,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "8d37bfb5-33df-451d-ae76-d90bde2c6ea8")
+		(uuid "413e04ea-710d-4d69-a431-8943b692041f")
 	)
 	(symbol
 		(lib_id "OHDSP_V1_Symbols:R")
@@ -4852,7 +4852,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "77fce833-6d05-4519-b9e5-bb190fe32a1c")
+		(uuid "3a8e6c8f-ada4-45d2-acc6-12f8b8c05edb")
 		(property "Reference" "R909"
 			(at 184.15 37.054 90)
 			(show_name no)
@@ -4922,10 +4922,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "261cc62d-0227-41d5-8870-c3f4098ff5ee")
+			(uuid "fcf8a31d-8785-47c4-b59e-ca01a925d600")
 		)
 		(pin "2"
-			(uuid "9581994d-65ea-4730-8f5d-8170227ab933")
+			(uuid "63257d86-aef0-4ce4-a27a-8a291fa7899c")
 		)
 		(instances
 			(project "DSP-ECP5-RevA"
@@ -4945,7 +4945,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "94223551-66c7-4328-b8b4-e71ddddbeced")
+		(uuid "d1eaa927-5151-4fd4-a9bb-495dc4254b62")
 	)
 	(global_label "MCLK_BUF2"
 		(shape bidirectional)
@@ -4957,7 +4957,7 @@
 			)
 			(justify left)
 		)
-		(uuid "2e472e56-0d40-4e8d-8d13-1287229e98d4")
+		(uuid "b3b70a20-810a-4938-81bc-443f9b67c7fc")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 195.58 39.37 0)
 			(show_name no)
@@ -4980,7 +4980,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "83013a77-53c0-445a-a7c3-dcf8cc906588")
+		(uuid "8e4650db-f224-4809-9b83-77b9c4b01687")
 	)
 	(wire
 		(pts
@@ -4991,7 +4991,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "43144b23-6bdd-4ce9-a80c-63ff3b352b6d")
+		(uuid "9094cb56-09f3-4d1e-b78b-9d844380b1b6")
 	)
 	(wire
 		(pts
@@ -5002,7 +5002,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "03616dbd-4786-45ac-a40e-85647d6aa5c6")
+		(uuid "a7e452dc-c70d-4494-9660-c95b7c1ecd6a")
 	)
 	(wire
 		(pts
@@ -5013,7 +5013,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "dbe96ca9-3827-4ea8-910c-9af70ccd052a")
+		(uuid "4733e931-af96-45bb-b66a-6768434825cc")
 	)
 	(symbol
 		(lib_id "OHDSP_V1_Symbols:R")
@@ -5025,7 +5025,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "61a781f2-bd50-490f-8d8b-eeccecdfee88")
+		(uuid "773c1f48-2afc-427a-b8fe-5f67856fbf1a")
 		(property "Reference" "R911"
 			(at 168.91 44.674 90)
 			(show_name no)
@@ -5095,10 +5095,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "c0ee4fc9-1d2e-4be0-9146-1e85718e5eb5")
+			(uuid "fde273f1-176b-4ff8-90e5-0b3b34b6f7c1")
 		)
 		(pin "2"
-			(uuid "224e28db-da6e-4ccd-8e06-29645d15cc40")
+			(uuid "46c08a55-db1a-44eb-8083-5f5d3f1cba82")
 		)
 		(instances
 			(project "DSP-ECP5-RevA"
@@ -5118,7 +5118,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "2402ca57-da2e-489c-8a3a-365c8ce48fa9")
+		(uuid "f55d22bd-47f9-4e40-9636-9fe1dccabb11")
 	)
 	(global_label "I2S2_LRCK"
 		(shape bidirectional)
@@ -5130,7 +5130,7 @@
 			)
 			(justify left)
 		)
-		(uuid "e7535bad-0f28-4920-b812-71d11e8d371c")
+		(uuid "7501e157-aee0-49a2-866f-0a1d8c965847")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 180.34 46.99 0)
 			(show_name no)
@@ -5153,7 +5153,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "e039eb10-34c8-41b3-ac22-b432c9df7324")
+		(uuid "5877cb1b-87ac-4c14-ab14-b3b52ad4dad4")
 	)
 	(wire
 		(pts
@@ -5164,7 +5164,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "70c90404-06d7-4488-afbb-9d098d47a1eb")
+		(uuid "f58805f7-2978-4fa5-aa7a-9847c2dcd9d5")
 	)
 	(wire
 		(pts
@@ -5175,7 +5175,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "00ebda3b-079f-4013-9546-9653aff7d541")
+		(uuid "63d4698b-7b5c-434b-b900-ff38a9a1a18b")
 	)
 	(wire
 		(pts
@@ -5186,7 +5186,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "80a0de44-e645-4f66-9532-a8b39468d719")
+		(uuid "eb14619f-a11e-45e7-a638-d05c4c383bf4")
 	)
 	(symbol
 		(lib_id "OHDSP_V1_Symbols:R")
@@ -5198,7 +5198,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "c2924146-73d9-44f2-bcd3-bf423831f1fc")
+		(uuid "a85df34f-02f7-4721-be3d-557cad1e4d14")
 		(property "Reference" "R912"
 			(at 171.45 52.294 90)
 			(show_name no)
@@ -5268,10 +5268,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "64d9c465-e670-42c9-8c99-944e1c5fb8aa")
+			(uuid "db34cccd-9fd2-4516-a76c-a206e78506a1")
 		)
 		(pin "2"
-			(uuid "0e3da51d-a480-4054-8190-d72875d860ea")
+			(uuid "05d47251-816f-4649-87e6-fba21e06f742")
 		)
 		(instances
 			(project "DSP-ECP5-RevA"
@@ -5291,7 +5291,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "b06b6108-ae08-4227-b8c6-8f6f68748565")
+		(uuid "548a54cc-38f4-4c92-824e-b426869c35e9")
 	)
 	(global_label "I2S2_BCLK"
 		(shape bidirectional)
@@ -5303,7 +5303,7 @@
 			)
 			(justify left)
 		)
-		(uuid "3c3f7875-09a2-4765-a47f-18a5927a249f")
+		(uuid "a0528c44-2958-48db-90c7-57e4061e6abd")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 182.88 54.61 0)
 			(show_name no)
@@ -5326,7 +5326,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "61e432df-2e35-4aa0-8b6b-5486f4fd7a0a")
+		(uuid "e80f283f-1ed1-4d66-b555-17857263d225")
 	)
 	(wire
 		(pts
@@ -5337,7 +5337,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "dd3e70fc-eb6d-4c58-be6b-694e7b0d19bf")
+		(uuid "5bd2cb5c-6452-4fc1-9ecb-7239b1b66aec")
 	)
 	(wire
 		(pts
@@ -5348,7 +5348,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "bc365cc3-72e0-4ae8-b703-ac8df76eac07")
+		(uuid "7b69ccc3-ea3e-4f47-a7f3-aff84743b81a")
 	)
 	(wire
 		(pts
@@ -5359,7 +5359,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "e0036028-c267-46ef-80a5-6747fc2e2e51")
+		(uuid "e213c879-d175-4ff7-b303-0d4c656ab3c4")
 	)
 	(symbol
 		(lib_id "OHDSP_V1_Symbols:R")
@@ -5371,7 +5371,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "2a20bee8-93bb-4a9a-9406-5dfb38973865")
+		(uuid "ea47101e-4763-4da5-b5a6-598648e0bcaf")
 		(property "Reference" "R913"
 			(at 173.99 59.914 90)
 			(show_name no)
@@ -5441,10 +5441,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "9cfd44f1-97e2-426c-9d1e-dfec209c8e89")
+			(uuid "d0d16d5b-2b6a-4445-bb4b-86271a8c940a")
 		)
 		(pin "2"
-			(uuid "ab1cc2b9-9853-40c4-a329-ab88b76c7ae2")
+			(uuid "eb9777c1-3d00-4fbd-b799-20bfd8e616a7")
 		)
 		(instances
 			(project "DSP-ECP5-RevA"
@@ -5464,7 +5464,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "7404caa1-3782-49bd-a94e-53e1ea901276")
+		(uuid "f9384426-736c-4c20-91e7-68685bf6e614")
 	)
 	(global_label "I2S2_SD0"
 		(shape bidirectional)
@@ -5476,7 +5476,7 @@
 			)
 			(justify left)
 		)
-		(uuid "11969d39-1966-474d-a2b5-051545f139c6")
+		(uuid "44af8ccb-69cd-42f2-a3a6-ced87858296d")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 185.42 62.23 0)
 			(show_name no)
@@ -5499,7 +5499,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "1c29d6c1-6426-41fa-a535-f59e2beaa6eb")
+		(uuid "7edc2e0f-892f-40c5-ab92-2eb5dda9c207")
 	)
 	(wire
 		(pts
@@ -5510,7 +5510,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "4908fddf-a597-47b6-8499-2d133ebea4de")
+		(uuid "24952728-c939-4502-a8c6-e89e99b926dd")
 	)
 	(wire
 		(pts
@@ -5521,7 +5521,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "b0de4f2e-0a4e-48be-8b5c-7677c0ad9f8c")
+		(uuid "83ad7d33-fb96-4cb6-b4f6-90b97294d87b")
 	)
 	(wire
 		(pts
@@ -5532,7 +5532,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "1ef2d5ee-4465-4bab-a7ac-f3bdd64909f7")
+		(uuid "7aebe034-8cde-4bdc-8300-3627023ae3da")
 	)
 	(symbol
 		(lib_id "OHDSP_V1_Symbols:R")
@@ -5544,7 +5544,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "66bb994d-04d9-4d68-ac79-3670115d1f52")
+		(uuid "04972350-e284-4f52-b1a9-bf0ef6b48739")
 		(property "Reference" "R935"
 			(at 166.37 90.394 90)
 			(show_name no)
@@ -5614,10 +5614,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "62671865-005d-4036-b728-5caebe988cbc")
+			(uuid "c8433de2-ca3f-4e60-ba06-123363d8899e")
 		)
 		(pin "2"
-			(uuid "a99f9133-d6d1-48d4-b92f-c150bf9d3ffb")
+			(uuid "e47e7d01-22d6-4c03-bb72-27c4e20be0ee")
 		)
 		(instances
 			(project "DSP-ECP5-RevA"
@@ -5637,7 +5637,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "db52c6d8-5a33-4b39-b3ba-984189ed84f2")
+		(uuid "382897b8-f98a-44e2-a176-0fe8dad05e64")
 	)
 	(label "RSTN_BUF2"
 		(at 175.26 92.71 0)
@@ -5647,7 +5647,7 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "b6a5b3f2-db27-457d-a221-e3abec0c7dfa")
+		(uuid "5b506905-00e2-4761-8f93-a1df9350e044")
 	)
 	(wire
 		(pts
@@ -5658,7 +5658,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "1db765e6-3929-4121-b0fc-7bd35c4fd244")
+		(uuid "02ab7fcb-7c2d-42bb-a1be-e0ff8d13822b")
 	)
 	(wire
 		(pts
@@ -5669,7 +5669,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "89d563d0-9b31-43a1-8f35-53aa737182e3")
+		(uuid "7b4c8c6f-57b3-4cb2-b60e-b7e1118e9ab5")
 	)
 	(wire
 		(pts
@@ -5680,7 +5680,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "f2bde86c-6d88-42e3-b8b8-69ceced2170f")
+		(uuid "21da1669-78da-4842-a4b2-8e6dd4e6ac92")
 	)
 	(symbol
 		(lib_id "OHDSP_V1_Symbols:R")
@@ -5692,7 +5692,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "f9368b8c-d065-479e-8d69-9d4c5fb084b7")
+		(uuid "50ace0b7-9ddf-4cb4-96c6-5d44972322f5")
 		(property "Reference" "R916"
 			(at 168.91 82.774 90)
 			(show_name no)
@@ -5762,10 +5762,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "7581699c-d937-4c5b-8377-c34a4e9fcdcb")
+			(uuid "3c5aedaa-a26a-40e9-9eeb-d773698f1271")
 		)
 		(pin "2"
-			(uuid "54b05fa6-841e-4e2f-b8ac-aa2586272072")
+			(uuid "dba6affb-9094-4fd0-8334-1b1137970b5b")
 		)
 		(instances
 			(project "DSP-ECP5-RevA"
@@ -5785,7 +5785,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "56f5dad9-2c76-46a5-a2ea-ad0e5722134f")
+		(uuid "69bf5dab-23ef-4512-91f6-7265f383ff2d")
 	)
 	(global_label "I2S2_SD3"
 		(shape bidirectional)
@@ -5797,7 +5797,7 @@
 			)
 			(justify left)
 		)
-		(uuid "d4283c82-3462-4109-ba1e-eb31c844949f")
+		(uuid "6b7273e9-8c24-47ff-8121-3273370565fd")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 180.34 85.09 0)
 			(show_name no)
@@ -5820,7 +5820,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "37a73dc6-a078-4052-a5d8-912c9ef855cc")
+		(uuid "9a6c28b6-0e62-43c9-8613-1552fe1a032e")
 	)
 	(wire
 		(pts
@@ -5831,7 +5831,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "e4c59fa0-88ab-4dac-8144-95e14f6ba5fc")
+		(uuid "dfdadab7-e08e-4f3c-b40c-bd8a015948fe")
 	)
 	(wire
 		(pts
@@ -5842,7 +5842,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "b241e1da-afff-45e6-ae48-addff19da986")
+		(uuid "8aecf317-4659-4845-b1c4-8f05e6ec2616")
 	)
 	(wire
 		(pts
@@ -5853,7 +5853,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "4b988c56-b46f-4753-8fb4-9cdea078d4f8")
+		(uuid "40b77d22-a393-4fb6-af42-3e74e04cbdd8")
 	)
 	(symbol
 		(lib_id "OHDSP_V1_Symbols:R")
@@ -5865,7 +5865,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "dd095b3a-b33b-427f-beed-1db6dc6de143")
+		(uuid "f7e22449-3da4-4ea1-bdf6-206a8e4c32df")
 		(property "Reference" "R915"
 			(at 171.45 75.154 90)
 			(show_name no)
@@ -5935,10 +5935,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "9c251025-c561-4572-8939-bb3abf139f8c")
+			(uuid "771187f1-37da-4220-a104-26c1697235c8")
 		)
 		(pin "2"
-			(uuid "c2f37f9d-9597-4e3f-aa43-57e80630bf91")
+			(uuid "ad6128b0-1478-4564-8895-5ed9b3de1b61")
 		)
 		(instances
 			(project "DSP-ECP5-RevA"
@@ -5958,7 +5958,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "20b81cc5-983d-4195-8770-33389c0dfa91")
+		(uuid "a51228c3-a0e7-418e-a70f-0e7328651d11")
 	)
 	(global_label "I2S2_SD2"
 		(shape bidirectional)
@@ -5970,7 +5970,7 @@
 			)
 			(justify left)
 		)
-		(uuid "e899f4d5-e460-41f3-80f4-a5fb18ec7039")
+		(uuid "40e7d839-f996-44fa-bb42-201cc710b52b")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 182.88 77.47 0)
 			(show_name no)
@@ -5993,7 +5993,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "628cf4e8-be28-4cc5-86fd-470a39ca8f01")
+		(uuid "e25c90d0-c80c-469e-be83-a7aa349edaa4")
 	)
 	(wire
 		(pts
@@ -6004,7 +6004,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "7c8a61ca-51f4-4f47-9208-60a7beb2f5ab")
+		(uuid "ce36620c-1475-43ff-8624-20b77372ba8b")
 	)
 	(wire
 		(pts
@@ -6015,7 +6015,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "864f6d6b-310c-426c-bbf4-62cdb694955c")
+		(uuid "2e7cd405-6179-4f8d-8eec-586b31afb36f")
 	)
 	(symbol
 		(lib_id "OHDSP_V1_Symbols:R")
@@ -6027,7 +6027,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "b065b7e5-7403-403d-ba50-c4d72473e978")
+		(uuid "c8a81951-7a45-4e92-8433-21fdd773196a")
 		(property "Reference" "R914"
 			(at 176.53 67.534 90)
 			(show_name no)
@@ -6097,10 +6097,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "3ed3de1f-caa4-43ae-8ce6-eb30bcaa5b8b")
+			(uuid "5884a22c-fda4-4092-8e5e-55bd7c948a97")
 		)
 		(pin "2"
-			(uuid "51a0e24f-c6fe-400c-b40f-a946353fdab1")
+			(uuid "8c0a6f24-034f-4753-abec-a1bcd80542a6")
 		)
 		(instances
 			(project "DSP-ECP5-RevA"
@@ -6120,7 +6120,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "6463f9af-7a4e-4fec-aad1-18f102fa0dfe")
+		(uuid "6dea41c9-11a5-4028-b19b-8b97a1310859")
 	)
 	(global_label "I2S2_SD1"
 		(shape bidirectional)
@@ -6132,7 +6132,7 @@
 			)
 			(justify left)
 		)
-		(uuid "93c016e2-9202-40de-ad16-5c8d6d8a6d5b")
+		(uuid "c24a85fb-9b68-4833-be46-8a8db3f1b4fd")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 187.96 69.85 0)
 			(show_name no)
@@ -6155,7 +6155,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "f10369db-84bf-4650-87af-3bfb7ea2a2ff")
+		(uuid "6a46c3fe-2d67-415d-801b-1054d993b949")
 	)
 	(text "I2S 2. Remove R909 before joining a board that also drives MCLK (the Streamer does)."
 		(exclude_from_sim no)
@@ -6168,7 +6168,7 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "5f618caf-f2a9-47df-93d4-1906feb044fd")
+		(uuid "1b04368c-b72a-4d35-bf75-d79a3bf8c080")
 	)
 	(symbol
 		(lib_id "OHDSP_V1_Symbols:CONN_02X08")
@@ -6180,7 +6180,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "97cbf5d5-2877-4c8b-a5e6-7d6f0cf12321")
+		(uuid "c23167b5-5142-4ca9-b6cc-32f3c978f81e")
 		(property "Reference" "J903"
 			(at 254 54.61 0)
 			(show_name no)
@@ -6252,52 +6252,52 @@
 			)
 		)
 		(pin "1"
-			(uuid "f09f1dc5-6930-49c3-b4c5-c5d8962ca0f7")
+			(uuid "20a62f8c-9e29-452d-be19-a78476a98b1d")
 		)
 		(pin "2"
-			(uuid "6883160a-27df-4b97-8dda-987d2b6a1022")
+			(uuid "5e4240a4-943b-46ad-9cbb-26b2a8b84034")
 		)
 		(pin "3"
-			(uuid "1fc5b401-79e6-45f8-b4e3-98b9c42186d1")
+			(uuid "6f715baa-c97d-45b3-bf16-1251dfe0bbd6")
 		)
 		(pin "4"
-			(uuid "20c7ceb3-500d-431c-992a-2bb7535c67e8")
+			(uuid "f1c286cf-8a3b-4ad7-8b3a-bdbd4d07cfc3")
 		)
 		(pin "5"
-			(uuid "bfb29740-cacd-4c4b-a344-010e90a0036d")
+			(uuid "d29399d1-96ed-43c1-b74a-735c8ffaf894")
 		)
 		(pin "6"
-			(uuid "f26a62e9-08a0-488f-9557-61f3e649e341")
+			(uuid "920f8254-b921-4992-89dc-ae7d107b2385")
 		)
 		(pin "7"
-			(uuid "32c16c78-d0d1-4370-a009-caa051376f66")
+			(uuid "e6cbbf2f-1643-41cd-8f0d-510db02245f7")
 		)
 		(pin "8"
-			(uuid "99a32467-1c2f-465a-a9b3-8b7c7e3bed26")
+			(uuid "c0f00d32-4b43-4bc8-94e8-e3e3656308bc")
 		)
 		(pin "9"
-			(uuid "d008a901-b609-4f26-ab4a-37efab6354d5")
+			(uuid "d3dd0677-4c8e-4cc0-aaf5-c926d99e157d")
 		)
 		(pin "10"
-			(uuid "7655f346-5dc8-4149-8624-7d26353682bf")
+			(uuid "13271e5f-245c-45bf-a63d-b17ffe0f78bc")
 		)
 		(pin "11"
-			(uuid "74aff4da-9885-44ae-afb8-1020efe2d1fa")
+			(uuid "2cb6aa83-0b9c-4f31-8451-be965daab6ec")
 		)
 		(pin "12"
-			(uuid "5a2f50e5-01c9-4811-bfc2-2f4d5a5e2b9b")
+			(uuid "79488a5c-ac8e-48a9-8494-0022301e6d32")
 		)
 		(pin "13"
-			(uuid "2f465682-4b11-4ea3-b04f-756b122c3115")
+			(uuid "a2070c2f-b003-44a7-93db-ec05ecb82d23")
 		)
 		(pin "14"
-			(uuid "322ecdd0-69e9-4d27-9326-4c3e8ba83f43")
+			(uuid "bdd10879-ed54-4eb2-98c3-f3588fb511c3")
 		)
 		(pin "15"
-			(uuid "2f38985f-b374-4f4b-b4c4-072dacb903ac")
+			(uuid "0b95770f-1323-4957-83f5-76302d4a6a24")
 		)
 		(pin "16"
-			(uuid "475aae65-db5c-4f96-bd5d-80be77c1b01e")
+			(uuid "25c9197e-94f4-4b49-b07c-bcdf6a45c44e")
 		)
 		(instances
 			(project "DSP-ECP5-RevA"
@@ -6317,7 +6317,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "36f6dfd5-8727-477a-ad77-94c3158017d0")
+		(uuid "65d5c9e8-9c3f-4075-8255-aaa61c691faa")
 	)
 	(wire
 		(pts
@@ -6328,7 +6328,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "55526a45-794d-41f9-9c6c-1657ad0f7521")
+		(uuid "90d9c9ea-b04f-4469-b7b3-800c113dc8f1")
 	)
 	(wire
 		(pts
@@ -6339,7 +6339,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "9e2e3d59-01ee-432f-b47d-a62207e8ef9b")
+		(uuid "5095142a-1ec1-4ba1-9219-123ca33427c0")
 	)
 	(wire
 		(pts
@@ -6350,7 +6350,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "f949bec8-2d72-42e0-9afe-936b0aa1639d")
+		(uuid "b379277b-3159-46b1-a4ba-a1e668db4021")
 	)
 	(wire
 		(pts
@@ -6361,7 +6361,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "d8402133-8597-40b5-97a4-789b8b955dd8")
+		(uuid "6e96577c-0ac8-438d-a9ea-b515baf28299")
 	)
 	(wire
 		(pts
@@ -6372,7 +6372,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "b8ce5363-efb3-45a6-b96d-d51606fd293f")
+		(uuid "0a4e5294-6234-4c51-9463-58eaa37bb475")
 	)
 	(wire
 		(pts
@@ -6383,7 +6383,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "47c8574c-4524-48aa-92b5-4741c8c7afec")
+		(uuid "2550d6f4-e736-4261-ad37-151cc8be03d5")
 	)
 	(wire
 		(pts
@@ -6394,7 +6394,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "3379e09a-1318-4626-bf8b-a988d17ff6b2")
+		(uuid "50b22f37-cb8f-4496-802d-079201cc3044")
 	)
 	(wire
 		(pts
@@ -6405,7 +6405,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "14ed9e2c-4ec0-45bb-bb84-67fdf17d9189")
+		(uuid "c8b86b5c-ea74-46fd-a1fd-1b2f71107e3f")
 	)
 	(wire
 		(pts
@@ -6416,7 +6416,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "7a6e4571-f8f8-41a5-97bd-ae522e2122e5")
+		(uuid "569d5514-e3c4-4520-880b-daa325a1186e")
 	)
 	(wire
 		(pts
@@ -6427,7 +6427,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "741cfef7-f846-46f0-b175-b0455a424343")
+		(uuid "6c905fe7-c73a-47da-b9a8-450816169fd1")
 	)
 	(wire
 		(pts
@@ -6438,7 +6438,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "c6f87f5a-8cd6-45a2-b3fa-62ac233081c5")
+		(uuid "a6b26e6c-0216-4427-b461-e60ccbcd9704")
 	)
 	(wire
 		(pts
@@ -6449,7 +6449,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "d4f8a9d9-2664-4003-987c-318dd056f407")
+		(uuid "40549451-69c6-4692-bf10-0b00feb5bfcb")
 	)
 	(wire
 		(pts
@@ -6460,7 +6460,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "ff4585b4-32c1-4f8d-aa36-2c536872fd47")
+		(uuid "ec0bf097-d0a0-4b56-96c7-fd0c070e5a08")
 	)
 	(wire
 		(pts
@@ -6471,7 +6471,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "bcade8b6-587c-4e75-acb5-e5a0b354a45c")
+		(uuid "6bd52f62-f0b0-4498-88d2-5390d6cd158c")
 	)
 	(symbol
 		(lib_id "OHDSP_PWR_V10:GND")
@@ -6483,7 +6483,7 @@
 		(on_board no)
 		(in_pos_files no)
 		(dnp no)
-		(uuid "308b3536-6e33-4320-9c3f-1d7327157f79")
+		(uuid "6baedf40-ff4c-4467-93fe-4cde65d7bbab")
 		(property "Reference" "#PWR003"
 			(at 254 74.93 0)
 			(show_name no)
@@ -6543,7 +6543,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "a05ae6a4-8ccc-4615-aebe-5720f3ddacd3")
+			(uuid "d4fa38c2-674b-470c-9d18-34930ee3bc72")
 		)
 		(instances
 			(project "DSP-ECP5-RevA"
@@ -6563,7 +6563,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "f6ea3772-23ec-4a38-a296-03debf318ced")
+		(uuid "04097f7c-2df8-413a-a4cb-7e9ada0cbb0e")
 	)
 	(wire
 		(pts
@@ -6574,7 +6574,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "6c72dee8-2d08-4d4a-a00d-590fd8034109")
+		(uuid "1357be80-3029-4771-afe6-90fb3e9268b7")
 	)
 	(wire
 		(pts
@@ -6585,7 +6585,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "119dc6ec-8c35-40ea-92eb-7f758c775a30")
+		(uuid "66ac62c7-6216-427d-aba0-a3f7c0fb9544")
 	)
 	(wire
 		(pts
@@ -6596,7 +6596,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "13fea12c-bdee-4a89-b0e4-412f2196ffe1")
+		(uuid "457a9708-499b-403c-9abf-592621358c94")
 	)
 	(wire
 		(pts
@@ -6607,7 +6607,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "9f7d7c9b-21a3-4d02-bc53-294243ed55ef")
+		(uuid "1d8b2038-1e5b-4703-8152-1df2d59703a6")
 	)
 	(wire
 		(pts
@@ -6618,7 +6618,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "2600455c-9b4f-43ae-a959-c96b23e6069e")
+		(uuid "4a7fb606-1049-486a-a384-b1918b176e33")
 	)
 	(wire
 		(pts
@@ -6629,7 +6629,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "58b31240-d85f-41f1-aa1c-f0da31d1e14c")
+		(uuid "e1dfbbb9-5683-43da-b0f2-db0072d5fe0b")
 	)
 	(wire
 		(pts
@@ -6640,7 +6640,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "97880d5e-e6d0-4d5a-966b-7ce1a8558685")
+		(uuid "6c677afe-4b5a-4320-8c83-420fe53d8760")
 	)
 	(wire
 		(pts
@@ -6651,7 +6651,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "a2db4c66-598d-4149-bfe5-63883da20530")
+		(uuid "d26e07c8-2eec-489a-aa2a-c1ff19fc819d")
 	)
 	(wire
 		(pts
@@ -6662,7 +6662,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "fa66a546-7e08-4de5-81d2-79955f0ce06d")
+		(uuid "1ccf3c1e-8113-4333-b59f-12cf2dd9e987")
 	)
 	(wire
 		(pts
@@ -6673,7 +6673,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "a23b95c1-9d33-4a21-b73d-366bb832ebe7")
+		(uuid "68a10cc1-c130-47cc-bd3c-8d3d220ed6f8")
 	)
 	(symbol
 		(lib_id "OHDSP_V1_Symbols:R")
@@ -6685,7 +6685,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "ebed3e9a-a7d2-4b05-b538-b072ab810bb8")
+		(uuid "581094c2-5942-4e67-b1d3-263052277816")
 		(property "Reference" "R918"
 			(at 280.67 37.054 90)
 			(show_name no)
@@ -6755,10 +6755,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "591f8277-87d3-4288-8b2e-2f63babcc0a3")
+			(uuid "4fcdd37c-0749-4219-93a2-224ed6bde198")
 		)
 		(pin "2"
-			(uuid "9b891028-9e8c-4c2e-a3d0-a6dad32eefe1")
+			(uuid "c7ba63ea-cc99-48c9-bd11-cc235a5402b3")
 		)
 		(instances
 			(project "DSP-ECP5-RevA"
@@ -6778,7 +6778,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "0dee0d19-cb98-41af-82b7-50a673f0b315")
+		(uuid "0cf36b99-6b51-4311-99b8-3a112ed7fd1e")
 	)
 	(wire
 		(pts
@@ -6789,7 +6789,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "761ff5fa-ed68-4fa7-93bf-8a8ba877aa91")
+		(uuid "8007b3b9-a1c7-4c75-ab5d-4a1f8424dcf1")
 	)
 	(symbol
 		(lib_id "OHDSP_V1_Symbols:R")
@@ -6801,7 +6801,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "243a5b6f-079b-452d-918d-7011d39a9581")
+		(uuid "8f95c975-94e6-4435-8bfc-86303218cd8c")
 		(property "Reference" "R917"
 			(at 298.45 37.054 90)
 			(show_name no)
@@ -6871,10 +6871,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "0078eda9-da68-403d-b486-4eae8f6fdae4")
+			(uuid "203494ce-4ca5-4818-ac58-5fd99bcec859")
 		)
 		(pin "2"
-			(uuid "e87bb73d-efd9-4593-a184-7472550b0a3b")
+			(uuid "e0efd349-ff22-463b-a0d5-14327294a9d0")
 		)
 		(instances
 			(project "DSP-ECP5-RevA"
@@ -6894,7 +6894,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "c053f992-c9e9-4b37-9b27-4be3ff93c907")
+		(uuid "93011dee-da24-4abc-8dce-825f80b22989")
 	)
 	(global_label "MCLK_BUF3"
 		(shape bidirectional)
@@ -6906,7 +6906,7 @@
 			)
 			(justify left)
 		)
-		(uuid "381dab49-b64d-4cb7-831d-1c494f95ae38")
+		(uuid "f80cbf4f-fa8e-472d-97b8-d78751e73082")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 309.88 39.37 0)
 			(show_name no)
@@ -6929,7 +6929,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "b9172ce2-28e7-421c-9565-ade5f4d066e7")
+		(uuid "01028c4d-44dd-45bd-b126-f9145977f84f")
 	)
 	(wire
 		(pts
@@ -6940,7 +6940,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "d65a542f-ae79-4bce-bc0f-1c801d7b5ad3")
+		(uuid "6afed7ae-fd46-4093-8124-b2361ba6f2b4")
 	)
 	(wire
 		(pts
@@ -6951,7 +6951,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "9ab0c76d-c2d4-4f7d-873b-2b18611b2b1e")
+		(uuid "e51783d7-b222-4f68-91da-b66a87ad4174")
 	)
 	(wire
 		(pts
@@ -6962,7 +6962,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "f9357a9e-6372-49e8-ac20-9e59ae3dfe74")
+		(uuid "f7e135c8-193f-4952-9df4-e01f0027fef2")
 	)
 	(symbol
 		(lib_id "OHDSP_V1_Symbols:R")
@@ -6974,7 +6974,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "a3c13bf2-4357-40d9-9ef0-4115537847d9")
+		(uuid "e02752cc-7233-4446-9307-601a25313d60")
 		(property "Reference" "R919"
 			(at 283.21 44.674 90)
 			(show_name no)
@@ -7044,10 +7044,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "cf65f506-23eb-4da8-a7c1-b85190103f78")
+			(uuid "57e03d89-285a-4890-879d-f7a2c853069b")
 		)
 		(pin "2"
-			(uuid "b3c688d8-cd8c-4e75-ba25-c7192ebe3785")
+			(uuid "d687e060-fecb-4f53-babd-5af5060f4ac4")
 		)
 		(instances
 			(project "DSP-ECP5-RevA"
@@ -7067,7 +7067,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "9ac22b6e-34f7-48d3-8b5c-af936a11af13")
+		(uuid "814bdd36-4652-4977-8a42-39c2d06cd658")
 	)
 	(global_label "I2S3_LRCK"
 		(shape bidirectional)
@@ -7079,7 +7079,7 @@
 			)
 			(justify left)
 		)
-		(uuid "184de55c-c046-41a6-ba68-52aafbe43f9a")
+		(uuid "b1316f10-3e2e-418a-81fa-36bb44b0b144")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 294.64 46.99 0)
 			(show_name no)
@@ -7102,7 +7102,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "53c1cb78-8b52-4818-bdca-17981d6db457")
+		(uuid "0d90fe1d-45b1-42ae-a201-9c3764ff4a84")
 	)
 	(wire
 		(pts
@@ -7113,7 +7113,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "4de61e9c-a7ea-4543-ad01-f815d80b46ef")
+		(uuid "d370a679-53c9-4a41-b13e-6c90a764346f")
 	)
 	(wire
 		(pts
@@ -7124,7 +7124,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "659b0c51-bd37-48ec-ad49-fe4cb242719e")
+		(uuid "b5c3b5ff-d849-4ef3-b531-20bd77b8b363")
 	)
 	(wire
 		(pts
@@ -7135,7 +7135,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "ca113d29-68f6-426a-9773-0b93f4d1cf20")
+		(uuid "d4575e7f-d707-412f-80ab-447df1babb22")
 	)
 	(symbol
 		(lib_id "OHDSP_V1_Symbols:R")
@@ -7147,7 +7147,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "176111ac-2ad9-4af1-a3f4-8ef9f0aaeed3")
+		(uuid "1dced255-9307-4ecb-9d0c-72bb8edea50a")
 		(property "Reference" "R920"
 			(at 285.75 52.294 90)
 			(show_name no)
@@ -7217,10 +7217,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "19d5c074-6e55-4e50-9bb4-b5d6917b8d49")
+			(uuid "d0a13003-5eef-45c0-9db6-ab2317f514ef")
 		)
 		(pin "2"
-			(uuid "0f02107a-db4f-47c9-9ee2-24248ce36026")
+			(uuid "ace90956-9653-4bfb-9880-9d5c7303d9cf")
 		)
 		(instances
 			(project "DSP-ECP5-RevA"
@@ -7240,7 +7240,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "b303d756-598c-4384-b1a8-b1eb4ca1d80c")
+		(uuid "907022d0-df3d-4461-a85c-92bdf8c487d4")
 	)
 	(global_label "I2S3_BCLK"
 		(shape bidirectional)
@@ -7252,7 +7252,7 @@
 			)
 			(justify left)
 		)
-		(uuid "908aa034-0a32-42e0-b09d-a4bd9d6c921b")
+		(uuid "a5e3ecde-66fe-408e-a70e-85fa327f1319")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 297.18 54.61 0)
 			(show_name no)
@@ -7275,7 +7275,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "981084ce-35be-43df-824c-9ae2b4707ecc")
+		(uuid "72b990a1-3f16-4fde-84a9-cd0c42e5389c")
 	)
 	(wire
 		(pts
@@ -7286,7 +7286,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "4981cb9a-e5ff-4606-89b2-fa09bd398548")
+		(uuid "5f13ad25-3fe2-4367-a07d-6c861ad10bf7")
 	)
 	(wire
 		(pts
@@ -7297,7 +7297,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "7e8b8609-3d6b-4e84-a1b0-25ed51a5f4e0")
+		(uuid "4f87c88c-0f61-4ab6-b021-b831019196ff")
 	)
 	(wire
 		(pts
@@ -7308,7 +7308,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "36378a1c-d4f8-42fe-b258-32574effa489")
+		(uuid "5ba2c198-a145-49fd-aa09-66b8b2903e20")
 	)
 	(symbol
 		(lib_id "OHDSP_V1_Symbols:R")
@@ -7320,7 +7320,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "6524ae3c-e3e1-4e61-b42b-91bd8bfb9f2e")
+		(uuid "98ebdd8e-ec3d-4cb5-9338-0865cf7fa176")
 		(property "Reference" "R921"
 			(at 288.29 59.914 90)
 			(show_name no)
@@ -7390,10 +7390,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "44f5a555-9330-4fad-97ff-69ce5991c0ef")
+			(uuid "44212c7c-466b-46dc-ac47-87b9a7e9be4c")
 		)
 		(pin "2"
-			(uuid "e48c00c6-7c96-436e-a77b-170970c42fbf")
+			(uuid "5190fc7c-4a34-435a-bd28-9512fd9f7c31")
 		)
 		(instances
 			(project "DSP-ECP5-RevA"
@@ -7413,7 +7413,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "54a2250d-65eb-4c23-a6d2-3d7f825c52f0")
+		(uuid "d12bc33c-d59a-4e6e-b952-69fc47e094ce")
 	)
 	(global_label "I2S3_SD0"
 		(shape bidirectional)
@@ -7425,7 +7425,7 @@
 			)
 			(justify left)
 		)
-		(uuid "64a4ba88-98b4-44bd-ba51-245d6b4df5f8")
+		(uuid "6a5b92eb-f480-42e0-a478-cc19c7c7c802")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 299.72 62.23 0)
 			(show_name no)
@@ -7448,7 +7448,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "66a1f3e5-c280-4f0d-9a5b-9e807cb9034f")
+		(uuid "f34d6db3-2ed6-4580-b239-98c780677b9e")
 	)
 	(wire
 		(pts
@@ -7459,7 +7459,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "104be431-d342-435c-a636-8f2d96723b38")
+		(uuid "b08c1e76-f380-4ea9-9db5-0e489f734555")
 	)
 	(wire
 		(pts
@@ -7470,7 +7470,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "0c4cb96f-7f0d-409c-8014-1a52b8d09971")
+		(uuid "960e8c86-f858-4eda-8599-80501c2d0bfe")
 	)
 	(wire
 		(pts
@@ -7481,7 +7481,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "fd60e7fe-ec37-48aa-bc6a-b4c715de4947")
+		(uuid "5f4e8c8d-01e0-4380-97ce-1773f6b8747d")
 	)
 	(symbol
 		(lib_id "OHDSP_V1_Symbols:R")
@@ -7493,7 +7493,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "60b9f625-3ec6-4ac1-a4df-586cc8015674")
+		(uuid "56a5fcce-97ca-44bf-a6ff-a97d8effb9de")
 		(property "Reference" "R936"
 			(at 280.67 90.394 90)
 			(show_name no)
@@ -7563,10 +7563,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "6d2fb8cd-fb18-4483-b77f-9967ceb61772")
+			(uuid "ea3b6706-c4ca-4220-a240-152b99496b8c")
 		)
 		(pin "2"
-			(uuid "3c03aa23-85d0-4815-a17e-91578f661149")
+			(uuid "bea6cd7e-0c89-44af-9a27-3a2ea7a183a4")
 		)
 		(instances
 			(project "DSP-ECP5-RevA"
@@ -7586,7 +7586,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "92820ddd-84fa-49b5-854c-5dd065557dd1")
+		(uuid "eca5060f-3b0b-4a40-a014-ebc230095d2e")
 	)
 	(label "RSTN_BUF3"
 		(at 289.56 92.71 0)
@@ -7596,7 +7596,7 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "cdf82b6f-9ced-4b8c-aa30-50bf3457028d")
+		(uuid "484be9dd-a1ef-4745-a3a9-319efd0d9dd9")
 	)
 	(wire
 		(pts
@@ -7607,7 +7607,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "5e0a3fbb-e3ef-4ba6-a65b-d95548bced9e")
+		(uuid "a41b169d-3568-4f11-9819-d84355684654")
 	)
 	(wire
 		(pts
@@ -7618,7 +7618,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "19ed1013-eaab-49f5-b540-76a57cb58cd9")
+		(uuid "6718c1b1-7fcb-4263-b6e5-192536161a1b")
 	)
 	(wire
 		(pts
@@ -7629,7 +7629,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "837cd4a6-1d5d-4151-bff6-d4707356de2b")
+		(uuid "9dfc3f2b-6a8c-4620-b655-8fb4c847146d")
 	)
 	(symbol
 		(lib_id "OHDSP_V1_Symbols:R")
@@ -7641,7 +7641,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "ebb5b68d-f7c8-4016-b43b-cca3d544bc0a")
+		(uuid "cc851bd2-9d67-4bdb-b795-4683b61ebc34")
 		(property "Reference" "R924"
 			(at 283.21 82.774 90)
 			(show_name no)
@@ -7711,10 +7711,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "9654652c-82c2-45f6-8ab4-c67a9a69c5f5")
+			(uuid "a71fc826-304f-4c79-8438-20f6c64cda00")
 		)
 		(pin "2"
-			(uuid "b34e78a8-49d9-42e8-8d04-1018ce856f1b")
+			(uuid "cf715696-c1eb-4c60-8b15-e37e156897f9")
 		)
 		(instances
 			(project "DSP-ECP5-RevA"
@@ -7734,7 +7734,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "0538c814-9a2b-4c7d-83d8-25927861d763")
+		(uuid "6c9b5e16-9e7c-4917-9166-0b53376c9572")
 	)
 	(global_label "I2S3_SD3"
 		(shape bidirectional)
@@ -7746,7 +7746,7 @@
 			)
 			(justify left)
 		)
-		(uuid "299da4bb-9896-4421-8382-441a9fe1e1e4")
+		(uuid "892af730-ec13-4938-b8c8-f55a0a285c93")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 294.64 85.09 0)
 			(show_name no)
@@ -7769,7 +7769,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "25a68040-5ba2-41a2-9e47-3e127b2dc566")
+		(uuid "68d1c63c-4202-4cf0-98e5-deb18215ea1c")
 	)
 	(wire
 		(pts
@@ -7780,7 +7780,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "3864d4d9-0dd6-4232-9a17-f554e39ec84e")
+		(uuid "549c9de5-08d7-4662-978b-b1bddb509949")
 	)
 	(wire
 		(pts
@@ -7791,7 +7791,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "1fd42b62-e345-4da6-8d0e-0ad7d542ced1")
+		(uuid "55836aef-afe3-416f-903f-b2aee6556215")
 	)
 	(wire
 		(pts
@@ -7802,7 +7802,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "04640995-f8df-49cb-8b2d-1fb87bd4d1d6")
+		(uuid "82109b17-c6a6-40b7-bc09-718aadcf006f")
 	)
 	(symbol
 		(lib_id "OHDSP_V1_Symbols:R")
@@ -7814,7 +7814,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "c2205c44-f107-4924-9f3d-be189f327965")
+		(uuid "b8e2e4e8-9b9c-4994-8d2f-25aa9fef1e7b")
 		(property "Reference" "R923"
 			(at 285.75 75.154 90)
 			(show_name no)
@@ -7884,10 +7884,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "7f4a7721-a711-4fcc-b53a-61479c480ccb")
+			(uuid "a9189543-da45-4456-9209-13da40659a49")
 		)
 		(pin "2"
-			(uuid "0e6ac8be-8878-4af2-b83c-6880523c6bc0")
+			(uuid "6f9cc803-f538-4a86-8538-d5bea2050ff7")
 		)
 		(instances
 			(project "DSP-ECP5-RevA"
@@ -7907,7 +7907,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "3fda6db5-c474-4b24-953f-172702b7001a")
+		(uuid "f79c53e7-4af1-4ea4-9b6a-39ca6f028f1e")
 	)
 	(global_label "I2S3_SD2"
 		(shape bidirectional)
@@ -7919,7 +7919,7 @@
 			)
 			(justify left)
 		)
-		(uuid "abb53830-4b14-48e2-bcdb-47cb190becfb")
+		(uuid "a433b905-e54e-4d7e-bfc4-65848765bda3")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 297.18 77.47 0)
 			(show_name no)
@@ -7942,7 +7942,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "c5c95757-2bc9-4d2b-a3a3-b2299921e90f")
+		(uuid "a0aa74a4-eb5b-416a-bcea-fda0f8b32cbd")
 	)
 	(wire
 		(pts
@@ -7953,7 +7953,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "4a6815a4-8256-4ea1-af6e-4c655906873d")
+		(uuid "8dc6739e-5f49-4208-babd-a44ddb0968f8")
 	)
 	(wire
 		(pts
@@ -7964,7 +7964,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "5dadc677-3fbe-44f0-85ef-0181844dba9f")
+		(uuid "5cf39c63-e958-480d-9290-5579e78a2c00")
 	)
 	(wire
 		(pts
@@ -7975,7 +7975,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "a5bfb6f0-8f9e-41bc-be8d-5d4b4c533ceb")
+		(uuid "725ee50b-17ad-40f3-ab81-7041611a2608")
 	)
 	(symbol
 		(lib_id "OHDSP_V1_Symbols:R")
@@ -7987,7 +7987,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "a1b598c3-83b8-4d52-80fa-1552b7447d48")
+		(uuid "53a1a69c-af7d-47e0-a036-5c2cadb505c2")
 		(property "Reference" "R922"
 			(at 288.29 67.534 90)
 			(show_name no)
@@ -8057,10 +8057,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "d199d21b-be67-4e65-8eb0-4922f31ad50d")
+			(uuid "bfc9b53c-3286-45ba-93c7-f5c9c72f1067")
 		)
 		(pin "2"
-			(uuid "b35a5390-7693-4651-9dbf-d322af1cc0bd")
+			(uuid "6d272387-b167-4f43-9623-74df04c8d720")
 		)
 		(instances
 			(project "DSP-ECP5-RevA"
@@ -8080,7 +8080,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "0372903c-6b43-4af9-89f9-13cc231af67d")
+		(uuid "7346593c-a5ae-4b22-9e6c-b29ac522e908")
 	)
 	(global_label "I2S3_SD1"
 		(shape bidirectional)
@@ -8092,7 +8092,7 @@
 			)
 			(justify left)
 		)
-		(uuid "479d9995-c5b6-4a99-b617-2cb7b757a1c5")
+		(uuid "d4ec5dfa-c916-4910-9a5e-94bc8b59ece5")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 299.72 69.85 0)
 			(show_name no)
@@ -8115,7 +8115,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "4c4a9c4e-e2b3-40fe-b4e4-18ab4da841a4")
+		(uuid "c11834c8-c580-4ce8-bb12-6476c2c774e3")
 	)
 	(text "I2S 3. Remove R917 before joining a board that also drives MCLK (the Streamer does)."
 		(exclude_from_sim no)
@@ -8128,7 +8128,7 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "5820355c-7599-40a4-8c53-fe4b904ea8d6")
+		(uuid "7ccf0fd5-73aa-42f8-9e96-0ed66ef4b5e4")
 	)
 	(symbol
 		(lib_id "OHDSP_V1_Symbols:CONN_02X08")
@@ -8140,7 +8140,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "cac1888c-22ff-492d-b6dc-5428429af60f")
+		(uuid "2fbbe49c-4f60-4065-907d-8db0c93138e4")
 		(property "Reference" "J904"
 			(at 139.7 129.54 0)
 			(show_name no)
@@ -8212,52 +8212,52 @@
 			)
 		)
 		(pin "1"
-			(uuid "90848d6c-ccfc-4bca-8885-bdad2082d8ae")
+			(uuid "9a4df8ef-7630-46e6-9795-4564c7ddb5f6")
 		)
 		(pin "2"
-			(uuid "0f315e01-29cc-43c6-8ee1-8ab96a3c88d8")
+			(uuid "9afb7491-7e09-4f58-8722-dad1501a2786")
 		)
 		(pin "3"
-			(uuid "983a5038-86a9-4376-b99e-33ead83b5c21")
+			(uuid "bf5722e3-c664-4848-92c0-ad8146ecf6bc")
 		)
 		(pin "4"
-			(uuid "83eb11c5-956b-4509-ad26-1966ce690058")
+			(uuid "5f9021bf-6bc2-4052-8280-fa52fcbfbe51")
 		)
 		(pin "5"
-			(uuid "1493b88c-3024-4d14-a61f-a23fcabd6711")
+			(uuid "f597ed9e-f4a6-4a38-9837-ca122031f063")
 		)
 		(pin "6"
-			(uuid "fc2365fd-5850-41da-8ddd-26d30cbcbffd")
+			(uuid "88742eb1-5a57-47b6-b1d4-7294e306319a")
 		)
 		(pin "7"
-			(uuid "b6dd9279-f623-4336-b936-add69fe61663")
+			(uuid "8f47d953-a054-45a1-879f-760b001a6b66")
 		)
 		(pin "8"
-			(uuid "7340aa9e-46ba-47e8-b637-c06a2bc85923")
+			(uuid "dd03fcd9-2088-4df3-9885-223f6f914de0")
 		)
 		(pin "9"
-			(uuid "5fbd457d-0014-4474-863c-436bb53512d7")
+			(uuid "9b5a3f00-d681-46b6-9545-f730bf37a813")
 		)
 		(pin "10"
-			(uuid "a95093b9-802f-4666-a849-5a28a5fb4ce4")
+			(uuid "d887c248-fe48-48a7-8251-46bde332422d")
 		)
 		(pin "11"
-			(uuid "46291f6c-143d-4c9e-94b7-99b6da8e2076")
+			(uuid "a5352873-8f30-4fd0-8252-a6b550a2ea5a")
 		)
 		(pin "12"
-			(uuid "e9c1e889-4592-4d9c-9864-1e121b498127")
+			(uuid "bec789a6-71e2-4219-aea8-e563dcfff765")
 		)
 		(pin "13"
-			(uuid "964e0929-2f46-477c-a8b4-f355cf4165e3")
+			(uuid "c0db9645-3b26-4ee5-8c6a-42cb950b6dc3")
 		)
 		(pin "14"
-			(uuid "1c199797-883f-4a42-8b5d-c3c9054e6dbd")
+			(uuid "0a84aff7-2f48-47ed-a8bb-46a48e722b1e")
 		)
 		(pin "15"
-			(uuid "df72404a-155f-4033-9756-5c89c0483fdb")
+			(uuid "2411a72d-6e9b-40d6-a8d8-e6f8027f479a")
 		)
 		(pin "16"
-			(uuid "c4dba941-8fe8-406a-b6c0-8fb1709a6ee5")
+			(uuid "ae1d81ef-d5b6-46c0-9cd3-a0f53588c792")
 		)
 		(instances
 			(project "DSP-ECP5-RevA"
@@ -8277,7 +8277,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "c3d96397-a9e8-4fc6-a279-d765245e1175")
+		(uuid "6ec580c3-7f5d-41bc-815e-ada45e58fefe")
 	)
 	(wire
 		(pts
@@ -8288,7 +8288,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "e9bc88eb-3220-4b36-a74c-4db2fb9507e8")
+		(uuid "a01246b0-a7a3-42a3-b431-55af18b6613e")
 	)
 	(wire
 		(pts
@@ -8299,7 +8299,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "508a0d7c-00f1-43e3-922a-220970dfd7c6")
+		(uuid "244fca10-ec86-492c-a5ac-f95548e6c86d")
 	)
 	(wire
 		(pts
@@ -8310,7 +8310,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "072085d3-e0d6-4593-8486-3b8bc03302d5")
+		(uuid "f2f12dfb-c252-4b05-8a08-dc07c1098b9d")
 	)
 	(wire
 		(pts
@@ -8321,7 +8321,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "c5a486e7-1218-4208-9e5a-96a086af7fad")
+		(uuid "b7634440-f17b-41f7-a6b5-5dc39627c9d8")
 	)
 	(wire
 		(pts
@@ -8332,7 +8332,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "abc09b6d-cbcd-426c-ba16-5ebe0055ab16")
+		(uuid "6f69ba23-32d6-435c-9477-2a696dfb4082")
 	)
 	(wire
 		(pts
@@ -8343,7 +8343,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "ec9dd723-a9ea-4cac-bf76-8b9f5a33e0fc")
+		(uuid "b2678f8a-b5d0-41aa-aeb8-6c01058001d6")
 	)
 	(wire
 		(pts
@@ -8354,7 +8354,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "24275404-cbc0-43e9-b789-15850f28f3f9")
+		(uuid "68030a9a-3091-456f-ac37-37c535065b51")
 	)
 	(wire
 		(pts
@@ -8365,7 +8365,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "16d8b6ca-508d-44c1-aff2-7eee4ea173bb")
+		(uuid "2b5279c7-8afc-40e2-8412-4b057d7194de")
 	)
 	(wire
 		(pts
@@ -8376,7 +8376,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "2feb6ccf-0218-459f-b7ff-85e5ae77211d")
+		(uuid "cdfe79bb-59e9-4083-8ab2-bd8c2afa1c7d")
 	)
 	(wire
 		(pts
@@ -8387,7 +8387,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "d2fceb04-ce30-4828-937e-53f00a503b1f")
+		(uuid "bea7efd2-4004-4de0-874f-04efee417f53")
 	)
 	(wire
 		(pts
@@ -8398,7 +8398,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "69afacf7-77a8-43f4-8355-1435508b5534")
+		(uuid "f04ef5bb-1300-41d1-84ef-c6174dc4d1c4")
 	)
 	(wire
 		(pts
@@ -8409,7 +8409,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "8421549e-6594-42fa-bfe6-3ad3e0b20004")
+		(uuid "f5538bf4-2910-491f-8611-b678520463a9")
 	)
 	(wire
 		(pts
@@ -8420,7 +8420,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "bc199128-cc81-491e-ae94-ec6ebb814fbd")
+		(uuid "499d700f-f2fc-4d2a-a5f1-c17b8295c2db")
 	)
 	(wire
 		(pts
@@ -8431,7 +8431,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "3454d4b4-e027-4f9d-997f-8ea29e0e0111")
+		(uuid "2b725deb-80e1-4f4e-8aea-eac7d7179d7b")
 	)
 	(symbol
 		(lib_id "OHDSP_PWR_V10:GND")
@@ -8443,7 +8443,7 @@
 		(on_board no)
 		(in_pos_files no)
 		(dnp no)
-		(uuid "1e873ea5-41cd-4396-8599-f6995b092965")
+		(uuid "85d4f1ea-8734-4a4a-b6e0-58638cdb396e")
 		(property "Reference" "#PWR004"
 			(at 139.7 149.86 0)
 			(show_name no)
@@ -8503,7 +8503,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "d58d0c87-883b-4982-85c2-baabfc63aa08")
+			(uuid "34f1ce4a-fb95-4649-94c2-1ebcaf595550")
 		)
 		(instances
 			(project "DSP-ECP5-RevA"
@@ -8523,7 +8523,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "ab30d5d9-349d-4fd7-a737-583ad8198a48")
+		(uuid "20bfb6c1-a03a-4b30-9128-a4b848d51763")
 	)
 	(wire
 		(pts
@@ -8534,7 +8534,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "19d69861-145b-4067-a5af-adf3a7200162")
+		(uuid "23a99531-0de7-4ed5-8a7d-65656999defb")
 	)
 	(wire
 		(pts
@@ -8545,7 +8545,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "7b00db5f-8b0e-4a12-bb8f-a06975e4c020")
+		(uuid "2c928f75-6313-486a-be43-60254180f2ad")
 	)
 	(wire
 		(pts
@@ -8556,7 +8556,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "9818b375-7437-49e8-a3d9-8e91b1372cac")
+		(uuid "3fa14d97-85c8-4a68-9eb6-49cee2ed296b")
 	)
 	(wire
 		(pts
@@ -8567,7 +8567,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "ed502a49-7017-4885-990e-1ae6b5265f18")
+		(uuid "cad25495-db05-4c3e-9372-1a248cfbc9e2")
 	)
 	(wire
 		(pts
@@ -8578,7 +8578,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "c4dd959c-01f8-4417-9bbc-aa918fbb0333")
+		(uuid "7dd8f5a9-270f-472a-b8e7-16ecb3efa20d")
 	)
 	(wire
 		(pts
@@ -8589,7 +8589,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "40e58120-145c-4ade-89a4-c3efab144805")
+		(uuid "748a49d9-56b0-4669-81b9-0ff89f84f42b")
 	)
 	(wire
 		(pts
@@ -8600,7 +8600,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "8767b673-52a3-46f0-9f13-bfadb06367ea")
+		(uuid "4c93fa06-06d5-4454-ae4a-7dad3b81824d")
 	)
 	(wire
 		(pts
@@ -8611,7 +8611,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "bf31b108-28fa-4da5-831f-9cdb3b9aca7c")
+		(uuid "8f808fa3-0b63-40fd-baee-158f621905f5")
 	)
 	(wire
 		(pts
@@ -8622,7 +8622,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "52b1cb56-0916-4773-a5ad-f0ee8da4c8bc")
+		(uuid "dd2fc323-557d-466e-86f1-6f69c2204f7f")
 	)
 	(wire
 		(pts
@@ -8633,7 +8633,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "948e7fc2-c8d3-469e-8158-23e261dcf864")
+		(uuid "880e15d8-74b8-464b-bcdb-d955911a387e")
 	)
 	(symbol
 		(lib_id "OHDSP_V1_Symbols:R")
@@ -8645,7 +8645,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "9acd2d72-59ef-4e17-8d7a-17e5aa2184f4")
+		(uuid "ceb8a4b1-eeda-47a2-a598-d0aae70097ce")
 		(property "Reference" "R926"
 			(at 166.37 111.984 90)
 			(show_name no)
@@ -8715,10 +8715,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "ac907130-79d2-4e39-88ce-6e0f8e269a9b")
+			(uuid "1fddc2b0-0ffc-4a0c-a0d3-c438479abb76")
 		)
 		(pin "2"
-			(uuid "627a5881-9137-41cf-abe4-aa9e8e47e046")
+			(uuid "a9f9680e-70db-4b10-bd17-ca4c544cd7ff")
 		)
 		(instances
 			(project "DSP-ECP5-RevA"
@@ -8738,7 +8738,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "befafb64-62eb-4b23-a9da-193e9a4f7471")
+		(uuid "afc105a9-bf07-4e1b-8cb1-de147d789f84")
 	)
 	(wire
 		(pts
@@ -8749,7 +8749,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "4c558b19-badf-417d-a29c-7d006a8a2a4c")
+		(uuid "6c87422e-b232-4685-903b-3766016f7ecd")
 	)
 	(symbol
 		(lib_id "OHDSP_V1_Symbols:R")
@@ -8761,7 +8761,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "5a1ad818-30d4-428c-b72d-47065add9d9b")
+		(uuid "2f74e0f3-969e-4ef7-bd7a-f18503416c8d")
 		(property "Reference" "R925"
 			(at 184.15 111.984 90)
 			(show_name no)
@@ -8831,10 +8831,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "4485a141-ca26-4c0b-b632-456b916a5903")
+			(uuid "42d7984e-9188-4ae1-88e7-c23abe27abb9")
 		)
 		(pin "2"
-			(uuid "9a30f799-405c-4611-9c0a-81fa08e1ad4d")
+			(uuid "82843eee-70d0-4004-9cf5-e650e10b7938")
 		)
 		(instances
 			(project "DSP-ECP5-RevA"
@@ -8854,7 +8854,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "43dc8e41-cff6-4768-ade4-cf73384b671c")
+		(uuid "58582e66-5c2f-4564-a1df-0c1ac4ed1ba7")
 	)
 	(global_label "MCLK_BUF4"
 		(shape bidirectional)
@@ -8866,7 +8866,7 @@
 			)
 			(justify left)
 		)
-		(uuid "9896e536-f545-4d24-9382-ed4664cd2595")
+		(uuid "1128010f-8817-4f59-8e21-159d6a4096eb")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 195.58 114.3 0)
 			(show_name no)
@@ -8889,7 +8889,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "0e07d2ae-57bb-4292-928c-b4d8ad88ff99")
+		(uuid "18f01af5-ece9-4989-9384-8e9ab5de9787")
 	)
 	(wire
 		(pts
@@ -8900,7 +8900,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "98386171-942b-4b96-9234-0998ae401be7")
+		(uuid "1a917dd0-8b3d-4a13-a689-a4a3789fadea")
 	)
 	(wire
 		(pts
@@ -8911,7 +8911,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "9effb495-ea58-463c-9d9b-39ab6557dce1")
+		(uuid "68f6323f-1cfe-4efe-9656-b240461dba8b")
 	)
 	(wire
 		(pts
@@ -8922,7 +8922,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "36dfbb2e-c607-4639-a82b-46a9fc78decc")
+		(uuid "05810301-e16b-4415-9fa7-2fb30f28a2a7")
 	)
 	(symbol
 		(lib_id "OHDSP_V1_Symbols:R")
@@ -8934,7 +8934,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "fe37e544-4789-4252-8dd1-5793552880c6")
+		(uuid "d9620c31-95ce-49c1-aa5f-b372306cfbbf")
 		(property "Reference" "R927"
 			(at 168.91 119.604 90)
 			(show_name no)
@@ -9004,10 +9004,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "f0fe37a5-2133-44cb-aa13-a79e409cae9c")
+			(uuid "b030e3b5-c82d-45c2-845f-2f67d7af406f")
 		)
 		(pin "2"
-			(uuid "ea95096a-87c2-44b2-a503-eee60686ad0f")
+			(uuid "c1af861b-4956-4c90-84a9-9b35d7030e75")
 		)
 		(instances
 			(project "DSP-ECP5-RevA"
@@ -9027,7 +9027,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "5e27cc45-0153-4d39-826b-160da6977305")
+		(uuid "15c2c18f-c9c7-435a-8c49-14935a3aecd0")
 	)
 	(global_label "I2S4_LRCK"
 		(shape bidirectional)
@@ -9039,7 +9039,7 @@
 			)
 			(justify left)
 		)
-		(uuid "1b4f2894-042f-411c-8ba6-392ab2e94255")
+		(uuid "1021bbd3-4cc5-4068-8fc8-882a2879aa1d")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 180.34 121.92 0)
 			(show_name no)
@@ -9062,7 +9062,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "5294ae1a-9758-43cd-8ff8-72569da7de1d")
+		(uuid "76fd006e-2458-447f-852b-ee9861985ca7")
 	)
 	(wire
 		(pts
@@ -9073,7 +9073,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "502c0b7c-1102-4663-922c-e4c1a7de70ff")
+		(uuid "83a3f204-2ad8-4ba9-9949-94b725c48c8c")
 	)
 	(wire
 		(pts
@@ -9084,7 +9084,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "4856964c-f395-4628-8306-25e7a5d7dcb4")
+		(uuid "78cfd287-2195-43c9-a266-73b68352ea78")
 	)
 	(wire
 		(pts
@@ -9095,7 +9095,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "3fab8d9c-3fd9-4e0c-8098-14db20bd3320")
+		(uuid "ed64f14f-360e-4b03-865d-d725e0edc7ec")
 	)
 	(symbol
 		(lib_id "OHDSP_V1_Symbols:R")
@@ -9107,7 +9107,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "b3d1a83d-6adc-4ee9-8213-55c5a28190a5")
+		(uuid "990ae86f-083d-450d-aa36-9461d4d1e365")
 		(property "Reference" "R928"
 			(at 171.45 127.224 90)
 			(show_name no)
@@ -9177,10 +9177,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "9c232753-a29f-4737-8cbc-1be9f3032593")
+			(uuid "011df715-f295-4736-b0b3-294504279d02")
 		)
 		(pin "2"
-			(uuid "7a1c73eb-412e-4857-95e4-d78b749e4a40")
+			(uuid "4c8e3d65-1544-4f53-9db8-ad3442169702")
 		)
 		(instances
 			(project "DSP-ECP5-RevA"
@@ -9200,7 +9200,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "fba48617-b3b2-4a38-9938-6913079b0f2f")
+		(uuid "5bdefb80-ebec-4c34-9025-5d6ed2ccbc45")
 	)
 	(global_label "I2S4_BCLK"
 		(shape bidirectional)
@@ -9212,7 +9212,7 @@
 			)
 			(justify left)
 		)
-		(uuid "2d5196eb-f5c0-44c7-a73d-3058bee1ed13")
+		(uuid "7a231eba-66f9-46c7-b5cb-b36208a7d9b4")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 182.88 129.54 0)
 			(show_name no)
@@ -9235,7 +9235,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "09f7b126-1fb0-4efd-9561-b9266d2b9717")
+		(uuid "8323d0cf-733c-4d08-a573-01e0dd3b22a6")
 	)
 	(wire
 		(pts
@@ -9246,7 +9246,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "cbef7327-072f-4395-8e41-8d6a361f834a")
+		(uuid "34ac08cc-577d-4b09-bdbe-3ceb129b9c91")
 	)
 	(wire
 		(pts
@@ -9257,7 +9257,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "85cb13d6-d911-4811-9742-49055b69511e")
+		(uuid "fddc45e2-d43d-480b-bf2a-82d8b03c8d23")
 	)
 	(wire
 		(pts
@@ -9268,7 +9268,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "c3138c34-2542-49fe-acf6-9e0b6efe3bfe")
+		(uuid "090bc747-82e3-40bf-b936-529f593b169a")
 	)
 	(symbol
 		(lib_id "OHDSP_V1_Symbols:R")
@@ -9280,7 +9280,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "ab5943f3-7c9b-449e-8f90-f3c38663a755")
+		(uuid "7edd5cff-7102-4091-8d19-a71e008c26f3")
 		(property "Reference" "R929"
 			(at 173.99 134.844 90)
 			(show_name no)
@@ -9350,10 +9350,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "49ef2b41-9eb8-44ff-a225-018d14a48672")
+			(uuid "cc7026ad-e7ba-465a-9215-b0dcbf73607a")
 		)
 		(pin "2"
-			(uuid "00e5c711-e003-452c-9236-7ccf2e1bf64c")
+			(uuid "00d3ae6d-36a5-4e16-ac81-13cfff0cf7de")
 		)
 		(instances
 			(project "DSP-ECP5-RevA"
@@ -9373,7 +9373,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "57e26576-ef66-45af-b6d6-04651a0249be")
+		(uuid "0afff526-a0e9-42f3-bcac-3193ca312f78")
 	)
 	(global_label "I2S4_SD0"
 		(shape bidirectional)
@@ -9385,7 +9385,7 @@
 			)
 			(justify left)
 		)
-		(uuid "1c68b69d-cde4-448c-a87c-756da852044c")
+		(uuid "adfe968a-d37a-43b1-aa93-df7fa12674a9")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 185.42 137.16 0)
 			(show_name no)
@@ -9408,7 +9408,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "73654323-5e26-45d0-8496-114e934e98ba")
+		(uuid "c0315376-999d-4e33-9ab9-9a9f73609789")
 	)
 	(wire
 		(pts
@@ -9419,7 +9419,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "4b25955f-c721-4431-8e32-90dc4f4c3e71")
+		(uuid "59e0a9b9-c04c-4e27-b7f1-edb4823fa4d3")
 	)
 	(wire
 		(pts
@@ -9430,7 +9430,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "3c497d7a-22f2-4812-b585-a0ddced30dce")
+		(uuid "b5861617-e367-40a2-b6bd-0a57b78a3057")
 	)
 	(wire
 		(pts
@@ -9441,7 +9441,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "67b2002c-a1ec-49f8-bd3d-e38e5735071a")
+		(uuid "5aba496c-67c3-4b4a-8861-1caac7eeeacb")
 	)
 	(symbol
 		(lib_id "OHDSP_V1_Symbols:R")
@@ -9453,7 +9453,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "af2370d9-a714-4914-9f92-d5de46065e75")
+		(uuid "d29bdd80-2ace-4d90-b4e6-2e01223f6662")
 		(property "Reference" "R937"
 			(at 166.37 165.324 90)
 			(show_name no)
@@ -9523,10 +9523,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "13c2450f-01cb-4c71-a292-494cfdc81932")
+			(uuid "608977b2-2faf-431f-98f0-7397c8dc0ffb")
 		)
 		(pin "2"
-			(uuid "f9b43583-e164-468d-a811-b8bed0f834ca")
+			(uuid "bf33f228-ccbc-4997-a157-03011a751505")
 		)
 		(instances
 			(project "DSP-ECP5-RevA"
@@ -9546,7 +9546,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "cb28798b-2041-4025-af9d-0068e252e582")
+		(uuid "cf5abe3f-1323-44dc-a8fa-a0bb642f790a")
 	)
 	(label "RSTN_BUF4"
 		(at 175.26 167.64 0)
@@ -9556,7 +9556,7 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "6904d885-fa02-470f-bf3e-53c17d552310")
+		(uuid "03c9fb9e-b604-4ace-b455-079f7896fcfb")
 	)
 	(wire
 		(pts
@@ -9567,7 +9567,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "12f04dac-4272-48bf-88eb-ca0f9abd8de8")
+		(uuid "652a97df-c22c-46c3-bee1-c08de3dab9c0")
 	)
 	(wire
 		(pts
@@ -9578,7 +9578,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "c9460f47-a0bc-4c1b-a03c-79ddfbfb72ad")
+		(uuid "53961632-a3d5-4418-a711-f4f434fca046")
 	)
 	(wire
 		(pts
@@ -9589,7 +9589,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "11e6e0e4-7bc1-47e1-a92f-433fa3ba8e85")
+		(uuid "41d0f82a-b9cb-4228-b6bd-a86fee49b3b3")
 	)
 	(symbol
 		(lib_id "OHDSP_V1_Symbols:R")
@@ -9601,7 +9601,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "6a94e829-6d26-45ac-97d0-114e3e31ef36")
+		(uuid "ed1d8327-6f69-4186-a30a-5269f8855861")
 		(property "Reference" "R932"
 			(at 168.91 157.704 90)
 			(show_name no)
@@ -9671,10 +9671,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "1b9f5102-0bae-43f1-995c-a04834bc4dd6")
+			(uuid "95578dff-6d47-4c4a-b406-c70c54cc89cc")
 		)
 		(pin "2"
-			(uuid "8854f81f-0716-425a-a330-3b23443a3a84")
+			(uuid "c8cc85a8-b9c3-4c4d-8637-7e37956130ff")
 		)
 		(instances
 			(project "DSP-ECP5-RevA"
@@ -9694,7 +9694,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "c5469636-438e-42f1-bf24-71b9a56aaaf7")
+		(uuid "7fde65c6-43e0-4f48-ac63-72dca605cdcd")
 	)
 	(global_label "I2S4_SD3"
 		(shape bidirectional)
@@ -9706,7 +9706,7 @@
 			)
 			(justify left)
 		)
-		(uuid "d3469a84-5f1b-41a1-8a14-695099266b9c")
+		(uuid "137c59aa-a963-49dd-80db-ab9d35a8d35b")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 180.34 160.02 0)
 			(show_name no)
@@ -9729,7 +9729,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "b79daec5-ffba-43a7-a914-b9a7d7c22a19")
+		(uuid "f8e2f96d-2fc3-4206-8d76-d5fbb648973a")
 	)
 	(wire
 		(pts
@@ -9740,7 +9740,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "ff6570f4-4b80-440e-9b50-976be2c4546b")
+		(uuid "78dd476a-2f79-4e4e-b249-5318333af11e")
 	)
 	(wire
 		(pts
@@ -9751,7 +9751,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "4b8d2b0c-dc49-425a-bec8-6930c387a156")
+		(uuid "88bd771b-3cd5-45e2-b360-32ad4deb25de")
 	)
 	(wire
 		(pts
@@ -9762,7 +9762,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "dda65aad-4836-4add-ae04-9cc770ea2e33")
+		(uuid "de682bb2-1a62-40b0-a673-c463179cf722")
 	)
 	(symbol
 		(lib_id "OHDSP_V1_Symbols:R")
@@ -9774,7 +9774,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "b21c1555-12a5-4fe1-adbc-04d82ddd4010")
+		(uuid "29e3e3f4-649d-4d4f-92ca-675e1c154ed9")
 		(property "Reference" "R931"
 			(at 171.45 150.084 90)
 			(show_name no)
@@ -9844,10 +9844,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "7961112d-ac85-4288-a1a2-aa1984fe0d0e")
+			(uuid "d977d413-241d-415c-be86-c79bb6038f65")
 		)
 		(pin "2"
-			(uuid "42dcf7b5-b6d7-4e55-824a-6baee8917706")
+			(uuid "08ba906c-3859-476e-8025-5cb49f6c4151")
 		)
 		(instances
 			(project "DSP-ECP5-RevA"
@@ -9867,7 +9867,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "9c6c0916-167c-434f-9b19-d1891760fb71")
+		(uuid "234961a3-0d70-4313-a98a-6b90ed21fd28")
 	)
 	(global_label "I2S4_SD2"
 		(shape bidirectional)
@@ -9879,7 +9879,7 @@
 			)
 			(justify left)
 		)
-		(uuid "afd15a83-4e69-4563-a8ae-2ddb016d5c4f")
+		(uuid "d131d2ee-bd11-4923-935c-8e58d3e6841b")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 182.88 152.4 0)
 			(show_name no)
@@ -9902,7 +9902,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "7d5a8933-5fab-4958-9104-e3043aa61220")
+		(uuid "f61ce5ad-829c-454d-a1e7-ed8f5fb2c071")
 	)
 	(wire
 		(pts
@@ -9913,7 +9913,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "ff3665f9-3585-4189-a0ec-f6038955b1dc")
+		(uuid "359e4226-d8a8-43d5-b195-c22b73b4abe4")
 	)
 	(wire
 		(pts
@@ -9924,7 +9924,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "119f942e-ea6c-4896-8ae0-efa558a078fa")
+		(uuid "b72d61a9-2320-42d4-9dda-e6a3fa60a991")
 	)
 	(wire
 		(pts
@@ -9935,7 +9935,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "ceae917e-e607-463c-8eaa-dd2177f58270")
+		(uuid "33a6063e-2ea0-48d7-ac0d-f8a568cff615")
 	)
 	(symbol
 		(lib_id "OHDSP_V1_Symbols:R")
@@ -9947,7 +9947,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "f2fbcfa6-2f33-4260-98d7-3e1ee58e92d4")
+		(uuid "1ae7dbe0-4af6-4b66-bd5f-98da9b9f8852")
 		(property "Reference" "R930"
 			(at 173.99 142.464 90)
 			(show_name no)
@@ -10017,10 +10017,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "d3b74dbf-fea1-4577-8bfe-ed960db6e046")
+			(uuid "4352260a-8ceb-44cd-8d58-0ed6f2e5d6c9")
 		)
 		(pin "2"
-			(uuid "c0ead377-2556-42a5-b706-a1bf239de58c")
+			(uuid "7cde3f07-9036-46f2-9c90-27e3410f24a1")
 		)
 		(instances
 			(project "DSP-ECP5-RevA"
@@ -10040,7 +10040,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "96b206ed-66b5-424c-aa6f-a8d4b0158add")
+		(uuid "d359ddca-c4a5-41f8-ba2c-3309be27cdf3")
 	)
 	(global_label "I2S4_SD1"
 		(shape bidirectional)
@@ -10052,7 +10052,7 @@
 			)
 			(justify left)
 		)
-		(uuid "26502e38-7584-4c71-88c7-0885c7307e01")
+		(uuid "f6d3d53c-45d8-4cec-b1fe-d9f87fc267f7")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 185.42 144.78 0)
 			(show_name no)
@@ -10075,7 +10075,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "251111e8-8f20-4a9f-abe7-d6c052850fe0")
+		(uuid "500df292-a9c5-4691-adb4-328aefe8602c")
 	)
 	(text "I2S 4. Remove R925 before joining a board that also drives MCLK (the Streamer does)."
 		(exclude_from_sim no)
@@ -10088,7 +10088,7 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "7350f48d-ffdb-4bd2-bf8d-455d324847b9")
+		(uuid "c797f86c-1092-488a-988f-d8dc0a92044a")
 	)
 	(symbol
 		(lib_id "OHDSP_V1_Symbols:CONN_02X05")
@@ -10100,7 +10100,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "6b2d1cf0-37f3-4cbc-9606-0e3ed0edcb79")
+		(uuid "2051cebf-c58b-442c-8056-15b1da946ec8")
 		(property "Reference" "J905"
 			(at 254 121.92 0)
 			(show_name no)
@@ -10172,34 +10172,34 @@
 			)
 		)
 		(pin "1"
-			(uuid "3d95393d-3b84-4f09-8190-aca4c3a16a21")
+			(uuid "982300ae-8c9f-4f10-b81c-bfa5a0b9346c")
 		)
 		(pin "2"
-			(uuid "01a232b6-5dbc-428f-96af-6b845086b9cb")
+			(uuid "fd0dbf21-d32e-46a2-8725-1e76740d338a")
 		)
 		(pin "3"
-			(uuid "0edda665-73a9-4ff2-9f11-187b61591fe6")
+			(uuid "6fc99042-9e2c-49da-9ddf-51c885b0473e")
 		)
 		(pin "4"
-			(uuid "3936515b-7629-4b5a-874f-7f2ab9cb17ee")
+			(uuid "5efbff62-be69-4bb5-83c5-950e4cb1345e")
 		)
 		(pin "5"
-			(uuid "8638e9af-f8ec-4365-add6-906ba75363b9")
+			(uuid "aef5e1ba-69f5-4c14-8cd7-0014943e3c81")
 		)
 		(pin "6"
-			(uuid "4685b512-653b-4369-a59e-fe42589d784d")
+			(uuid "a5ef8261-9112-4da8-91d6-8d518b6a5c92")
 		)
 		(pin "7"
-			(uuid "6802f82f-f98f-471f-9665-bfd3872ad8c4")
+			(uuid "a55ef3aa-8266-47e6-99e5-44a820dcd887")
 		)
 		(pin "8"
-			(uuid "c1d31b65-6c7f-40a4-817f-f40ab0672ec2")
+			(uuid "b4e6ac6f-eb3d-4880-ab6b-e049d74d83b4")
 		)
 		(pin "9"
-			(uuid "15fe111f-7f28-463f-b0d8-9d2163e3276a")
+			(uuid "8c0147df-b26a-47cc-827a-66efe9524ab8")
 		)
 		(pin "10"
-			(uuid "3ead8439-55fa-43df-99f6-17e96a320749")
+			(uuid "d2fb6798-d3e4-46c4-a1b7-efd52f596148")
 		)
 		(instances
 			(project "DSP-ECP5-RevA"
@@ -10219,7 +10219,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "35c5a10e-4fca-498a-b6e3-d958316d9bd4")
+		(uuid "47b45695-8643-486b-a397-ccc8d1bf2949")
 	)
 	(wire
 		(pts
@@ -10230,7 +10230,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "1a47fa39-a716-4081-8de2-8e76a32e6723")
+		(uuid "42ddf89e-f7b3-459e-ba35-d82a98a64981")
 	)
 	(wire
 		(pts
@@ -10241,7 +10241,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "0751f429-d595-4688-b170-e608e454d61b")
+		(uuid "1420b96b-69ba-48e0-b444-0d9711e175ee")
 	)
 	(wire
 		(pts
@@ -10252,7 +10252,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "0ecd6f87-c28a-414c-bb94-ec6440cc138a")
+		(uuid "704f548a-b785-4d3c-b339-e98401693149")
 	)
 	(wire
 		(pts
@@ -10263,7 +10263,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "cf82f42e-d7ee-4426-8dfb-da3622e19f24")
+		(uuid "42f85368-3edb-42a3-8549-9d6da99c92fd")
 	)
 	(wire
 		(pts
@@ -10274,7 +10274,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "75db208e-1ce0-470e-b837-ad5d6f20ef88")
+		(uuid "281e155f-f2ef-42cc-9c1a-d10c410666e6")
 	)
 	(wire
 		(pts
@@ -10285,7 +10285,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "3b21ad6e-c12e-4a21-ae4f-fea19ec8da81")
+		(uuid "0d3bc57f-c10d-48ae-a2bb-cfb74127ab18")
 	)
 	(wire
 		(pts
@@ -10296,7 +10296,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "515307db-9fd9-4a4b-b39f-15129365d414")
+		(uuid "3c99e6a7-1879-481f-aef0-8c3521087d24")
 	)
 	(wire
 		(pts
@@ -10307,7 +10307,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "368b582e-aa5d-4ca8-be16-2aa4e662497d")
+		(uuid "ab46028b-695a-4e88-843a-38eb87e7d608")
 	)
 	(symbol
 		(lib_id "OHDSP_PWR_V10:GND")
@@ -10319,7 +10319,7 @@
 		(on_board no)
 		(in_pos_files no)
 		(dnp no)
-		(uuid "ac38bc23-ebf8-4427-a54f-4aba1901fd16")
+		(uuid "2ca80931-4871-4cec-b5b3-084c04c414cf")
 		(property "Reference" "#PWR005"
 			(at 254 134.62 0)
 			(show_name no)
@@ -10379,7 +10379,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "345f75b7-e582-4118-904e-e94bd0f30b91")
+			(uuid "0c1a2bfb-6200-48c9-8480-28ff3d377357")
 		)
 		(instances
 			(project "DSP-ECP5-RevA"
@@ -10399,7 +10399,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "ecd4be0a-462c-4a5f-bea0-413b428b7b25")
+		(uuid "b20244a5-3948-4ecc-b413-2a04f0640bb9")
 	)
 	(wire
 		(pts
@@ -10410,7 +10410,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "99b5aaa7-b379-43c1-803a-0866b447cb3f")
+		(uuid "3d607e13-0d86-4699-abaa-3d0ae657bfa4")
 	)
 	(wire
 		(pts
@@ -10421,7 +10421,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "a5e0ebe0-8fb2-46de-ae37-2907215c8f5c")
+		(uuid "8c4067f4-4832-4cb6-bbf8-4b80b8879435")
 	)
 	(wire
 		(pts
@@ -10432,7 +10432,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "0a328a81-35d2-4d34-945b-4bfb075cfeaa")
+		(uuid "0f1689c8-21c4-4be1-bd86-8f25cc2c82d2")
 	)
 	(wire
 		(pts
@@ -10443,7 +10443,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "115113ab-e2cf-4f87-b051-41a3ab54d9de")
+		(uuid "aaacc3b2-3ab3-4c0e-a4e5-5b4a382188bc")
 	)
 	(wire
 		(pts
@@ -10454,7 +10454,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "8f763abe-36dd-4bac-b17e-2bff502d9056")
+		(uuid "a31611f9-7173-43a2-b475-7c155e69e72d")
 	)
 	(wire
 		(pts
@@ -10465,7 +10465,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "921c7e58-8e14-4db8-82b1-9f698c55f487")
+		(uuid "4191d3a5-0111-46c0-97bc-6068c8b6f7f8")
 	)
 	(wire
 		(pts
@@ -10476,7 +10476,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "883d8949-20ce-48a5-ac96-a6459f357b36")
+		(uuid "8c1af4f7-58f9-4803-8028-cd0652e670c2")
 	)
 	(symbol
 		(lib_id "OHDSP_V1_Symbols:R")
@@ -10488,7 +10488,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "29196c04-af84-4cfe-9d8f-fadcfea889e7")
+		(uuid "1ac4a5c8-79c3-4a0d-a83c-57ab3a0ab0a4")
 		(property "Reference" "R942"
 			(at 280.67 114.524 90)
 			(show_name no)
@@ -10558,10 +10558,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "b22e6cbd-8f1d-4d51-a59f-322b9b2315e9")
+			(uuid "5e0ff62b-8474-49bd-bced-0d0b46fc7d9e")
 		)
 		(pin "2"
-			(uuid "5a315f3d-3f48-411b-8c42-54de19b88930")
+			(uuid "d210fb6b-a3f7-434b-b679-0fb3f39d8430")
 		)
 		(instances
 			(project "DSP-ECP5-RevA"
@@ -10581,7 +10581,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "80919a8b-b1b3-49b7-82a3-3085a7131dba")
+		(uuid "ffc7e9ec-768a-41d2-b043-6bd3cc418d0c")
 	)
 	(wire
 		(pts
@@ -10592,7 +10592,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "32922fab-3417-4b74-b346-c3c73528429b")
+		(uuid "900a6447-9da8-4b54-b22b-ee26240872c1")
 	)
 	(symbol
 		(lib_id "OHDSP_V1_Symbols:R")
@@ -10604,7 +10604,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "03c939fc-67c7-49cb-9a07-8bf552f8817b")
+		(uuid "6391d9d9-ccc1-45e2-8585-598f47b38185")
 		(property "Reference" "R941"
 			(at 298.45 114.524 90)
 			(show_name no)
@@ -10674,10 +10674,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "563edc83-d313-4d8d-badf-91d653193d6d")
+			(uuid "c25889bb-d0c6-49fd-9bcc-5663b0116f4b")
 		)
 		(pin "2"
-			(uuid "68df567c-b063-4c69-8e60-ba341d936f41")
+			(uuid "5f0bb431-41a8-4ad7-99e8-ab40a60468b1")
 		)
 		(instances
 			(project "DSP-ECP5-RevA"
@@ -10697,7 +10697,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "6b9cb1a9-76f4-4881-a186-9d1ff1e2682e")
+		(uuid "af88f225-2dd9-4229-bbc1-ee250a997bf9")
 	)
 	(global_label "MCLK_BUF5"
 		(shape bidirectional)
@@ -10709,7 +10709,7 @@
 			)
 			(justify left)
 		)
-		(uuid "66db5123-fac6-470e-b955-0f592b82d285")
+		(uuid "0c3889b8-6452-4a99-86f6-a552cf9b2afd")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 309.88 116.84 0)
 			(show_name no)
@@ -10732,7 +10732,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "f578046f-2652-4889-9137-73e69bf2f6ed")
+		(uuid "a3bf1fed-470b-4a03-8f28-54cde773dcfc")
 	)
 	(wire
 		(pts
@@ -10743,7 +10743,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "00cb59eb-0600-4294-bf45-cb42033bbdba")
+		(uuid "3fe6bbc5-9892-4a73-9ebd-28be98093858")
 	)
 	(wire
 		(pts
@@ -10754,7 +10754,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "1278254b-50f1-4572-9e05-a620e6fb9da6")
+		(uuid "1bec2ab2-9664-48b0-a1b7-d78bada0fa71")
 	)
 	(wire
 		(pts
@@ -10765,7 +10765,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "00396f9a-17af-4f32-96ed-bcdf337e66c1")
+		(uuid "5dc60d83-dd37-4cf2-a58a-a8bdd99b9adf")
 	)
 	(symbol
 		(lib_id "OHDSP_V1_Symbols:R")
@@ -10777,7 +10777,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "e963046c-7eaf-497b-bfad-fc41919ca384")
+		(uuid "e71c6982-fa64-4394-a9f7-555983254b2e")
 		(property "Reference" "R943"
 			(at 283.21 122.144 90)
 			(show_name no)
@@ -10847,10 +10847,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "e55883d5-9af7-4fde-88bd-66e392234712")
+			(uuid "40528377-554b-49ab-bc82-c35d84490912")
 		)
 		(pin "2"
-			(uuid "f98fb1a4-2f6a-44b6-b5f7-cb22c518a1de")
+			(uuid "3fc7b2ef-4fa4-4511-9b6e-a10a6cbc4e8b")
 		)
 		(instances
 			(project "DSP-ECP5-RevA"
@@ -10870,7 +10870,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "aae16cf5-804f-4a88-9ae2-4b36aa432bc0")
+		(uuid "c78774ca-897c-4f02-b959-c5589f42251c")
 	)
 	(global_label "I2S5_LRCK"
 		(shape bidirectional)
@@ -10882,7 +10882,7 @@
 			)
 			(justify left)
 		)
-		(uuid "1d62a4e7-edd5-4f7a-91fb-e4ae9ecfbb85")
+		(uuid "03997ca7-67be-4ddb-acee-ca3e6116f9e2")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 294.64 124.46 0)
 			(show_name no)
@@ -10905,7 +10905,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "53bf9409-45e7-4e38-afa8-94af9c89724f")
+		(uuid "5fac9ab5-1d9d-4e06-8424-c190746f13f5")
 	)
 	(wire
 		(pts
@@ -10916,7 +10916,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "19b23b61-b237-41df-845e-f381c23261ef")
+		(uuid "eb54fb48-c815-47a2-9748-e5b3b72a70ce")
 	)
 	(wire
 		(pts
@@ -10927,7 +10927,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "c137e42b-b805-462c-afde-9813eb0b89fe")
+		(uuid "842e1600-a413-431b-9687-f718a2feac8a")
 	)
 	(symbol
 		(lib_id "OHDSP_V1_Symbols:R")
@@ -10939,7 +10939,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp yes)
-		(uuid "d281eacc-c130-4ff8-8e4a-64b3f4ba4b3b")
+		(uuid "be31296e-6f6a-424f-af25-66428266b3ac")
 		(property "Reference" "R947"
 			(at 277.206 152.4 0)
 			(show_name no)
@@ -11011,10 +11011,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "4eb8ca71-7afa-46ec-aebd-e2d2a14e6cfa")
+			(uuid "63f5b651-ef18-4be3-ab09-41f1c185036a")
 		)
 		(pin "2"
-			(uuid "1d8cfd66-0386-488b-8289-c2bd15b44595")
+			(uuid "6c8e485e-5276-4a09-a37d-fde04eae41f1")
 		)
 		(instances
 			(project "DSP-ECP5-RevA"
@@ -11035,7 +11035,7 @@
 		(on_board no)
 		(in_pos_files no)
 		(dnp no)
-		(uuid "71de6590-0990-4a0f-b983-2699a7916ae6")
+		(uuid "35b54b43-6b81-4b0d-99f0-48dc2fc48738")
 		(property "Reference" "#PWR008"
 			(at 278.13 157.48 0)
 			(show_name no)
@@ -11095,7 +11095,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "c14943f3-d53f-4a60-acf6-2d74ffed9da0")
+			(uuid "d0f23399-b59d-445f-a8a4-29ca7c928f8a")
 		)
 		(instances
 			(project "DSP-ECP5-RevA"
@@ -11115,7 +11115,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "3d2c4d50-9ce4-400e-9335-a684bd07f51b")
+		(uuid "0ccc33eb-e79b-4cf2-a0bc-4124f1cc60b3")
 	)
 	(wire
 		(pts
@@ -11126,13 +11126,13 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "b2d18838-2641-43f5-b284-a941ffc823b1")
+		(uuid "b00e57ad-ecba-4dcc-9084-c3033eb3b655")
 	)
 	(junction
 		(at 275.59 147.32)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "8d420027-9883-478a-bb8b-bafa12af031b")
+		(uuid "08b07e3a-b80c-4247-b373-0e93ad2630d1")
 	)
 	(symbol
 		(lib_id "OHDSP_V1_Symbols:R")
@@ -11144,7 +11144,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "c18097d0-370a-437f-96ab-c5672822130c")
+		(uuid "8e346a79-0556-41cb-9f40-d117322dc7eb")
 		(property "Reference" "R946"
 			(at 293.37 145.004 90)
 			(show_name no)
@@ -11214,10 +11214,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "58d12ee4-6de7-4675-91c5-06529be9dddf")
+			(uuid "aac7db10-1ea8-4a42-a140-26d8835fe475")
 		)
 		(pin "2"
-			(uuid "77f85956-dd75-4ccc-b915-6b825b7b6d28")
+			(uuid "402b3a7a-921d-4fe1-a56c-8ed56c0f1a19")
 		)
 		(instances
 			(project "DSP-ECP5-RevA"
@@ -11237,7 +11237,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "115495ac-672e-4626-89db-bf2dde6297a9")
+		(uuid "32cc8eee-2e4a-4a79-9ad7-4e89cb3c7ead")
 	)
 	(label "RSTN_BUF5"
 		(at 302.26 147.32 0)
@@ -11247,7 +11247,7 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "18337a3e-38c3-42cb-9eef-0887b7be4235")
+		(uuid "5d3baf3c-0f16-477a-bfd1-9179a5a3fc05")
 	)
 	(wire
 		(pts
@@ -11258,7 +11258,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "0f1ab45c-0db0-4144-a2e5-ec79076fd0a1")
+		(uuid "2edb7d1d-4ae4-4638-9b24-b3ba5bff07d6")
 	)
 	(wire
 		(pts
@@ -11269,7 +11269,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "81d3f670-5ade-4d96-9a43-220cc0ca57bc")
+		(uuid "5c431bc8-3d88-4bb6-831a-1bf78de5f8d5")
 	)
 	(wire
 		(pts
@@ -11280,7 +11280,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "e3df3cf2-a423-4b9b-89f0-460bc49ec5c9")
+		(uuid "fb2a31f3-7da1-400f-9380-d8a13e508b6a")
 	)
 	(symbol
 		(lib_id "OHDSP_V1_Symbols:R")
@@ -11292,7 +11292,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "9ade9439-e868-407a-b56e-8f4f3262a51d")
+		(uuid "5f96e9a9-6524-477b-8999-f9b7ac40f92c")
 		(property "Reference" "R945"
 			(at 283.21 137.384 90)
 			(show_name no)
@@ -11362,10 +11362,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "3640c2c3-80e0-4bd1-9db1-0e60d2a4e4f8")
+			(uuid "b12e583c-5d7f-406c-9776-15acf35d84a0")
 		)
 		(pin "2"
-			(uuid "2010bcc5-a0d7-4373-b28a-840fd9624a07")
+			(uuid "7c772fbb-dc8d-4478-9c02-e89dd2c4d77b")
 		)
 		(instances
 			(project "DSP-ECP5-RevA"
@@ -11385,7 +11385,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "2fe33c21-b23e-46bf-8cb6-1a50cbd14a90")
+		(uuid "568efdef-bddc-4b43-a6bb-f29d7499fcad")
 	)
 	(global_label "I2S5_SD"
 		(shape bidirectional)
@@ -11397,7 +11397,7 @@
 			)
 			(justify left)
 		)
-		(uuid "f794d094-f61c-43e7-bf99-fcad5f5bdc69")
+		(uuid "83e90030-da67-43f4-9ab9-cd1274ea52c8")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 294.64 139.7 0)
 			(show_name no)
@@ -11420,7 +11420,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "bdba442f-c343-4070-8466-0a43aa98d36b")
+		(uuid "37b4df7a-3d21-48a1-803a-0550e52b4a03")
 	)
 	(wire
 		(pts
@@ -11431,7 +11431,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "42a89a9e-d3fd-4f10-ae62-fe63f071bde0")
+		(uuid "fc103794-18df-4b29-ab91-630039fe052e")
 	)
 	(wire
 		(pts
@@ -11442,7 +11442,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "f3d3d57f-6661-458e-947b-e688aa21a3ac")
+		(uuid "807e9d45-b1ef-465c-8c09-dd5bc0486155")
 	)
 	(symbol
 		(lib_id "OHDSP_V1_Symbols:R")
@@ -11454,7 +11454,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "1d7bdc0a-d07b-4e6d-a0a2-2085f917bc9c")
+		(uuid "d0d2da0a-962f-4831-9e92-e755c1e3c154")
 		(property "Reference" "R944"
 			(at 285.75 129.764 90)
 			(show_name no)
@@ -11524,10 +11524,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "c6426f79-7e2a-4ecf-9814-e66fe9820ca5")
+			(uuid "c76cba1f-9014-4624-9e31-352422fe09df")
 		)
 		(pin "2"
-			(uuid "c66bd2fe-858f-4ede-993a-e65cba432f85")
+			(uuid "ba7e4c98-22d8-49ca-9f27-903b1da2fc42")
 		)
 		(instances
 			(project "DSP-ECP5-RevA"
@@ -11547,7 +11547,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "9df8f908-428d-4121-b87a-80fd82734c78")
+		(uuid "a61d2242-a051-4065-b79c-68ce81e33811")
 	)
 	(global_label "I2S5_BCLK"
 		(shape bidirectional)
@@ -11559,7 +11559,7 @@
 			)
 			(justify left)
 		)
-		(uuid "5b1b4d5c-ebb6-482a-a170-83a2f69b4f8e")
+		(uuid "5a8022fd-bbdd-4fe7-bcd8-a2ffed258a20")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 297.18 132.08 0)
 			(show_name no)
@@ -11582,7 +11582,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "08596f89-f5a1-4fc3-a883-3edf97897cc0")
+		(uuid "3fbda3b7-5216-43a4-b47e-aaa2d82f2c32")
 	)
 	(text "I2S 5, V1 style. Pin 10: R946 = reset, R947 = GND."
 		(exclude_from_sim no)
@@ -11595,7 +11595,7 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "c909685b-d1c1-4018-bf34-f65660c0024a")
+		(uuid "d3f6e13f-7a39-4bd6-a491-2a990c425be9")
 	)
 	(text "V1 pinout, except pin 10: reset (1K fitted), or GND as on V1 (remove the 1K, fit the 0R). No GND with CoreOne 2.1."
 		(exclude_from_sim no)
@@ -11608,7 +11608,7 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "3b1bc639-bac0-42e4-8d29-595ad2f9ab87")
+		(uuid "b074272a-c890-4b7e-b9ea-35e571d0c977")
 	)
 	(symbol
 		(lib_id "OHDSP_V1_Symbols:CONN_02X05")
@@ -11620,7 +11620,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "f372ca84-3874-4cd7-b781-bdfcb2af5cbb")
+		(uuid "2fa269a4-594a-4b6c-b28b-8b940aefdf66")
 		(property "Reference" "J906"
 			(at 19.05 129.54 0)
 			(show_name no)
@@ -11692,34 +11692,34 @@
 			)
 		)
 		(pin "1"
-			(uuid "efc17a38-4ede-463d-856f-6165b5ef94f2")
+			(uuid "aa19bea8-3f15-4411-ae6a-912d31d2e3fe")
 		)
 		(pin "2"
-			(uuid "9775c231-8b42-4619-8194-8ec24b32b0f1")
+			(uuid "16c14986-4bd2-4924-99bc-99f4a73a5cd1")
 		)
 		(pin "3"
-			(uuid "840920c2-6b22-485c-98db-32e7e4d0bc0c")
+			(uuid "66dda307-56a9-46a4-a7ac-8c6790ce6667")
 		)
 		(pin "4"
-			(uuid "10fe85fa-8409-447b-8de4-0a048c00ad36")
+			(uuid "71bf9934-5c39-4734-86f6-eed5d8d400c9")
 		)
 		(pin "5"
-			(uuid "67d1eab6-3711-416c-9dac-99fbeb3b0f7d")
+			(uuid "f675ea23-a607-4313-969e-29c7e48578f0")
 		)
 		(pin "6"
-			(uuid "ba2c1cb1-86d6-4a52-8b16-b4530b8823be")
+			(uuid "13cf19db-fd32-47ab-9e6c-a153e927c1a9")
 		)
 		(pin "7"
-			(uuid "561b5960-99aa-4dfe-92ed-a571e901625b")
+			(uuid "b88f9ed0-fcc7-464d-a828-fc5a510ea399")
 		)
 		(pin "8"
-			(uuid "92e169bc-f7c1-42be-bf3f-8b03665335cf")
+			(uuid "70d9fd87-55b0-4e6e-8b5e-412e1d28eb4e")
 		)
 		(pin "9"
-			(uuid "82a1b117-4eb3-442b-97f7-7f60e9f4e465")
+			(uuid "c9ce92b7-668b-4192-b8ef-7c9006f561ef")
 		)
 		(pin "10"
-			(uuid "666cc056-d1a9-4c6f-a143-9e062641dc9c")
+			(uuid "da3dfd46-844d-4694-af6e-c6fd0f23d04c")
 		)
 		(instances
 			(project "DSP-ECP5-RevA"
@@ -11739,7 +11739,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "c2c8dcbf-565d-4360-938d-c4590d2d8bb0")
+		(uuid "cc3e131f-71bb-4a69-9902-9d36a7113051")
 	)
 	(wire
 		(pts
@@ -11750,7 +11750,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "b8362173-1c47-4488-b47d-339ee5cfc49f")
+		(uuid "e43b1213-3784-44cd-83dd-fdd1c7b6ad2e")
 	)
 	(wire
 		(pts
@@ -11761,7 +11761,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "4afa701c-383c-4bba-a6cb-997e289503f4")
+		(uuid "836c4cf1-f916-4aa4-8ea1-41f0f191a139")
 	)
 	(wire
 		(pts
@@ -11772,7 +11772,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "cd51ff47-578f-497f-b710-1c7d7dc03971")
+		(uuid "1b8685fc-7b6d-479c-a340-59d2cf12f161")
 	)
 	(wire
 		(pts
@@ -11783,7 +11783,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "6e03d2d7-0bb0-4ac8-9f14-ab464df7dc0f")
+		(uuid "fb40c373-d602-4eb4-97db-4d374478543c")
 	)
 	(wire
 		(pts
@@ -11794,7 +11794,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "f7987b14-684b-4a80-b245-ef8eeb9e0d46")
+		(uuid "e434376a-ab2e-4585-90ca-995f467ce3e9")
 	)
 	(wire
 		(pts
@@ -11805,7 +11805,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "e52bde05-c23f-4a01-aa95-7b5d6eceb4f8")
+		(uuid "bec9500e-c2e2-4c15-a148-084bd5341ed4")
 	)
 	(wire
 		(pts
@@ -11816,7 +11816,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "3f84e959-fce5-4cdc-a1f2-3542e7ad0c75")
+		(uuid "6b5ba395-38d4-41ca-908d-90c30ba6cddb")
 	)
 	(wire
 		(pts
@@ -11827,7 +11827,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "dd22e76f-544d-42d6-a886-4bf21b196850")
+		(uuid "6c04cf7b-a2c3-4b41-873e-c0cb5334bbf1")
 	)
 	(symbol
 		(lib_id "OHDSP_PWR_V10:GND")
@@ -11839,7 +11839,7 @@
 		(on_board no)
 		(in_pos_files no)
 		(dnp no)
-		(uuid "8d1c603c-a96f-4fc6-990c-b1b5f848ead4")
+		(uuid "e12920d7-8385-4981-8714-2fd4f7ab35e9")
 		(property "Reference" "#PWR013"
 			(at 19.05 142.24 0)
 			(show_name no)
@@ -11899,7 +11899,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "6546b580-60e4-46fc-84db-57eb33cf97c7")
+			(uuid "906a03d6-cfa4-454d-8751-f1f4b3cf2c70")
 		)
 		(instances
 			(project "DSP-ECP5-RevA"
@@ -11919,7 +11919,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "6a2347d1-c315-4a96-b2e9-ebb0176e6e41")
+		(uuid "23100fcb-d8a5-4761-9ab7-264a9c77ef53")
 	)
 	(wire
 		(pts
@@ -11930,7 +11930,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "234add94-c887-4d3b-896e-692ef2806bf8")
+		(uuid "205e824d-dd7e-45a9-82b3-311c116daa16")
 	)
 	(wire
 		(pts
@@ -11941,7 +11941,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "fb8e7220-5459-4d73-a1f4-21b58e78b65a")
+		(uuid "0619343b-313f-4a38-9a4a-f2bd7c64eb29")
 	)
 	(wire
 		(pts
@@ -11952,7 +11952,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "0401b756-6e43-47a9-945f-a8a6ee9b6a96")
+		(uuid "fc571f82-cad2-42d0-829b-204258af690f")
 	)
 	(wire
 		(pts
@@ -11963,7 +11963,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "ce02d972-cca7-4b17-aa40-349f51d24e26")
+		(uuid "abd56bbd-4f16-4818-89eb-54a2e8e1270b")
 	)
 	(wire
 		(pts
@@ -11974,7 +11974,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "c0189d28-102e-4411-a26b-4ff4b237f81a")
+		(uuid "656c59ba-e1a2-4d45-ba3a-8c5949a0a175")
 	)
 	(wire
 		(pts
@@ -11985,7 +11985,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "0b4f66a2-e976-4e41-8acc-50f4e8a25f6b")
+		(uuid "604e094a-41be-496a-b640-3f0f0b7c1788")
 	)
 	(wire
 		(pts
@@ -11996,7 +11996,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "5eb9448e-b89e-4962-9531-fe9d18bc2f18")
+		(uuid "a3fdf208-ef1d-4d63-bbfe-6cdf88ebc61d")
 	)
 	(symbol
 		(lib_id "OHDSP_V1_Symbols:R")
@@ -12008,7 +12008,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "987181d5-34f5-45db-a686-b433d2caf424")
+		(uuid "f58baad9-521e-46fc-86f7-6a949a69c11d")
 		(property "Reference" "R949"
 			(at 45.72 122.144 90)
 			(show_name no)
@@ -12078,10 +12078,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "2a9527d7-e7a9-4631-8cd4-76da56823d74")
+			(uuid "49d6f9f2-d192-4554-a9db-d73d1ba8c8d3")
 		)
 		(pin "2"
-			(uuid "f6263113-2946-48f6-a198-2839227aa6a5")
+			(uuid "bf37c7bb-75a3-4b58-be89-f914ec34f8c2")
 		)
 		(instances
 			(project "DSP-ECP5-RevA"
@@ -12101,7 +12101,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "66faa323-fd5f-4a1e-b1e2-df538f0c95d3")
+		(uuid "9a9ce2ca-bb5a-42d6-be10-8303159d60c5")
 	)
 	(wire
 		(pts
@@ -12112,7 +12112,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "81c25817-0f54-4a44-952e-062219a421e7")
+		(uuid "53082380-a4e5-4ee2-ab52-a131cec75bbc")
 	)
 	(symbol
 		(lib_id "OHDSP_V1_Symbols:R")
@@ -12124,7 +12124,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "aeefa4bc-5a77-45cb-98ee-9aeb0473fec2")
+		(uuid "5a8cd9e8-7a84-4b20-ae00-0d26eccd566d")
 		(property "Reference" "R948"
 			(at 63.5 122.144 90)
 			(show_name no)
@@ -12194,10 +12194,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "0a48d42d-9586-4b26-aaac-5a50aad1fd94")
+			(uuid "ae81ba5f-38ec-4886-8fd7-e925e54d3e59")
 		)
 		(pin "2"
-			(uuid "90bfead7-f145-45fd-b63c-55e1ebd3eb32")
+			(uuid "17b1f67d-2334-4030-9856-58372bc09738")
 		)
 		(instances
 			(project "DSP-ECP5-RevA"
@@ -12217,7 +12217,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "656926b8-4453-4efc-b8ae-75c264f02677")
+		(uuid "e50f94b5-d450-44cf-b043-1317f201b5f2")
 	)
 	(global_label "MCLK_BUF6"
 		(shape bidirectional)
@@ -12229,7 +12229,7 @@
 			)
 			(justify left)
 		)
-		(uuid "7d6706f4-8dd3-435f-8a50-8dbbdf39e04f")
+		(uuid "04326da0-66d9-4b16-aeef-f951c174f058")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 74.93 124.46 0)
 			(show_name no)
@@ -12252,7 +12252,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "e8d1bf54-26fd-46f2-98be-b7d25942ac32")
+		(uuid "4930fe9d-192c-4b03-8e80-4b62ae6b0d07")
 	)
 	(wire
 		(pts
@@ -12263,7 +12263,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "a4c70964-d4f7-4d1e-b555-84cf5a6fc0ed")
+		(uuid "a58a8bfd-8d10-424c-81cb-fa837c662e4a")
 	)
 	(wire
 		(pts
@@ -12274,7 +12274,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "c894004c-75fb-4a97-bd90-24ab71bb9f27")
+		(uuid "641d34f0-5c4d-48c2-adb6-b859a3190916")
 	)
 	(wire
 		(pts
@@ -12285,7 +12285,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "2f5e7d90-be9a-4e41-8e4b-93e04223ec0d")
+		(uuid "3a58f805-9380-4bc3-86fb-95964dc9996a")
 	)
 	(symbol
 		(lib_id "OHDSP_V1_Symbols:R")
@@ -12297,7 +12297,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "f82e8bcd-8553-4dd7-882c-25553288c2ac")
+		(uuid "31fb8497-5671-4cfa-80fa-3a98ed871db4")
 		(property "Reference" "R950"
 			(at 48.26 129.764 90)
 			(show_name no)
@@ -12367,10 +12367,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "4e5ea323-6f03-4226-97ae-58943d1d4486")
+			(uuid "ce5279c6-9c2b-44fa-8362-bc51fa54162a")
 		)
 		(pin "2"
-			(uuid "96dc6bd4-178b-4134-8ce9-663435dea359")
+			(uuid "8c0c83ed-e96e-47eb-8182-76e1a10dbabe")
 		)
 		(instances
 			(project "DSP-ECP5-RevA"
@@ -12390,7 +12390,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "9a090f0d-7326-4717-8574-c261a8ecf951")
+		(uuid "71f15ad0-9165-434b-9ad3-9c6c1346398e")
 	)
 	(global_label "I2S6_LRCK"
 		(shape bidirectional)
@@ -12402,7 +12402,7 @@
 			)
 			(justify left)
 		)
-		(uuid "ed0277b7-c5bf-4b90-988f-b5863b2cadf9")
+		(uuid "86b96396-e24c-4ba3-8b5e-92f9a7173f7e")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 59.69 132.08 0)
 			(show_name no)
@@ -12425,7 +12425,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "acef83b5-e906-4017-afd5-e73f11e04596")
+		(uuid "26c65eb3-6b38-4185-af03-669b178aff39")
 	)
 	(wire
 		(pts
@@ -12436,7 +12436,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "96dc270d-4997-4a38-8e2c-0e2c0a1c9970")
+		(uuid "ee2049db-dd4f-4863-9ac6-7164ec142a0c")
 	)
 	(wire
 		(pts
@@ -12447,7 +12447,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "4379b46d-f148-4c89-abc0-d7d1c69851d6")
+		(uuid "2094f946-70b8-4467-85d0-0d25b44ba8c0")
 	)
 	(symbol
 		(lib_id "OHDSP_V1_Symbols:R")
@@ -12459,7 +12459,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp yes)
-		(uuid "d9efc31d-c8ff-4d1a-b4c3-c279b638f764")
+		(uuid "8216d258-3b40-499c-9bbf-386f884110a7")
 		(property "Reference" "R954"
 			(at 42.256 160.02 0)
 			(show_name no)
@@ -12531,10 +12531,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "0b2e0492-7c69-4ee3-af23-d9f97b1d59ca")
+			(uuid "9fc4d726-90ef-4ea9-9f31-3b35f5df59b9")
 		)
 		(pin "2"
-			(uuid "964171f5-5c12-45c0-b462-86fdd0900b0b")
+			(uuid "f6936a0f-5dc5-4e33-8ec1-9e7f1569618b")
 		)
 		(instances
 			(project "DSP-ECP5-RevA"
@@ -12555,7 +12555,7 @@
 		(on_board no)
 		(in_pos_files no)
 		(dnp no)
-		(uuid "1b6c454e-b3ea-46d1-9dee-798cb22fa7ca")
+		(uuid "f91653f0-2750-470f-80dd-a8bfc23a2ff2")
 		(property "Reference" "#PWR016"
 			(at 43.18 165.1 0)
 			(show_name no)
@@ -12615,7 +12615,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "67abd493-e7bd-4fb3-8af4-f9e6100e3ab5")
+			(uuid "70fe2703-4dd8-478e-ac1e-1e5431ce4ce2")
 		)
 		(instances
 			(project "DSP-ECP5-RevA"
@@ -12635,7 +12635,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "ff000102-7a8b-4091-8a9e-f23c893fa330")
+		(uuid "a1bb9a0e-1785-4388-9cb9-e9b1da39a5cf")
 	)
 	(wire
 		(pts
@@ -12646,13 +12646,13 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "834f764f-2880-422d-8ed3-94e4d24c2d85")
+		(uuid "b931903f-635a-4862-9f6d-96a8a2bc68ed")
 	)
 	(junction
 		(at 40.64 154.94)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "8a1381fb-cbab-4f5d-a6e2-61a9cc071ef6")
+		(uuid "b59dde3b-05fd-4306-a48a-0a47ee7ac1d8")
 	)
 	(symbol
 		(lib_id "OHDSP_V1_Symbols:R")
@@ -12664,7 +12664,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "20e5147c-2b0c-44e3-a9f3-f898f71390fd")
+		(uuid "bf4956a1-b5c9-48fe-9435-a833f9a268c1")
 		(property "Reference" "R953"
 			(at 58.42 152.624 90)
 			(show_name no)
@@ -12734,10 +12734,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "410895a1-473b-4e55-a00e-af4449ca2d35")
+			(uuid "383dae3c-e6e9-402c-b359-3d270a58eb40")
 		)
 		(pin "2"
-			(uuid "f24f513b-e902-402a-afb0-d53e65adf095")
+			(uuid "edb172aa-eb79-4b0b-a161-a81b216deee2")
 		)
 		(instances
 			(project "DSP-ECP5-RevA"
@@ -12757,7 +12757,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "0bdf6678-14b0-4737-97d3-378c7b9d2b98")
+		(uuid "c26bfb25-9b8d-4fd2-95fa-e48c38a91338")
 	)
 	(label "RSTN_BUF6"
 		(at 67.31 154.94 0)
@@ -12767,7 +12767,7 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "6aa7732f-0bd6-416c-a5d7-5d7fafe66c31")
+		(uuid "9950260e-d4f0-4341-858b-5af7280fc097")
 	)
 	(wire
 		(pts
@@ -12778,7 +12778,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "d84d0653-6473-41fd-aeb0-b25f3c271d1a")
+		(uuid "0ed2fe85-20c8-4483-b7c2-8e6dd79ec211")
 	)
 	(wire
 		(pts
@@ -12789,7 +12789,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "520383ba-af48-4790-8c2f-715b54c26ed8")
+		(uuid "29c65fad-efe5-40f2-8711-20ef6902b1ee")
 	)
 	(wire
 		(pts
@@ -12800,7 +12800,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "45f610c8-4f49-43d5-8974-88bb9fd9c20c")
+		(uuid "3126fcc2-fcdf-49e6-a839-55171eb979d7")
 	)
 	(symbol
 		(lib_id "OHDSP_V1_Symbols:R")
@@ -12812,7 +12812,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "a5a2e721-110c-4c22-927e-2028ade5ffe3")
+		(uuid "ba65e503-caae-474c-ac05-b7a046e2d05e")
 		(property "Reference" "R952"
 			(at 48.26 145.004 90)
 			(show_name no)
@@ -12882,10 +12882,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "d886de65-bc57-43ae-95ce-a1b3b9ddc7ce")
+			(uuid "a3105cdf-d245-4f2d-992d-be7d7755f68d")
 		)
 		(pin "2"
-			(uuid "b27f29c2-a15b-4cf1-b209-6c1bfa35893e")
+			(uuid "7693eadd-f9b4-4de3-b3e6-09b4fe5db17a")
 		)
 		(instances
 			(project "DSP-ECP5-RevA"
@@ -12905,7 +12905,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "37ae51d2-4485-41ce-b8c2-90c701b981d3")
+		(uuid "1cc6b208-e36f-48fb-a9ac-918364b115cb")
 	)
 	(global_label "I2S6_SD"
 		(shape bidirectional)
@@ -12917,7 +12917,7 @@
 			)
 			(justify left)
 		)
-		(uuid "796d174e-4e89-4753-b83a-436133c6ecd7")
+		(uuid "a4aca83e-d4b7-4890-ac6e-b6e91172f3f9")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 59.69 147.32 0)
 			(show_name no)
@@ -12940,7 +12940,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "a6afa398-ba21-45ab-8fc4-0de3cc923471")
+		(uuid "5d3ca1a9-26c8-427b-a506-9b13f735c34e")
 	)
 	(wire
 		(pts
@@ -12951,7 +12951,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "c95b9823-d921-4c59-9086-80760226a43f")
+		(uuid "09afccda-a646-4a3b-af50-8f1f0a8e0f0e")
 	)
 	(wire
 		(pts
@@ -12962,7 +12962,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "b5b9774e-a4ae-440d-9bbb-5608297a8d22")
+		(uuid "8d142de4-80dc-464a-8ab3-54d5af1749c9")
 	)
 	(symbol
 		(lib_id "OHDSP_V1_Symbols:R")
@@ -12974,7 +12974,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "36359d28-b145-4e1e-a4ac-00bb72b01c4e")
+		(uuid "13e245c5-8326-4456-b120-d39fe1f327de")
 		(property "Reference" "R951"
 			(at 50.8 137.384 90)
 			(show_name no)
@@ -13044,10 +13044,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "7d42c11b-a87c-4261-927e-9c9bee04e25d")
+			(uuid "44b32cb6-2606-4f2c-bbfe-bee43031645a")
 		)
 		(pin "2"
-			(uuid "83686643-88a4-48cb-8e4e-a6d13dc40ce9")
+			(uuid "d4293103-7687-49e8-ba2a-60910cc76562")
 		)
 		(instances
 			(project "DSP-ECP5-RevA"
@@ -13067,7 +13067,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "c366c649-b3cf-40bc-a7c1-3518fe6156ec")
+		(uuid "dd155d8d-dcf8-41eb-acbe-2f6aa3f6aa42")
 	)
 	(global_label "I2S6_BCLK"
 		(shape bidirectional)
@@ -13079,7 +13079,7 @@
 			)
 			(justify left)
 		)
-		(uuid "3911fc27-d4f3-48a8-9ab0-73a7d9bf35fa")
+		(uuid "0af9de9b-8e4d-4c87-964a-619df7c35b98")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 62.23 139.7 0)
 			(show_name no)
@@ -13102,7 +13102,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "fd4903c9-3ef6-4fb6-8b8d-53808366e534")
+		(uuid "22b4f6a9-b705-4e8e-a74a-2fa42b5d1705")
 	)
 	(text "I2S 6, V1 style. Pin 10: R953 = reset, R954 = GND."
 		(exclude_from_sim no)
@@ -13115,7 +13115,7 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "ab0b2c8d-b265-4bac-b581-60b4ff5890bd")
+		(uuid "61363304-c3b6-4c78-bf86-be0e0a3312ff")
 	)
 	(symbol
 		(lib_id "OHDSP_V1_Symbols:CONN_02X05")
@@ -13127,7 +13127,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "a0e9c4a7-5e1f-4a17-884f-6be5125310e4")
+		(uuid "76f3e986-7326-4de2-859f-010c913f4284")
 		(property "Reference" "J907"
 			(at 254 187.96 0)
 			(show_name no)
@@ -13199,34 +13199,34 @@
 			)
 		)
 		(pin "1"
-			(uuid "588bec67-5e98-4ebe-87ed-66ff15c20275")
+			(uuid "bd3e51d2-742d-4d58-ab2a-fff925e5d375")
 		)
 		(pin "2"
-			(uuid "b9af1ed2-a3a2-422a-ae44-5028949406d1")
+			(uuid "ebc20ce2-4713-4b45-9889-ae3c22d2a1dc")
 		)
 		(pin "3"
-			(uuid "9799b54e-b396-4910-ab9f-eabc78503a32")
+			(uuid "edf8dab5-37fe-4764-b238-54527845b9a1")
 		)
 		(pin "4"
-			(uuid "7a935337-978c-4a4e-87ac-aa6b8351c2da")
+			(uuid "3d56a9ec-64f2-43d8-8b00-88cd5c04d85f")
 		)
 		(pin "5"
-			(uuid "2d37b045-7159-45db-ad70-0a90fb1d7bd6")
+			(uuid "86391ccd-ebba-4723-851d-1bed902b2abc")
 		)
 		(pin "6"
-			(uuid "07ca776f-27f1-4864-92b0-0decf0eee0fd")
+			(uuid "c5d60418-56fa-46ef-b241-498bb74554d6")
 		)
 		(pin "7"
-			(uuid "bd09b159-2f6b-49d0-a373-893b44159424")
+			(uuid "47df6eeb-6d91-472a-b367-b6df7eafc281")
 		)
 		(pin "8"
-			(uuid "00b4d131-4262-4c05-b924-e9b970eb66b4")
+			(uuid "4807e195-8653-4432-9241-79111ce3589c")
 		)
 		(pin "9"
-			(uuid "2daeed01-ad23-4adc-89da-4721e98bd8d0")
+			(uuid "5e3aaa58-0d9c-4928-b28c-df1a313116e0")
 		)
 		(pin "10"
-			(uuid "b4fb1e94-4e48-4a76-bfe6-9d449bfdfab9")
+			(uuid "276b2a03-6635-47e4-8e06-61b96bc661cc")
 		)
 		(instances
 			(project "DSP-ECP5-RevA"
@@ -13246,7 +13246,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "f1dc27c7-80a2-468b-83e8-ad557c42bc4a")
+		(uuid "e1e49fc6-a83a-42bf-9884-28185e3f936c")
 	)
 	(wire
 		(pts
@@ -13257,7 +13257,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "253f35de-3424-45f4-9345-c574ac8c737b")
+		(uuid "35b8350e-7978-4964-81e1-f16670adb26c")
 	)
 	(wire
 		(pts
@@ -13268,7 +13268,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "1143c3fb-e35e-46f7-a006-fc12aca8f5ad")
+		(uuid "cb77f58d-0465-4028-8a08-16d6decc0ad8")
 	)
 	(wire
 		(pts
@@ -13279,7 +13279,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "28037308-0b19-4e32-bca6-c4e262946c41")
+		(uuid "6fb45764-2909-44b1-aa15-103be671ee93")
 	)
 	(wire
 		(pts
@@ -13290,7 +13290,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "168314a2-9c78-4c24-b47a-36cf275c1d40")
+		(uuid "6b16fb0f-d571-43a7-a6a3-029ba107c39d")
 	)
 	(wire
 		(pts
@@ -13301,7 +13301,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "c100043e-1069-4bfb-bc94-cc5c4bc4481f")
+		(uuid "53b2d7e3-5094-44d3-b10a-640fc7e6c24c")
 	)
 	(wire
 		(pts
@@ -13312,7 +13312,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "804a3a41-9008-49ba-bd97-84f76b72d062")
+		(uuid "edba1f86-1216-4aad-be25-0e281ffc5b19")
 	)
 	(wire
 		(pts
@@ -13323,7 +13323,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "c69a5878-6703-4e61-a418-cb1119dfef63")
+		(uuid "5a8f8676-6b34-4aa6-b854-25b0985e20ff")
 	)
 	(wire
 		(pts
@@ -13334,7 +13334,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "1dc3acd9-d362-4e2a-abad-6d99906f02c6")
+		(uuid "420c5ba6-727e-4c50-a317-cb88fc40421d")
 	)
 	(symbol
 		(lib_id "OHDSP_PWR_V10:GND")
@@ -13346,7 +13346,7 @@
 		(on_board no)
 		(in_pos_files no)
 		(dnp no)
-		(uuid "105819ab-77be-47c6-b667-bb6f4c404699")
+		(uuid "da1bd451-627d-408e-bc6c-45f338af3828")
 		(property "Reference" "#PWR021"
 			(at 254 200.66 0)
 			(show_name no)
@@ -13406,7 +13406,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "fda98f81-d70d-475d-98fa-6d859db329dc")
+			(uuid "6b89b6c9-e259-437a-b36b-9152828744db")
 		)
 		(instances
 			(project "DSP-ECP5-RevA"
@@ -13426,7 +13426,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "60d59229-37a4-4663-9333-a2ba9fbf34b4")
+		(uuid "3db465b3-b47d-4633-8b20-a70af5230c37")
 	)
 	(wire
 		(pts
@@ -13437,7 +13437,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "74f5f4ba-b118-4d7a-872c-442280ffdf7d")
+		(uuid "fde91597-cc1e-44e6-96a0-24ef8eb050ce")
 	)
 	(wire
 		(pts
@@ -13448,7 +13448,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "230eb376-f4c8-482d-95bf-cfd2de0cfc16")
+		(uuid "b91e412e-eba7-4b1e-aa50-1c4bedd632d2")
 	)
 	(wire
 		(pts
@@ -13459,7 +13459,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "379a5487-ed44-4500-bae8-65754fe718ae")
+		(uuid "930f72dd-9a8c-4919-8797-af803855b32a")
 	)
 	(wire
 		(pts
@@ -13470,7 +13470,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "4bd428d2-f9ed-4a07-b574-fb69e859fb98")
+		(uuid "728c6a1a-5b79-4fa1-9ab6-18d817d4812a")
 	)
 	(wire
 		(pts
@@ -13481,7 +13481,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "aa2c81f7-6b57-4427-a36c-16dcebc7cfbe")
+		(uuid "25e5b6f9-6414-46ee-bdab-c1cbd4f579cd")
 	)
 	(wire
 		(pts
@@ -13492,7 +13492,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "aa8ae61e-9f94-40fa-b04f-51eaee586241")
+		(uuid "e96ebedd-36c6-42e1-8285-5f366f347879")
 	)
 	(wire
 		(pts
@@ -13503,7 +13503,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "f0422542-2b6c-414e-a5fb-df9037dc46fe")
+		(uuid "e15c0393-702c-47a9-8145-3e8cbc166a1b")
 	)
 	(symbol
 		(lib_id "OHDSP_V1_Symbols:R")
@@ -13515,7 +13515,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "5c6216b0-fc3b-46cf-b80e-6646c990067e")
+		(uuid "87528e8e-4ed1-49da-8853-50edae0891bd")
 		(property "Reference" "R956"
 			(at 280.67 180.564 90)
 			(show_name no)
@@ -13585,10 +13585,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "baca7537-cb48-47aa-8962-2ca5a48280a0")
+			(uuid "eec9c0d0-498a-4fd2-9c2b-e717bd2270a7")
 		)
 		(pin "2"
-			(uuid "e7cbe1d0-fc1a-4254-8dd8-83a55658cbbb")
+			(uuid "3bc8e591-226e-4b72-8d9a-8de7d2c25eeb")
 		)
 		(instances
 			(project "DSP-ECP5-RevA"
@@ -13608,7 +13608,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "0c54a494-ff1a-4785-8a70-23c48bd09d34")
+		(uuid "01d1add7-ef32-428d-9760-f03ecb26b23c")
 	)
 	(wire
 		(pts
@@ -13619,7 +13619,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "b009e317-3328-4f53-8248-d469cc8b621a")
+		(uuid "5ca48b82-49c3-4db0-a105-0bdefcb9d31d")
 	)
 	(symbol
 		(lib_id "OHDSP_V1_Symbols:R")
@@ -13631,7 +13631,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "1a3777a0-92b3-4eee-a46f-e5fff15f929f")
+		(uuid "53a37f6d-6a40-4076-a28d-2a2f2a56f087")
 		(property "Reference" "R955"
 			(at 298.45 180.564 90)
 			(show_name no)
@@ -13701,10 +13701,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "f32b0e6f-f195-4fba-9a6c-ed519e99d046")
+			(uuid "c93d26dc-adab-485b-8cd5-55d6c7992c58")
 		)
 		(pin "2"
-			(uuid "7c075ec4-1dd4-4c4d-8fec-b4aca72cb947")
+			(uuid "3bb983a4-9dc5-4a8c-8b1c-1f39e5b7b0c2")
 		)
 		(instances
 			(project "DSP-ECP5-RevA"
@@ -13724,7 +13724,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "206138c0-107e-4770-9067-e7ce81953443")
+		(uuid "29c908d2-2e15-45df-827f-1c5b78194296")
 	)
 	(global_label "MCLK_BUF7"
 		(shape bidirectional)
@@ -13736,7 +13736,7 @@
 			)
 			(justify left)
 		)
-		(uuid "f0968c1d-b72b-404c-8bb8-2de7157b4d7b")
+		(uuid "1d766b55-372c-475f-bc5f-31929c99c029")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 309.88 182.88 0)
 			(show_name no)
@@ -13759,7 +13759,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "30b5d205-aab3-48ce-889d-6e5206e92c41")
+		(uuid "0ef37299-2b4b-4ced-b535-b3826689a51c")
 	)
 	(wire
 		(pts
@@ -13770,7 +13770,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "ec392906-c96c-4729-9269-ff6116491776")
+		(uuid "66702c28-7f44-4a6e-9631-3c10817d76ab")
 	)
 	(wire
 		(pts
@@ -13781,7 +13781,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "b71c3658-f6c7-4c76-ad1d-192ddb3c58fc")
+		(uuid "ea2282fe-4ee9-4cd2-803a-2f63aebb0bf4")
 	)
 	(wire
 		(pts
@@ -13792,7 +13792,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "a2dea266-9c74-47c9-b000-e898894eb5e2")
+		(uuid "033a26d2-57f6-4084-9cac-1a7204062bd1")
 	)
 	(symbol
 		(lib_id "OHDSP_V1_Symbols:R")
@@ -13804,7 +13804,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "79cca91f-de9e-4baa-940b-a3536aaec47e")
+		(uuid "3c4b3d21-5486-4b2f-9d6e-0ede05b1cdf4")
 		(property "Reference" "R957"
 			(at 283.21 188.184 90)
 			(show_name no)
@@ -13874,10 +13874,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "ca7003bb-93f7-441a-b5a0-eebb1925c213")
+			(uuid "074c8bf8-ab86-4cd0-bae1-b157ebe06397")
 		)
 		(pin "2"
-			(uuid "88cb1d70-d3b5-4acb-b9b3-bc86b8453206")
+			(uuid "18a79d83-7bcf-40c8-b8dc-aa5ce1cfed82")
 		)
 		(instances
 			(project "DSP-ECP5-RevA"
@@ -13897,7 +13897,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "312bfb99-e507-43f0-b939-d789b8b42cd3")
+		(uuid "31451dea-3f0d-400d-b969-91bc668c794f")
 	)
 	(global_label "I2S7_LRCK"
 		(shape bidirectional)
@@ -13909,7 +13909,7 @@
 			)
 			(justify left)
 		)
-		(uuid "23bdc2cb-8be5-441b-a317-53719a5bed02")
+		(uuid "0dc11777-0625-4dee-b09b-13def6ffba15")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 294.64 190.5 0)
 			(show_name no)
@@ -13932,7 +13932,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "1b54fa6f-bb00-4663-b261-0540228c2210")
+		(uuid "967f7937-fed5-4278-91f3-544510b5d750")
 	)
 	(wire
 		(pts
@@ -13943,7 +13943,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "12bb81e0-98aa-440c-b91a-73cfe6cd704d")
+		(uuid "ff3522c5-cb88-451b-93fc-15ec21156f6c")
 	)
 	(wire
 		(pts
@@ -13954,7 +13954,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "845d2c9a-6055-4cb2-8e8f-6f7185547251")
+		(uuid "88440d36-3dc0-428c-b2bf-676d186c6654")
 	)
 	(symbol
 		(lib_id "OHDSP_V1_Symbols:R")
@@ -13966,7 +13966,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp yes)
-		(uuid "4fc5d437-bfa4-4a5a-a06a-ed58a901c2fb")
+		(uuid "dc554790-af5a-4339-9eb3-f45015c318ed")
 		(property "Reference" "R961"
 			(at 277.206 218.44 0)
 			(show_name no)
@@ -14038,10 +14038,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "e6df796e-a960-445a-b4c7-8e9cc8c74998")
+			(uuid "cdba8236-30a1-4fd5-bba8-31ea0aa4cbd5")
 		)
 		(pin "2"
-			(uuid "b1d239a6-0398-4b7f-a9d2-e3c4212b1edf")
+			(uuid "ff322e41-363c-457f-a645-9e56514cd959")
 		)
 		(instances
 			(project "DSP-ECP5-RevA"
@@ -14062,7 +14062,7 @@
 		(on_board no)
 		(in_pos_files no)
 		(dnp no)
-		(uuid "a545d0e5-b80a-4002-a4dd-1b6db6c1d18c")
+		(uuid "dd082fa2-8931-411b-b36b-87091047829e")
 		(property "Reference" "#PWR024"
 			(at 278.13 223.52 0)
 			(show_name no)
@@ -14122,7 +14122,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "e46b95f0-6a98-43d6-9809-f228b75e3aa6")
+			(uuid "b8cd74a1-5f01-4e82-967e-16e94fa8bbb0")
 		)
 		(instances
 			(project "DSP-ECP5-RevA"
@@ -14142,7 +14142,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "e8e78552-4042-4190-b613-2ef35dd370a8")
+		(uuid "503d52b2-4fb1-42ce-8135-9cd9e1c3ab11")
 	)
 	(wire
 		(pts
@@ -14153,13 +14153,13 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "07a65d39-abfc-4420-bdf3-2f08aceb3afa")
+		(uuid "0a14ae30-c182-4055-83c3-197aa95d7df3")
 	)
 	(junction
 		(at 275.59 213.36)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "a74bb09f-9d60-4206-a0ec-b1689c5c813b")
+		(uuid "02adfb6d-6dce-48d4-be50-bf77a88e813e")
 	)
 	(symbol
 		(lib_id "OHDSP_V1_Symbols:R")
@@ -14171,7 +14171,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "91acc896-aece-4c35-b74a-11c69e161632")
+		(uuid "5965eb57-381e-4949-b9b8-afcf07357af0")
 		(property "Reference" "R960"
 			(at 293.37 211.044 90)
 			(show_name no)
@@ -14241,10 +14241,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "66055f64-636d-434e-a4ed-96467ec18d47")
+			(uuid "024c87ac-fe02-407f-b7f0-71eaf8e37940")
 		)
 		(pin "2"
-			(uuid "0990cacc-2f26-44dc-8f9c-8c67d596158d")
+			(uuid "e83a7990-cfcd-4383-aaef-6963341784c3")
 		)
 		(instances
 			(project "DSP-ECP5-RevA"
@@ -14264,7 +14264,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "1b0df486-25de-4cde-822d-02c0f52ce997")
+		(uuid "c559d81e-8a98-4b0d-b199-187deed9d847")
 	)
 	(label "RSTN_BUF7"
 		(at 302.26 213.36 0)
@@ -14274,7 +14274,7 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "e0cc6540-8462-4e84-8d0b-51eddbffa2b6")
+		(uuid "f7d8e990-154f-4942-ac32-443fffba8fe1")
 	)
 	(wire
 		(pts
@@ -14285,7 +14285,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "fc740356-1d09-443b-b864-d6d37c78a895")
+		(uuid "1a6f70f5-2b98-4552-93d2-372f1132ef97")
 	)
 	(wire
 		(pts
@@ -14296,7 +14296,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "1d50b40f-7a9d-444d-9c02-5a7c65f13014")
+		(uuid "0c5cbf92-b62c-48e6-8714-a8dcb468197d")
 	)
 	(wire
 		(pts
@@ -14307,7 +14307,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "1876e5ba-8aeb-4dc1-bcec-7bf2ff0c86ac")
+		(uuid "a8e6920c-8dac-4a0c-9a9b-a208c25c5427")
 	)
 	(symbol
 		(lib_id "OHDSP_V1_Symbols:R")
@@ -14319,7 +14319,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "93e47861-b0e5-4fbf-8603-a8c9e0e4ff02")
+		(uuid "30dca7a1-7a4f-423a-a642-7a27e48efce0")
 		(property "Reference" "R959"
 			(at 283.21 203.424 90)
 			(show_name no)
@@ -14389,10 +14389,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "d8a293c3-4358-4091-9957-e8b11dc552e8")
+			(uuid "db16018d-590e-4923-b1bd-c256a202a949")
 		)
 		(pin "2"
-			(uuid "324d71f8-2a90-45fa-babb-78f9fab25981")
+			(uuid "9be7a8f3-55de-4f46-a15d-2f3538f36190")
 		)
 		(instances
 			(project "DSP-ECP5-RevA"
@@ -14412,7 +14412,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "b70afb41-d986-4d4a-8789-55b242534231")
+		(uuid "6d58954e-8611-4ae3-80fb-849a3d9171bd")
 	)
 	(global_label "I2S7_SD"
 		(shape bidirectional)
@@ -14424,7 +14424,7 @@
 			)
 			(justify left)
 		)
-		(uuid "4a2aee84-7911-4096-bd4d-caee147e1273")
+		(uuid "60760adf-ab4e-4cd2-9220-376389a3fa7b")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 294.64 205.74 0)
 			(show_name no)
@@ -14447,7 +14447,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "58e291e2-8f6d-4427-9a7f-41f1b0d53942")
+		(uuid "8fc730f9-2b6a-450b-970b-8dcedd93ca79")
 	)
 	(wire
 		(pts
@@ -14458,7 +14458,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "b39187c3-f1cf-4ba4-b3c7-88226681acb6")
+		(uuid "2ce9a731-9143-45f9-88e0-b2e22d6fd03f")
 	)
 	(wire
 		(pts
@@ -14469,7 +14469,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "9d796753-2c6c-4414-aa99-37b326562bb8")
+		(uuid "81983d91-0dc2-4e25-8cb0-d2bca53967b1")
 	)
 	(symbol
 		(lib_id "OHDSP_V1_Symbols:R")
@@ -14481,7 +14481,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "4a2f378d-b638-435e-9545-5d17166dac3d")
+		(uuid "ebf3863d-c252-4c4d-8ceb-5a51a76fcf31")
 		(property "Reference" "R958"
 			(at 285.75 195.804 90)
 			(show_name no)
@@ -14551,10 +14551,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "87865b23-75d6-4b02-bd06-898f0bd1f757")
+			(uuid "fecfd8bf-ae98-4cdc-b63b-9d86191b6d95")
 		)
 		(pin "2"
-			(uuid "d76f1907-703b-40df-9899-199929f485c2")
+			(uuid "8237c989-b3bc-476a-bda1-d45b295efeb6")
 		)
 		(instances
 			(project "DSP-ECP5-RevA"
@@ -14574,7 +14574,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "ea2188a2-662a-4310-9502-1dfefbd51155")
+		(uuid "0445c028-14ff-4236-9f91-89aa09ed5c92")
 	)
 	(global_label "I2S7_BCLK"
 		(shape bidirectional)
@@ -14586,7 +14586,7 @@
 			)
 			(justify left)
 		)
-		(uuid "5df18522-b9dc-45b0-af11-f50e501272db")
+		(uuid "d27c2c74-acb2-4e78-92b3-ea0e7478842c")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 297.18 198.12 0)
 			(show_name no)
@@ -14609,7 +14609,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "b67c1d8e-e30f-41b7-beb2-0b76ad0b76ea")
+		(uuid "ef172490-de16-40a4-af87-3442dd3603b4")
 	)
 	(text "I2S 7, V1 style. Pin 10: R960 = reset, R961 = GND."
 		(exclude_from_sim no)
@@ -14622,7 +14622,7 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "8f129cc7-7bb6-4f90-9c78-514588111410")
+		(uuid "d55f8a2d-e7f9-40d8-acc7-b141c67f081c")
 	)
 	(symbol
 		(lib_id "OHDSP_V1_Symbols:CONN_02X05")
@@ -14634,7 +14634,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "410ef04c-c158-49dc-8227-8ba490a9a1a7")
+		(uuid "421b4275-0cf3-44d1-a556-f57845f5e382")
 		(property "Reference" "J908"
 			(at 335.28 187.96 0)
 			(show_name no)
@@ -14706,34 +14706,34 @@
 			)
 		)
 		(pin "1"
-			(uuid "195073bf-f59d-4db0-8443-cae3d07ec7e2")
+			(uuid "3cc0620a-4e65-431a-9694-c9e5fb1be610")
 		)
 		(pin "2"
-			(uuid "b1e5fdca-e593-4fbd-a416-976877346686")
+			(uuid "68169f5a-d03e-46d0-805d-e13fe36f3e9b")
 		)
 		(pin "3"
-			(uuid "c183a992-e6c8-4e13-a6b5-416f373435dd")
+			(uuid "9a7b5e79-e9d0-4a26-a622-141e477723a1")
 		)
 		(pin "4"
-			(uuid "9a54b620-012a-4e43-85ff-4cde788ebce4")
+			(uuid "23cb1f47-b687-4e71-8171-ee66668e2637")
 		)
 		(pin "5"
-			(uuid "9021c390-6d87-4d91-a4e8-de499a3f3a92")
+			(uuid "83ac7905-fe17-415c-bf76-a5e8eccbab53")
 		)
 		(pin "6"
-			(uuid "f339a192-08e6-44c7-8cca-a702d1eecf2a")
+			(uuid "24814ccf-5030-4de3-9e78-c357371da31d")
 		)
 		(pin "7"
-			(uuid "c699754f-1791-4b37-a699-74cf4c065892")
+			(uuid "ba03dbe0-e80b-4006-9534-7153d740471c")
 		)
 		(pin "8"
-			(uuid "e0cc33e6-327b-4b6f-aff5-cacfcb100111")
+			(uuid "645458db-0fc2-4c02-bb0b-a04252049a2e")
 		)
 		(pin "9"
-			(uuid "be50633d-9fd8-40ce-8eb6-7efa184a45e2")
+			(uuid "4e10fb6b-71d6-4238-b8b3-12a9f3a71a56")
 		)
 		(pin "10"
-			(uuid "3441add2-26b0-456f-9603-2f9cfc0ce721")
+			(uuid "962729b1-01c6-4392-9d58-74cfd8cb68f8")
 		)
 		(instances
 			(project "DSP-ECP5-RevA"
@@ -14753,7 +14753,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "981137a4-d384-4d0b-ba1b-fb92f5d17bf7")
+		(uuid "e0f547a8-5a16-44c9-be14-b1a72f4c1701")
 	)
 	(wire
 		(pts
@@ -14764,7 +14764,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "a82d00f4-74ce-4ac7-9777-9adca72bc543")
+		(uuid "e0423f11-4d3a-47a2-8026-fd71ef0ea175")
 	)
 	(wire
 		(pts
@@ -14775,7 +14775,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "8b4988e2-2d4e-4c81-8047-469cee3cf3fc")
+		(uuid "d446bd30-1ccc-4ca7-8bb5-0cec8955e39c")
 	)
 	(wire
 		(pts
@@ -14786,7 +14786,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "4781915d-b7b3-4fb6-a680-323cd2356818")
+		(uuid "87bc4b02-a5bf-44d9-b977-79615460ddbe")
 	)
 	(wire
 		(pts
@@ -14797,7 +14797,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "cdf2e721-0c11-43bb-8c9f-42b03e2b0ec3")
+		(uuid "77475bc2-1ad1-44d1-9dad-64483da91a8a")
 	)
 	(wire
 		(pts
@@ -14808,7 +14808,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "b9b9a4f4-10cc-4844-bf5c-80606b4bbd5f")
+		(uuid "6a55316f-8fce-41c3-9bda-01e429e5a10f")
 	)
 	(wire
 		(pts
@@ -14819,7 +14819,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "2de9f768-fd47-4c6b-812d-1a476e72ea72")
+		(uuid "4019056a-05f9-4a9c-8b4c-c17297acebea")
 	)
 	(wire
 		(pts
@@ -14830,7 +14830,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "e3e1152d-89f2-4dde-96f6-d96a8239080b")
+		(uuid "29fffea1-15f1-42cc-be33-0d886179a136")
 	)
 	(wire
 		(pts
@@ -14841,7 +14841,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "bf1c7742-8e7e-4e4a-bf57-d7c816c00124")
+		(uuid "cae39b6f-09c5-4fcd-ac72-a4a85951280d")
 	)
 	(symbol
 		(lib_id "OHDSP_PWR_V10:GND")
@@ -14853,7 +14853,7 @@
 		(on_board no)
 		(in_pos_files no)
 		(dnp no)
-		(uuid "241eec57-5fc7-4136-a998-536f2c444027")
+		(uuid "6e902f66-36cf-4255-9ed4-29098c59f58e")
 		(property "Reference" "#PWR029"
 			(at 335.28 200.66 0)
 			(show_name no)
@@ -14913,7 +14913,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "29fa12fb-6fcc-49ba-b0aa-63ab34aed0a9")
+			(uuid "d85ad5ef-9bf6-4a52-b612-056917887a13")
 		)
 		(instances
 			(project "DSP-ECP5-RevA"
@@ -14933,7 +14933,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "93672982-c27b-4206-aa90-c43563d49d46")
+		(uuid "1c5b566b-a25e-4d2f-9b62-de284ddc420c")
 	)
 	(wire
 		(pts
@@ -14944,7 +14944,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "8883d92f-6677-4b12-92ae-5ee310061820")
+		(uuid "0d642b2f-5053-4450-bd7f-37cb2adae828")
 	)
 	(wire
 		(pts
@@ -14955,7 +14955,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "a9c7e9cc-32ad-4f6e-994a-948084af59b9")
+		(uuid "628c18c1-3f1e-419e-9e01-c60acfef6ad0")
 	)
 	(wire
 		(pts
@@ -14966,7 +14966,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "9b7e338a-3dba-4ac1-8318-b00fe6c9b804")
+		(uuid "66435e2e-b1e0-40b8-9579-31e0e39ef0ac")
 	)
 	(wire
 		(pts
@@ -14977,7 +14977,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "d809db2d-2750-4901-937d-4cfb2056822f")
+		(uuid "3eaf0802-71d0-4d98-90fd-0cf8735db04d")
 	)
 	(wire
 		(pts
@@ -14988,7 +14988,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "3054c5ef-b3f5-4558-a81e-509745651705")
+		(uuid "28eb3529-5d3d-4f8b-9cbf-d12c7bbb8a01")
 	)
 	(wire
 		(pts
@@ -14999,7 +14999,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "d4334245-2f00-47b8-a1a8-c9108a5b8be3")
+		(uuid "48753722-1bd4-4efc-9be6-85fb64c2d00b")
 	)
 	(wire
 		(pts
@@ -15010,7 +15010,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "bf984b44-7c32-4369-a7c5-5f391b929989")
+		(uuid "e70f1b5b-3e04-4d6b-be1a-adf3b81a8896")
 	)
 	(symbol
 		(lib_id "OHDSP_V1_Symbols:R")
@@ -15022,7 +15022,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "7e685ca7-ef8d-4052-aed9-ada0dd579ea2")
+		(uuid "89330d4b-8031-4b70-a249-e8e958c0e2b1")
 		(property "Reference" "R963"
 			(at 361.95 180.564 90)
 			(show_name no)
@@ -15092,10 +15092,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "1f913f37-8dab-4b03-9a28-e9083ce1c470")
+			(uuid "3e4a06b5-bff5-4ab0-a610-d19f09f70078")
 		)
 		(pin "2"
-			(uuid "7954eae8-1748-4923-b454-63ff20c8d687")
+			(uuid "eda6ac23-9f3f-444f-ba54-1acf016a1976")
 		)
 		(instances
 			(project "DSP-ECP5-RevA"
@@ -15115,7 +15115,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "65ac27fc-56db-4454-b064-2a5f08ff33c0")
+		(uuid "60dab937-5206-4c14-9f38-18a303c8964f")
 	)
 	(wire
 		(pts
@@ -15126,7 +15126,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "506d617b-7234-47dd-acc0-259e42d302fe")
+		(uuid "1cacffaf-eaae-4fec-a637-e56aa2410129")
 	)
 	(symbol
 		(lib_id "OHDSP_V1_Symbols:R")
@@ -15138,7 +15138,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "2480bd2f-431a-4b63-9d8c-aecfe2a018d7")
+		(uuid "0716c845-fddd-42e0-ac12-3b372f36a484")
 		(property "Reference" "R962"
 			(at 379.73 180.564 90)
 			(show_name no)
@@ -15208,10 +15208,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "99f17b72-ef1a-4dce-a9b2-cd4d670038ad")
+			(uuid "954feb4b-220d-4305-9fa8-8d4c75dc7435")
 		)
 		(pin "2"
-			(uuid "7c5a45cc-ba10-4e08-a8b9-ac8fe06ffe2c")
+			(uuid "84677da4-5bf6-4bfe-abf9-2fca884bdfb8")
 		)
 		(instances
 			(project "DSP-ECP5-RevA"
@@ -15231,7 +15231,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "fc985fd5-f043-4331-b4c1-9e4dc3d71ccd")
+		(uuid "4c3f22ac-64a9-448a-b9de-f6decaa1cd49")
 	)
 	(global_label "MCLK_BUF8"
 		(shape bidirectional)
@@ -15243,7 +15243,7 @@
 			)
 			(justify left)
 		)
-		(uuid "5072e538-b0ad-4d23-89b8-8f1df9de87eb")
+		(uuid "2b38aa2e-1456-4d56-b5a3-b02118ec8e1e")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 391.16 182.88 0)
 			(show_name no)
@@ -15266,7 +15266,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "a9b8054d-f838-445a-8997-aaf334b442b4")
+		(uuid "d1c0655c-333a-4b0e-844c-ffb27308d3f8")
 	)
 	(wire
 		(pts
@@ -15277,7 +15277,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "6754529b-53a2-45b5-99bb-a85d7070ed20")
+		(uuid "db51ae65-d647-4ada-9476-14dac2257e08")
 	)
 	(wire
 		(pts
@@ -15288,7 +15288,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "fbb22e5f-a69c-42db-a652-6c474a9b18b8")
+		(uuid "94915861-3280-4c03-879c-6e74b20d9bc5")
 	)
 	(wire
 		(pts
@@ -15299,7 +15299,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "474bb05a-81a3-4d24-bdee-d0a6229c2aba")
+		(uuid "e9372fba-0531-4f95-9cb8-65cd1a76f458")
 	)
 	(symbol
 		(lib_id "OHDSP_V1_Symbols:R")
@@ -15311,7 +15311,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "d27109f2-4bed-4f03-a383-511578d6ef3b")
+		(uuid "2c8b1463-76c4-42a3-9e94-59549d5fb905")
 		(property "Reference" "R964"
 			(at 364.49 188.184 90)
 			(show_name no)
@@ -15381,10 +15381,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "56120e38-311a-46e6-a6aa-d6f8f0798707")
+			(uuid "08366754-b089-4085-9afc-e56d697382c0")
 		)
 		(pin "2"
-			(uuid "ec85cedb-9b5a-4369-8b6d-b6c4a8ce36a1")
+			(uuid "0857178a-5335-4daa-8044-c29f1b319bc9")
 		)
 		(instances
 			(project "DSP-ECP5-RevA"
@@ -15404,7 +15404,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "6c90901f-0900-4d46-8bcf-623fc01c649c")
+		(uuid "392d318f-61a4-49b2-a073-20dff16a710d")
 	)
 	(global_label "I2S8_LRCK"
 		(shape bidirectional)
@@ -15416,7 +15416,7 @@
 			)
 			(justify left)
 		)
-		(uuid "210e1f73-ee26-43d4-8de3-7d1415b00d2a")
+		(uuid "849b168e-92c0-42ec-8d35-86938c18e95f")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 375.92 190.5 0)
 			(show_name no)
@@ -15439,7 +15439,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "997e0b21-f4e6-45d9-a89d-fc46458714a9")
+		(uuid "90b2cef6-0515-4c7d-9bd4-97aad9fb8c3e")
 	)
 	(wire
 		(pts
@@ -15450,7 +15450,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "66778ae9-5de8-4b6b-9332-4c587aeadac4")
+		(uuid "e0814c8b-eda3-4541-8d31-0295d23564ce")
 	)
 	(wire
 		(pts
@@ -15461,7 +15461,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "58a695d3-2537-4cf3-aa0d-a2160ffd377c")
+		(uuid "e837721f-7574-427f-8219-0f08866bcb80")
 	)
 	(symbol
 		(lib_id "OHDSP_V1_Symbols:R")
@@ -15473,7 +15473,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp yes)
-		(uuid "6e83e03f-41c6-4c0e-b4e4-d3ce0f59fe0e")
+		(uuid "b3974eef-9da2-428f-9832-fde298d83024")
 		(property "Reference" "R968"
 			(at 358.486 218.44 0)
 			(show_name no)
@@ -15545,10 +15545,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "39ce89be-8d7c-4277-b119-a723921aa6ad")
+			(uuid "79d2658d-c031-487b-9cd0-172a35435b8b")
 		)
 		(pin "2"
-			(uuid "36bc42c2-1f2a-493f-a4f0-06f139f1637b")
+			(uuid "8761bc7c-9869-4779-a558-fc70cdab1edb")
 		)
 		(instances
 			(project "DSP-ECP5-RevA"
@@ -15569,7 +15569,7 @@
 		(on_board no)
 		(in_pos_files no)
 		(dnp no)
-		(uuid "4e9c7094-aafe-46be-acdd-3c02c84655e4")
+		(uuid "ce2261a6-5660-4a07-9641-d180b2254bca")
 		(property "Reference" "#PWR032"
 			(at 359.41 223.52 0)
 			(show_name no)
@@ -15629,7 +15629,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "90367efb-8dc2-4696-a820-fe2e6917954d")
+			(uuid "3229b7c7-f61c-4f10-9b76-7fe9b3257e68")
 		)
 		(instances
 			(project "DSP-ECP5-RevA"
@@ -15649,7 +15649,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "bbc9833a-79e3-48ec-ae47-5c5a8a649e0f")
+		(uuid "a3d3680e-a4cd-4fff-b22b-cff023969731")
 	)
 	(wire
 		(pts
@@ -15660,13 +15660,13 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "4b123ca7-6b3b-40c6-95ff-404647b819f3")
+		(uuid "7ac6bada-8516-4e2c-9155-d8bffedee6cd")
 	)
 	(junction
 		(at 356.87 213.36)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "61ef404a-2bb5-4c60-a525-47568569e3f2")
+		(uuid "cb7a4b30-4953-4595-9f3b-bb55aeff663f")
 	)
 	(symbol
 		(lib_id "OHDSP_V1_Symbols:R")
@@ -15678,7 +15678,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "2206f734-2edb-4692-9e28-dfcd055dde09")
+		(uuid "70ab3779-c594-4c82-9a72-289bd1d85093")
 		(property "Reference" "R967"
 			(at 374.65 211.044 90)
 			(show_name no)
@@ -15748,10 +15748,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "9d45988f-16c0-418d-9860-663938951df4")
+			(uuid "78300950-e392-44d7-a812-2e8c50ddb5dd")
 		)
 		(pin "2"
-			(uuid "8c9505f8-5cc8-473e-9e47-16a60ffe6a2c")
+			(uuid "634c069a-de22-45de-b729-3198f855b2a1")
 		)
 		(instances
 			(project "DSP-ECP5-RevA"
@@ -15771,7 +15771,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "bdf5f9a3-b9a7-44ee-8a44-a167b954d696")
+		(uuid "fbdaee59-4c7d-4f92-a723-1d86ed544464")
 	)
 	(label "RSTN_BUF8"
 		(at 383.54 213.36 0)
@@ -15781,7 +15781,7 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "083104f4-3bca-4962-8d43-20bdd4356780")
+		(uuid "692ba744-9576-422a-87c9-d7d88aea4fd8")
 	)
 	(wire
 		(pts
@@ -15792,7 +15792,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "7ffb074a-252f-48a3-8208-111eec30928b")
+		(uuid "b91b9a93-d225-4261-bd49-10a9b06ef5f8")
 	)
 	(wire
 		(pts
@@ -15803,7 +15803,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "8a87047b-0203-45af-8a39-57dc61852210")
+		(uuid "c9519ef3-1498-49e3-9bec-01d8e5d731e9")
 	)
 	(wire
 		(pts
@@ -15814,7 +15814,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "0bf8eb8d-6703-43ba-98f6-c1126a19d827")
+		(uuid "f4251406-77e3-4a8f-8cef-92017c0ad645")
 	)
 	(symbol
 		(lib_id "OHDSP_V1_Symbols:R")
@@ -15826,7 +15826,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "d6282fa8-d518-4c31-8157-efb3731a7a33")
+		(uuid "1208234f-b58f-4778-aa99-8d10a4db1162")
 		(property "Reference" "R966"
 			(at 364.49 203.424 90)
 			(show_name no)
@@ -15896,10 +15896,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "61c98ff6-ddae-449c-a321-6e54c7689a57")
+			(uuid "bec528ac-25e4-4e7b-872d-0679cbf16a9a")
 		)
 		(pin "2"
-			(uuid "2a935685-46e8-42de-821d-93a0fb10a366")
+			(uuid "490e96ee-95f4-4cfd-81ec-d73f95f2da24")
 		)
 		(instances
 			(project "DSP-ECP5-RevA"
@@ -15919,7 +15919,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "2aeb46a0-d2fd-473a-ac70-95bafc0cd750")
+		(uuid "0311b226-bc62-4e92-84cc-6191d9a50b25")
 	)
 	(global_label "I2S8_SD"
 		(shape bidirectional)
@@ -15931,7 +15931,7 @@
 			)
 			(justify left)
 		)
-		(uuid "110ea5f9-72bb-4d11-a283-90da83d1932b")
+		(uuid "d6847578-b354-492b-a15b-caef662ffc2d")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 375.92 205.74 0)
 			(show_name no)
@@ -15954,7 +15954,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "241a2286-57d6-4f79-b6d3-0f3614bef9b3")
+		(uuid "e2cdeda5-5b9f-40e2-914e-ba9bf9f5c846")
 	)
 	(wire
 		(pts
@@ -15965,7 +15965,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "8a531032-b4be-4ecb-8a72-9ea167c93369")
+		(uuid "eb7ece4a-5a42-492e-a7f2-aa9f38d99555")
 	)
 	(wire
 		(pts
@@ -15976,7 +15976,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "e5dbe73d-742f-4caf-b898-217fe87698d1")
+		(uuid "3036d7b9-2a7b-4ded-90a2-3dd4637d1e82")
 	)
 	(symbol
 		(lib_id "OHDSP_V1_Symbols:R")
@@ -15988,7 +15988,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "e3945f19-01dd-4398-8391-28155cff867b")
+		(uuid "ec602dc2-724f-4071-948f-61a706654bde")
 		(property "Reference" "R965"
 			(at 367.03 195.804 90)
 			(show_name no)
@@ -16058,10 +16058,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "5b96d623-1a8a-4cfe-8c19-eba799fc600f")
+			(uuid "5db84efd-46cd-43f6-b978-c3dec86b3442")
 		)
 		(pin "2"
-			(uuid "2ce4567d-24dd-4024-8cd0-69c7fae580ed")
+			(uuid "33b10108-85b4-4ad7-90fe-7b085e95454f")
 		)
 		(instances
 			(project "DSP-ECP5-RevA"
@@ -16081,7 +16081,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "e6ab16cd-db22-4c40-8ffd-52f47aa2a16e")
+		(uuid "10479ebf-c451-435f-8f32-0d969448cbc3")
 	)
 	(global_label "I2S8_BCLK"
 		(shape bidirectional)
@@ -16093,7 +16093,7 @@
 			)
 			(justify left)
 		)
-		(uuid "89ce3a9a-5f28-4cb7-9017-265d4b3fb196")
+		(uuid "8b59b6e1-7b7e-4f3a-be67-5192196cdb01")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 378.46 198.12 0)
 			(show_name no)
@@ -16116,7 +16116,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "4d539cd0-d09a-49aa-9a83-7bed54d91128")
+		(uuid "da55c39f-55ae-4386-acec-9e282074c5ce")
 	)
 	(text "I2S 8, V1 style. Pin 10: R967 = reset, R968 = GND."
 		(exclude_from_sim no)
@@ -16129,7 +16129,7 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "90b22e8b-d8e8-4e4e-9f8d-9330f768c8ec")
+		(uuid "c31f912b-878c-4ccf-b2f0-a807a6ca2858")
 	)
 	(symbol
 		(lib_id "OHDSP_IC_Interface:SN74LVC244A")
@@ -16141,7 +16141,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "7256a424-f1fc-4c91-9c27-09838a9f9485")
+		(uuid "6d58e73e-ce3a-4640-aba1-65591619f7b9")
 		(property "Reference" "U901"
 			(at 135.23 194.04 0)
 			(show_name no)
@@ -16201,64 +16201,64 @@
 			)
 		)
 		(pin "1"
-			(uuid "926da8e7-97a1-456d-9297-f8cb45f6c0ed")
+			(uuid "731e35b6-45c7-4992-8389-ab6e44043c5e")
 		)
 		(pin "2"
-			(uuid "ea53cd7e-274e-4c37-83ac-197338dc18d8")
+			(uuid "f8ad7a48-4bb7-4201-ba58-a19f479968bb")
 		)
 		(pin "3"
-			(uuid "4052f336-3308-49cd-95e5-87dde215da8b")
+			(uuid "03799f46-7670-4176-9602-1460b17b9fa7")
 		)
 		(pin "4"
-			(uuid "c975a8bd-23ce-4964-b942-a1807cd5e3ed")
+			(uuid "654be7a7-1066-4ad0-b0f7-a636f3963eb1")
 		)
 		(pin "5"
-			(uuid "441795ea-50c0-4f77-92f8-d170cb40fedc")
+			(uuid "f3754264-9099-492c-8ce7-dbd7b1aae892")
 		)
 		(pin "6"
-			(uuid "e06ed6c3-677d-4448-b025-478bdae13e38")
+			(uuid "05e2793b-2470-45f3-8321-604fa51690fa")
 		)
 		(pin "7"
-			(uuid "caf78f12-771f-442c-ad12-4caac7e406a3")
+			(uuid "3fa46807-0d6f-46fd-9961-7bce80f207a0")
 		)
 		(pin "8"
-			(uuid "af5e836d-eb37-4e4f-9058-3800b0a0047b")
+			(uuid "d20926b6-334a-4b54-9474-acc1e46e2652")
 		)
 		(pin "9"
-			(uuid "de3036de-cd95-4544-afd1-4ea2ffb94ede")
+			(uuid "86b90ca1-ddf6-41a9-b1fd-620457c8ce15")
 		)
 		(pin "10"
-			(uuid "9e7808bb-06c6-4df3-b589-7a558f9d71c5")
+			(uuid "70144e23-83e3-4833-af77-562917cbacf8")
 		)
 		(pin "11"
-			(uuid "2e8b11c4-6bca-45f7-8770-f34915e05c34")
+			(uuid "4946e3b2-9249-4054-8f02-29d55667601c")
 		)
 		(pin "12"
-			(uuid "a90268ac-ed48-485b-939b-dd04de78d60c")
+			(uuid "a3063692-fc30-4672-986d-86be2147ec19")
 		)
 		(pin "13"
-			(uuid "deca6024-9d4c-414e-a145-ae62b2797d82")
+			(uuid "df9b5179-f3cb-4fbb-8d14-aa9100975159")
 		)
 		(pin "14"
-			(uuid "9e55561c-f08a-4576-8e7b-f6c47b5fa24e")
+			(uuid "30860c04-c966-402f-a1a0-3d2600c61d29")
 		)
 		(pin "15"
-			(uuid "732d1281-82d7-4a6b-9fd6-62855988f146")
+			(uuid "600b8e30-6771-4199-b71e-f1e097d49479")
 		)
 		(pin "16"
-			(uuid "4154543b-99fd-444c-b08c-2e0a8a9f65a0")
+			(uuid "c8b26935-0694-40d8-a202-fa06ac9869e5")
 		)
 		(pin "17"
-			(uuid "2226ee2a-125e-4eec-8103-16afe5ca0299")
+			(uuid "336b0dcd-0ebd-4c59-81df-383431dd381c")
 		)
 		(pin "18"
-			(uuid "ba5b0857-c58b-4b20-9995-0d370b61168f")
+			(uuid "4063db62-bb56-4be4-9d4e-984e80be189a")
 		)
 		(pin "19"
-			(uuid "c6f82fbb-3e12-4754-8c94-034d0d40f936")
+			(uuid "b52990cc-5534-4a5d-bd30-c42aad15ed00")
 		)
 		(pin "20"
-			(uuid "e5790b54-ce64-488d-9987-23a1377c5cbf")
+			(uuid "e11b3395-2d33-4f49-9b10-9cd758a702e0")
 		)
 		(instances
 			(project "DSP-ECP5-RevA"
@@ -16278,7 +16278,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "c6417470-e830-4726-98c5-9f1a164e63f1")
+		(uuid "b86a4bc9-04f9-4e7b-95d5-f007694fa10d")
 	)
 	(symbol
 		(lib_id "OHDSP_PWR_V10:GND")
@@ -16290,7 +16290,7 @@
 		(on_board no)
 		(in_pos_files no)
 		(dnp no)
-		(uuid "39d16e80-deb8-4c70-84da-87864c905294")
+		(uuid "2f014845-c45d-4c54-826d-bf515538f955")
 		(property "Reference" "#PWR037"
 			(at 125.73 220.98 0)
 			(show_name no)
@@ -16351,7 +16351,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "3c840242-b2ec-4cce-8790-8c15d740c278")
+			(uuid "258a5ca7-c86f-4231-974a-4560001c53eb")
 		)
 		(instances
 			(project "DSP-ECP5-RevA"
@@ -16371,7 +16371,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "cdcbce2b-5e73-4679-8e64-457d5c7cc93a")
+		(uuid "048c9519-b8c0-466b-b135-337bb31c19d9")
 	)
 	(symbol
 		(lib_id "OHDSP_PWR_V10:GND")
@@ -16383,7 +16383,7 @@
 		(on_board no)
 		(in_pos_files no)
 		(dnp no)
-		(uuid "f543ac59-5271-4a81-847b-9f05ce2fbd2b")
+		(uuid "1564f0bf-ccd3-45cf-abb5-44b58fca85d2")
 		(property "Reference" "#PWR038"
 			(at 125.73 223.52 0)
 			(show_name no)
@@ -16444,7 +16444,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "a4ef77e5-33b2-4110-b202-ec705d7227f2")
+			(uuid "5031c3a7-7b51-4199-8537-a1791a839c85")
 		)
 		(instances
 			(project "DSP-ECP5-RevA"
@@ -16464,7 +16464,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "9600acad-9f2d-4029-bf57-bbf7d3b04bfa")
+		(uuid "bd069146-c4ff-453e-b283-f1c45886d881")
 	)
 	(symbol
 		(lib_id "OHDSP_PWR_V10:GND")
@@ -16476,7 +16476,7 @@
 		(on_board no)
 		(in_pos_files no)
 		(dnp no)
-		(uuid "bc6f9887-4bdd-4dc7-bb1d-ae329fab82cd")
+		(uuid "91441e42-6df0-4a39-81e3-989416c274b3")
 		(property "Reference" "#PWR039"
 			(at 140.97 233.68 0)
 			(show_name no)
@@ -16536,7 +16536,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "93bf7dc1-536a-4cb8-9b00-8e690fd49133")
+			(uuid "5797442e-d302-4368-b305-bf84e359835c")
 		)
 		(instances
 			(project "DSP-ECP5-RevA"
@@ -16556,7 +16556,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "59282bee-ffbf-4693-bb00-0556fb220b6b")
+		(uuid "a7d87b89-cdd7-4c7e-a049-955434ef41fd")
 	)
 	(symbol
 		(lib_id "OHDSP_PWR_V10:+3V3")
@@ -16568,7 +16568,7 @@
 		(on_board no)
 		(in_pos_files no)
 		(dnp no)
-		(uuid "f6743eb7-b6fa-4c1c-9346-e3ab661de426")
+		(uuid "9f418391-0122-46fc-a3d0-9d38883cbdfe")
 		(property "Reference" "#PWR040"
 			(at 140.97 187.96 0)
 			(show_name no)
@@ -16628,7 +16628,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "ed160e0a-7f08-477f-af0f-8da4cd89c89c")
+			(uuid "c74fa88a-297c-4ffe-a72a-fda3c4f1c2da")
 		)
 		(instances
 			(project "DSP-ECP5-RevA"
@@ -16648,7 +16648,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "c859cfc3-a55a-4410-96d0-4a0a89d91860")
+		(uuid "57f25aaa-c80d-4d81-8675-179648601b0e")
 	)
 	(label "RSTN_BUF1"
 		(at 153.67 200.66 0)
@@ -16658,7 +16658,7 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "e8980eb7-fc79-4ae9-aead-f2ec3e724c42")
+		(uuid "72d967d9-1996-4d17-820f-f0b81e4608b6")
 	)
 	(wire
 		(pts
@@ -16669,7 +16669,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "b555d5d1-5b3a-4819-adee-c0f9ee034c5f")
+		(uuid "e77d3ee6-3616-4b66-8b0e-5d5517f13037")
 	)
 	(label "RSTN_BUF2"
 		(at 153.67 203.2 0)
@@ -16679,7 +16679,7 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "1ebbfb3d-227d-4fc6-8fef-a17325e28ecd")
+		(uuid "38de785a-d9b9-48c9-9765-5ba9b29e9e1a")
 	)
 	(wire
 		(pts
@@ -16690,7 +16690,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "dff0ab61-ac58-4007-800f-1ae7f843f104")
+		(uuid "a88fd879-3f89-4829-b68e-f007119451e6")
 	)
 	(label "RSTN_BUF3"
 		(at 153.67 205.74 0)
@@ -16700,7 +16700,7 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "7d75a016-c263-4166-8a31-6abe636c82eb")
+		(uuid "64e9db15-5d73-464f-a0a3-12643edacc6c")
 	)
 	(wire
 		(pts
@@ -16711,7 +16711,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "7ee923f9-f34c-45ea-808f-75ac5d5175fc")
+		(uuid "ec62fcb0-36ea-4286-89ab-d48ea9e0fe77")
 	)
 	(label "RSTN_BUF4"
 		(at 153.67 208.28 0)
@@ -16721,7 +16721,7 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "d30db3d0-f889-42c0-9bfb-d079587ef786")
+		(uuid "ab443028-cf11-42e6-aab9-89c2a7eee65d")
 	)
 	(wire
 		(pts
@@ -16732,7 +16732,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "68997b9c-fe14-49e1-bf7c-201a1930b3c1")
+		(uuid "2a152737-075a-46b5-a40b-fb649dcb610b")
 	)
 	(label "RSTN_BUF5"
 		(at 153.67 210.82 0)
@@ -16742,7 +16742,7 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "4c1e6d48-4608-4bd7-bdfa-9fcd428d35d2")
+		(uuid "2853d947-2753-4666-9558-4c3d526b8875")
 	)
 	(wire
 		(pts
@@ -16753,7 +16753,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "6d27cc8a-59b8-4c51-ae15-72ee40f5ead7")
+		(uuid "7d2c2bcd-90d8-4ec6-a410-bd42ac012fdc")
 	)
 	(label "RSTN_BUF6"
 		(at 153.67 213.36 0)
@@ -16763,7 +16763,7 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "453fc2e4-1b36-4a81-aa15-a293eb7c8da9")
+		(uuid "eb66d89e-2997-4005-949f-75ef11b373fe")
 	)
 	(wire
 		(pts
@@ -16774,7 +16774,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "47856b16-c409-44d4-abcd-680a0a806680")
+		(uuid "fc0e0662-8f62-4971-a7fa-7596a1173c40")
 	)
 	(label "RSTN_BUF7"
 		(at 153.67 215.9 0)
@@ -16784,7 +16784,7 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "5c300454-fe18-43dd-a89e-909d0233d153")
+		(uuid "d6aa31e3-490a-48d9-b4cc-a9fe16aa27f3")
 	)
 	(wire
 		(pts
@@ -16795,7 +16795,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "89f2c8b8-79c8-48cc-9243-8a76aa31ca52")
+		(uuid "8f4bcb38-94fc-4378-975e-0c185ee8e75c")
 	)
 	(label "RSTN_BUF8"
 		(at 153.67 218.44 0)
@@ -16805,7 +16805,7 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "ecfe3b23-ec49-4720-b547-a6d7cf372b9e")
+		(uuid "6142be3c-d911-4b39-8cd9-62ba9fd7e072")
 	)
 	(wire
 		(pts
@@ -16816,7 +16816,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "8f5d1d60-5fa9-4e0f-a420-9998c6d358b8")
+		(uuid "a4228383-2591-4a5e-96f8-6a0223989b4c")
 	)
 	(wire
 		(pts
@@ -16827,7 +16827,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "4df5184d-611d-4b33-af5d-ca32c7cbacba")
+		(uuid "01b68e42-167f-48e5-97cc-a26600b9b5bb")
 	)
 	(wire
 		(pts
@@ -16838,7 +16838,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "320dc0f6-5b37-4924-800b-c6ad6818ed7a")
+		(uuid "9b0aff95-a5da-4dd8-b235-6d52e6dfa08b")
 	)
 	(wire
 		(pts
@@ -16849,7 +16849,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "1a22f493-8763-4b34-a8fe-c63b46c6dff4")
+		(uuid "23e7fe99-4ccf-4cc3-8db5-15e48f224a02")
 	)
 	(wire
 		(pts
@@ -16860,7 +16860,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "1f2ce09e-8193-4421-9c11-3c3eac022411")
+		(uuid "e8798081-40b7-44cc-a5d8-f25ae9ac002e")
 	)
 	(wire
 		(pts
@@ -16871,7 +16871,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "3a0fa6c6-9de3-4f42-b1a5-cb3df6c3a74a")
+		(uuid "f4ec3ca2-d308-4a04-8184-1eaa382d6f3c")
 	)
 	(wire
 		(pts
@@ -16882,7 +16882,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "0967f342-5e57-4d62-bdd0-36471f55afa4")
+		(uuid "09ff0dca-7b76-45cc-b434-7580aea9bb60")
 	)
 	(wire
 		(pts
@@ -16893,7 +16893,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "3c4b5208-c762-41db-9b11-7c54edacf9af")
+		(uuid "df1512d5-f811-47c2-83c1-58eeb62d7427")
 	)
 	(wire
 		(pts
@@ -16904,7 +16904,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "5576b75c-513c-4441-bde8-683427ec24eb")
+		(uuid "71bcfbd5-af1b-49ee-8c06-38c2f27216a7")
 	)
 	(wire
 		(pts
@@ -16915,7 +16915,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "7faaa6a5-6d08-4d50-97fc-e32ab821fea4")
+		(uuid "c54fca23-c394-4260-9810-c5d150c89ea2")
 	)
 	(wire
 		(pts
@@ -16926,7 +16926,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "91bbf5e4-b863-4a24-ae0b-59de58cf0cd6")
+		(uuid "03a0d435-9ba1-492e-8377-bd0f71042edb")
 	)
 	(wire
 		(pts
@@ -16937,7 +16937,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "f65361c3-cf82-4597-a787-d60110190288")
+		(uuid "2df136a8-7c75-4370-b90a-e7f137182055")
 	)
 	(wire
 		(pts
@@ -16948,7 +16948,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "6aa9449a-1515-492f-b939-4e244dc87ea4")
+		(uuid "831118e9-0b25-43cb-a596-25c4fc20f5d5")
 	)
 	(wire
 		(pts
@@ -16959,7 +16959,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "b5ea1627-cd90-4e47-9891-b4b48f8a3bd6")
+		(uuid "2f319226-9ed2-4792-a451-8cb3a8d83acf")
 	)
 	(wire
 		(pts
@@ -16970,7 +16970,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "25b3c86a-c004-45ba-99c1-69e2d32fa2db")
+		(uuid "cf97b383-773c-44de-91c3-ef559eb3ec41")
 	)
 	(global_label "I2S_RSTN"
 		(shape bidirectional)
@@ -16982,7 +16982,7 @@
 			)
 			(justify right)
 		)
-		(uuid "6df5f750-ee7e-4ecd-b2d9-cda96be292a6")
+		(uuid "fa99785e-6e86-4d01-9608-b7079cd9bf2d")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 120.65 200.66 0)
 			(show_name no)
@@ -17006,7 +17006,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "d48c2cbc-4949-408c-b024-51fc8ffbf437")
+		(uuid "034f2db4-d747-4d03-9f95-bf901af576b0")
 		(property "Reference" "R938"
 			(at 100.676 205.74 0)
 			(show_name no)
@@ -17078,10 +17078,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "77523dfa-fcfe-4163-adc1-785014e5e9a0")
+			(uuid "0c474012-cfdc-4b3f-b52a-0bb92463856b")
 		)
 		(pin "2"
-			(uuid "24301806-0251-46e5-b745-4c084b99192b")
+			(uuid "66eb18e5-9fa6-4c87-8ecf-060419d1ecae")
 		)
 		(instances
 			(project "DSP-ECP5-RevA"
@@ -17102,7 +17102,7 @@
 		(on_board no)
 		(in_pos_files no)
 		(dnp no)
-		(uuid "28632e35-c7b4-4c0b-93ff-a801d2809bdf")
+		(uuid "996721c4-1a26-4eba-b88d-2b5995d37a3a")
 		(property "Reference" "#PWR042"
 			(at 101.6 210.82 0)
 			(show_name no)
@@ -17162,7 +17162,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "0b2e4d31-1245-4038-8f28-0744d6f2a72d")
+			(uuid "ad5b376b-7ea6-442e-a3df-7b9fbe992345")
 		)
 		(instances
 			(project "DSP-ECP5-RevA"
@@ -17182,7 +17182,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "f8ed7521-96aa-408f-b4ed-4d60c5132a83")
+		(uuid "b6bd8452-f14c-4fb6-8849-b2f64e5cf06a")
 	)
 	(wire
 		(pts
@@ -17193,7 +17193,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "d9bf75f7-c5c8-4abb-9889-3a09f89def86")
+		(uuid "7f7cc56f-8ed5-4e42-ab07-2b86f107cb63")
 	)
 	(symbol
 		(lib_id "OHDSP_V1_Symbols:C")
@@ -17205,7 +17205,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "1913e53a-0af7-4499-97f7-a139d8d96b98")
+		(uuid "b91371d4-c626-40ac-a5c5-c28e5510f9d0")
 		(property "Reference" "C901"
 			(at 106.772 256.54 0)
 			(show_name no)
@@ -17277,10 +17277,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "e966dbee-c11d-4275-aad5-1d4605692033")
+			(uuid "b78a515f-1c9c-4fdb-b8ea-3d5de96549e1")
 		)
 		(pin "2"
-			(uuid "e88de391-012d-4a28-83d5-a2d9a188e772")
+			(uuid "f33814c7-3ced-4db0-8d0e-874c2e42b80a")
 		)
 		(instances
 			(project "DSP-ECP5-RevA"
@@ -17300,7 +17300,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "b5e9b91c-d6bc-4a16-84a7-d379d6cee660")
+		(uuid "3c596c27-9eb9-4b23-a9c0-de40d771b3ca")
 	)
 	(wire
 		(pts
@@ -17311,7 +17311,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "c03b6dbd-e754-4850-a88f-9e305d73d972")
+		(uuid "6daa842d-1612-4078-a6ea-a94e6bd49dc1")
 	)
 	(symbol
 		(lib_id "OHDSP_PWR_V10:+3V3")
@@ -17323,7 +17323,7 @@
 		(on_board no)
 		(in_pos_files no)
 		(dnp no)
-		(uuid "56bea4fd-98d5-420c-b663-cdbf75db1adc")
+		(uuid "0498c3fa-e09c-4443-bf4d-9eb1fa42c319")
 		(property "Reference" "#PWR049"
 			(at 101.6 250.19 0)
 			(show_name no)
@@ -17383,7 +17383,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "a14882b2-2800-47b6-ae58-fdee532cafdf")
+			(uuid "981c21b9-0c6f-41d9-94f4-98a190412406")
 		)
 		(instances
 			(project "DSP-ECP5-RevA"
@@ -17404,7 +17404,7 @@
 		(on_board no)
 		(in_pos_files no)
 		(dnp no)
-		(uuid "483fa591-bf43-413c-bf9b-7709bb488f1c")
+		(uuid "3b40f146-9490-4b09-ab98-6a7354f37c21")
 		(property "Reference" "#PWR050"
 			(at 101.6 260.35 0)
 			(show_name no)
@@ -17464,7 +17464,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "56cb234c-10c1-4331-8df1-e4058a6bb4b0")
+			(uuid "3c0f0892-18f2-474c-97a3-b79ee9df5b99")
 		)
 		(instances
 			(project "DSP-ECP5-RevA"
@@ -17486,7 +17486,7 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "76295bb8-1bbd-4cd3-8cea-6a29397b75aa")
+		(uuid "22ca13fc-99ff-4a13-b810-dfbf08b53358")
 	)
 	(text "I2S HEADERS AND RESET BUFFER"
 		(exclude_from_sim no)
@@ -17499,7 +17499,7 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "ab0a4cce-4c7c-4d3a-950d-fca85e90a627")
+		(uuid "87ddd4eb-26a2-4178-b83e-4c654f331208")
 	)
 	(embedded_fonts no)
 )

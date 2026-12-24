@@ -4,7 +4,7 @@ Last updated: 2026-12-23. Read [the Tile DSP handoff](../DEV-DSP-ECP5/HANDOFF.md
 
 ## Phase
 
-Generator phase: sheets are made by `gen/sheets/*.py`. There is no PCB yet.
+Generator phase: sheets are made by `gen/sheets/*.py`. A first PCB layout exists: read [PCB-Layout.md](PCB-Layout.md).
 
 ## Sheets
 
@@ -46,10 +46,10 @@ These checks prove the schematic matches the design guide. They do not prove the
 5. SDRAM data sheet against the symbol. The symbol is the Micron part with the standard pinout.
 6. NB3L553 data sheet not read; the circuit follows V1 and the Streamer.
 7. Distributor stock and prices for every part.
-8. A trial layout, to prove four layers are enough.
+8. PCB: the open items in PCB-Layout.md.
 
 ## Next steps
 
 1. Owner reviews the schematic in KiCad.
 2. Open items 1 to 4.
-3. Trial layout: FPGA, SDRAM and the 1.1 V supply first.
+3. Owner reviews the PCB placement, then the hand work listed in PCB-Layout.md.
