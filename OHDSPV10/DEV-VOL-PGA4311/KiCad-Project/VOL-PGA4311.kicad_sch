@@ -1,0 +1,355 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "ce2a4344-2b01-421e-91e0-5ddef6c02a11")
+	(paper "A3")
+	(title_block
+		(title "OHDSP V10 Differential Volume Control")
+		(date "2026-12-24")
+		(rev "A")
+		(company "OHDSP")
+	)
+	(lib_symbols)
+	(sheet
+		(at 30.48 45.72)
+		(size 41.91 40.64)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "fe424035-e736-4e4d-b543-6a668f6fd242")
+		(property "Sheetname" "Power"
+			(at 30.48 45.01 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Power.kicad_sch"
+			(at 30.48 86.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "VOL-PGA4311"
+				(path "/ce2a4344-2b01-421e-91e0-5ddef6c02a11"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 119.38000000000001 45.72)
+		(size 41.91 40.64)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "393aeb29-65b5-4410-9292-226cecb5a290")
+		(property "Sheetname" "Audio_12"
+			(at 119.38000000000001 45.01 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Audio_12.kicad_sch"
+			(at 119.38000000000001 86.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "VOL-PGA4311"
+				(path "/ce2a4344-2b01-421e-91e0-5ddef6c02a11"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 208.28 45.72)
+		(size 41.91 40.64)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "e4ce3f91-4b8b-415e-a042-b91801ee6dc8")
+		(property "Sheetname" "Audio_34"
+			(at 208.28 45.01 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Audio_34.kicad_sch"
+			(at 208.28 86.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "VOL-PGA4311"
+				(path "/ce2a4344-2b01-421e-91e0-5ddef6c02a11"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 297.18000000000006 45.72)
+		(size 41.91 40.64)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "2c050c3d-e031-408b-9ea5-c6213a631831")
+		(property "Sheetname" "Audio_IO"
+			(at 297.18000000000006 45.01 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Audio_IO.kicad_sch"
+			(at 297.18000000000006 86.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "VOL-PGA4311"
+				(path "/ce2a4344-2b01-421e-91e0-5ddef6c02a11"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 30.48 104.14)
+		(size 41.91 40.64)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "c99840f5-2913-4882-a5c0-874c11f1ac4b")
+		(property "Sheetname" "Controller"
+			(at 30.48 103.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Controller.kicad_sch"
+			(at 30.48 145.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "VOL-PGA4311"
+				(path "/ce2a4344-2b01-421e-91e0-5ddef6c02a11"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 119.38000000000001 104.14)
+		(size 41.91 40.64)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "e84e3805-5fa4-40d6-8ceb-33250cf6f6b4")
+		(property "Sheetname" "Monitor"
+			(at 119.38000000000001 103.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Monitor.kicad_sch"
+			(at 119.38000000000001 145.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "VOL-PGA4311"
+				(path "/ce2a4344-2b01-421e-91e0-5ddef6c02a11"
+					(page "7")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 208.28 104.14)
+		(size 41.91 40.64)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "5a659233-4105-4172-930a-3554d7ab4da2")
+		(property "Sheetname" "Interface"
+			(at 208.28 103.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Interface.kicad_sch"
+			(at 208.28 145.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "VOL-PGA4311"
+				(path "/ce2a4344-2b01-421e-91e0-5ddef6c02a11"
+					(page "8")
+				)
+			)
+		)
+	)
+	(text "OHDSP V10 Differential Volume Control"
+		(exclude_from_sim no)
+		(at 15 18 0)
+		(effects
+			(font
+				(size 3 3)
+				(thickness 0.3)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "349bc4da-dc44-49f3-a20a-20f8efb98299")
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
