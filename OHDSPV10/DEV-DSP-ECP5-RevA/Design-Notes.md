@@ -9,3 +9,6 @@ The design guide, with sources, is [../DEV-DSP-ECP5/Schematic-Design.md](../DEV-
 | 2026-12-23 | FPGA decoupling in 0402 | easier to rework than 0201; fits under a 0.8 mm pitch BGA to be confirmed in the trial layout |
 | 2026-12-23 | FB301 sits between link R392 and +2V5 | so `+2V5` means the filtered supply at the FPGA |
 | 2026-12-23 | No ESD parts on the I2S headers | board-to-board cables inside a case; add them if cables leave it |
+| 2026-12-23 | Four V1-style 2×5 I2S headers added, with a third clock buffer | Owner's request; V1 boards and cables plug straight in |
+| 2026-12-23 | I2S resets from one FPGA pin through an SN74LVC244A, one output and 1 kΩ per header | On the shared line used before, one shorted or unpowered board held every converter in reset |
+| 2026-12-23 | Pin 10 of the 2×5 headers selectable by resistor: reset (fitted) or GND | The V1 DSP-ADAU1452 has GND there. CoreOne-xCORE200 2.1 has a data line there, so never use the GND setting with it |

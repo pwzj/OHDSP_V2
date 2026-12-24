@@ -338,7 +338,7 @@ The table shows the full feature set, planned for revision B. **Revision A leave
 |---|---|
 | Size | 100 × 100 mm, V1/V2 style |
 | FPGA | LFE5U-85F in caBGA-381 (17 × 17 mm, 0.8 mm pitch, 205 I/O); 45F option (203 I/O). Use only pins common to both |
-| Audio headers | 4 × V2 I2S 2×8, with 0 Ω clock links and 33 Ω source resistors |
+| Audio headers | 4 × V2 I2S 2×8 and 4 × V1-style I2S 2×5, with 0 Ω clock links, 33 Ω source resistors and separately buffered resets |
 | Control headers | 1 × SPI 2×6 (host in), 1 × I2C 2×4, V2 pinouts |
 | S/PDIF | Optical and coaxial, in and out |
 | Memory | 32 MB 3.3 V x16 SDRAM; 16 MB SPI flash |
@@ -358,7 +358,7 @@ The table shows the full feature set, planned for revision B. **Revision A leave
 - Estimate core current properly from the G1 build before choosing the regulator.
 - Revision A aims for four layers. A trial layout of the FPGA, SDRAM and 1.1 V supply must confirm it; six layers is the fallback.
 
-FPGA I/O on revision A: 95 of 203 used. The pin plan is [FPGA-Pins-RevA.csv](FPGA-Pins-RevA.csv), checked with the tools on both FPGAs.
+FPGA I/O on revision A: 108 of 203 used. The pin plan is [FPGA-Pins-RevA.csv](FPGA-Pins-RevA.csv), checked with the tools on both FPGAs.
 
 ## 15. Sources
 

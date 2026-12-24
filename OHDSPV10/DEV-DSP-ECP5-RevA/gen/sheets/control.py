@@ -5,7 +5,7 @@ from parts import *
 
 EXP = [f'EXP{i}' for i in range(8)]
 sh = new_sheet('Control', power_nets=RAILS, global_nets=set(EXP) | {f'LED{i}' for i in range(4)} | {
-    'HOST_SCK', 'HOST_MOSI', 'HOST_MISO', 'HOST_CSN', 'I2C_SDA', 'I2C_SCL', 'CONV_RSTN', 'AUD_MUTE', 'LED_STATUS', 'LED_USER'})
+    'HOST_SCK', 'HOST_MOSI', 'HOST_MISO', 'HOST_CSN', 'I2C_SDA', 'I2C_SCL', 'I2C_RSTN', 'AUD_MUTE', 'LED_STATUS', 'LED_USER'})
 k = Kit(sh)
 odd = lambda n: {p: 'GND' for p in range(1, n, 2)}
 sh.text('CONTROL HEADERS AND LEDS', 20, 15, 3)
@@ -18,11 +18,12 @@ k.tp('TP1001', 'HOST_RST', 60, 0)
 k.tp('TP1002', 'HOST_MUTE', 90, 0)
 
 sh.text('I2C for converters. AUD_MUTE high = muted; the pull-up keeps it muted while the FPGA loads.', 150, -10, 1.5)
-sh.part(V1 + 'CONN_02X04', 'J1002', 150, 0, {**odd(8), 2: 'I2C_SDA', 4: 'I2C_SCL', 6: 'CONV_RSTN', 8: 'AUD_MUTE'}, value='I2C',
+sh.part(V1 + 'CONN_02X04', 'J1002', 150, 0, {**odd(8), 2: 'I2C_SDA', 4: 'I2C_SCL', 6: 'I2C_RSTN', 8: 'AUD_MUTE'}, value='I2C',
         bus=True, fields={'Footprint': VFP + 'CONN_DIL_2X4_BOX_1MM', 'MPN': '2x4 2.54 mm boxed header'})
 k.res('R1002', 'I2C_SDA', '+3V3', '2K2', 150)
 k.res('R1003', 'I2C_SCL', '+3V3', '2K2', 150)
 k.res('R1004', 'AUD_MUTE', '+3V3', '2K2', 150)
+k.res('R1013', 'I2C_RSTN', '+3V3', '10K', 150)          # driven open-drain by the STM32; separate from the I2S resets
 
 sh.text('Expansion: eight FPGA pins, 3.3 V only.', 0, 110, 1.5)
 c = {p: f'X_{n}' for p, n in zip([1, 2, 3, 4, 7, 8, 9, 10], EXP)}

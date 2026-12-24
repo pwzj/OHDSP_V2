@@ -5,7 +5,7 @@ from parts import *
 
 GLOB = {'FPGA_DONE', 'FPGA_PROGRAMN', 'FPGA_INITN', 'JTAG_TMS', 'JTAG_TDI', 'JTAG_TDO', 'JTAG_TCK', 'MCU_SCK', 'MCU_MISO',
         'MCU_MOSI', 'MCU_CSN', 'MCU_IRQ', 'MCU_MUTE_REQ', 'MCLK_SEL', 'FPGA_RX', 'FPGA_TX', 'LED_STATUS', 'LED_USER',
-        'CONV_RSTN', 'I2C_SCL', 'I2C_SDA'}
+        'I2C_RSTN', 'I2C_SCL', 'I2C_SDA'}
 sh = new_sheet('Controller', power_nets=RAILS, global_nets=GLOB)
 k = Kit(sh)
 sh.text('CONTROLLER, USB AND DEBUG', 20, 15, 3)
@@ -18,7 +18,7 @@ c.update({1: 'FPGA_DONE', 2: 'FPGA_PROGRAMN', 3: 'FPGA_INITN', 4: '+3V3', 5: 'MC
           8: 'JTAG_TMS', 9: 'JTAG_TDI', 10: 'MCU_NRST', 15: 'USB_VBUS_SENSE', 16: 'MCU_SCK', 17: 'MCU_MISO', 18: 'MCU_MOSI',
           21: 'MCLK_SEL', 23: 'JTAG_TDO', 28: 'LED_STATUS', 29: 'MCU_TX', 30: 'MCU_IRQ', 31: 'MCU_MUTE_REQ', 32: 'FPGA_TX',
           33: 'USB_DM', 34: 'USB_DP', 35: 'SWDIO', 36: 'SWCLK', 37: 'MCU_CSN', 39: 'JTAG_TCK', 40: 'LED_USER',
-          41: 'CONV_RSTN', 45: 'I2C_SCL', 46: 'I2C_SDA', 47: 'DBG_TX', 48: 'DBG_RX'})
+          41: 'I2C_RSTN', 45: 'I2C_SCL', 46: 'I2C_SDA', 47: 'DBG_TX', 48: 'DBG_RX'})
 assert sorted(c) == list(range(1, 49))
 sh.part('OHDSP_IC_MCUs:STM32G0B1CETx', 'U701', 0, 0, c, value='STM32G0B1CET6')
 k.cap('C701', '+3V3', '4u7', near='U701')

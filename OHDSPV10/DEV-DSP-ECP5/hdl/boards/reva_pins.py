@@ -38,6 +38,13 @@ near([("host_sck", "in", "SPI from the Streamer"), ("host_mosi", "in", ""), ("ho
      [0], "A4", "Control", pull="UP")
 near([("aud_mute", "out", "high = muted; 2.2k pull-up keeps it muted while the FPGA loads")], [0], "A4", "Control", drive=8)
 near([(f"exp[{i}]", "io", "expansion header") for i in range(8)], [1], "A17", "Control", pull="DOWN")
+# V1-style headers: one data line each. Added last, so that no earlier pin moved. The clock pins of these banks are taken, so
+# the bit clocks use GR_PCLK pins: this board supplies the clocks, and a slave port would need its own logic
+for n, bank, ball in ((5, 0, "B10"), (6, 0, "A9"), (7, 1, "D12"), (8, 1, "E12")):
+    put(f"i2s{n}_bclk", ball, "io", "I2S_Headers", "this board supplies the clock", "DOWN")
+for n, bank, ball in ((5, 0, "B10"), (6, 0, "A9"), (7, 1, "D12"), (8, 1, "E12")):
+    near([(f"i2s{n}_lrck", "io", ""), (f"i2s{n}_sd", "io", "input or output")], [bank], ball, "I2S_Headers", pull="DOWN")
+put("i2s_rstn", "B6", "out", "I2S_Headers", "reset for all I2S headers, through a buffer; its 10k pull-down holds reset while the FPGA loads", "DOWN", 4)
 
 # On-board signals
 put("mclk", "G2", "in", "Clocks", "22.5792 or 24.576 MHz. Same pin as the ULX3S clock")

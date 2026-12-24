@@ -25,9 +25,35 @@ The V2 pinout, the same as the Streamer. **Odd pins are GND.**
 | 10 | SD1 | C10 | C8 | A13 | D14 |
 | 12 | SD2 | B8 | E10 | C13 | C14 |
 | 14 | SD3 | C9 | D8 | A14 | E14 |
-| 16 | /RST | `CONV_RSTN` | `CONV_RSTN` | `CONV_RSTN` | `CONV_RSTN` |
+| 16 | /RST | buffer | buffer | buffer | buffer |
 
-A V1 2×5 cable does not fit this pinout: V1 has GND on pin 10, V2 has SD1.
+Each header's /RST has its own buffer output and 1 kΩ, all driven together by the FPGA (ball B6).
+
+A V1 2×5 cable does not fit this pinout: V1 has GND on pin 10, V2 has SD1. Use J905–J908 for V1 boards.
+
+### J905–J908 – I2S 5 to 8, 2×5 boxed, V1 pinout
+
+Odd pins are GND. One data line each, in or out. This board supplies the clocks.
+
+| Pin | Signal | J905 ball | J906 ball | J907 ball | J908 ball |
+|---|---|---|---|---|---|
+| 2 | MCLK | clock buffer | clock buffer | clock buffer | clock buffer |
+| 4 | LRCLK | E9 | E7 | D15 | E15 |
+| 6 | BCLK | B10 | A9 | D12 | E12 |
+| 8 | SD | E8 | E6 | C15 | D16 |
+| 10 | /RST or GND | R946 / R947 | R953 / R954 | R960 / R961 | R967 / R968 |
+
+Pin 10 is reset as built: the first resistor (1 kΩ) is fitted. For GND, as on the V1 DSP-ADAU1452, remove it and fit the second (0 Ω).
+
+Pin 10 differs between V1 boards (read from their PCB files on 2026-12-23):
+
+| V1 board | Pin 10 | Our reset setting | Our GND setting |
+|---|---|---|---|
+| DSP-ADAU1452, DAC-ADAU1966, ADC-PCM4202, first CoreOne | GND | safe | safe |
+| DAC-AK4458 | 1 kΩ to GND | safe | safe |
+| **CoreOne-xCORE200 2.1** | **data line D3 or D4**, through 0 Ω | safe, limited by our 1 kΩ | **do not use: it can short the CoreOne's data output** |
+
+To use the CoreOne's D3 or D4, remove both resistors on our side.
 
 ## Control
 

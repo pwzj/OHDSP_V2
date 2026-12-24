@@ -116,7 +116,7 @@ Sheet `I2S_Headers`, footprint `OHDSP-V1-Footprints:CONN_DIL_2X8_BOX_1MM`
 | 13 | GND |
 | 14 | R908 33R -> I2S1_SD3 |
 | 15 | GND |
-| 16 | CONV_RSTN (R934 10K -> +3V3) |
+| 16 | R934 1K -> RSTN_BUF1 |
 
 ## J902 - I2S 2
 
@@ -139,7 +139,7 @@ Sheet `I2S_Headers`, footprint `OHDSP-V1-Footprints:CONN_DIL_2X8_BOX_1MM`
 | 13 | GND |
 | 14 | R916 33R -> I2S2_SD3 |
 | 15 | GND |
-| 16 | CONV_RSTN (R934 10K -> +3V3) |
+| 16 | R935 1K -> RSTN_BUF2 |
 
 ## J903 - I2S 3
 
@@ -162,7 +162,7 @@ Sheet `I2S_Headers`, footprint `OHDSP-V1-Footprints:CONN_DIL_2X8_BOX_1MM`
 | 13 | GND |
 | 14 | R924 33R -> I2S3_SD3 |
 | 15 | GND |
-| 16 | CONV_RSTN (R934 10K -> +3V3) |
+| 16 | R936 1K -> RSTN_BUF3 |
 
 ## J904 - I2S 4
 
@@ -185,7 +185,75 @@ Sheet `I2S_Headers`, footprint `OHDSP-V1-Footprints:CONN_DIL_2X8_BOX_1MM`
 | 13 | GND |
 | 14 | R932 33R -> I2S4_SD3 |
 | 15 | GND |
-| 16 | CONV_RSTN (R934 10K -> +3V3) |
+| 16 | R937 1K -> RSTN_BUF4 |
+
+## J905 - I2S 5
+
+Sheet `I2S_Headers`, footprint `OHDSP-V1-Footprints:CONN_DIL_2X5_BOX_1MM`
+
+| Pin | Net |
+|---|---|
+| 1 | GND |
+| 2 | R942 33R -> R941 0R -> MCLK_BUF5 |
+| 3 | GND |
+| 4 | R943 33R -> I2S5_LRCK |
+| 5 | GND |
+| 6 | R944 33R -> I2S5_BCLK |
+| 7 | GND |
+| 8 | R945 33R -> I2S5_SD |
+| 9 | GND |
+| 10 | R946 1K -> RSTN_BUF5 |
+
+## J906 - I2S 6
+
+Sheet `I2S_Headers`, footprint `OHDSP-V1-Footprints:CONN_DIL_2X5_BOX_1MM`
+
+| Pin | Net |
+|---|---|
+| 1 | GND |
+| 2 | R949 33R -> R948 0R -> MCLK_BUF6 |
+| 3 | GND |
+| 4 | R950 33R -> I2S6_LRCK |
+| 5 | GND |
+| 6 | R951 33R -> I2S6_BCLK |
+| 7 | GND |
+| 8 | R952 33R -> I2S6_SD |
+| 9 | GND |
+| 10 | R953 1K -> RSTN_BUF6 |
+
+## J907 - I2S 7
+
+Sheet `I2S_Headers`, footprint `OHDSP-V1-Footprints:CONN_DIL_2X5_BOX_1MM`
+
+| Pin | Net |
+|---|---|
+| 1 | GND |
+| 2 | R956 33R -> R955 0R -> MCLK_BUF7 |
+| 3 | GND |
+| 4 | R957 33R -> I2S7_LRCK |
+| 5 | GND |
+| 6 | R958 33R -> I2S7_BCLK |
+| 7 | GND |
+| 8 | R959 33R -> I2S7_SD |
+| 9 | GND |
+| 10 | R960 1K -> RSTN_BUF7 |
+
+## J908 - I2S 8
+
+Sheet `I2S_Headers`, footprint `OHDSP-V1-Footprints:CONN_DIL_2X5_BOX_1MM`
+
+| Pin | Net |
+|---|---|
+| 1 | GND |
+| 2 | R963 33R -> R962 0R -> MCLK_BUF8 |
+| 3 | GND |
+| 4 | R964 33R -> I2S8_LRCK |
+| 5 | GND |
+| 6 | R965 33R -> I2S8_BCLK |
+| 7 | GND |
+| 8 | R966 33R -> I2S8_SD |
+| 9 | GND |
+| 10 | R967 1K -> RSTN_BUF8 |
 
 ## J1001 - SPI HOST
 
@@ -217,7 +285,7 @@ Sheet `Control`, footprint `OHDSP-V1-Footprints:CONN_DIL_2X4_BOX_1MM`
 | 3 | GND |
 | 4 | I2C_SCL (R1003 2K2 -> +3V3) |
 | 5 | GND |
-| 6 | CONV_RSTN (R934 10K -> +3V3) |
+| 6 | I2C_RSTN (R1013 10K -> +3V3) |
 | 7 | GND |
 | 8 | AUD_MUTE (R1004 2K2 -> +3V3) |
 

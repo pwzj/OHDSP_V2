@@ -16,15 +16,15 @@ Generator phase: sheets are made by `gen/sheets/*.py`. There is no PCB yet.
 | 5 | FPGA_IO | U401 | FPGA banks 0–3, 6, 7 |
 | 6 | SDRAM | 6xx | 32 MB SDRAM |
 | 7 | Controller | 7xx | STM32G0B1, USB-C, SWD, debug and FPGA serial headers |
-| 8 | Clocks | 8xx | two oscillators, two clock buffers |
-| 9 | I2S_Headers | 9xx | four 2×8 headers |
+| 8 | Clocks | 8xx | two oscillators, three clock buffers |
+| 9 | I2S_Headers | 9xx | four 2×8 and four V1-style 2×5 headers, reset buffer |
 | 10 | Control | 10xx | SPI host, I2C, expansion, LEDs, mounting holes |
 
 ## Last check (2026-12-23)
 
 - KiCad ERC: 0 errors, 0 warnings.
 - `verify.py`: no split or merged nets on any sheet.
-- `check_design.py`: all 381 FPGA balls, all 48 STM32 pins, 276 parts' footprints and pads, and the three feedback dividers pass.
+- `check_design.py`: all 381 FPGA balls, all 48 STM32 pins, 317 parts' footprints and pads, and the three feedback dividers pass.
 
 These checks prove the schematic matches the design guide. They do not prove the design guide is right: nothing has been built.
 
@@ -35,6 +35,7 @@ These checks prove the schematic matches the design guide. They do not prove the
 - `gen/neat.py` differs from the template: capacitors can be tied to one IC (`near=`), text placement is fixed, and every net that matters gets a name. The template and other boards were left alone.
 - `gen/check_design.py` found three V1 symbols without a footprint, which ERC does not report. Run it after every change.
 - Parts were added to `kicad-libs-v10` by `tools/kicad-gen/addstock_tiledsp.py`.
+- **The FPGA code does not yet drive I2S 5–8 or `i2s_rstn`.** Until it does, every I2S converter stays in reset, held by R938. The STM32 also needs a command to request a converter reset.
 
 ## Open items
 

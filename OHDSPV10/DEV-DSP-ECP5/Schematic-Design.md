@@ -59,7 +59,8 @@ Follow the V10 template: page N uses references N00–N99.
 | 2.5 V LDO | TLV75725PDBV | `Regulator_Linear` / SOT-23-5 | |
 | Clean 3.3 V LDO | LP5907MFX-3.3 | `Regulator_Linear` / SOT-23-5 | 5.5 V maximum input [D] |
 | Supervisor | TPS3839K33DBZR | `Power_Supervisor:TPS3839DBZ` / SOT-23 | 2.93 V falling, 200 ms, push-pull [D] |
-| Clock buffers ×2 | NB3L553 | `OHDSP_V1_Symbols:IC-CLK-FANOUT-NB3L553` | As V1 and Streamer |
+| Clock buffers ×3 | NB3L553 | `OHDSP_V1_Symbols:IC-CLK-FANOUT-NB3L553` | As V1 and Streamer |
+| Reset buffer | SN74LVC244APWR | `74xx:74HC244` / TSSOP-20 | Eight outputs, one per I2S header (§10) |
 | Oscillators | 22.5792 and 24.576 MHz, 3.3 V CMOS | `OHDSP_V1_Symbols:XTAL-OSC-4PIN` | SiT8008BI-22-33E. "E" = output high-impedance when disabled; "2" = 3.2 × 2.5 mm [D] |
 | USB-C | GCT USB4110 | footprint in `OHDSP-Electromech` | As Streamer |
 | USB ESD | USBLC6-2SC6 | `OHDSP_Discretes` | |
@@ -243,19 +244,19 @@ Shared by the STM32 and a header. The STM32 keeps its pins high-impedance when n
 
 ## 6. FPGA I/O (`FPGA_IO`)
 
-The full list is in **[FPGA-Pins-RevA.csv](FPGA-Pins-RevA.csv)**: 95 signals with ball, bank, direction and drive strength. The matching tool constraints are in `hdl/boards/reva.lpf`.
+The full list is in **[FPGA-Pins-RevA.csv](FPGA-Pins-RevA.csv)**: 108 signals with ball, bank, direction and drive strength. The matching tool constraints are in `hdl/boards/reva.lpf`.
 
 | Bank | Side | Used / available | Signals |
 |---|---|---|---|
-| 0 | top | 18 / 27 | I2S 1 and 2, SPI host, mute, external clock |
-| 1 | top | 20 / 33 | I2S 3 and 4, expansion |
+| 0 | top | 25 / 27 | I2S 1, 2, 5 and 6, I2S reset, SPI host, mute, external clock |
+| 1 | top | 26 / 33 | I2S 3, 4, 7 and 8, expansion |
 | 2 | right | 21 / 32 | SDRAM clock, address, control |
 | 3 | right | 18 / 33 | SDRAM data |
 | 6 | left | 9 / 33 | audio clock, STM32 |
 | 7 | left | 4 / 32 | LEDs |
 | 8 | bottom | 5 / 13 | flash |
 
-**Checked with the tools [T]:** a test design using every pin routes and packs on both the 85F and 45F, and all four I2S bit clocks can be used as real clocks.
+**Checked with the tools [T]:** a test design using every pin routes and packs on both the 85F and 45F, and the bit clocks of I2S 1–4 can be used as real clocks. I2S 5–8 have no dedicated clock pin: this board supplies their clocks.
 
 **Moving pins.** Do it freely to make the PCB easier, but:
 
@@ -316,7 +317,7 @@ This table replaces the provisional list in earlier versions of Design-Notes.md.
 | 38 | PD0 | `DISP_DC` | |
 | 39 | PD1 | `JTAG_TCK` | |
 | 40 | PD2 | `LED_USER` | |
-| 41 | PD3 | `CONV_RSTN` | open-drain, 10 kΩ to +3V3 |
+| 41 | PD3 | `I2C_RSTN` | open-drain, 10 kΩ to +3V3; I2C header only |
 | 42 | PB3 | `ENC_SW` | |
 | 43, 44 | PB4, PB5 | `ENC_A`, `ENC_B` | TIM3 encoder mode |
 | 45, 46 | PB6, PB7 | `I2C_SCL`, `I2C_SDA` | 2.2 kΩ to +3V3 |
@@ -334,26 +335,27 @@ This table replaces the provisional list in earlier versions of Design-Notes.md.
 Copy the Streamer's circuit (its Design-Notes.md §4i) [S]:
 
 - Two oscillators, enabled alternately by `MCLK_SEL` and an NC7SZU04 inverter. Low selects 22.5792 MHz.
-- Each output through 33 Ω to `MCLK_MUX`, which feeds both NB3L553 buffers.
+- Each output through 33 Ω to `MCLK_MUX`, which feeds all three NB3L553 buffers.
 - Everything on this sheet runs from +3.3VA.
 - Feed each oscillator through its own 600 Ω ferrite bead, with 1 µF and 100 nF at its supply pin [D].
 
-| Buffer output | Goes to |
+| Buffer | Outputs go to |
 |---|---|
-| 1–4 | I2S headers 1–4, each through a fitted 0 Ω link and 33 Ω |
-| 5 | FPGA `mclk`, ball G2 |
-| 6 | test point |
-| 7, 8 | not connected |
+| U802 | I2S headers 1–4, each through a fitted 0 Ω link and 33 Ω |
+| U803 | FPGA `mclk` (ball G2) through 33 Ω; a test point; two not connected |
+| U804 | I2S headers 5–8, each through a fitted 0 Ω link and 33 Ω |
 
 - The FPGA makes its internal clock with ×4: 98.304 or 90.3168 MHz. The same settings suit both oscillators.
 - **External clock option:** header 1's MCLK pin also goes to FPGA `mclk_ext` (ball A6) through a 0 Ω link that is *not* fitted. Fit it, and remove header 1's buffer link, to run the DSP from another board's clock. The other headers would then still carry this board's own clock.
 
 ## 10. I2S headers
 
-Four V2 2×8 headers; pinout in CONNECTORS.md.
+I2S 1–4 are V2 2×8 headers with four data lines. I2S 5–8 are V1-style 2×5 headers with one. Pinouts are in CONNECTORS.md.
 
 - 33 Ω in series on every clock and data line, near the FPGA. When a line is an input, the resistor belongs at the sending board.
-- `CONV_RSTN` goes to pin 16 of all four headers.
+- **Reset:** the FPGA drives one line, `I2S_RSTN`, into an SN74LVC244A buffer. Each of its eight outputs feeds one header through 1 kΩ. A shorted, faulty or unpowered board then only affects its own reset. The buffer's outputs are safe when a powered board is joined to ours while it is off [D].
+- 10 kΩ from `I2S_RSTN` to GND holds every converter in reset until the FPGA has loaded.
+- **Pin 10 of I2S 5–8 is an option:** reset through 1 kΩ (fitted), or GND as on V1 through 0 Ω (not fitted). The reset setting is safe with every V1 board. The GND setting is **not** safe with the CoreOne-xCORE200 2.1, which has a data line there; see CONNECTORS.md.
 - Every data line can be an input or output, set by the design.
 - **This board and the Streamer can both drive MCLK.** Remove the MCLK link at one end before joining them.
 - Add ESD protection if cables leave the case [E].
@@ -373,7 +375,7 @@ The full pin table is in git history, commit `05447c1`.
 ## 12. Control and user connections
 
 - **SPI host in, 2×6:** this board is the *slave*. FPGA `host_sck`, `host_mosi`, `host_miso`, `host_csn`, 33 Ω on MISO. RST and MUTE: bring to test points on revision A.
-- **I2C, 2×4:** for external converters. `CONV_RSTN` on RST, `AUD_MUTE` on MUTE.
+- **I2C, 2×4:** for external converters. `I2C_RSTN` on RST, `AUD_MUTE` on MUTE. This reset comes from the STM32 and is separate from the I2S headers.
 - **Mute:** `AUD_MUTE` is high when muted, as on V1. 2.2 kΩ to +3V3.
 - **LEDs:** 4 on the FPGA, 2 on the STM32, 1 on +3V3; 1 kΩ each.
 - **Expansion:** 8 FPGA pins, 33 Ω each.
@@ -389,7 +391,7 @@ The full pin table is in git history, commit `05447c1`.
 | FPGA fan-out | 0.8 mm ball pitch. Via and track sizes to match the chosen factory's standard process |
 | Assembly | Factory-fitted, because of the BGA. Fit one or two boards first |
 
-Four layers looks possible because only 95 of 203 I/O pins are used, but **this has not been proven by a layout**. Two places decide it:
+Four layers looks possible because only 108 of 203 I/O pins are used, but **this has not been proven by a layout**. Two places decide it:
 
 - **1.1 V to the 20 core balls.** They sit in the middle of the FPGA. The power layer needs a wide 1.1 V area there, with 2.5 V and 3.3 V around it.
 - **The SDRAM.** Its 39 signals need unbroken ground beneath them. Do not let them cross gaps in the power layer without ground next to them.

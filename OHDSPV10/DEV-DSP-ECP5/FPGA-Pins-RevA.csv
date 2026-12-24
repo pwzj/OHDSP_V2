@@ -55,6 +55,19 @@ I2S_Headers,i2s4_sd[1],D14,1,io,DOWN,8,,input or output
 I2S_Headers,i2s4_sd[2],C14,1,io,DOWN,8,,input or output
 I2S_Headers,i2s4_sd[3],E14,1,io,DOWN,8,,input or output
 I2S_Headers,mclk_ext,A6,0,in,DOWN,,ULC_GPLL1T_IN,"clock from I2S header 1, link not fitted; PLL input pin"
+I2S_Headers,i2s5_bclk,B10,0,io,DOWN,8,GR_PCLK0_0,this board supplies the clock
+I2S_Headers,i2s6_bclk,A9,0,io,DOWN,8,GR_PCLK0_1,this board supplies the clock
+I2S_Headers,i2s7_bclk,D12,1,io,DOWN,8,GR_PCLK1_0,this board supplies the clock
+I2S_Headers,i2s8_bclk,E12,1,io,DOWN,8,GR_PCLK1_1,this board supplies the clock
+I2S_Headers,i2s5_lrck,E9,0,io,DOWN,8,,
+I2S_Headers,i2s5_sd,E8,0,io,DOWN,8,,input or output
+I2S_Headers,i2s6_lrck,E7,0,io,DOWN,8,,
+I2S_Headers,i2s6_sd,E6,0,io,DOWN,8,,input or output
+I2S_Headers,i2s7_lrck,D15,1,io,DOWN,8,,
+I2S_Headers,i2s7_sd,C15,1,io,DOWN,8,,input or output
+I2S_Headers,i2s8_lrck,E15,1,io,DOWN,8,,
+I2S_Headers,i2s8_sd,D16,1,io,DOWN,8,,input or output
+I2S_Headers,i2s_rstn,B6,0,out,DOWN,4,ULC_GPLL1C_IN,"reset for all I2S headers, through a buffer; its 10k pull-down holds reset while the FPGA loads"
 SDRAM,sdram_clk,G20,2,out,NONE,8,,"drive with an output register, 33R in series"
 SDRAM,sdram_cke,F20,2,out,NONE,4,,
 SDRAM,sdram_csn,H20,2,out,NONE,4,,
