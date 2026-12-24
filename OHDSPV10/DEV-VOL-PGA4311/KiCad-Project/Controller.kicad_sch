@@ -2984,9 +2984,42 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "Controller"
+		(exclude_from_sim no)
+		(at 20.32 20.32 0)
+		(effects
+			(font
+				(size 3 3)
+			)
+			(justify left bottom)
+		)
+		(uuid "be83cae7-7780-4540-ba30-dc4c3613211f")
+	)
+	(text "While the controller is in reset its pins float: R605 holds the volume chips muted and R512 holds the relays released."
+		(exclude_from_sim no)
+		(at 20.32 26.67 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left bottom)
+		)
+		(uuid "e93e9f5e-780a-4c33-8de4-4513634a3d2a")
+	)
+	(text "Supply capacitors, close to U601"
+		(exclude_from_sim no)
+		(at 45.72 185.42 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left bottom)
+		)
+		(uuid "3f77923e-ac91-411d-a9a4-df5cb19d5c76")
+	)
 	(symbol
 		(lib_id "OHDSP_IC_MCUs:STM32G0B1CETx")
-		(at 80.01 162.56 0)
+		(at 106.68 106.68 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2996,29 +3029,29 @@
 		(dnp no)
 		(uuid "3f4eae64-0540-44c6-b973-a487a7d698c1")
 		(property "Reference" "U601"
-			(at 76.81 115.3 0)
+			(at 83.82 57.15 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 		(property "Value" "STM32G0B1CET6"
-			(at 76.81 209.82 0)
+			(at 83.82 59.05 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 		(property "Footprint" "OHDSP-ICs-Semis:LQFP-48_7x7mm_P0.5mm"
-			(at 80.01 162.56 0)
+			(at 106.68 106.68 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -3030,7 +3063,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.st.com/resource/en/datasheet/stm32g0b1ce.pdf"
-			(at 80.01 162.56 0)
+			(at 106.68 106.68 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -3042,7 +3075,7 @@
 			)
 		)
 		(property "Description" "STMicroelectronics Arm Cortex-M0+ MCU, 512KB flash, 144KB RAM, 64 MHz, 1.7-3.6V, 44 GPIO, LQFP48"
-			(at 80.01 162.56 0)
+			(at 106.68 106.68 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -3054,148 +3087,148 @@
 			)
 		)
 		(pin "1"
-			(uuid "c659c09d-5200-4555-a7a7-2e4bb306459e")
+			(uuid "4b73426e-8137-4ffd-9f59-1921e3d960ab")
 		)
 		(pin "2"
-			(uuid "932fb3b4-c05f-4980-9ad0-86610f67a6eb")
+			(uuid "4b68b209-93ec-4872-8c98-2ed3b5cc2f71")
 		)
 		(pin "3"
-			(uuid "31635459-562c-40d8-8eb7-5165ec155a11")
+			(uuid "b519ce83-ea61-470b-8556-f089e7564fc7")
 		)
 		(pin "4"
-			(uuid "5b72b1ca-50c0-4d6a-be50-aa1cdf277109")
+			(uuid "61f4e90a-95d8-4aaf-b2ff-a077e46c19c2")
 		)
 		(pin "5"
-			(uuid "b8e86406-1acd-42dd-85ef-a7d212656240")
+			(uuid "59fbfb26-38c9-4ebb-9995-c1553d7e5c3b")
 		)
 		(pin "6"
-			(uuid "e81d9af5-d04a-45e2-9c09-a7df8d28a679")
+			(uuid "c88c52cc-2cbb-4758-948c-a9631d117d91")
 		)
 		(pin "7"
-			(uuid "fd1d990e-6c86-4a81-b194-34709fc6cc09")
+			(uuid "dcaae9a0-5924-47f3-942a-486c8a23ac60")
 		)
 		(pin "8"
-			(uuid "cdff837d-bb67-470b-90a9-2bb576467fd8")
+			(uuid "c68d60d1-3777-4714-a989-d2c888f2bdee")
 		)
 		(pin "9"
-			(uuid "8853497b-8cbe-4da1-b3ae-9b028af7b403")
+			(uuid "0ed19110-75b8-40f2-8ceb-d05aa35f034a")
 		)
 		(pin "10"
-			(uuid "3da9bae6-1e27-4cc6-829b-38700d93a1bc")
+			(uuid "57492fe5-c947-406b-ab0b-7531d290c4b8")
 		)
 		(pin "11"
-			(uuid "9906b204-77cb-4b60-ab79-b1df328ef25f")
+			(uuid "4a19b00b-42e1-410a-b11d-3d1857b7075c")
 		)
 		(pin "12"
-			(uuid "c80cf8cf-53e5-4cf3-8539-2826f4e78fc8")
+			(uuid "ecc59268-3155-4dcf-bf2c-e46faaef26f0")
 		)
 		(pin "13"
-			(uuid "cedd147d-57a0-4c0d-b1fb-f3656b567890")
+			(uuid "35677283-2b40-4c1d-9e3c-5450a79905ee")
 		)
 		(pin "14"
-			(uuid "e9d565d1-549d-4f34-a73c-1fa007c1ed87")
+			(uuid "e39ad26e-6c05-47ac-9b50-648742bbe431")
 		)
 		(pin "15"
-			(uuid "74f6d8cf-f83e-4036-9cca-974f79d646f2")
+			(uuid "77e337de-7fc5-445d-bf70-d23741d52655")
 		)
 		(pin "16"
-			(uuid "4944d09c-431c-4a90-b9af-3a63ebffe4fe")
+			(uuid "360f5ac2-fe5e-439a-8c73-aabefa8ceabb")
 		)
 		(pin "17"
-			(uuid "21adb253-ae00-46af-9c54-ff31a475f742")
+			(uuid "199ee0e8-d857-41d6-90b4-e191853e61c8")
 		)
 		(pin "18"
-			(uuid "2dab2934-608f-4377-87a4-b031b7477098")
+			(uuid "b6c16ea9-411d-4637-8b0b-d8dfd6d4ebb1")
 		)
 		(pin "19"
-			(uuid "e8f43a25-5b65-4efc-9cab-989be78e0d59")
+			(uuid "1768deb2-aba1-409b-ab2a-9d156868ba5d")
 		)
 		(pin "20"
-			(uuid "ca10ddbc-8e72-4430-87fb-3393c2bbf44d")
+			(uuid "b9049c7f-de82-4879-9a7f-3f56c9a03dfe")
 		)
 		(pin "21"
-			(uuid "09e1d92f-e5fa-4d91-957b-5299e1856508")
+			(uuid "ef0ec3a5-059f-4a68-b227-438a3b342f32")
 		)
 		(pin "22"
-			(uuid "d9b35108-70c8-47ab-ade6-bb0ad58cd95e")
+			(uuid "3416b62d-e2bc-4c44-86ca-1ef79f7ef290")
 		)
 		(pin "23"
-			(uuid "aa2be70f-004f-4f33-bc27-efac5d1725c3")
+			(uuid "828c7245-009c-4861-bb56-9dc4e5d6c18c")
 		)
 		(pin "24"
-			(uuid "74d4c51f-c987-4447-841d-82b76509cd5d")
+			(uuid "2e7cbc56-8623-45bb-af45-07c8f2b2ffe1")
 		)
 		(pin "25"
-			(uuid "2a3f4af6-45b0-4be2-8546-eae8a1312f0f")
+			(uuid "7a2580f5-9bc8-4b59-a9bd-74ec5c9f85b6")
 		)
 		(pin "26"
-			(uuid "996cff78-6c87-4d00-81ad-0208993063e3")
+			(uuid "eabecf3d-fd99-4227-9ca2-a157a9e2829e")
 		)
 		(pin "27"
-			(uuid "53781071-1a9a-403c-ae89-c167fa7cc2ab")
+			(uuid "27d02e8d-7a83-47a7-bdb7-8e8758fa2550")
 		)
 		(pin "28"
-			(uuid "8c6ff49a-c8e1-412e-a77e-778e63cf2f72")
+			(uuid "c20ab601-2d02-47d9-affb-2912008d8d41")
 		)
 		(pin "29"
-			(uuid "4a9b5a13-c283-42ff-beb3-6fc54bf2404d")
+			(uuid "f16b9af2-e5e4-4002-ba41-53e46606df4c")
 		)
 		(pin "30"
-			(uuid "f4500280-af16-4a2c-97de-c33a1875e88d")
+			(uuid "8996fdbc-3110-409c-ae80-662d4d51cca4")
 		)
 		(pin "31"
-			(uuid "e57239ec-e585-4a89-93bb-34287502de87")
+			(uuid "6de4bf49-4967-4dd0-b38a-a9a08c4fa77a")
 		)
 		(pin "32"
-			(uuid "b79cc39c-29ef-4bf6-8a77-a2c63327d4e8")
+			(uuid "1199d4f9-8b2a-468b-bf01-7f04397f62a6")
 		)
 		(pin "33"
-			(uuid "d8ff5ed3-fc5c-4d24-be69-5c82e2db177b")
+			(uuid "b7e07b27-054a-46f9-81b5-72112f2f5512")
 		)
 		(pin "34"
-			(uuid "b193e92a-a1d3-40bd-a795-a6b83131d9f4")
+			(uuid "02d72d71-068f-4454-9e56-135c6e6662e6")
 		)
 		(pin "35"
-			(uuid "daf39385-c871-4622-a6fa-d5248c880aac")
+			(uuid "91822f8a-76cc-4bcf-a17e-b21b965a7599")
 		)
 		(pin "36"
-			(uuid "12800113-2dbd-4b3a-a5b8-25c1cd7b15a5")
+			(uuid "3573d843-efa6-456a-9613-4edf1f65615e")
 		)
 		(pin "37"
-			(uuid "a548860d-84ab-4938-8b26-21678841c95a")
+			(uuid "62f6b8fb-bf47-435d-86fb-130bd79b12d0")
 		)
 		(pin "38"
-			(uuid "34ab46b8-5da2-46ad-8cd3-00e7a1ab8762")
+			(uuid "8101cce2-dedb-45d8-976c-15d55cce827e")
 		)
 		(pin "39"
-			(uuid "8c366c2c-abdc-47ab-963c-a5d91e58dafa")
+			(uuid "321b9602-74d0-4f7c-90d6-57c4beacea31")
 		)
 		(pin "40"
-			(uuid "e1b81de7-b82b-4582-8239-3e6e3a3e22da")
+			(uuid "9a895f1e-122b-4ef8-852c-944ba9f3ca24")
 		)
 		(pin "41"
-			(uuid "f0e83b9c-9b3c-472f-a097-072d118b6313")
+			(uuid "ba35d76b-352a-4269-b4e7-a0a822dedff1")
 		)
 		(pin "42"
-			(uuid "e0fa15df-543f-46de-90eb-cc09494dc9e9")
+			(uuid "1876b402-e3bf-48e5-a285-afe35a937977")
 		)
 		(pin "43"
-			(uuid "5a8d66a6-3c83-4bee-9daf-79942bb6e8c4")
+			(uuid "c88ca6f3-acfa-40fe-a8f7-7b938213c418")
 		)
 		(pin "44"
-			(uuid "14450438-a312-4c3e-aacc-52762faf59c0")
+			(uuid "71c1acc5-dd0a-4c12-add9-9fd308fb3e29")
 		)
 		(pin "45"
-			(uuid "29155fb2-cdf6-40f6-b155-dc6dffe62a65")
+			(uuid "b3ac2737-ca59-49b1-863d-d43c84f9ace5")
 		)
 		(pin "46"
-			(uuid "548c34e0-3dae-42f4-ade3-09948e66510b")
+			(uuid "9b991b77-c13c-45a0-9867-2ec8ef2d774c")
 		)
 		(pin "47"
-			(uuid "338c3b3e-ee2a-45e3-b132-7444d81a0d9c")
+			(uuid "e3806940-4d73-4fcb-8690-214d9046a87e")
 		)
 		(pin "48"
-			(uuid "b447cf39-14f5-4685-8aaf-73d51e8aa4da")
+			(uuid "d5bf13f0-884f-43ef-89a7-081dcab1b85b")
 		)
 		(instances
 			(project "VOL-PGA4311"
@@ -3207,31 +3240,97 @@
 		)
 	)
 	(no_connect
-		(at 52.07 154.94)
-		(uuid "bbc4a8a9-670f-48d5-a11c-964b4c1728dc")
+		(at 78.74 99.06)
+		(uuid "b6ffd606-8051-4bb4-8c5f-ada590be444c")
 	)
 	(no_connect
-		(at 52.07 157.48)
-		(uuid "8417d631-d717-4729-97e6-4952670910c3")
+		(at 78.74 101.6)
+		(uuid "39409f50-daab-4b24-82d1-bdb93aaadd40")
 	)
 	(no_connect
-		(at 52.07 160.02)
-		(uuid "7944f900-fc32-4261-94db-552db72a3bb2")
+		(at 78.74 104.14)
+		(uuid "9f95f6c3-ec53-453d-87ab-a5f15091ef11")
+	)
+	(no_connect
+		(at 78.74 71.12)
+		(uuid "1efee4c2-b481-4678-a958-8bcf9fcd81c0")
+	)
+	(no_connect
+		(at 78.74 73.66)
+		(uuid "914f94b1-b2d7-42a3-aaad-6cf8bb6987f0")
+	)
+	(no_connect
+		(at 134.62 68.58)
+		(uuid "83294785-f132-47b2-b0ad-c47ec0ee3229")
+	)
+	(no_connect
+		(at 134.62 114.3)
+		(uuid "0c558835-dd9b-4c59-ac70-548fe042c8bc")
+	)
+	(no_connect
+		(at 134.62 134.62)
+		(uuid "5e9e7312-e6ab-4e6b-9396-a8063e8862ee")
+	)
+	(no_connect
+		(at 134.62 137.16)
+		(uuid "1bf281b2-07d4-438b-a234-aa646aab1372")
+	)
+	(no_connect
+		(at 134.62 88.9)
+		(uuid "1e173b78-45c9-48f3-8e2f-fe598d6103fc")
+	)
+	(no_connect
+		(at 134.62 93.98)
+		(uuid "97b598ed-148c-4b39-8552-035f5e2fece1")
+	)
+	(no_connect
+		(at 134.62 104.14)
+		(uuid "3531377b-ef9b-47cd-98b4-f543f598ff07")
+	)
+	(no_connect
+		(at 78.74 86.36)
+		(uuid "94ef81ad-9908-4ba9-a452-c43e4da437e0")
+	)
+	(no_connect
+		(at 78.74 88.9)
+		(uuid "842eb49a-4294-4b76-8f50-828c5ff64efa")
 	)
 	(wire
 		(pts
-			(xy 80.01 114.3)
-			(xy 80.01 111.76)
+			(xy 106.68 55.88)
+			(xy 106.68 58.42)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "88c8e348-fbc3-4623-8f4d-d0c56b453532")
+		(uuid "cb418195-4847-4033-a5e2-c718397a3c61")
+	)
+	(wire
+		(pts
+			(xy 106.68 55.88)
+			(xy 109.22 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "69956739-c7ac-495c-b2ce-a68ac07aea2c")
+	)
+	(wire
+		(pts
+			(xy 109.22 55.88)
+			(xy 109.22 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7241e83e-93f2-4617-a2a5-cee1bd84e65e")
 	)
 	(symbol
 		(lib_id "OHDSP_PWR_V10:+3V3")
-		(at 80.01 111.76 0)
+		(at 106.68 55.88 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3239,9 +3338,9 @@
 		(on_board no)
 		(in_pos_files no)
 		(dnp no)
-		(uuid "6d5cb74a-eee4-4764-99a4-579b6c1f4514")
-		(property "Reference" "#PWR001"
-			(at 82.55 109.22 0)
+		(uuid "7d431064-b502-40a2-aa32-f91c6cb7f38c")
+		(property "Reference" "#PWR6001"
+			(at 109.22 53.34 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -3253,7 +3352,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 80.01 107.96 0)
+			(at 106.68 52.38 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3263,7 +3362,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 80.01 111.76 0)
+			(at 106.68 55.88 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -3275,7 +3374,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 80.01 111.76 0)
+			(at 106.68 55.88 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -3287,7 +3386,7 @@
 			)
 		)
 		(property "Description" "power-flag symbol +3.3V"
-			(at 80.01 111.76 0)
+			(at 106.68 55.88 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -3299,12 +3398,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "3aa48ddb-728e-44da-9e96-5fd93a8cc404")
+			(uuid "bcb0013f-c08a-4327-9bc6-af8e873f50f3")
 		)
 		(instances
 			(project "VOL-PGA4311"
 				(path "/ce2a4344-2b01-421e-91e0-5ddef6c02a11/c99840f5-2913-4882-a5c0-874c11f1ac4b"
-					(reference "#PWR001")
+					(reference "#PWR6001")
 					(unit 1)
 				)
 			)
@@ -3312,18 +3411,29 @@
 	)
 	(wire
 		(pts
-			(xy 52.07 121.92)
-			(xy 49.53 121.92)
+			(xy 74.93 66.04)
+			(xy 78.74 66.04)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "5dd65994-c99d-4a3f-8858-bf6a1dd3d051")
+		(uuid "b6e93668-41ab-47c3-bcd9-73ccb088d2e5")
+	)
+	(wire
+		(pts
+			(xy 74.93 63.5)
+			(xy 74.93 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "46ec01ca-967e-4214-9e92-26e7e2054a5b")
 	)
 	(symbol
 		(lib_id "OHDSP_PWR_V10:+3V3")
-		(at 49.53 121.92 90)
+		(at 74.93 63.5 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3331,9 +3441,9 @@
 		(on_board no)
 		(in_pos_files no)
 		(dnp no)
-		(uuid "d03ce6df-6869-40b9-9a3b-ec016778c346")
-		(property "Reference" "#PWR002"
-			(at 52.07 119.38 0)
+		(uuid "0d77065f-8e82-4eb8-9675-7f064c4aad6d")
+		(property "Reference" "#PWR6002"
+			(at 77.47 60.96 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -3345,18 +3455,17 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 46.53 121.92 90)
+			(at 74.93 60 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" ""
-			(at 49.53 121.92 0)
+			(at 74.93 63.5 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -3368,7 +3477,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 49.53 121.92 0)
+			(at 74.93 63.5 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -3380,7 +3489,7 @@
 			)
 		)
 		(property "Description" "power-flag symbol +3.3V"
-			(at 49.53 121.92 0)
+			(at 74.93 63.5 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -3392,12 +3501,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "c51525a1-6c03-4f1e-9c2a-96b9072d1f69")
+			(uuid "3d201060-4bed-4fd6-9ed2-49dcce5f881b")
 		)
 		(instances
 			(project "VOL-PGA4311"
 				(path "/ce2a4344-2b01-421e-91e0-5ddef6c02a11/c99840f5-2913-4882-a5c0-874c11f1ac4b"
-					(reference "#PWR002")
+					(reference "#PWR6002")
 					(unit 1)
 				)
 			)
@@ -3405,110 +3514,18 @@
 	)
 	(wire
 		(pts
-			(xy 82.55 114.3)
-			(xy 82.55 111.76)
+			(xy 106.68 154.94)
+			(xy 106.68 157.48)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "c16c4c38-d6a6-4eab-8a33-3d98d4695e01")
-	)
-	(symbol
-		(lib_id "OHDSP_PWR_V10:+3V3")
-		(at 82.55 111.76 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files no)
-		(dnp no)
-		(uuid "51de1d9a-8941-45cb-a674-25b8895d17ff")
-		(property "Reference" "#PWR003"
-			(at 85.09 109.22 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 82.55 107.96 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 82.55 111.76 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" ""
-			(at 82.55 111.76 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" "power-flag symbol +3.3V"
-			(at 82.55 111.76 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "1"
-			(uuid "834e4dff-c85c-4bcf-b0a2-b6d79b4b9a65")
-		)
-		(instances
-			(project "VOL-PGA4311"
-				(path "/ce2a4344-2b01-421e-91e0-5ddef6c02a11/c99840f5-2913-4882-a5c0-874c11f1ac4b"
-					(reference "#PWR003")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 80.01 210.82)
-			(xy 80.01 213.36)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4fe162bf-ad96-4f35-ab2b-ede96df695fd")
+		(uuid "c9731093-c7c1-42b5-9fac-ac86c9b03ff0")
 	)
 	(symbol
 		(lib_id "OHDSP_PWR_V10:GND")
-		(at 80.01 213.36 0)
+		(at 106.68 157.48 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3516,9 +3533,9 @@
 		(on_board no)
 		(in_pos_files no)
 		(dnp no)
-		(uuid "adaa8e78-0c20-453a-b0db-50ac15259df5")
-		(property "Reference" "#PWR004"
-			(at 82.55 210.82 0)
+		(uuid "a1475719-f67b-4dd7-a729-0f198a64fd7b")
+		(property "Reference" "#PWR6003"
+			(at 109.22 154.94 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -3530,7 +3547,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 80.01 217.56 0)
+			(at 106.68 161.18 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3540,7 +3557,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 80.01 213.36 0)
+			(at 106.68 157.48 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -3552,7 +3569,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 80.01 213.36 0)
+			(at 106.68 157.48 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -3564,7 +3581,7 @@
 			)
 		)
 		(property "Description" "GROUND power-flag symbol"
-			(at 80.01 213.36 0)
+			(at 106.68 157.48 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -3576,1220 +3593,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "da3a8fe3-8126-4f1b-ab17-352fc5d01e53")
+			(uuid "7205c653-c27e-447c-acef-cdf555454692")
 		)
 		(instances
 			(project "VOL-PGA4311"
 				(path "/ce2a4344-2b01-421e-91e0-5ddef6c02a11/c99840f5-2913-4882-a5c0-874c11f1ac4b"
-					(reference "#PWR004")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(no_connect
-		(at 52.07 127)
-		(uuid "5ce6bda9-ce99-4271-853d-f578e58d0085")
-	)
-	(no_connect
-		(at 52.07 129.54)
-		(uuid "bfec668c-4ef3-41b2-878c-11901b8d9362")
-	)
-	(no_connect
-		(at 107.95 124.46)
-		(uuid "d490adfd-59b6-4626-8725-29dc1665a7c5")
-	)
-	(wire
-		(pts
-			(xy 107.95 127)
-			(xy 110.49 127)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "df3b3779-dd02-4580-8d88-29db70da7ae2")
-	)
-	(label "DBG_TX"
-		(at 110.49 127 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "d9fed2d0-0fc8-4f7e-814e-1cb06f1bf7a7")
-	)
-	(wire
-		(pts
-			(xy 107.95 129.54)
-			(xy 110.49 129.54)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d147caee-131d-4e0c-905b-3718a495da9e")
-	)
-	(label "DBG_RX"
-		(at 110.49 129.54 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "9ebcd4c0-f36d-47f6-8555-fb639d9467cd")
-	)
-	(wire
-		(pts
-			(xy 107.95 167.64)
-			(xy 110.49 167.64)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0c8bc2b4-8d35-40c4-a067-8d29e634946b")
-	)
-	(global_label "RELAY_A"
-		(shape bidirectional)
-		(at 110.49 167.64 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "3060a4cc-fc15-4a76-b132-16b38955725a")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 110.49 167.64 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(no_connect
-		(at 107.95 170.18)
-		(uuid "35971ba4-2345-4b29-853a-c7b602477002")
-	)
-	(no_connect
-		(at 107.95 190.5)
-		(uuid "7fb1242e-59d4-4b5d-a160-6fb68f5d5f1b")
-	)
-	(no_connect
-		(at 107.95 193.04)
-		(uuid "4b1c1295-340a-402c-87dc-a4e94f464d7f")
-	)
-	(wire
-		(pts
-			(xy 107.95 195.58)
-			(xy 110.49 195.58)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c4ecab79-3adf-43ad-839c-fc7223656737")
-	)
-	(global_label "CFG0"
-		(shape bidirectional)
-		(at 110.49 195.58 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "8234899f-0666-4c27-b6f5-71388c6978ff")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 110.49 195.58 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 107.95 203.2)
-			(xy 110.49 203.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7526ddc5-7783-4a73-8c92-9a46273fa6d5")
-	)
-	(global_label "CFG1"
-		(shape bidirectional)
-		(at 110.49 203.2 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "d8c24933-bb9f-4720-a80c-135c8e09f403")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 110.49 203.2 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 107.95 142.24)
-			(xy 110.49 142.24)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9eee474b-dd9f-4c37-ae80-af669a4a0a22")
-	)
-	(global_label "CFG2"
-		(shape bidirectional)
-		(at 110.49 142.24 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "31903e85-cded-4dd4-a06e-67e4527edea1")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 110.49 142.24 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 107.95 147.32)
-			(xy 110.49 147.32)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2ce0ce74-13ae-4219-aeff-eb3fa68b0a4a")
-	)
-	(global_label "CTRL_TX"
-		(shape bidirectional)
-		(at 110.49 147.32 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "8286990b-1647-4012-bde8-96558bfd8079")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 110.49 147.32 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 52.07 149.86)
-			(xy 49.53 149.86)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "13d48d48-099a-42e6-8f74-c76cf00d5e8a")
-	)
-	(global_label "CFG3"
-		(shape bidirectional)
-		(at 49.53 149.86 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "123b79e8-7917-48fb-aeea-24cda9414116")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 49.53 149.86 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 52.07 152.4)
-			(xy 49.53 152.4)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c714bd6a-361b-477a-9f3e-8940594b84e2")
-	)
-	(global_label "LED_STAT"
-		(shape bidirectional)
-		(at 49.53 152.4 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "e7ca3970-9480-4195-bd1b-86886a49e7b7")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 49.53 152.4 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 107.95 152.4)
-			(xy 110.49 152.4)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ba1fe4b8-a78e-42d4-b10b-c173b99feb61")
-	)
-	(global_label "MON_TX"
-		(shape bidirectional)
-		(at 110.49 152.4 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "7c376fd4-8d2e-4322-9d5d-2c5702f1792a")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 110.49 152.4 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(no_connect
-		(at 107.95 144.78)
-		(uuid "b6bff116-77ca-4439-9cc3-94a7f503ec1c")
-	)
-	(no_connect
-		(at 107.95 149.86)
-		(uuid "e194b7ac-4e8b-4e5b-9c82-3a59c1efb503")
-	)
-	(wire
-		(pts
-			(xy 107.95 154.94)
-			(xy 110.49 154.94)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8e58b260-cd16-423e-99c0-a2df0684c6a0")
-	)
-	(label "U601_SWDIO"
-		(at 110.49 154.94 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "441e68e8-11ae-4dbf-873b-1f1c9b0e494e")
-	)
-	(wire
-		(pts
-			(xy 107.95 157.48)
-			(xy 110.49 157.48)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2f07cdbd-e623-4453-8f0b-fe91e7c2deb8")
-	)
-	(label "U601_SWCLK"
-		(at 110.49 157.48 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "a6a58692-4630-4f6c-8f75-62c6147f3045")
-	)
-	(no_connect
-		(at 107.95 160.02)
-		(uuid "d8b4da69-eee9-4971-9149-99d2a4f78587")
-	)
-	(wire
-		(pts
-			(xy 52.07 137.16)
-			(xy 49.53 137.16)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b60dca3f-7271-4aa0-b21d-e0e5064be895")
-	)
-	(global_label "LED_MUTE"
-		(shape bidirectional)
-		(at 49.53 137.16 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "df73a5b8-d0e8-4390-b034-56c18a29c4f9")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 49.53 137.16 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 52.07 139.7)
-			(xy 49.53 139.7)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "eda87a17-d93c-450c-ab8f-8f48528a97ad")
-	)
-	(global_label "MON_OK"
-		(shape bidirectional)
-		(at 49.53 139.7 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "3a789532-2810-46d4-9c1e-cc8dceb9e16b")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 49.53 139.7 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(no_connect
-		(at 52.07 142.24)
-		(uuid "ad4da6ae-a7c1-4645-b636-12a2a35a7577")
-	)
-	(no_connect
-		(at 52.07 144.78)
-		(uuid "fab92767-4c49-4313-800c-c13d9a484ae8")
-	)
-	(wire
-		(pts
-			(xy 107.95 172.72)
-			(xy 110.49 172.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0f0b8e62-a6bd-4040-8f62-9f2a36ba1938")
-	)
-	(global_label "ENC_SW"
-		(shape bidirectional)
-		(at 110.49 172.72 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "064872a9-1128-4fb3-b4b8-e98506a6004e")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 110.49 172.72 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 107.95 175.26)
-			(xy 110.49 175.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "58acd751-e1df-4fc2-bb9f-81b447336425")
-	)
-	(global_label "ENC_A"
-		(shape bidirectional)
-		(at 110.49 175.26 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "e6a8d424-ca9d-4355-843e-a2ec43c601b1")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 110.49 175.26 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 107.95 177.8)
-			(xy 110.49 177.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a1e00b58-d748-4bed-b9ed-dcba083466ac")
-	)
-	(global_label "ENC_B"
-		(shape bidirectional)
-		(at 110.49 177.8 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "a38fb208-f888-4dc3-9b3f-f909a9cc7fc1")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 110.49 177.8 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 107.95 180.34)
-			(xy 110.49 180.34)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5bd7fad0-7a90-4053-bd68-97846e9c5306")
-	)
-	(global_label "HOST_SCL"
-		(shape bidirectional)
-		(at 110.49 180.34 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "47841e27-068f-4c9e-9396-a068cc9be642")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 110.49 180.34 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 107.95 182.88)
-			(xy 110.49 182.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f37db1ec-424b-40ae-bf94-9a478685b3dc")
-	)
-	(global_label "HOST_SDA"
-		(shape bidirectional)
-		(at 110.49 182.88 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "23b21d85-1a96-4bd2-849c-13a61ffc2be8")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 110.49 182.88 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 107.95 185.42)
-			(xy 110.49 185.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ebd725c6-f17f-40f0-9c93-dbb5022e3c08")
-	)
-	(global_label "HOST_MUTE"
-		(shape bidirectional)
-		(at 110.49 185.42 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "e3ccfac5-63de-46cb-8608-5d94badd3909")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 110.49 185.42 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 107.95 187.96)
-			(xy 110.49 187.96)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bfac43d8-24de-415e-8f08-fd01a69df788")
-	)
-	(global_label "HOST_RSTN"
-		(shape bidirectional)
-		(at 110.49 187.96 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "0715d649-9ad8-4dd5-9253-3d9b2218ee06")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 110.49 187.96 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 52.07 132.08)
-			(xy 49.53 132.08)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2cda8f9f-4153-4de1-b110-883fa1966f9a")
-	)
-	(wire
-		(pts
-			(xy 107.95 121.92)
-			(xy 110.49 121.92)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4992bed5-a2b9-46af-b015-4adff7eeee8c")
-	)
-	(wire
-		(pts
-			(xy 107.95 132.08)
-			(xy 110.49 132.08)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "84d06495-9834-4032-927c-e2890025f35a")
-	)
-	(wire
-		(pts
-			(xy 107.95 134.62)
-			(xy 110.49 134.62)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a6b70f18-0645-4df4-913b-ce5b92d3dbf4")
-	)
-	(wire
-		(pts
-			(xy 107.95 137.16)
-			(xy 110.49 137.16)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8777d46c-4de1-4e19-be14-bef0ab0f2e07")
-	)
-	(wire
-		(pts
-			(xy 107.95 139.7)
-			(xy 110.49 139.7)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1cc5aae1-8248-4a4f-9d07-d07d8de1b38c")
-	)
-	(wire
-		(pts
-			(xy 107.95 165.1)
-			(xy 110.49 165.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6900d982-49dc-4400-ab37-c6b24666bdc1")
-	)
-	(wire
-		(pts
-			(xy 107.95 198.12)
-			(xy 110.49 198.12)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "dd3056e4-04b9-4388-9aae-3c963170c53c")
-	)
-	(wire
-		(pts
-			(xy 107.95 200.66)
-			(xy 110.49 200.66)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e596198d-7388-40e8-9765-e6b1613a6a19")
-	)
-	(wire
-		(pts
-			(xy 110.49 121.92)
-			(xy 125.73 121.92)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a1979cf4-c4d2-4878-b82c-949b8363c1ca")
-	)
-	(wire
-		(pts
-			(xy 125.73 121.92)
-			(xy 125.73 63.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a516dc03-f95d-4dcb-a18d-3b6feabd3b9d")
-	)
-	(label "VIN_SENSE"
-		(at 128.27 63.5 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "39942768-2c1a-4e3e-bfab-2a9d93d8d0eb")
-	)
-	(symbol
-		(lib_id "OHDSP_V1_Symbols:R")
-		(at 144.78 57.15 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "b30cf245-9704-4d5f-b74c-23a8cfcd88da")
-		(property "Reference" "R609"
-			(at 146.396 55.88 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "47K"
-			(at 146.396 58.42 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "OHDSP-Passives:R_0603_1608Metric"
-			(at 144.78 57.15 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" ""
-			(at 144.78 57.15 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" ""
-			(at 144.78 57.15 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "MPN" "RC0603FR-0747KL"
-			(at 144.78 57.15 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "1"
-			(uuid "55cbc8ff-710f-461b-8a81-7266c47a3540")
-		)
-		(pin "2"
-			(uuid "ad7b9bc4-0bdb-4a60-b2ab-b07818fb67e8")
-		)
-		(instances
-			(project "VOL-PGA4311"
-				(path "/ce2a4344-2b01-421e-91e0-5ddef6c02a11/c99840f5-2913-4882-a5c0-874c11f1ac4b"
-					(reference "R609")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "OHDSP_PWR_V10:+9VA")
-		(at 144.78 50.8 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files no)
-		(dnp no)
-		(uuid "64296f3d-d2c3-4637-bfb8-ffe6857ae1ed")
-		(property "Reference" "#PWR016"
-			(at 147.32 48.26 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "+9VA"
-			(at 144.78 47 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 144.78 50.8 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" ""
-			(at 144.78 50.8 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" "power-flag symbol"
-			(at 144.78 50.8 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "1"
-			(uuid "f29b8520-c80b-4a94-842c-b0b6c7ad660e")
-		)
-		(instances
-			(project "VOL-PGA4311"
-				(path "/ce2a4344-2b01-421e-91e0-5ddef6c02a11/c99840f5-2913-4882-a5c0-874c11f1ac4b"
-					(reference "#PWR016")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "OHDSP_V1_Symbols:R")
-		(at 157.48 69.85 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "dce5cd05-4925-4be9-a654-76e9828fee79")
-		(property "Reference" "R610"
-			(at 159.096 68.58 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10K"
-			(at 159.096 71.12 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "OHDSP-Passives:R_0603_1608Metric"
-			(at 157.48 69.85 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" ""
-			(at 157.48 69.85 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" ""
-			(at 157.48 69.85 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "MPN" "RC0603FR-0710KL"
-			(at 157.48 69.85 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "1"
-			(uuid "3839ffa5-6bad-44ea-9c5b-1d0fd936abb2")
-		)
-		(pin "2"
-			(uuid "e72f311f-fa2b-49a1-88cc-ac34af9e4c87")
-		)
-		(instances
-			(project "VOL-PGA4311"
-				(path "/ce2a4344-2b01-421e-91e0-5ddef6c02a11/c99840f5-2913-4882-a5c0-874c11f1ac4b"
-					(reference "R610")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "OHDSP_PWR_V10:GND")
-		(at 157.48 76.2 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files no)
-		(dnp no)
-		(uuid "2f48b8a0-46e8-4e6b-8230-c974ff35413f")
-		(property "Reference" "#PWR017"
-			(at 160.02 73.66 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "GND"
-			(at 157.48 80.4 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 157.48 76.2 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" ""
-			(at 157.48 76.2 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" "GROUND power-flag symbol"
-			(at 157.48 76.2 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "1"
-			(uuid "ce85c449-9441-4c3e-97d2-86a1430410fc")
-		)
-		(instances
-			(project "VOL-PGA4311"
-				(path "/ce2a4344-2b01-421e-91e0-5ddef6c02a11/c99840f5-2913-4882-a5c0-874c11f1ac4b"
-					(reference "#PWR017")
+					(reference "#PWR6003")
 					(unit 1)
 				)
 			)
@@ -4797,2438 +3606,7 @@
 	)
 	(symbol
 		(lib_id "OHDSP_V1_Symbols:C")
-		(at 171.45 68.58 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "a8979d8f-7ee2-45e7-96fa-042489e3bca0")
-		(property "Reference" "C606"
-			(at 174.082 67.31 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10nF/50V X7R"
-			(at 174.082 69.85 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "OHDSP-Passives:C_0603_1608Metric"
-			(at 171.45 68.58 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" ""
-			(at 171.45 68.58 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" ""
-			(at 171.45 68.58 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "MPN" "CC0603KRX7R9BB103"
-			(at 171.45 68.58 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "1"
-			(uuid "904c1f74-cd45-48f4-a4b7-593f065bf263")
-		)
-		(pin "2"
-			(uuid "ef40f29d-affd-44aa-8227-4c498d17957a")
-		)
-		(instances
-			(project "VOL-PGA4311"
-				(path "/ce2a4344-2b01-421e-91e0-5ddef6c02a11/c99840f5-2913-4882-a5c0-874c11f1ac4b"
-					(reference "C606")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "OHDSP_PWR_V10:GND")
-		(at 171.45 73.66 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files no)
-		(dnp no)
-		(uuid "53fa8852-628f-4e62-b247-f796363bb75c")
-		(property "Reference" "#PWR018"
-			(at 173.99 71.12 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "GND"
-			(at 171.45 77.86 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 171.45 73.66 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" ""
-			(at 171.45 73.66 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" "GROUND power-flag symbol"
-			(at 171.45 73.66 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "1"
-			(uuid "163df26b-61eb-4800-af7e-47237d3a914d")
-		)
-		(instances
-			(project "VOL-PGA4311"
-				(path "/ce2a4344-2b01-421e-91e0-5ddef6c02a11/c99840f5-2913-4882-a5c0-874c11f1ac4b"
-					(reference "#PWR018")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 125.73 63.5)
-			(xy 128.27 63.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "249babdf-d771-411f-9941-c35f2ea9101d")
-	)
-	(wire
-		(pts
-			(xy 128.27 63.5)
-			(xy 144.78 63.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b3913323-1ce1-470a-8d8b-9f9bcfccc3fa")
-	)
-	(wire
-		(pts
-			(xy 144.78 63.5)
-			(xy 157.48 63.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c8a1623a-ca0f-4548-974a-908ccfc9bc37")
-	)
-	(wire
-		(pts
-			(xy 157.48 63.5)
-			(xy 171.45 63.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0524c262-cda4-46f4-9b0f-e1dd797079a1")
-	)
-	(junction
-		(at 144.78 63.5)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "78cac7e7-309d-49f0-8005-0316bd582ba7")
-	)
-	(junction
-		(at 157.48 63.5)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "4dede4f6-b5a5-4b54-bae2-e035f8f00393")
-	)
-	(wire
-		(pts
-			(xy 110.49 132.08)
-			(xy 128.27 132.08)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9cf4f2c3-4030-4465-97db-b9b78c2ee9d7")
-	)
-	(wire
-		(pts
-			(xy 128.27 132.08)
-			(xy 128.27 101.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0f2772da-9a5d-466b-9bbc-940e970a366c")
-	)
-	(label "M_CSN"
-		(at 130.81 101.6 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "d44a036c-78b7-438c-8fdf-423714f8d309")
-	)
-	(wire
-		(pts
-			(xy 128.27 101.6)
-			(xy 130.81 101.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "49a48acb-86d9-4f57-b2f4-2e95d91a7ae2")
-	)
-	(wire
-		(pts
-			(xy 130.81 101.6)
-			(xy 140.97 101.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "65f88dec-acca-4f27-977f-12827ab93cc0")
-	)
-	(symbol
-		(lib_id "OHDSP_V1_Symbols:R")
-		(at 147.32 101.6 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "1850d631-c32f-457f-b78d-d781154c2c01")
-		(property "Reference" "R601"
-			(at 147.32 99.284 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "330R"
-			(at 147.32 103.916 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "OHDSP-Passives:R_0603_1608Metric"
-			(at 147.32 101.6 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" ""
-			(at 147.32 101.6 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" ""
-			(at 147.32 101.6 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "MPN" "RC0603FR-07330RL"
-			(at 147.32 101.6 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "1"
-			(uuid "4c3615e0-e336-48ff-8566-5471bc3b4367")
-		)
-		(pin "2"
-			(uuid "bb241748-a87b-4db6-a145-83a6ede8cae8")
-		)
-		(instances
-			(project "VOL-PGA4311"
-				(path "/ce2a4344-2b01-421e-91e0-5ddef6c02a11/c99840f5-2913-4882-a5c0-874c11f1ac4b"
-					(reference "R601")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 153.67 101.6)
-			(xy 156.21 101.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "53ed83d2-7b50-428d-bd19-1b257e47e482")
-	)
-	(global_label "PGA_CSN"
-		(shape bidirectional)
-		(at 158.75 101.6 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "b42a8b2a-42d0-4e57-b04b-e2a82e96488f")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 158.75 101.6 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(symbol
-		(lib_id "OHDSP_V1_Symbols:R")
-		(at 175.26 95.25 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "8c68dc02-5c45-4774-a033-f2e3bafc4cdc")
-		(property "Reference" "R606"
-			(at 176.876 93.98 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "10K"
-			(at 176.876 96.52 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "OHDSP-Passives:R_0603_1608Metric"
-			(at 175.26 95.25 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" ""
-			(at 175.26 95.25 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" ""
-			(at 175.26 95.25 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "MPN" "RC0603FR-0710KL"
-			(at 175.26 95.25 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "1"
-			(uuid "b42b4116-456f-469e-8f4d-794a34cafbb6")
-		)
-		(pin "2"
-			(uuid "dc06bb7d-c7fb-4dbd-b197-0ba737636d77")
-		)
-		(instances
-			(project "VOL-PGA4311"
-				(path "/ce2a4344-2b01-421e-91e0-5ddef6c02a11/c99840f5-2913-4882-a5c0-874c11f1ac4b"
-					(reference "R606")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "OHDSP_PWR_V10:+3V3")
-		(at 175.26 88.9 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files no)
-		(dnp no)
-		(uuid "9cc8b67b-2856-4e71-b745-6d25a3a80ede")
-		(property "Reference" "#PWR020"
-			(at 177.8 86.36 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 175.26 85.1 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 175.26 88.9 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" ""
-			(at 175.26 88.9 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" "power-flag symbol +3.3V"
-			(at 175.26 88.9 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "1"
-			(uuid "77f97e1a-2fb9-41f8-949e-92b3475d4802")
-		)
-		(instances
-			(project "VOL-PGA4311"
-				(path "/ce2a4344-2b01-421e-91e0-5ddef6c02a11/c99840f5-2913-4882-a5c0-874c11f1ac4b"
-					(reference "#PWR020")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 156.21 101.6)
-			(xy 158.75 101.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cf23416b-3e4a-46d9-9fbb-90884bfdc004")
-	)
-	(wire
-		(pts
-			(xy 158.75 101.6)
-			(xy 175.26 101.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "34c2569f-d3e7-48c8-862a-0ee9247334be")
-	)
-	(wire
-		(pts
-			(xy 110.49 134.62)
-			(xy 130.81 134.62)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ffa21fc6-c531-4cb6-b366-b943a92e629c")
-	)
-	(wire
-		(pts
-			(xy 130.81 134.62)
-			(xy 130.81 109.22)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d0c1acdb-ece7-42c5-b386-02d6df170bad")
-	)
-	(label "M_SCLK"
-		(at 133.35 109.22 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "5f8a938d-1ac2-40b9-a409-ad98c6be4aec")
-	)
-	(wire
-		(pts
-			(xy 130.81 109.22)
-			(xy 133.35 109.22)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e4fc3dce-08dd-4bbe-a12e-f76d89462d00")
-	)
-	(wire
-		(pts
-			(xy 133.35 109.22)
-			(xy 143.51 109.22)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a2974a10-b5dc-460e-9391-dc944b39d944")
-	)
-	(symbol
-		(lib_id "OHDSP_V1_Symbols:R")
-		(at 149.86 109.22 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "ba7644f4-604f-49e6-94be-6d0e605921be")
-		(property "Reference" "R602"
-			(at 149.86 106.904 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "330R"
-			(at 149.86 111.536 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "OHDSP-Passives:R_0603_1608Metric"
-			(at 149.86 109.22 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" ""
-			(at 149.86 109.22 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" ""
-			(at 149.86 109.22 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "MPN" "RC0603FR-07330RL"
-			(at 149.86 109.22 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "1"
-			(uuid "c64b0038-d95d-48ca-9875-085c17db7e38")
-		)
-		(pin "2"
-			(uuid "1914d8ee-8be2-4de0-99c7-b2f6d8befed1")
-		)
-		(instances
-			(project "VOL-PGA4311"
-				(path "/ce2a4344-2b01-421e-91e0-5ddef6c02a11/c99840f5-2913-4882-a5c0-874c11f1ac4b"
-					(reference "R602")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 156.21 109.22)
-			(xy 158.75 109.22)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9b8c8f8c-aff8-45b2-860f-e0dda7671ef5")
-	)
-	(global_label "PGA_SCLK"
-		(shape bidirectional)
-		(at 161.29 109.22 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "d61bbf4f-f60c-4b60-a4bf-e5f9ff323447")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 161.29 109.22 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 158.75 109.22)
-			(xy 161.29 109.22)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ad9d524c-4dd6-446a-adb2-1ebbc0ea5615")
-	)
-	(wire
-		(pts
-			(xy 110.49 137.16)
-			(xy 133.35 137.16)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6812f286-0abd-4129-995a-fb87d01df3b4")
-	)
-	(wire
-		(pts
-			(xy 133.35 137.16)
-			(xy 133.35 116.84)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d8dff179-cf28-4157-b68c-dcbdebd5be21")
-	)
-	(label "M_MISO"
-		(at 135.89 116.84 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "51fe6308-67f7-4c31-849f-d141a9ca04e4")
-	)
-	(symbol
-		(lib_id "OHDSP_V1_Symbols:R")
-		(at 147.32 123.19 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "807a7f10-7143-4796-87b2-88f3bf9a71a9")
-		(property "Reference" "R608"
-			(at 148.936 121.92 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "15K"
-			(at 148.936 124.46 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "OHDSP-Passives:R_0603_1608Metric"
-			(at 147.32 123.19 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" ""
-			(at 147.32 123.19 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" ""
-			(at 147.32 123.19 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "MPN" "RC0603FR-0715KL"
-			(at 147.32 123.19 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "1"
-			(uuid "a76a5149-5ffe-435f-93b0-8fad057f4d97")
-		)
-		(pin "2"
-			(uuid "28ce3f19-b460-47da-9fcc-fe18f251838c")
-		)
-		(instances
-			(project "VOL-PGA4311"
-				(path "/ce2a4344-2b01-421e-91e0-5ddef6c02a11/c99840f5-2913-4882-a5c0-874c11f1ac4b"
-					(reference "R608")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "OHDSP_PWR_V10:GND")
-		(at 147.32 129.54 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files no)
-		(dnp no)
-		(uuid "42069b05-2edf-4a1b-b84d-2c8b2295a303")
-		(property "Reference" "#PWR022"
-			(at 149.86 127 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "GND"
-			(at 147.32 133.74 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 147.32 129.54 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" ""
-			(at 147.32 129.54 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" "GROUND power-flag symbol"
-			(at 147.32 129.54 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "1"
-			(uuid "cfe86801-47c4-40aa-aedd-3bcb39bceed9")
-		)
-		(instances
-			(project "VOL-PGA4311"
-				(path "/ce2a4344-2b01-421e-91e0-5ddef6c02a11/c99840f5-2913-4882-a5c0-874c11f1ac4b"
-					(reference "#PWR022")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 133.35 116.84)
-			(xy 135.89 116.84)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7042e080-44ee-4b17-bffb-9727d9332c69")
-	)
-	(wire
-		(pts
-			(xy 135.89 116.84)
-			(xy 147.32 116.84)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a422be00-d190-4644-b812-34a3292aa4c5")
-	)
-	(wire
-		(pts
-			(xy 147.32 116.84)
-			(xy 158.75 116.84)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0e867e9a-9704-4dcb-908d-66778a657909")
-	)
-	(junction
-		(at 147.32 116.84)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "763ec130-8844-4992-ba07-77204468f0e0")
-	)
-	(symbol
-		(lib_id "OHDSP_V1_Symbols:R")
-		(at 165.1 116.84 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "370a7408-83c8-48a0-8567-bea8435988b5")
-		(property "Reference" "R607"
-			(at 165.1 114.524 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "10K"
-			(at 165.1 119.156 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "OHDSP-Passives:R_0603_1608Metric"
-			(at 165.1 116.84 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" ""
-			(at 165.1 116.84 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" ""
-			(at 165.1 116.84 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "MPN" "RC0603FR-0710KL"
-			(at 165.1 116.84 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "1"
-			(uuid "c69e3720-fa87-4bd8-ac5b-988a59b838f3")
-		)
-		(pin "2"
-			(uuid "322c7205-eacb-49a6-b140-16a803c01b47")
-		)
-		(instances
-			(project "VOL-PGA4311"
-				(path "/ce2a4344-2b01-421e-91e0-5ddef6c02a11/c99840f5-2913-4882-a5c0-874c11f1ac4b"
-					(reference "R607")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 171.45 116.84)
-			(xy 173.99 116.84)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "27bce34b-cde1-4521-80b6-8e671a68fcba")
-	)
-	(global_label "PGA_SDO"
-		(shape bidirectional)
-		(at 176.53 116.84 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "7c343b13-d8bb-41c4-8565-6490c0d6caac")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 176.53 116.84 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 173.99 116.84)
-			(xy 176.53 116.84)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d1fa5ac7-73f3-475f-967c-6aa6c3cca7ba")
-	)
-	(wire
-		(pts
-			(xy 110.49 165.1)
-			(xy 135.89 165.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9ac1a0f4-02da-4516-817c-ad69aa24f8bc")
-	)
-	(wire
-		(pts
-			(xy 135.89 165.1)
-			(xy 135.89 147.32)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "324a681f-c0a4-4c60-bf62-34a326cd0ab4")
-	)
-	(label "M_MUTEN"
-		(at 138.43 147.32 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "afdd80c9-7103-40f2-9458-edf64042aeb4")
-	)
-	(wire
-		(pts
-			(xy 135.89 147.32)
-			(xy 138.43 147.32)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1c2d8dd6-4b2a-449f-a1f9-6ccf09105375")
-	)
-	(wire
-		(pts
-			(xy 138.43 147.32)
-			(xy 151.13 147.32)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3885eaee-7b58-48c6-a4bd-61cfd58c2bd8")
-	)
-	(symbol
-		(lib_id "OHDSP_V1_Symbols:R")
-		(at 157.48 147.32 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "6e1b8daa-1469-4162-944e-dde73a4a48c6")
-		(property "Reference" "R604"
-			(at 157.48 145.004 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "1K"
-			(at 157.48 149.636 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "OHDSP-Passives:R_0603_1608Metric"
-			(at 157.48 147.32 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" ""
-			(at 157.48 147.32 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" ""
-			(at 157.48 147.32 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "MPN" "RC0603FR-071KL"
-			(at 157.48 147.32 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "1"
-			(uuid "c773d7b4-e971-4090-a954-d46423d9b7ac")
-		)
-		(pin "2"
-			(uuid "3b47e639-348a-4ca9-8b2e-f9b8567ae64d")
-		)
-		(instances
-			(project "VOL-PGA4311"
-				(path "/ce2a4344-2b01-421e-91e0-5ddef6c02a11/c99840f5-2913-4882-a5c0-874c11f1ac4b"
-					(reference "R604")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 163.83 147.32)
-			(xy 166.37 147.32)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ef8178bc-70ec-4372-ae45-36686ac4eae5")
-	)
-	(global_label "PGA_MUTEN"
-		(shape bidirectional)
-		(at 168.91 147.32 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "22275c35-df0e-4cc9-8422-893f20e48aef")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 168.91 147.32 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(symbol
-		(lib_id "OHDSP_V1_Symbols:R")
-		(at 187.96 153.67 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "9a7af63b-4b29-4571-b48d-cfcff5bbb6d1")
-		(property "Reference" "R605"
-			(at 189.576 152.4 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10K"
-			(at 189.576 154.94 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "OHDSP-Passives:R_0603_1608Metric"
-			(at 187.96 153.67 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" ""
-			(at 187.96 153.67 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" ""
-			(at 187.96 153.67 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "MPN" "RC0603FR-0710KL"
-			(at 187.96 153.67 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "1"
-			(uuid "28dfbdd6-4064-4af7-b9b9-f9ee1900dfe3")
-		)
-		(pin "2"
-			(uuid "80843aa1-9249-42ff-9b68-cf727bb2e1ee")
-		)
-		(instances
-			(project "VOL-PGA4311"
-				(path "/ce2a4344-2b01-421e-91e0-5ddef6c02a11/c99840f5-2913-4882-a5c0-874c11f1ac4b"
-					(reference "R605")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "OHDSP_PWR_V10:GND")
-		(at 187.96 160.02 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files no)
-		(dnp no)
-		(uuid "1e54df5e-be3b-49bd-9312-dbe25ce31005")
-		(property "Reference" "#PWR024"
-			(at 190.5 157.48 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "GND"
-			(at 187.96 164.22 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 187.96 160.02 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" ""
-			(at 187.96 160.02 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" "GROUND power-flag symbol"
-			(at 187.96 160.02 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "1"
-			(uuid "7b7df579-979c-4b1b-a048-75a33a69bdf1")
-		)
-		(instances
-			(project "VOL-PGA4311"
-				(path "/ce2a4344-2b01-421e-91e0-5ddef6c02a11/c99840f5-2913-4882-a5c0-874c11f1ac4b"
-					(reference "#PWR024")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 166.37 147.32)
-			(xy 168.91 147.32)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b5b264c1-13de-4fdb-b56a-97c601184ca0")
-	)
-	(wire
-		(pts
-			(xy 168.91 147.32)
-			(xy 187.96 147.32)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "286f0386-2c74-46f9-9af0-9163a7399b31")
-	)
-	(wire
-		(pts
-			(xy 110.49 198.12)
-			(xy 138.43 198.12)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "687c11f3-7a64-4d5a-a7d7-37fa9ea1e9a6")
-	)
-	(wire
-		(pts
-			(xy 138.43 198.12)
-			(xy 138.43 170.18)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "643d67ee-5c72-4376-9f71-5ff5de49a15e")
-	)
-	(label "FRAM_SCL"
-		(at 140.97 170.18 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "c720dea7-6287-47ec-8899-af2c47fcbd6e")
-	)
-	(wire
-		(pts
-			(xy 138.43 170.18)
-			(xy 153.67 170.18)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "03bc4787-16d1-455d-9e56-8a4bc3a8c607")
-	)
-	(symbol
-		(lib_id "OHDSP_V1_Symbols:R")
-		(at 160.02 170.18 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "127f7e7a-ef71-473e-983b-fd0953701f78")
-		(property "Reference" "R612"
-			(at 160.02 167.864 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "4K7"
-			(at 160.02 172.496 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "OHDSP-Passives:R_0603_1608Metric"
-			(at 160.02 170.18 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" ""
-			(at 160.02 170.18 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" ""
-			(at 160.02 170.18 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "MPN" "RC0603FR-074K7L"
-			(at 160.02 170.18 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "1"
-			(uuid "95ce8966-ae76-4292-a4fa-da5b2509e740")
-		)
-		(pin "2"
-			(uuid "9e5ccb0f-4123-4ec7-829d-feae2e54bee1")
-		)
-		(instances
-			(project "VOL-PGA4311"
-				(path "/ce2a4344-2b01-421e-91e0-5ddef6c02a11/c99840f5-2913-4882-a5c0-874c11f1ac4b"
-					(reference "R612")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 166.37 170.18)
-			(xy 168.91 170.18)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c76e5b76-83be-46fd-bb6a-c1985c9fb940")
-	)
-	(symbol
-		(lib_id "OHDSP_PWR_V10:+3V3")
-		(at 168.91 170.18 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files no)
-		(dnp no)
-		(uuid "f07b2804-8f92-402e-a0f6-29a5c34caee2")
-		(property "Reference" "#PWR026"
-			(at 171.45 167.64 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 171.91 170.18 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 168.91 170.18 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" ""
-			(at 168.91 170.18 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" "power-flag symbol +3.3V"
-			(at 168.91 170.18 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "1"
-			(uuid "f606b6cf-22fe-4180-8e50-de431154fa02")
-		)
-		(instances
-			(project "VOL-PGA4311"
-				(path "/ce2a4344-2b01-421e-91e0-5ddef6c02a11/c99840f5-2913-4882-a5c0-874c11f1ac4b"
-					(reference "#PWR026")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 110.49 200.66)
-			(xy 140.97 200.66)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "eefa984d-461d-4ad0-aca7-4e0789b0314e")
-	)
-	(wire
-		(pts
-			(xy 140.97 200.66)
-			(xy 140.97 177.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e1950b11-a9cc-422c-b04b-4d87b4562338")
-	)
-	(label "FRAM_SDA"
-		(at 143.51 177.8 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "503f88d0-9f95-4501-8289-6bea4409fb3a")
-	)
-	(wire
-		(pts
-			(xy 140.97 177.8)
-			(xy 156.21 177.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "216e9bdc-03ef-49eb-bb5a-379f02ccdbe8")
-	)
-	(symbol
-		(lib_id "OHDSP_V1_Symbols:R")
-		(at 162.56 177.8 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "260f11e2-823f-474f-bcb4-3721337e509d")
-		(property "Reference" "R611"
-			(at 162.56 175.484 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "4K7"
-			(at 162.56 180.116 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "OHDSP-Passives:R_0603_1608Metric"
-			(at 162.56 177.8 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" ""
-			(at 162.56 177.8 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" ""
-			(at 162.56 177.8 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "MPN" "RC0603FR-074K7L"
-			(at 162.56 177.8 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "1"
-			(uuid "775dcb23-8f05-44d9-b6f7-b6f402ed2dc8")
-		)
-		(pin "2"
-			(uuid "e86acb52-327e-4c89-b386-5d6ee7d0ae08")
-		)
-		(instances
-			(project "VOL-PGA4311"
-				(path "/ce2a4344-2b01-421e-91e0-5ddef6c02a11/c99840f5-2913-4882-a5c0-874c11f1ac4b"
-					(reference "R611")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 168.91 177.8)
-			(xy 171.45 177.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d2a9ca01-db6e-4d81-bc24-0d8883cee8f3")
-	)
-	(symbol
-		(lib_id "OHDSP_PWR_V10:+3V3")
-		(at 171.45 177.8 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files no)
-		(dnp no)
-		(uuid "f5934d4b-309e-4a0a-a810-cf190f8b3cb6")
-		(property "Reference" "#PWR028"
-			(at 173.99 175.26 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 174.45 177.8 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 171.45 177.8 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" ""
-			(at 171.45 177.8 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" "power-flag symbol +3.3V"
-			(at 171.45 177.8 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "1"
-			(uuid "5b8a5c8b-89ca-4334-8fcb-2bc3052e89ea")
-		)
-		(instances
-			(project "VOL-PGA4311"
-				(path "/ce2a4344-2b01-421e-91e0-5ddef6c02a11/c99840f5-2913-4882-a5c0-874c11f1ac4b"
-					(reference "#PWR028")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 110.49 139.7)
-			(xy 143.51 139.7)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d24e100a-df2a-421b-afe4-b8743df87615")
-	)
-	(label "M_MOSI"
-		(at 146.05 139.7 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "3f92865d-95f9-493f-92d8-99fabdfb45c9")
-	)
-	(wire
-		(pts
-			(xy 143.51 139.7)
-			(xy 146.05 139.7)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "55822a05-3d54-48c4-bc29-f435ca71d910")
-	)
-	(wire
-		(pts
-			(xy 146.05 139.7)
-			(xy 156.21 139.7)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f3818b47-b95d-48f5-ac85-a268bbb59b95")
-	)
-	(symbol
-		(lib_id "OHDSP_V1_Symbols:R")
-		(at 162.56 139.7 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "b677da48-55c2-4222-b4a4-abdfd517d959")
-		(property "Reference" "R603"
-			(at 162.56 137.384 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "330R"
-			(at 162.56 142.016 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "OHDSP-Passives:R_0603_1608Metric"
-			(at 162.56 139.7 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" ""
-			(at 162.56 139.7 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" ""
-			(at 162.56 139.7 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "MPN" "RC0603FR-07330RL"
-			(at 162.56 139.7 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "1"
-			(uuid "fd66ea30-921b-4eb8-a949-40d645d82225")
-		)
-		(pin "2"
-			(uuid "c416eba7-ba64-4e9e-bb11-e496fa2c9b8e")
-		)
-		(instances
-			(project "VOL-PGA4311"
-				(path "/ce2a4344-2b01-421e-91e0-5ddef6c02a11/c99840f5-2913-4882-a5c0-874c11f1ac4b"
-					(reference "R603")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 168.91 139.7)
-			(xy 171.45 139.7)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a1db5c3e-4943-465d-96b5-7fe6c2881ba6")
-	)
-	(global_label "PGA_SDI"
-		(shape bidirectional)
-		(at 173.99 139.7 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "d7c43dc5-dd6f-41d7-9a2a-9653f1cbac09")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 173.99 139.7 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 171.45 139.7)
-			(xy 173.99 139.7)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "623c8196-c6db-46c3-8e42-b11f3f04fee9")
-	)
-	(label "U601_NRST"
-		(at 46.99 132.08 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "92f14321-9c40-414c-a98e-24d667cedc29")
-	)
-	(symbol
-		(lib_id "OHDSP_V1_Symbols:C")
-		(at 16.51 137.16 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "04cc6770-10be-4b4c-95e4-8c1d15be9999")
-		(property "Reference" "C605"
-			(at 19.142 135.89 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100nF/50V X7R"
-			(at 19.142 138.43 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "OHDSP-Passives:C_0603_1608Metric"
-			(at 16.51 137.16 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" ""
-			(at 16.51 137.16 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" ""
-			(at 16.51 137.16 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "MPN" "CC0603KRX7R9BB104"
-			(at 16.51 137.16 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "1"
-			(uuid "09a36d6f-b200-4c8f-830a-20313888d258")
-		)
-		(pin "2"
-			(uuid "9065de30-fcd4-4629-92a5-30396e646a39")
-		)
-		(instances
-			(project "VOL-PGA4311"
-				(path "/ce2a4344-2b01-421e-91e0-5ddef6c02a11/c99840f5-2913-4882-a5c0-874c11f1ac4b"
-					(reference "C605")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "OHDSP_PWR_V10:GND")
-		(at 16.51 142.24 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files no)
-		(dnp no)
-		(uuid "4d459db7-fbf0-44e4-8dd6-b2cc92ab71d2")
-		(property "Reference" "#PWR030"
-			(at 19.05 139.7 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "GND"
-			(at 16.51 146.44 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 16.51 142.24 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" ""
-			(at 16.51 142.24 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" "GROUND power-flag symbol"
-			(at 16.51 142.24 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "1"
-			(uuid "019c856a-1647-4f5a-973b-cd35b3637702")
-		)
-		(instances
-			(project "VOL-PGA4311"
-				(path "/ce2a4344-2b01-421e-91e0-5ddef6c02a11/c99840f5-2913-4882-a5c0-874c11f1ac4b"
-					(reference "#PWR030")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 49.53 132.08)
-			(xy 46.99 132.08)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3ade3ecc-77fd-4bbc-8890-06f18601d6a6")
-	)
-	(wire
-		(pts
-			(xy 46.99 132.08)
-			(xy 16.51 132.08)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c446ff0b-33fd-4a98-824e-c8a1fc5ab462")
-	)
-	(symbol
-		(lib_id "OHDSP_V1_Symbols:C")
-		(at 21.59 234.95 0)
+		(at 45.72 200.66 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7238,7 +3616,7 @@
 		(dnp no)
 		(uuid "06ca8962-b1cc-402f-82bd-5ab651d5129c")
 		(property "Reference" "C601"
-			(at 24.222 233.68 0)
+			(at 48.352 199.39 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7249,18 +3627,18 @@
 			)
 		)
 		(property "Value" "10uF/16V X5R"
-			(at 24.222 236.22 0)
+			(at 48.352 201.93 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
 				)
 				(justify left)
 			)
 		)
 		(property "Footprint" "OHDSP-Passives:C_0805_2012Metric"
-			(at 21.59 234.95 0)
+			(at 45.72 200.66 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -7272,7 +3650,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 21.59 234.95 0)
+			(at 45.72 200.66 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -7284,7 +3662,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 21.59 234.95 0)
+			(at 45.72 200.66 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -7296,7 +3674,7 @@
 			)
 		)
 		(property "MPN" "CL21A106KOQNNNE"
-			(at 21.59 234.95 0)
+			(at 45.72 200.66 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -7308,10 +3686,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "cdba042d-3100-4203-b69e-6dbb44f78a7a")
+			(uuid "a4b81d57-8113-44b3-afc7-91b10097f542")
 		)
 		(pin "2"
-			(uuid "39bc37b6-10cf-425e-8ab1-5f95b12dc792")
+			(uuid "2ecd1fd2-bb88-4fd0-b9b4-164b181f7051")
 		)
 		(instances
 			(project "VOL-PGA4311"
@@ -7324,7 +3702,7 @@
 	)
 	(symbol
 		(lib_id "OHDSP_V1_Symbols:C")
-		(at 44.45 234.95 0)
+		(at 63.5 200.66 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7334,7 +3712,7 @@
 		(dnp no)
 		(uuid "a046c47a-19ac-4d08-bb39-f85f223c8c52")
 		(property "Reference" "C602"
-			(at 47.082 233.68 0)
+			(at 66.132 199.39 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7345,18 +3723,18 @@
 			)
 		)
 		(property "Value" "100nF/50V X7R"
-			(at 47.082 236.22 0)
+			(at 66.132 201.93 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
 				)
 				(justify left)
 			)
 		)
 		(property "Footprint" "OHDSP-Passives:C_0603_1608Metric"
-			(at 44.45 234.95 0)
+			(at 63.5 200.66 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -7368,7 +3746,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 44.45 234.95 0)
+			(at 63.5 200.66 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -7380,7 +3758,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 44.45 234.95 0)
+			(at 63.5 200.66 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -7392,7 +3770,7 @@
 			)
 		)
 		(property "MPN" "CC0603KRX7R9BB104"
-			(at 44.45 234.95 0)
+			(at 63.5 200.66 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -7404,10 +3782,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "a2033f79-31fc-46c4-bc33-86c06304592c")
+			(uuid "1bfe9dd5-3a51-4132-b8b2-989d9ba802bc")
 		)
 		(pin "2"
-			(uuid "c462a3c3-4df0-4d4d-b795-ca5a46bd22bd")
+			(uuid "cb62dfb6-39e4-43d7-a015-fd260f008a4a")
 		)
 		(instances
 			(project "VOL-PGA4311"
@@ -7420,7 +3798,7 @@
 	)
 	(symbol
 		(lib_id "OHDSP_V1_Symbols:C")
-		(at 67.31 234.95 0)
+		(at 81.28 200.66 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7430,7 +3808,7 @@
 		(dnp no)
 		(uuid "b4dd4e22-1e5f-40dd-addf-c3cdaa6d0c2f")
 		(property "Reference" "C603"
-			(at 69.942 233.68 0)
+			(at 83.912 199.39 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7441,18 +3819,18 @@
 			)
 		)
 		(property "Value" "100nF/50V X7R"
-			(at 69.942 236.22 0)
+			(at 83.912 201.93 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
 				)
 				(justify left)
 			)
 		)
 		(property "Footprint" "OHDSP-Passives:C_0603_1608Metric"
-			(at 67.31 234.95 0)
+			(at 81.28 200.66 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -7464,7 +3842,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 67.31 234.95 0)
+			(at 81.28 200.66 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -7476,7 +3854,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 67.31 234.95 0)
+			(at 81.28 200.66 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -7488,7 +3866,7 @@
 			)
 		)
 		(property "MPN" "CC0603KRX7R9BB104"
-			(at 67.31 234.95 0)
+			(at 81.28 200.66 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -7500,10 +3878,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "7a75e75a-317b-44d7-820a-b4a7e204d0f2")
+			(uuid "e684db21-1d28-422a-83dc-9258ae60457c")
 		)
 		(pin "2"
-			(uuid "a25fe619-eecd-4c39-a280-ccaa45b5308b")
+			(uuid "77ba5a42-4966-481f-99f0-9188c408aa0b")
 		)
 		(instances
 			(project "VOL-PGA4311"
@@ -7516,7 +3894,7 @@
 	)
 	(symbol
 		(lib_id "OHDSP_V1_Symbols:C")
-		(at 90.17 234.95 0)
+		(at 99.06 200.66 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7526,7 +3904,7 @@
 		(dnp no)
 		(uuid "1a541ee8-2cd9-49ba-b6c9-e4c17800c34e")
 		(property "Reference" "C604"
-			(at 92.802 233.68 0)
+			(at 101.692 199.39 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7537,18 +3915,18 @@
 			)
 		)
 		(property "Value" "1uF/16V X7R"
-			(at 92.802 236.22 0)
+			(at 101.692 201.93 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
 				)
 				(justify left)
 			)
 		)
 		(property "Footprint" "OHDSP-Passives:C_0603_1608Metric"
-			(at 90.17 234.95 0)
+			(at 99.06 200.66 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -7560,7 +3938,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 90.17 234.95 0)
+			(at 99.06 200.66 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -7572,7 +3950,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 90.17 234.95 0)
+			(at 99.06 200.66 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -7584,7 +3962,7 @@
 			)
 		)
 		(property "MPN" "CL10B105KO8NNNC"
-			(at 90.17 234.95 0)
+			(at 99.06 200.66 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -7596,10 +3974,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "853ed961-e81e-467f-b16a-05388d459989")
+			(uuid "98b9604e-10ae-46aa-9a55-a784380f8e5e")
 		)
 		(pin "2"
-			(uuid "c29bad34-4754-4380-9151-753265975531")
+			(uuid "b92c873a-1b5d-4307-88ad-e449c6ed055d")
 		)
 		(instances
 			(project "VOL-PGA4311"
@@ -7612,65 +3990,73 @@
 	)
 	(wire
 		(pts
-			(xy 16.51 229.87)
-			(xy 90.17 229.87)
+			(xy 45.72 195.58)
+			(xy 63.5 195.58)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "07ce4a4b-fbb8-493f-8827-21b38e091ec5")
+		(uuid "e15dd746-56c2-42ee-8f52-392875a427d2")
 	)
 	(wire
 		(pts
-			(xy 16.51 240.03)
-			(xy 90.17 240.03)
+			(xy 63.5 195.58)
+			(xy 81.28 195.58)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "dc704572-ddd2-4403-a413-cb216a2c3cd3")
+		(uuid "ee87d88e-b0ce-4ebd-b73f-87dcd3fd92d5")
 	)
-	(junction
-		(at 21.59 229.87)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "8713a4b3-6cbc-4cbf-b449-5a7b7b91c6f7")
+	(wire
+		(pts
+			(xy 81.28 195.58)
+			(xy 99.06 195.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3d2abf1b-a0d9-49c3-a6d4-a988249e9e41")
 	)
-	(junction
-		(at 21.59 240.03)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "270421f1-cc08-414d-a595-656e0292ad35")
+	(wire
+		(pts
+			(xy 45.72 205.74)
+			(xy 63.5 205.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "397b4160-ced5-4edc-97fc-5fb4e7b9be22")
 	)
-	(junction
-		(at 44.45 229.87)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "d5857238-2c25-47ac-8d45-dcfb292293b7")
+	(wire
+		(pts
+			(xy 63.5 205.74)
+			(xy 81.28 205.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "49c3e4df-5ccd-4479-b8d5-400ab55d4039")
 	)
-	(junction
-		(at 44.45 240.03)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "bcd29a82-2e56-42b2-bdd8-5dcc9553b93b")
-	)
-	(junction
-		(at 67.31 229.87)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "d0a14f2c-5afc-466a-b790-c3bc796a8f65")
-	)
-	(junction
-		(at 67.31 240.03)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "f5b4385a-a3d9-4a0a-9c1d-288fc0ea327a")
+	(wire
+		(pts
+			(xy 81.28 205.74)
+			(xy 99.06 205.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fd17c40a-45fa-4668-8643-f5560326a317")
 	)
 	(symbol
 		(lib_id "OHDSP_PWR_V10:+3V3")
-		(at 16.51 229.87 0)
+		(at 45.72 195.58 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7678,9 +4064,9 @@
 		(on_board no)
 		(in_pos_files no)
 		(dnp no)
-		(uuid "44b1134a-4a9c-490a-8f8e-04aa66a0b6f6")
-		(property "Reference" "#PWR090"
-			(at 19.05 227.33 0)
+		(uuid "7faa6412-9aa4-46db-9339-bf613529672f")
+		(property "Reference" "#PWR6004"
+			(at 48.26 193.04 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -7692,7 +4078,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 16.51 226.07 0)
+			(at 45.72 192.08 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7702,7 +4088,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 16.51 229.87 0)
+			(at 45.72 195.58 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -7714,7 +4100,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 16.51 229.87 0)
+			(at 45.72 195.58 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -7726,7 +4112,7 @@
 			)
 		)
 		(property "Description" "power-flag symbol +3.3V"
-			(at 16.51 229.87 0)
+			(at 45.72 195.58 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -7738,12 +4124,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "d1e0d5e2-5eb8-4b63-b255-4d7aacfcf9bd")
+			(uuid "b5232406-7062-4e0a-affc-ceddffbbcc0f")
 		)
 		(instances
 			(project "VOL-PGA4311"
 				(path "/ce2a4344-2b01-421e-91e0-5ddef6c02a11/c99840f5-2913-4882-a5c0-874c11f1ac4b"
-					(reference "#PWR090")
+					(reference "#PWR6004")
 					(unit 1)
 				)
 			)
@@ -7751,7 +4137,7 @@
 	)
 	(symbol
 		(lib_id "OHDSP_PWR_V10:GND")
-		(at 16.51 240.03 0)
+		(at 45.72 205.74 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7759,9 +4145,9 @@
 		(on_board no)
 		(in_pos_files no)
 		(dnp no)
-		(uuid "f30222ff-a7c7-41c3-bcb6-5d8d51172531")
-		(property "Reference" "#PWR091"
-			(at 19.05 237.49 0)
+		(uuid "b825d757-8fdd-4427-814e-16716f1c07c9")
+		(property "Reference" "#PWR6005"
+			(at 48.26 203.2 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -7773,7 +4159,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 16.51 244.23 0)
+			(at 45.72 209.44 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7783,7 +4169,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 16.51 240.03 0)
+			(at 45.72 205.74 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -7795,7 +4181,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 16.51 240.03 0)
+			(at 45.72 205.74 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -7807,7 +4193,7 @@
 			)
 		)
 		(property "Description" "GROUND power-flag symbol"
-			(at 16.51 240.03 0)
+			(at 45.72 205.74 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -7819,72 +4205,20 @@
 			)
 		)
 		(pin "1"
-			(uuid "dbdb7b0b-396a-461e-b94c-936728261bad")
+			(uuid "51aade76-e01b-47ec-8e89-129a757270ab")
 		)
 		(instances
 			(project "VOL-PGA4311"
 				(path "/ce2a4344-2b01-421e-91e0-5ddef6c02a11/c99840f5-2913-4882-a5c0-874c11f1ac4b"
-					(reference "#PWR091")
+					(reference "#PWR6005")
 					(unit 1)
 				)
 			)
 		)
 	)
-	(text "FRAM keeps the volume: no battery, no practical write limit."
-		(exclude_from_sim no)
-		(at 14.4272 43.2697 0)
-		(effects
-			(font
-				(size 1.5 1.5)
-				(thickness 0.3)
-				(bold yes)
-			)
-			(justify left bottom)
-		)
-		(uuid "3df8bc31-3504-4aa8-b53a-8bcb51138d9f")
-	)
-	(text "+9 V sense: 9 V reads 1.58 V. Lets the controller mute before the supplies fail."
-		(exclude_from_sim no)
-		(at 14.4272 40.2697 0)
-		(effects
-			(font
-				(size 1.5 1.5)
-				(thickness 0.3)
-				(bold yes)
-			)
-			(justify left bottom)
-		)
-		(uuid "10dc277a-fe74-43ae-ab30-07a8809eba00")
-	)
-	(text "PGA4311 data out swings to 5 V: 10K/15K brings it to 3.0 V."
-		(exclude_from_sim no)
-		(at 14.4272 37.2697 0)
-		(effects
-			(font
-				(size 1.5 1.5)
-				(thickness 0.3)
-				(bold yes)
-			)
-			(justify left bottom)
-		)
-		(uuid "3fdb4325-bc9d-473b-ad08-1e3e03009adc")
-	)
-	(text "While the controller is in reset its pins float: R605 holds the volume chips muted and R512 holds the relays released."
-		(exclude_from_sim no)
-		(at 14.4272 34.2697 0)
-		(effects
-			(font
-				(size 1.5 1.5)
-				(thickness 0.3)
-				(bold yes)
-			)
-			(justify left bottom)
-		)
-		(uuid "d671d5db-8e66-4375-b299-69e84bea9d16")
-	)
 	(symbol
-		(lib_id "OHDSP_V1_Symbols:CONN_02X05")
-		(at 220.98 43.18 0)
+		(lib_id "OHDSP_V1_Symbols:C")
+		(at 43.18 82.55 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7892,9 +4226,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "94965118-fbba-48ae-aafe-14fc45e35102")
-		(property "Reference" "J601"
-			(at 214.63 33.02 0)
+		(uuid "04cc6770-10be-4b4c-95e4-8c1d15be9999")
+		(property "Reference" "C605"
+			(at 45.812 81.28 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7904,19 +4238,19 @@
 				(justify left)
 			)
 		)
-		(property "Value" "U601 SWD"
-			(at 214.63 53.34 0)
+		(property "Value" "100nF/50V X7R"
+			(at 45.812 83.82 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
 				)
 				(justify left)
 			)
 		)
-		(property "Footprint" "OHDSP-Electromech:PinHeader_2x05_P1.27mm_Vertical_SMD"
-			(at 220.98 43.18 0)
+		(property "Footprint" "OHDSP-Passives:C_0603_1608Metric"
+			(at 43.18 82.55 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -7928,7 +4262,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 220.98 43.18 0)
+			(at 43.18 82.55 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -7940,7 +4274,258 @@
 			)
 		)
 		(property "Description" ""
-			(at 220.98 43.18 0)
+			(at 43.18 82.55 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "MPN" "CC0603KRX7R9BB104"
+			(at 43.18 82.55 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "211015eb-87e3-42ac-a357-25ebf72bc12f")
+		)
+		(pin "2"
+			(uuid "f5a1ac9a-0531-43b3-80e3-67bd79b6adfa")
+		)
+		(instances
+			(project "VOL-PGA4311"
+				(path "/ce2a4344-2b01-421e-91e0-5ddef6c02a11/c99840f5-2913-4882-a5c0-874c11f1ac4b"
+					(reference "C605")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 43.18 76.2)
+			(xy 78.74 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c46d2118-7cc5-496c-8914-c267ba26539a")
+	)
+	(wire
+		(pts
+			(xy 43.18 76.2)
+			(xy 43.18 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5075158f-60a1-4431-985b-6088e4a5b731")
+	)
+	(symbol
+		(lib_id "OHDSP_PWR_V10:GND")
+		(at 43.18 87.63 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "c1a6ecad-c9ec-4ecd-908b-cdab1874b1ed")
+		(property "Reference" "#PWR6006"
+			(at 45.72 85.09 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "GND"
+			(at 43.18 91.33 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 43.18 87.63 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" ""
+			(at 43.18 87.63 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" "GROUND power-flag symbol"
+			(at 43.18 87.63 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "4772857b-e5c6-432e-b4a5-74c341a5eb91")
+		)
+		(instances
+			(project "VOL-PGA4311"
+				(path "/ce2a4344-2b01-421e-91e0-5ddef6c02a11/c99840f5-2913-4882-a5c0-874c11f1ac4b"
+					(reference "#PWR6006")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(label "U601_NRST"
+		(at 44.45 76.2 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "0b056a2a-707e-4032-ada2-722ccd3f1889")
+	)
+	(wire
+		(pts
+			(xy 134.62 99.06)
+			(xy 165.1 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3d9e920a-3232-4d4b-b7ca-c594cfe5ee02")
+	)
+	(label "U601_SWDIO"
+		(at 165.1 99.06 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "6d667428-be57-4af8-882e-f6eccaaab9ee")
+	)
+	(wire
+		(pts
+			(xy 134.62 101.6)
+			(xy 165.1 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9dad0f73-3bb0-48c1-b95a-cd55426f8f2b")
+	)
+	(label "U601_SWCLK"
+		(at 165.1 101.6 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "3faa34e5-4be1-4dd8-a5ef-2c24867dd9cb")
+	)
+	(symbol
+		(lib_id "OHDSP_V1_Symbols:CONN_02X05")
+		(at 358.14 68.58 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "94965118-fbba-48ae-aafe-14fc45e35102")
+		(property "Reference" "J601"
+			(at 355.6 58.93 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "U601 SWD"
+			(at 355.6 60.83 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "OHDSP-Electromech:PinHeader_2x05_P1.27mm_Vertical_SMD"
+			(at 358.14 68.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" ""
+			(at 358.14 68.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" ""
+			(at 358.14 68.58 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -7952,7 +4537,7 @@
 			)
 		)
 		(property "MPN" "FTSH-105-01-L-DV-K-A (Samtec)"
-			(at 220.98 43.18 0)
+			(at 358.14 68.58 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -7964,34 +4549,34 @@
 			)
 		)
 		(pin "1"
-			(uuid "c40669ac-1bc8-44b9-b3cb-9c9388180466")
+			(uuid "0da95828-f5b7-445f-8416-2db895ac2dc7")
 		)
 		(pin "2"
-			(uuid "d51d71e2-c516-4b11-927d-e2d72a7bf52b")
+			(uuid "4d0a02ac-a195-4d76-9da6-97c71a063c47")
 		)
 		(pin "3"
-			(uuid "8957c4ab-e025-4ab2-9ddc-e5290d33f278")
+			(uuid "30a6ad00-3080-41b3-9f3e-d4969fd37c91")
 		)
 		(pin "4"
-			(uuid "b4962292-4b03-4ab6-a6b1-380e6e7d9d3a")
+			(uuid "ea5f4ff1-15a4-473c-8cca-d1eb76bb324c")
 		)
 		(pin "5"
-			(uuid "c56d446d-2a0f-4533-af37-f38a43c14133")
+			(uuid "2adb8c54-e63b-4554-81c2-fef16b18d5e2")
 		)
 		(pin "6"
-			(uuid "79522f72-b416-45c4-b888-219742addf53")
+			(uuid "1c085b31-6ac5-4b9d-8854-5d5b8342f813")
 		)
 		(pin "7"
-			(uuid "99426c62-b913-4a4c-afd0-09788b18889e")
+			(uuid "87f807d8-6282-4b2c-b9a6-5fe1d5024587")
 		)
 		(pin "8"
-			(uuid "604f1fb5-a662-4e67-b1d1-f716d45450a7")
+			(uuid "6839470e-d499-41f8-853f-dfed14905d9e")
 		)
 		(pin "9"
-			(uuid "ba673c6d-8d5d-4fcc-bec9-7a48854fdb9e")
+			(uuid "c91eb6a6-bcd7-4612-97ef-d55b722c8c14")
 		)
 		(pin "10"
-			(uuid "b0dd69f6-49ba-4a33-900c-b31335139473")
+			(uuid "d4e68708-e7d0-44e3-be1d-8f0728874f45")
 		)
 		(instances
 			(project "VOL-PGA4311"
@@ -8002,20 +4587,43 @@
 			)
 		)
 	)
+	(no_connect
+		(at 364.49 68.58)
+		(uuid "dc7450de-0025-4be0-aa91-d17dfd2b98a5")
+	)
+	(no_connect
+		(at 351.79 71.12)
+		(uuid "3074c6b6-39cf-4a44-8927-da50c3587a89")
+	)
+	(no_connect
+		(at 364.49 71.12)
+		(uuid "838ee487-0c30-441a-bf4f-ca3503945ea2")
+	)
 	(wire
 		(pts
-			(xy 214.63 38.1)
-			(xy 212.09 38.1)
+			(xy 347.98 63.5)
+			(xy 351.79 63.5)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "7ef21ea1-6e70-4a99-ab16-19dd94958b26")
+		(uuid "ec28239d-7635-4d59-a542-8daecd6ee9ce")
+	)
+	(wire
+		(pts
+			(xy 347.98 60.96)
+			(xy 347.98 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5cacdcfb-dcb5-4740-8d65-1ce60152a7b2")
 	)
 	(symbol
 		(lib_id "OHDSP_PWR_V10:+3V3")
-		(at 212.09 38.1 90)
+		(at 347.98 60.96 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8023,9 +4631,9 @@
 		(on_board no)
 		(in_pos_files no)
 		(dnp no)
-		(uuid "d83a74cd-fbcf-4aba-8408-f335d15584a0")
-		(property "Reference" "#PWR082"
-			(at 214.63 35.56 0)
+		(uuid "ac29ffed-f7a6-47c8-bbab-9a11009016b4")
+		(property "Reference" "#PWR6007"
+			(at 350.52 58.42 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -8037,18 +4645,17 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 209.09 38.1 90)
+			(at 347.98 57.46 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" ""
-			(at 212.09 38.1 0)
+			(at 347.98 60.96 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -8060,7 +4667,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 212.09 38.1 0)
+			(at 347.98 60.96 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -8072,7 +4679,7 @@
 			)
 		)
 		(property "Description" "power-flag symbol +3.3V"
-			(at 212.09 38.1 0)
+			(at 347.98 60.96 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -8084,12 +4691,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "bdae3719-d25e-4aef-928e-54d1a3ac60aa")
+			(uuid "f58e4ce8-a7f9-474f-93a5-6e1a32372df0")
 		)
 		(instances
 			(project "VOL-PGA4311"
 				(path "/ce2a4344-2b01-421e-91e0-5ddef6c02a11/c99840f5-2913-4882-a5c0-874c11f1ac4b"
-					(reference "#PWR082")
+					(reference "#PWR6007")
 					(unit 1)
 				)
 			)
@@ -8097,361 +4704,2272 @@
 	)
 	(wire
 		(pts
-			(xy 227.33 38.1)
-			(xy 229.87 38.1)
+			(xy 347.98 66.04)
+			(xy 351.79 66.04)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "f65fe250-3055-4ca5-9f14-69ba6019e5f7")
+		(uuid "8498d631-4538-42c1-9d67-548d3f0ee74f")
+	)
+	(wire
+		(pts
+			(xy 347.98 68.58)
+			(xy 351.79 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d3cd14e3-56f6-4346-b914-1a3ccddf578a")
+	)
+	(wire
+		(pts
+			(xy 347.98 73.66)
+			(xy 351.79 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f6bded75-a7ae-479f-9394-16f77ae8bc56")
+	)
+	(wire
+		(pts
+			(xy 347.98 66.04)
+			(xy 347.98 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8ac74641-c325-4151-b92a-b45ac34357fc")
+	)
+	(wire
+		(pts
+			(xy 347.98 68.58)
+			(xy 347.98 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0d8b62d2-8440-4733-8368-d317d86cf7e8")
+	)
+	(wire
+		(pts
+			(xy 347.98 73.66)
+			(xy 347.98 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b679f3af-0eb2-4e73-bb12-fec1201df936")
+	)
+	(symbol
+		(lib_id "OHDSP_PWR_V10:GND")
+		(at 347.98 76.2 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "5bd4f307-6648-4620-acc8-53bcabb24cb8")
+		(property "Reference" "#PWR6008"
+			(at 350.52 73.66 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "GND"
+			(at 347.98 79.9 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 347.98 76.2 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" ""
+			(at 347.98 76.2 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" "GROUND power-flag symbol"
+			(at 347.98 76.2 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "2e73bdc2-587f-474a-91ec-5c2537635f2c")
+		)
+		(instances
+			(project "VOL-PGA4311"
+				(path "/ce2a4344-2b01-421e-91e0-5ddef6c02a11/c99840f5-2913-4882-a5c0-874c11f1ac4b"
+					(reference "#PWR6008")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 364.49 63.5)
+			(xy 378.46 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c45a0b74-88fa-4965-9f01-464808e16022")
 	)
 	(label "U601_SWDIO"
-		(at 229.87 38.1 0)
+		(at 378.46 63.5 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
-		(uuid "700ec444-fde6-4f91-b854-0b45064db663")
+		(uuid "5364622a-b682-404f-bd33-6045c8cb2d31")
 	)
 	(wire
 		(pts
-			(xy 214.63 40.64)
-			(xy 212.09 40.64)
+			(xy 364.49 66.04)
+			(xy 378.46 66.04)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "babfe38a-0764-486e-94f1-86cb79db78e3")
-	)
-	(symbol
-		(lib_id "OHDSP_PWR_V10:GND")
-		(at 212.09 40.64 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files no)
-		(dnp no)
-		(uuid "c7e496a6-f39f-4973-a249-dd47141c08fd")
-		(property "Reference" "#PWR083"
-			(at 214.63 38.1 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "GND"
-			(at 209.09 40.64 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" ""
-			(at 212.09 40.64 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" ""
-			(at 212.09 40.64 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" "GROUND power-flag symbol"
-			(at 212.09 40.64 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "1"
-			(uuid "a120d63b-1db9-49b8-9fde-2e485bad1ff3")
-		)
-		(instances
-			(project "VOL-PGA4311"
-				(path "/ce2a4344-2b01-421e-91e0-5ddef6c02a11/c99840f5-2913-4882-a5c0-874c11f1ac4b"
-					(reference "#PWR083")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 227.33 40.64)
-			(xy 229.87 40.64)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4ed1e16c-31c7-45a2-9c31-cc12face387a")
+		(uuid "75f27647-4b19-4a4f-acd2-7dd6225fdcd5")
 	)
 	(label "U601_SWCLK"
-		(at 229.87 40.64 0)
+		(at 378.46 66.04 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
-		(uuid "9a68addf-a9fa-4c02-8661-7ff38c03a27b")
+		(uuid "9206b27d-5085-4b9c-8bbd-a4d6dc50771a")
 	)
 	(wire
 		(pts
-			(xy 214.63 43.18)
-			(xy 212.09 43.18)
+			(xy 364.49 73.66)
+			(xy 378.46 73.66)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "388f153f-3201-4b51-bbb0-116b1678317d")
-	)
-	(symbol
-		(lib_id "OHDSP_PWR_V10:GND")
-		(at 212.09 43.18 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files no)
-		(dnp no)
-		(uuid "32945cd8-c2e5-4765-9f55-580ea092080c")
-		(property "Reference" "#PWR084"
-			(at 214.63 40.64 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "GND"
-			(at 209.09 43.18 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" ""
-			(at 212.09 43.18 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" ""
-			(at 212.09 43.18 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" "GROUND power-flag symbol"
-			(at 212.09 43.18 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "1"
-			(uuid "5cccba78-6ad5-4319-9b91-f881a52360d5")
-		)
-		(instances
-			(project "VOL-PGA4311"
-				(path "/ce2a4344-2b01-421e-91e0-5ddef6c02a11/c99840f5-2913-4882-a5c0-874c11f1ac4b"
-					(reference "#PWR084")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(no_connect
-		(at 227.33 43.18)
-		(uuid "a0ec407b-8de8-43aa-8f98-33e4950413a4")
-	)
-	(no_connect
-		(at 214.63 45.72)
-		(uuid "8bf4c6c9-afd0-4938-ab0d-6bcdfb0b8978")
-	)
-	(no_connect
-		(at 227.33 45.72)
-		(uuid "3cbfbed0-c148-41ef-9268-8f91cf5b18dd")
-	)
-	(wire
-		(pts
-			(xy 214.63 48.26)
-			(xy 212.09 48.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e7464947-aa09-4d47-960e-12214f941f1d")
-	)
-	(symbol
-		(lib_id "OHDSP_PWR_V10:GND")
-		(at 212.09 48.26 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files no)
-		(dnp no)
-		(uuid "947dd5f2-d2a0-4663-a4cc-b57e2a7d20f5")
-		(property "Reference" "#PWR085"
-			(at 214.63 45.72 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "GND"
-			(at 209.09 48.26 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" ""
-			(at 212.09 48.26 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" ""
-			(at 212.09 48.26 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" "GROUND power-flag symbol"
-			(at 212.09 48.26 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "1"
-			(uuid "34da37ef-a524-450c-865f-ef0869abd575")
-		)
-		(instances
-			(project "VOL-PGA4311"
-				(path "/ce2a4344-2b01-421e-91e0-5ddef6c02a11/c99840f5-2913-4882-a5c0-874c11f1ac4b"
-					(reference "#PWR085")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 227.33 48.26)
-			(xy 229.87 48.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "71a208d9-18df-4a6b-ab02-9940f0aa9cad")
+		(uuid "eb3b906c-1f47-4e4b-9ab7-dbd5e22f32d7")
 	)
 	(label "U601_NRST"
-		(at 229.87 48.26 0)
+		(at 378.46 73.66 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "429880c0-b447-489c-bfec-16bfc48b8ef2")
+	)
+	(text "Programming"
+		(exclude_from_sim no)
+		(at 342.9 52.07 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left bottom)
+		)
+		(uuid "d83c4e62-71b0-41f8-b11b-6120e762676d")
+	)
+	(wire
+		(pts
+			(xy 134.62 66.04)
+			(xy 149.86 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d9d79653-ad65-420f-957d-b71c67f514c0")
+	)
+	(label "VIN_SENSE"
+		(at 149.86 66.04 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "09e5dccd-c308-43d0-9f2c-0162dacbc51a")
+	)
+	(wire
+		(pts
+			(xy 134.62 71.12)
+			(xy 149.86 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "275925e0-1815-4412-b126-a5cbadcac966")
+	)
+	(label "DBG_TX"
+		(at 149.86 71.12 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "fd4d186b-df19-40e0-84ac-192b4a6ef2c7")
+	)
+	(wire
+		(pts
+			(xy 134.62 73.66)
+			(xy 149.86 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e12c9047-9aa2-49a9-81c6-f5e6669169de")
+	)
+	(label "DBG_RX"
+		(at 149.86 73.66 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "8ca0fb1b-9680-4296-aa8d-a1412fe87913")
+	)
+	(wire
+		(pts
+			(xy 134.62 111.76)
+			(xy 138.43 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6fc506fb-e570-4686-bc2a-ed4b3a92669b")
+	)
+	(global_label "RELAY_A"
+		(shape bidirectional)
+		(at 138.43 111.76 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "93dbc503-909c-439d-a9c3-afeb61fc3eb0")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 138.43 111.76 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 134.62 139.7)
+			(xy 138.43 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7519d4f2-6e4a-4005-ab98-3088afa0616e")
+	)
+	(global_label "CFG0"
+		(shape bidirectional)
+		(at 138.43 139.7 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "7bb389a9-8e19-4633-bf7f-736915d23bea")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 138.43 139.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 134.62 147.32)
+			(xy 138.43 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4d4eb556-5efe-4add-a826-cdd64a9f505f")
+	)
+	(global_label "CFG1"
+		(shape bidirectional)
+		(at 138.43 147.32 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "3fdb5742-ad24-4625-837a-94596f65d299")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 138.43 147.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 134.62 86.36)
+			(xy 138.43 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ab76aa67-3d29-4fbb-8332-40beabb2002d")
+	)
+	(global_label "CFG2"
+		(shape bidirectional)
+		(at 138.43 86.36 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "22dc03b4-1f51-4a29-acde-df1964b53981")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 138.43 86.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 134.62 91.44)
+			(xy 138.43 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6f8e51f8-f2dd-471c-83fa-9981b609a9bd")
+	)
+	(global_label "CTRL_TX"
+		(shape bidirectional)
+		(at 138.43 91.44 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "3889adf0-ea61-46a8-8544-9b295c872f23")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 138.43 91.44 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 74.93 93.98)
+			(xy 78.74 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "177f0d91-a3d3-4825-83e1-536b7e836a22")
+	)
+	(global_label "CFG3"
+		(shape bidirectional)
+		(at 74.93 93.98 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "5eaa6ff9-c6e8-4674-97d4-21b6e5e63eba")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 74.93 93.98 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 74.93 96.52)
+			(xy 78.74 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "491e3b18-9b6f-4b2d-8777-11dd21d8e22c")
+	)
+	(global_label "LED_STAT"
+		(shape bidirectional)
+		(at 74.93 96.52 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "18a9dcb6-c9b9-494d-bcdf-a131efe00868")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 74.93 96.52 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 134.62 96.52)
+			(xy 138.43 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b0ad730b-f7fe-4e3d-bfc5-330f32040ecc")
+	)
+	(global_label "MON_TX"
+		(shape bidirectional)
+		(at 138.43 96.52 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "c352c5e1-f254-4bed-b648-d83810b16915")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 138.43 96.52 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 74.93 81.28)
+			(xy 78.74 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "48387b7c-7dcc-4004-a765-823e87141a02")
+	)
+	(global_label "LED_MUTE"
+		(shape bidirectional)
+		(at 74.93 81.28 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "49cd3ee2-e685-433c-887f-587fa6f49268")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 74.93 81.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 74.93 83.82)
+			(xy 78.74 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "af6438a0-f834-4fbd-86ab-441f6fca96ad")
+	)
+	(global_label "MON_OK"
+		(shape bidirectional)
+		(at 74.93 83.82 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "6b70e61a-fae7-40ee-8b43-6bb4b7af2a91")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 74.93 83.82 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 134.62 116.84)
+			(xy 138.43 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cfc95ca6-7701-48f8-8c26-c25b53280cda")
+	)
+	(global_label "ENC_SW"
+		(shape bidirectional)
+		(at 138.43 116.84 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "64b99519-712c-496c-b379-ff11946ccdeb")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 138.43 116.84 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 134.62 119.38)
+			(xy 138.43 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6af281df-f686-4617-b462-a6d19d52d22b")
+	)
+	(global_label "ENC_A"
+		(shape bidirectional)
+		(at 138.43 119.38 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "aae32723-90a0-452a-879f-dc0904ed52ef")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 138.43 119.38 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 134.62 121.92)
+			(xy 138.43 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ce2839f3-3467-4486-ae73-924d32ff2a63")
+	)
+	(global_label "ENC_B"
+		(shape bidirectional)
+		(at 138.43 121.92 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "b636ebc4-d282-410a-8b7a-3a52256a09d1")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 138.43 121.92 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 134.62 124.46)
+			(xy 138.43 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f5dc05ce-afa6-4bfc-81c1-93e698d31b28")
+	)
+	(global_label "HOST_SCL"
+		(shape bidirectional)
+		(at 138.43 124.46 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "22085ccf-b113-4129-bb2a-53c020378c26")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 138.43 124.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 134.62 127)
+			(xy 138.43 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e33e707c-9155-4d9e-8969-de59fcd123cf")
+	)
+	(global_label "HOST_SDA"
+		(shape bidirectional)
+		(at 138.43 127 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f071629d-dd8e-42ea-aec4-76f9385cc730")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 138.43 127 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 134.62 129.54)
+			(xy 138.43 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "33057ef3-c43d-4467-bc0e-02ce9863aed4")
+	)
+	(global_label "HOST_MUTE"
+		(shape bidirectional)
+		(at 138.43 129.54 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "5d28b951-e3bc-4d45-a202-cbdd0e59ac98")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 138.43 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 134.62 132.08)
+			(xy 138.43 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4140d531-ed95-4049-8aca-0ab6d7c8f808")
+	)
+	(global_label "HOST_RSTN"
+		(shape bidirectional)
+		(at 138.43 132.08 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f8f7dd54-0f37-414b-bc4a-94f431286b22")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 138.43 132.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(text "To the volume chips"
+		(exclude_from_sim no)
+		(at 185.42 52.07 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left bottom)
+		)
+		(uuid "c99ee5de-af71-4f52-b4a4-89a98222e6c6")
+	)
+	(symbol
+		(lib_id "OHDSP_V1_Symbols:R")
+		(at 190.5 76.2 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1850d631-c32f-457f-b78d-d781154c2c01")
+		(property "Reference" "R601"
+			(at 183.477 75.15 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "330R"
+			(at 190.5 76.2 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "OHDSP-Passives:R_0603_1608Metric"
+			(at 190.5 76.2 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" ""
+			(at 190.5 76.2 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" ""
+			(at 190.5 76.2 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "MPN" "RC0603FR-07330RL"
+			(at 190.5 76.2 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "0c261dd0-a880-40fc-a279-39944f6df2e0")
+		)
+		(pin "2"
+			(uuid "2126281c-e29f-4277-811e-ecf65048e285")
+		)
+		(instances
+			(project "VOL-PGA4311"
+				(path "/ce2a4344-2b01-421e-91e0-5ddef6c02a11/c99840f5-2913-4882-a5c0-874c11f1ac4b"
+					(reference "R601")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 134.62 76.2)
+			(xy 184.15 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6f511a06-7377-415d-9ccf-1210d6455e8e")
+	)
+	(wire
+		(pts
+			(xy 196.85 76.2)
+			(xy 209.55 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c4b5fbce-7295-4093-b5ae-9c659cbf769d")
+	)
+	(wire
+		(pts
+			(xy 209.55 76.2)
+			(xy 218.44 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "72f49852-a231-4b36-826d-42958c66748c")
+	)
+	(label "M_CSN"
+		(at 135.89 76.2 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "1f5d2390-5e78-4bdc-ba40-b1723969f1ef")
+		(uuid "443c3edc-e496-4d24-aa31-c30f842ddb4f")
+	)
+	(global_label "PGA_CSN"
+		(shape bidirectional)
+		(at 218.44 76.2 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "07cfaa2f-2dd7-4ccb-ab10-ec4ec8359e9c")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 218.44 76.2 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(symbol
+		(lib_id "OHDSP_V1_Symbols:R")
+		(at 190.5 78.74 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ba7644f4-604f-49e6-94be-6d0e605921be")
+		(property "Reference" "R602"
+			(at 183.477 77.69 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "330R"
+			(at 190.5 78.74 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "OHDSP-Passives:R_0603_1608Metric"
+			(at 190.5 78.74 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" ""
+			(at 190.5 78.74 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" ""
+			(at 190.5 78.74 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "MPN" "RC0603FR-07330RL"
+			(at 190.5 78.74 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "10b6586f-5f80-4637-9b83-fb16d7b75e7d")
+		)
+		(pin "2"
+			(uuid "6f9d759d-f6a6-4c43-9472-7c31eacdada6")
+		)
+		(instances
+			(project "VOL-PGA4311"
+				(path "/ce2a4344-2b01-421e-91e0-5ddef6c02a11/c99840f5-2913-4882-a5c0-874c11f1ac4b"
+					(reference "R602")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 134.62 78.74)
+			(xy 184.15 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e290c2df-6f93-43bb-87f2-2ec690213aef")
+	)
+	(wire
+		(pts
+			(xy 196.85 78.74)
+			(xy 218.44 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "184da926-ddd4-48c6-bba4-deee75c7bed7")
+	)
+	(label "M_SCLK"
+		(at 135.89 78.74 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "9beaff3f-918c-43fc-b55b-f29c7f811d0e")
+	)
+	(global_label "PGA_SCLK"
+		(shape bidirectional)
+		(at 218.44 78.74 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "27340884-23ae-463f-b4d4-3748369f48a4")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 218.44 78.74 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(symbol
+		(lib_id "OHDSP_V1_Symbols:R")
+		(at 190.5 81.28 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "370a7408-83c8-48a0-8567-bea8435988b5")
+		(property "Reference" "R607"
+			(at 183.477 80.23 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10K"
+			(at 190.5 81.28 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "OHDSP-Passives:R_0603_1608Metric"
+			(at 190.5 81.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" ""
+			(at 190.5 81.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" ""
+			(at 190.5 81.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "MPN" "RC0603FR-0710KL"
+			(at 190.5 81.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "78ee6515-981f-4c52-9dbd-4751322dbbf8")
+		)
+		(pin "2"
+			(uuid "3352cecc-8cd0-4e00-90d6-63b9004385b6")
+		)
+		(instances
+			(project "VOL-PGA4311"
+				(path "/ce2a4344-2b01-421e-91e0-5ddef6c02a11/c99840f5-2913-4882-a5c0-874c11f1ac4b"
+					(reference "R607")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 134.62 81.28)
+			(xy 175.26 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "608bec35-664b-442e-85b1-868442827d9d")
+	)
+	(wire
+		(pts
+			(xy 175.26 81.28)
+			(xy 184.15 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5fe85871-35c3-484f-9d32-51a09581f6d6")
+	)
+	(wire
+		(pts
+			(xy 196.85 81.28)
+			(xy 218.44 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1152d589-410c-463e-8f12-15a8c6fad7ba")
+	)
+	(label "M_MISO"
+		(at 135.89 81.28 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "61bdd3bd-f202-4570-81e1-891471e6bb78")
+	)
+	(global_label "PGA_SDO"
+		(shape bidirectional)
+		(at 218.44 81.28 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "e669c52d-7db0-437b-8a3e-6376591fe5af")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 218.44 81.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(symbol
+		(lib_id "OHDSP_V1_Symbols:R")
+		(at 190.5 83.82 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b677da48-55c2-4222-b4a4-abdfd517d959")
+		(property "Reference" "R603"
+			(at 183.477 82.77 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "330R"
+			(at 190.5 83.82 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "OHDSP-Passives:R_0603_1608Metric"
+			(at 190.5 83.82 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" ""
+			(at 190.5 83.82 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" ""
+			(at 190.5 83.82 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "MPN" "RC0603FR-07330RL"
+			(at 190.5 83.82 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "307eca90-3d34-441d-a3f3-f6ead2972e86")
+		)
+		(pin "2"
+			(uuid "4defac2c-e459-4c24-a3fc-d979c298b535")
+		)
+		(instances
+			(project "VOL-PGA4311"
+				(path "/ce2a4344-2b01-421e-91e0-5ddef6c02a11/c99840f5-2913-4882-a5c0-874c11f1ac4b"
+					(reference "R603")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 134.62 83.82)
+			(xy 184.15 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ad5448c6-34e5-4a4f-933f-f8e1c532f4b4")
+	)
+	(wire
+		(pts
+			(xy 196.85 83.82)
+			(xy 218.44 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3633a289-a6a3-426e-9303-462ec5e5522f")
+	)
+	(label "M_MOSI"
+		(at 135.89 83.82 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "87b081e7-b00d-4ba4-b6e8-a70cf440e5a8")
+	)
+	(global_label "PGA_SDI"
+		(shape bidirectional)
+		(at 218.44 83.82 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "036abeff-fe1a-4526-a8a6-91deeb2a1c7d")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 218.44 83.82 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(symbol
+		(lib_id "OHDSP_V1_Symbols:R")
+		(at 190.5 109.22 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "6e1b8daa-1469-4162-944e-dde73a4a48c6")
+		(property "Reference" "R604"
+			(at 183.477 108.17 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1K"
+			(at 190.5 109.22 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "OHDSP-Passives:R_0603_1608Metric"
+			(at 190.5 109.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" ""
+			(at 190.5 109.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" ""
+			(at 190.5 109.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "MPN" "RC0603FR-071KL"
+			(at 190.5 109.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "813d9223-ae48-435a-b0c7-0621923e3754")
+		)
+		(pin "2"
+			(uuid "e04ba213-48cd-45e6-89ef-a62892398971")
+		)
+		(instances
+			(project "VOL-PGA4311"
+				(path "/ce2a4344-2b01-421e-91e0-5ddef6c02a11/c99840f5-2913-4882-a5c0-874c11f1ac4b"
+					(reference "R604")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 134.62 109.22)
+			(xy 184.15 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "450133f2-4fb2-4e30-8554-d061d4112c5c")
+	)
+	(wire
+		(pts
+			(xy 196.85 109.22)
+			(xy 209.55 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "73215fac-2390-49ce-8fd4-059924c4e27a")
+	)
+	(wire
+		(pts
+			(xy 209.55 109.22)
+			(xy 218.44 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "46152b1d-7a8f-427e-ad69-aeb7f94bc7d4")
+	)
+	(label "M_MUTEN"
+		(at 135.89 109.22 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "6cbbad08-c1f7-42be-8ac1-95e5622f5c71")
+	)
+	(global_label "PGA_MUTEN"
+		(shape bidirectional)
+		(at 218.44 109.22 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "be0c187d-15aa-4cda-b798-25fb2f4db70f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 218.44 109.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(symbol
+		(lib_id "OHDSP_V1_Symbols:R")
+		(at 209.55 67.31 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8c68dc02-5c45-4774-a033-f2e3bafc4cdc")
+		(property "Reference" "R606"
+			(at 207.65 67.31 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10K"
+			(at 209.55 67.31 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "OHDSP-Passives:R_0603_1608Metric"
+			(at 209.55 67.31 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" ""
+			(at 209.55 67.31 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" ""
+			(at 209.55 67.31 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "MPN" "RC0603FR-0710KL"
+			(at 209.55 67.31 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "9c53fe9e-6879-4fb2-b2d5-de9e7a1c2455")
+		)
+		(pin "2"
+			(uuid "c432b14d-73b8-4d3b-9ff4-66fe5069542f")
+		)
+		(instances
+			(project "VOL-PGA4311"
+				(path "/ce2a4344-2b01-421e-91e0-5ddef6c02a11/c99840f5-2913-4882-a5c0-874c11f1ac4b"
+					(reference "R606")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 209.55 73.66)
+			(xy 209.55 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e9d3b0e6-b0a5-493b-9197-0a89a9911446")
+	)
+	(symbol
+		(lib_id "OHDSP_PWR_V10:+3V3")
+		(at 209.55 60.96 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "3dd642e8-3919-479a-8d81-9cfc3c4adc15")
+		(property "Reference" "#PWR6009"
+			(at 212.09 58.42 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 209.55 57.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 209.55 60.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" ""
+			(at 209.55 60.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" "power-flag symbol +3.3V"
+			(at 209.55 60.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "c280bd22-ff15-4add-8e1a-53066b399e64")
+		)
+		(instances
+			(project "VOL-PGA4311"
+				(path "/ce2a4344-2b01-421e-91e0-5ddef6c02a11/c99840f5-2913-4882-a5c0-874c11f1ac4b"
+					(reference "#PWR6009")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "OHDSP_V1_Symbols:R")
+		(at 209.55 118.11 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9a7af63b-4b29-4571-b48d-cfcff5bbb6d1")
+		(property "Reference" "R605"
+			(at 207.65 118.11 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10K"
+			(at 209.55 118.11 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "OHDSP-Passives:R_0603_1608Metric"
+			(at 209.55 118.11 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" ""
+			(at 209.55 118.11 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" ""
+			(at 209.55 118.11 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "MPN" "RC0603FR-0710KL"
+			(at 209.55 118.11 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "1267f07c-ecd5-4fe8-b87e-637aed77cb61")
+		)
+		(pin "2"
+			(uuid "6b2c363f-84dc-45ed-8bb9-49cc2606d71f")
+		)
+		(instances
+			(project "VOL-PGA4311"
+				(path "/ce2a4344-2b01-421e-91e0-5ddef6c02a11/c99840f5-2913-4882-a5c0-874c11f1ac4b"
+					(reference "R605")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 209.55 109.22)
+			(xy 209.55 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ca3dcdd3-e2ca-4330-9e73-0416b8398c6b")
+	)
+	(symbol
+		(lib_id "OHDSP_PWR_V10:GND")
+		(at 209.55 124.46 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "f9618263-e832-4c9a-8d40-0bd60c4e80a2")
+		(property "Reference" "#PWR6010"
+			(at 212.09 121.92 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "GND"
+			(at 209.55 128.16 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 209.55 124.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" ""
+			(at 209.55 124.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" "GROUND power-flag symbol"
+			(at 209.55 124.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "a65f51bb-8f1b-4fe3-9e7a-483fc2005bb9")
+		)
+		(instances
+			(project "VOL-PGA4311"
+				(path "/ce2a4344-2b01-421e-91e0-5ddef6c02a11/c99840f5-2913-4882-a5c0-874c11f1ac4b"
+					(reference "#PWR6010")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "OHDSP_V1_Symbols:R")
+		(at 175.26 92.71 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "807a7f10-7143-4796-87b2-88f3bf9a71a9")
+		(property "Reference" "R608"
+			(at 173.36 92.71 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "15K"
+			(at 175.26 92.71 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "OHDSP-Passives:R_0603_1608Metric"
+			(at 175.26 92.71 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" ""
+			(at 175.26 92.71 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" ""
+			(at 175.26 92.71 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "MPN" "RC0603FR-0715KL"
+			(at 175.26 92.71 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "c9e11058-c050-4de7-8bba-86dceb7e4f15")
+		)
+		(pin "2"
+			(uuid "8ae8810c-1b12-4b8e-a17c-bc61b1ee7652")
+		)
+		(instances
+			(project "VOL-PGA4311"
+				(path "/ce2a4344-2b01-421e-91e0-5ddef6c02a11/c99840f5-2913-4882-a5c0-874c11f1ac4b"
+					(reference "R608")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 175.26 81.28)
+			(xy 175.26 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "33bf0201-c7ef-47d7-af90-6b18b9e37585")
+	)
+	(symbol
+		(lib_id "OHDSP_PWR_V10:GND")
+		(at 175.26 99.06 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "207523f4-4f89-419b-abdb-d60d03fdcecd")
+		(property "Reference" "#PWR6011"
+			(at 177.8 96.52 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "GND"
+			(at 175.26 102.76 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 175.26 99.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" ""
+			(at 175.26 99.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" "GROUND power-flag symbol"
+			(at 175.26 99.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "654cfe83-09e2-477a-b2e6-d3652061cfc6")
+		)
+		(instances
+			(project "VOL-PGA4311"
+				(path "/ce2a4344-2b01-421e-91e0-5ddef6c02a11/c99840f5-2913-4882-a5c0-874c11f1ac4b"
+					(reference "#PWR6011")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(text "PGA4311 data out swings to 5 V:"
+		(exclude_from_sim no)
+		(at 236.22 88.9 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left bottom)
+		)
+		(uuid "3c1cbbee-3c7c-49b6-9798-efc9665ed38a")
+	)
+	(text "10K/15K brings it to 3.0 V."
+		(exclude_from_sim no)
+		(at 236.22 92.71 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left bottom)
+		)
+		(uuid "609e8fa2-51d7-4b0b-b811-388be5aefe13")
+	)
+	(text "FRAM keeps the volume: no battery, no practical write limit."
+		(exclude_from_sim no)
+		(at 185.42 163.83 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left bottom)
+		)
+		(uuid "9c20ad40-e6bd-4d07-b114-edb5490039a0")
 	)
 	(symbol
 		(lib_id "OHDSP_IC_Memory:FM24CL16B")
-		(at 265.43 46.99 0)
+		(at 238.76 142.24 0)
+		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8461,7 +6979,7 @@
 		(dnp no)
 		(uuid "a526ccd3-56e8-4a20-a2f1-706907ca447a")
 		(property "Reference" "U602"
-			(at 262.23 40.37 0)
+			(at 241.3 132.08 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8472,7 +6990,7 @@
 			)
 		)
 		(property "Value" "FM24CL16B-G"
-			(at 262.23 53.61 0)
+			(at 241.3 133.98 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8483,7 +7001,7 @@
 			)
 		)
 		(property "Footprint" "OHDSP-ICs-Semis:SOIC-8_3.9x4.9mm_P1.27mm"
-			(at 265.43 46.99 0)
+			(at 238.76 142.24 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -8495,7 +7013,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.infineon.com/dgdl/Infineon-FM24CL16B_16-Kbit_(2_K_8)_Serial_(I2C)_F-RAM-DataSheet-v13_00-EN.pdf?fileId=8ac78c8c7d0d8da4017d0ec99cb241e9"
-			(at 265.43 46.99 0)
+			(at 238.76 142.24 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -8507,7 +7025,7 @@
 			)
 		)
 		(property "Description" "16Kb serial FRAM nonvolatile Memory, SOIC-8"
-			(at 265.43 46.99 0)
+			(at 238.76 142.24 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -8519,28 +7037,28 @@
 			)
 		)
 		(pin "1"
-			(uuid "9c088189-4963-4410-871d-41517e5ec92a")
+			(uuid "c8b61351-06cc-48be-b181-80ce47df81df")
 		)
 		(pin "2"
-			(uuid "0315ed93-204e-47e2-be4a-3375ddf69ab9")
+			(uuid "e23a5ada-041d-42fc-9d4c-99643da352f4")
 		)
 		(pin "3"
-			(uuid "38d6df51-4a67-4a52-b5e1-e89db08b2ab8")
+			(uuid "048cc9f1-5d98-45cc-9f7c-9f999b0460f3")
 		)
 		(pin "4"
-			(uuid "5ceb7229-c354-4ab9-8562-46b20dc821c3")
+			(uuid "e1299ffa-69ad-402a-b73c-1a0fc4b98664")
 		)
 		(pin "5"
-			(uuid "b4795dca-5133-474a-8ae3-af00fd12d561")
+			(uuid "681f1d04-6a14-483e-852b-0ea0f82c6ce5")
 		)
 		(pin "6"
-			(uuid "5f7507aa-4f60-4600-a30a-64a808214f17")
+			(uuid "027cd40c-8a7f-41a3-97d9-179222593064")
 		)
 		(pin "7"
-			(uuid "ce5ea4e2-3493-4b31-9cd3-4fe464fc8ec0")
+			(uuid "1cc07ceb-c911-4cca-9374-af2a1b66cf86")
 		)
 		(pin "8"
-			(uuid "a5192e6e-5851-4d87-845d-23aaf186aed2")
+			(uuid "9244e540-1eb4-4fe7-b6b1-abce39b86bf9")
 		)
 		(instances
 			(project "VOL-PGA4311"
@@ -8553,326 +7071,93 @@
 	)
 	(wire
 		(pts
-			(xy 265.43 54.61)
-			(xy 265.43 57.15)
+			(xy 134.62 142.24)
+			(xy 193.04 142.24)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "7acad7ca-f604-4d47-a96d-da5fc53898fc")
-	)
-	(symbol
-		(lib_id "OHDSP_PWR_V10:GND")
-		(at 265.43 57.15 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files no)
-		(dnp no)
-		(uuid "fef00032-b443-4f84-9564-b958376e7482")
-		(property "Reference" "#PWR086"
-			(at 267.97 54.61 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "GND"
-			(at 265.43 61.35 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 265.43 57.15 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" ""
-			(at 265.43 57.15 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" "GROUND power-flag symbol"
-			(at 265.43 57.15 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "1"
-			(uuid "2895ae14-145a-4e4a-af82-8e8c5c37963a")
-		)
-		(instances
-			(project "VOL-PGA4311"
-				(path "/ce2a4344-2b01-421e-91e0-5ddef6c02a11/c99840f5-2913-4882-a5c0-874c11f1ac4b"
-					(reference "#PWR086")
-					(unit 1)
-				)
-			)
-		)
+		(uuid "17a205e5-330f-4f74-a75c-339aa07aeefc")
 	)
 	(wire
 		(pts
-			(xy 275.59 44.45)
-			(xy 278.13 44.45)
+			(xy 193.04 142.24)
+			(xy 228.6 142.24)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "98c67155-9a9a-4f4c-bb88-e6032946e61a")
-	)
-	(label "FRAM_SDA"
-		(at 278.13 44.45 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "a03ec278-7410-4dbb-a8b7-87e907d86db9")
-	)
-	(wire
-		(pts
-			(xy 275.59 46.99)
-			(xy 278.13 46.99)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8b624391-1b41-4a33-8dcb-a51572e977da")
+		(uuid "ea8823a8-1f2c-480c-bdaa-d543ca6760cb")
 	)
 	(label "FRAM_SCL"
-		(at 278.13 46.99 0)
+		(at 154.94 142.24 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "1081938b-1efc-499b-b899-e6a4a02d0bab")
+		(uuid "1af63da1-6433-4128-8bd0-42b825453da9")
 	)
 	(wire
 		(pts
-			(xy 275.59 49.53)
-			(xy 278.13 49.53)
+			(xy 134.62 144.78)
+			(xy 200.66 144.78)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "7c349f4c-7dd7-410a-aa38-c100ca22ddb7")
-	)
-	(symbol
-		(lib_id "OHDSP_PWR_V10:GND")
-		(at 278.13 49.53 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files no)
-		(dnp no)
-		(uuid "cbcc5914-7e80-494e-84a5-7d87225386f7")
-		(property "Reference" "#PWR087"
-			(at 280.67 46.99 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "GND"
-			(at 281.13 49.53 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" ""
-			(at 278.13 49.53 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" ""
-			(at 278.13 49.53 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" "GROUND power-flag symbol"
-			(at 278.13 49.53 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "1"
-			(uuid "327bc42e-ed9b-4c24-8b85-bd4dc94a8436")
-		)
-		(instances
-			(project "VOL-PGA4311"
-				(path "/ce2a4344-2b01-421e-91e0-5ddef6c02a11/c99840f5-2913-4882-a5c0-874c11f1ac4b"
-					(reference "#PWR087")
-					(unit 1)
-				)
-			)
-		)
+		(uuid "c7eec25f-27f9-4caa-ac00-4ee43a32d0ff")
 	)
 	(wire
 		(pts
-			(xy 265.43 39.37)
-			(xy 265.43 36.83)
+			(xy 200.66 144.78)
+			(xy 220.98 144.78)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "16f6ba9e-109a-45c8-96f5-aec9e244d5c5")
+		(uuid "21030060-31a7-4793-8db5-65a00ee4ff63")
+	)
+	(wire
+		(pts
+			(xy 220.98 139.7)
+			(xy 220.98 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f6aa5dd1-dd58-4473-ba88-f74ab2ed617d")
+	)
+	(wire
+		(pts
+			(xy 220.98 139.7)
+			(xy 228.6 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cfaefa84-c169-4d5f-835c-00ad068f2b80")
+	)
+	(label "FRAM_SDA"
+		(at 154.94 144.78 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "4fef4cd1-6007-448b-8294-9b0b81a26811")
 	)
 	(symbol
-		(lib_id "OHDSP_PWR_V10:+3V3")
-		(at 265.43 36.83 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files no)
-		(dnp no)
-		(uuid "c3553c67-7aa7-4840-a306-192452d78c6a")
-		(property "Reference" "#PWR088"
-			(at 267.97 34.29 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 265.43 33.03 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 265.43 36.83 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" ""
-			(at 265.43 36.83 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" "power-flag symbol +3.3V"
-			(at 265.43 36.83 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "1"
-			(uuid "1281867a-4978-476f-8b8f-ff8357d3eb10")
-		)
-		(instances
-			(project "VOL-PGA4311"
-				(path "/ce2a4344-2b01-421e-91e0-5ddef6c02a11/c99840f5-2913-4882-a5c0-874c11f1ac4b"
-					(reference "#PWR088")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "OHDSP_V1_Symbols:C")
-		(at 257.81 78.74 0)
+		(lib_id "OHDSP_V1_Symbols:R")
+		(at 193.04 134.62 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8880,31 +7165,29 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "78408bbf-4684-4cb8-8b8b-b8e371aefa4c")
-		(property "Reference" "C607"
-			(at 260.442 77.47 0)
+		(uuid "127f7e7a-ef71-473e-983b-fd0953701f78")
+		(property "Reference" "R612"
+			(at 191.14 134.62 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Value" "100nF/50V X7R"
-			(at 260.442 80.01 0)
+		(property "Value" "4K7"
+			(at 193.04 134.62 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
 				)
-				(justify left)
 			)
 		)
-		(property "Footprint" "OHDSP-Passives:C_0603_1608Metric"
-			(at 257.81 78.74 0)
+		(property "Footprint" "OHDSP-Passives:R_0603_1608Metric"
+			(at 193.04 134.62 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -8916,7 +7199,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 257.81 78.74 0)
+			(at 193.04 134.62 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -8928,7 +7211,609 @@
 			)
 		)
 		(property "Description" ""
-			(at 257.81 78.74 0)
+			(at 193.04 134.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "MPN" "RC0603FR-074K7L"
+			(at 193.04 134.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "504ba9d4-aff2-4649-8f3a-3f4598177d55")
+		)
+		(pin "2"
+			(uuid "e13a0bb9-5c83-43f0-840e-d578c26b6b2b")
+		)
+		(instances
+			(project "VOL-PGA4311"
+				(path "/ce2a4344-2b01-421e-91e0-5ddef6c02a11/c99840f5-2913-4882-a5c0-874c11f1ac4b"
+					(reference "R612")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 193.04 140.97)
+			(xy 193.04 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "15ff0b55-2f1a-48c4-b90e-386e5e62221e")
+	)
+	(symbol
+		(lib_id "OHDSP_V1_Symbols:R")
+		(at 200.66 134.62 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "260f11e2-823f-474f-bcb4-3721337e509d")
+		(property "Reference" "R611"
+			(at 198.76 134.62 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "4K7"
+			(at 200.66 134.62 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "OHDSP-Passives:R_0603_1608Metric"
+			(at 200.66 134.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" ""
+			(at 200.66 134.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" ""
+			(at 200.66 134.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "MPN" "RC0603FR-074K7L"
+			(at 200.66 134.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "daf34937-509a-44a4-8331-8fb3b6b9146c")
+		)
+		(pin "2"
+			(uuid "5518ba64-573c-4c6a-abcf-c489a4f7b777")
+		)
+		(instances
+			(project "VOL-PGA4311"
+				(path "/ce2a4344-2b01-421e-91e0-5ddef6c02a11/c99840f5-2913-4882-a5c0-874c11f1ac4b"
+					(reference "R611")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 200.66 140.97)
+			(xy 200.66 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1524ed79-f70e-47eb-8ab9-847f297f8b3d")
+	)
+	(wire
+		(pts
+			(xy 193.04 128.27)
+			(xy 196.85 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6ae4dbb1-ae48-498b-ab89-1e476e031b04")
+	)
+	(wire
+		(pts
+			(xy 196.85 128.27)
+			(xy 200.66 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0bd43aba-d8d2-4a05-8ad7-3b09795abbdc")
+	)
+	(symbol
+		(lib_id "OHDSP_PWR_V10:+3V3")
+		(at 196.85 128.27 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "88f64640-2064-40c5-bca4-04b53bea86ef")
+		(property "Reference" "#PWR6012"
+			(at 199.39 125.73 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 196.85 124.77 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 196.85 128.27 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" ""
+			(at 196.85 128.27 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" "power-flag symbol +3.3V"
+			(at 196.85 128.27 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "a6fe963a-f59e-4877-a606-426ca2c97dda")
+		)
+		(instances
+			(project "VOL-PGA4311"
+				(path "/ce2a4344-2b01-421e-91e0-5ddef6c02a11/c99840f5-2913-4882-a5c0-874c11f1ac4b"
+					(reference "#PWR6012")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 226.06 144.78)
+			(xy 228.6 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3c900c50-d409-44d8-ac9b-a68ed7f9df7e")
+	)
+	(wire
+		(pts
+			(xy 226.06 144.78)
+			(xy 226.06 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "99b006f3-75fe-42df-8fef-69cec5bc38c8")
+	)
+	(symbol
+		(lib_id "OHDSP_PWR_V10:GND")
+		(at 226.06 152.4 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "17fe4cce-1058-4bbb-afe8-4255d147ba1a")
+		(property "Reference" "#PWR6013"
+			(at 228.6 149.86 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "GND"
+			(at 226.06 156.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 226.06 152.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" ""
+			(at 226.06 152.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" "GROUND power-flag symbol"
+			(at 226.06 152.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "f4cbf4f3-3767-4dd3-bf5b-99527d59e455")
+		)
+		(instances
+			(project "VOL-PGA4311"
+				(path "/ce2a4344-2b01-421e-91e0-5ddef6c02a11/c99840f5-2913-4882-a5c0-874c11f1ac4b"
+					(reference "#PWR6013")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 238.76 149.86)
+			(xy 238.76 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3b90a3a8-2413-4da7-966b-bb3c117b8cb2")
+	)
+	(symbol
+		(lib_id "OHDSP_PWR_V10:GND")
+		(at 238.76 152.4 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "540782dd-bb14-48cd-bcbf-c4cb75371947")
+		(property "Reference" "#PWR6014"
+			(at 241.3 149.86 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "GND"
+			(at 238.76 156.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 238.76 152.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" ""
+			(at 238.76 152.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" "GROUND power-flag symbol"
+			(at 238.76 152.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "e1d0a9fc-b7c2-4907-a497-42d282989a7e")
+		)
+		(instances
+			(project "VOL-PGA4311"
+				(path "/ce2a4344-2b01-421e-91e0-5ddef6c02a11/c99840f5-2913-4882-a5c0-874c11f1ac4b"
+					(reference "#PWR6014")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 238.76 132.08)
+			(xy 238.76 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c81054a3-b9e4-4de3-b0dd-e0173a3953a7")
+	)
+	(symbol
+		(lib_id "OHDSP_PWR_V10:+3V3")
+		(at 238.76 132.08 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "fff0fcee-33cd-4a50-b6df-7bd97c8305bb")
+		(property "Reference" "#PWR6015"
+			(at 241.3 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 238.76 128.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 238.76 132.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" ""
+			(at 238.76 132.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" "power-flag symbol +3.3V"
+			(at 238.76 132.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "bd6a6e5b-bdde-44a6-a276-6ae820a1bf30")
+		)
+		(instances
+			(project "VOL-PGA4311"
+				(path "/ce2a4344-2b01-421e-91e0-5ddef6c02a11/c99840f5-2913-4882-a5c0-874c11f1ac4b"
+					(reference "#PWR6015")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "OHDSP_V1_Symbols:C")
+		(at 264.16 142.24 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "78408bbf-4684-4cb8-8b8b-b8e371aefa4c")
+		(property "Reference" "C607"
+			(at 266.792 140.97 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF/50V X7R"
+			(at 266.792 143.51 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "OHDSP-Passives:C_0603_1608Metric"
+			(at 264.16 142.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" ""
+			(at 264.16 142.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" ""
+			(at 264.16 142.24 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -8940,7 +7825,7 @@
 			)
 		)
 		(property "MPN" "CC0603KRX7R9BB104"
-			(at 257.81 78.74 0)
+			(at 264.16 142.24 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -8952,10 +7837,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "360ef65d-eb5a-427a-879a-57c3d67e60ef")
+			(uuid "bae53043-1f56-4dd5-908c-aaab37dcdfce")
 		)
 		(pin "2"
-			(uuid "c9003933-858a-499d-94c8-31cfc682d740")
+			(uuid "1cb5c698-ccb4-468c-ae01-39e9afd183fd")
 		)
 		(instances
 			(project "VOL-PGA4311"
@@ -8966,31 +7851,9 @@
 			)
 		)
 	)
-	(wire
-		(pts
-			(xy 252.73 73.66)
-			(xy 257.81 73.66)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f4cbd2c3-fc51-4515-be60-0f03e7eb3bbe")
-	)
-	(wire
-		(pts
-			(xy 252.73 83.82)
-			(xy 257.81 83.82)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "07edabfb-200e-405a-ad5f-a0006a69f713")
-	)
 	(symbol
 		(lib_id "OHDSP_PWR_V10:+3V3")
-		(at 252.73 73.66 0)
+		(at 264.16 137.16 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8998,9 +7861,9 @@
 		(on_board no)
 		(in_pos_files no)
 		(dnp no)
-		(uuid "bf1a09d2-1e25-48d3-b3a8-d0e7fdf1c777")
-		(property "Reference" "#PWR092"
-			(at 255.27 71.12 0)
+		(uuid "9259fc43-5b44-44d2-ac7f-99e7ba6c846b")
+		(property "Reference" "#PWR6016"
+			(at 266.7 134.62 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -9012,7 +7875,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 252.73 69.86 0)
+			(at 264.16 133.66 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9022,7 +7885,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 252.73 73.66 0)
+			(at 264.16 137.16 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -9034,7 +7897,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 252.73 73.66 0)
+			(at 264.16 137.16 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -9046,7 +7909,7 @@
 			)
 		)
 		(property "Description" "power-flag symbol +3.3V"
-			(at 252.73 73.66 0)
+			(at 264.16 137.16 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -9058,12 +7921,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "d8d57d38-1e89-4c51-b523-3bb3afe6e868")
+			(uuid "a81cdc4b-979e-461e-9bf3-edd013a61467")
 		)
 		(instances
 			(project "VOL-PGA4311"
 				(path "/ce2a4344-2b01-421e-91e0-5ddef6c02a11/c99840f5-2913-4882-a5c0-874c11f1ac4b"
-					(reference "#PWR092")
+					(reference "#PWR6016")
 					(unit 1)
 				)
 			)
@@ -9071,7 +7934,7 @@
 	)
 	(symbol
 		(lib_id "OHDSP_PWR_V10:GND")
-		(at 252.73 83.82 0)
+		(at 264.16 147.32 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9079,9 +7942,9 @@
 		(on_board no)
 		(in_pos_files no)
 		(dnp no)
-		(uuid "6a1105ef-bf16-458d-b49c-c3f366e7b703")
-		(property "Reference" "#PWR093"
-			(at 255.27 81.28 0)
+		(uuid "23b411dc-db8f-4b1a-828f-990d802bef06")
+		(property "Reference" "#PWR6017"
+			(at 266.7 144.78 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -9093,7 +7956,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 252.73 88.02 0)
+			(at 264.16 151.02 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9103,7 +7966,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 252.73 83.82 0)
+			(at 264.16 147.32 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -9115,7 +7978,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 252.73 83.82 0)
+			(at 264.16 147.32 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -9127,7 +7990,7 @@
 			)
 		)
 		(property "Description" "GROUND power-flag symbol"
-			(at 252.73 83.82 0)
+			(at 264.16 147.32 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -9139,20 +8002,42 @@
 			)
 		)
 		(pin "1"
-			(uuid "3454831c-3076-4456-84ec-6b954c5f4435")
+			(uuid "4282c666-c1ab-46bb-9c0a-2f1c552cbe60")
 		)
 		(instances
 			(project "VOL-PGA4311"
 				(path "/ce2a4344-2b01-421e-91e0-5ddef6c02a11/c99840f5-2913-4882-a5c0-874c11f1ac4b"
-					(reference "#PWR093")
+					(reference "#PWR6017")
 					(unit 1)
 				)
 			)
 		)
 	)
+	(text "+9 V sense: 9 V reads 1.58 V. Lets the controller"
+		(exclude_from_sim no)
+		(at 185.42 181.61 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left bottom)
+		)
+		(uuid "0e6b87d6-4201-4c74-a26d-0d4947df44f5")
+	)
+	(text "mute before the supplies fail."
+		(exclude_from_sim no)
+		(at 185.42 185.42 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left bottom)
+		)
+		(uuid "f431c00e-04c1-4c66-ad36-6e2eba6f2b14")
+	)
 	(symbol
-		(lib_id "OHDSP_V1_Symbols:CONN_3x1")
-		(at 306.07 38.1 0)
+		(lib_id "OHDSP_V1_Symbols:R")
+		(at 193.04 199.39 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9160,31 +8045,29 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "2e0a2623-ae91-43fd-86f2-75d83d5e1ad1")
-		(property "Reference" "J602"
-			(at 306.07 33.02 0)
+		(uuid "b30cf245-9704-4d5f-b74c-23a8cfcd88da")
+		(property "Reference" "R609"
+			(at 191.14 199.39 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Value" "DEBUG UART"
-			(at 306.07 48.26 0)
+		(property "Value" "47K"
+			(at 193.04 199.39 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
 				)
-				(justify left)
 			)
 		)
-		(property "Footprint" "OHDSP-V1-Footprints:CONN_SIL_3"
-			(at 306.07 38.1 0)
+		(property "Footprint" "OHDSP-Passives:R_0603_1608Metric"
+			(at 193.04 199.39 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -9196,7 +8079,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 306.07 38.1 0)
+			(at 193.04 199.39 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -9208,7 +8091,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 306.07 38.1 0)
+			(at 193.04 199.39 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -9219,8 +8102,8 @@
 				(justify left)
 			)
 		)
-		(property "MPN" "3-way 2.54 mm header"
-			(at 306.07 38.1 0)
+		(property "MPN" "RC0603FR-0747KL"
+			(at 193.04 199.39 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -9232,13 +8115,548 @@
 			)
 		)
 		(pin "1"
-			(uuid "c1f30d1d-606e-4b56-94f9-b193b2b2f519")
+			(uuid "a5dcf053-5669-4872-bb55-6c40635b528d")
 		)
 		(pin "2"
-			(uuid "3f4402e2-41a3-4ca3-aec6-894b944b4fd5")
+			(uuid "14a543c1-8c3e-4505-8cf4-491433a03505")
+		)
+		(instances
+			(project "VOL-PGA4311"
+				(path "/ce2a4344-2b01-421e-91e0-5ddef6c02a11/c99840f5-2913-4882-a5c0-874c11f1ac4b"
+					(reference "R609")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "OHDSP_V1_Symbols:R")
+		(at 193.04 214.63 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "dce5cd05-4925-4be9-a654-76e9828fee79")
+		(property "Reference" "R610"
+			(at 191.14 214.63 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10K"
+			(at 193.04 214.63 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "OHDSP-Passives:R_0603_1608Metric"
+			(at 193.04 214.63 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" ""
+			(at 193.04 214.63 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" ""
+			(at 193.04 214.63 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "MPN" "RC0603FR-0710KL"
+			(at 193.04 214.63 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "fcb5de52-b7fa-4e91-a97a-f93d3bfa86f2")
+		)
+		(pin "2"
+			(uuid "b1c99e4e-2728-4e60-93de-0ff373cccaa0")
+		)
+		(instances
+			(project "VOL-PGA4311"
+				(path "/ce2a4344-2b01-421e-91e0-5ddef6c02a11/c99840f5-2913-4882-a5c0-874c11f1ac4b"
+					(reference "R610")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "OHDSP_V1_Symbols:C")
+		(at 203.2 215.9 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a8979d8f-7ee2-45e7-96fa-042489e3bca0")
+		(property "Reference" "C606"
+			(at 205.832 214.63 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10nF/50V X7R"
+			(at 205.832 217.17 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "OHDSP-Passives:C_0603_1608Metric"
+			(at 203.2 215.9 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" ""
+			(at 203.2 215.9 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" ""
+			(at 203.2 215.9 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "MPN" "CC0603KRX7R9BB103"
+			(at 203.2 215.9 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "fb4b9918-b2b9-4c89-ac36-fa03f32a0106")
+		)
+		(pin "2"
+			(uuid "d06c389a-9bc2-4fac-a8c5-08d164ae69e7")
+		)
+		(instances
+			(project "VOL-PGA4311"
+				(path "/ce2a4344-2b01-421e-91e0-5ddef6c02a11/c99840f5-2913-4882-a5c0-874c11f1ac4b"
+					(reference "C606")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "OHDSP_PWR_V10:+9VA")
+		(at 193.04 193.04 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "a1d08617-efec-4cdf-bf5e-f0822faeac6c")
+		(property "Reference" "#PWR6018"
+			(at 195.58 190.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "+9VA"
+			(at 193.04 189.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 193.04 193.04 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" ""
+			(at 193.04 193.04 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" "power-flag symbol"
+			(at 193.04 193.04 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "f53da368-73ab-4bdf-b1d0-31fd4c5456eb")
+		)
+		(instances
+			(project "VOL-PGA4311"
+				(path "/ce2a4344-2b01-421e-91e0-5ddef6c02a11/c99840f5-2913-4882-a5c0-874c11f1ac4b"
+					(reference "#PWR6018")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 193.04 205.74)
+			(xy 193.04 207.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2c193b71-2433-41b8-9576-7218ec784ae1")
+	)
+	(wire
+		(pts
+			(xy 193.04 207.01)
+			(xy 193.04 208.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b4a36f71-9b53-4dcc-8bb4-87e2837cee2b")
+	)
+	(wire
+		(pts
+			(xy 193.04 207.01)
+			(xy 203.2 207.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cc936d40-daf2-4335-8f6e-3360aaa76599")
+	)
+	(wire
+		(pts
+			(xy 203.2 207.01)
+			(xy 241.3 207.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9a5b8634-b187-4153-84ab-a90937410073")
+	)
+	(label "VIN_SENSE"
+		(at 241.3 207.01 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "ffa088b9-7650-4d95-ab26-6a21ae50849c")
+	)
+	(wire
+		(pts
+			(xy 203.2 207.01)
+			(xy 203.2 210.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3d04178d-c5dd-40bf-b3c1-42350e9d4208")
+	)
+	(wire
+		(pts
+			(xy 193.04 220.98)
+			(xy 203.2 220.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ff7a22a9-cd46-40a7-bb36-1a54984d7819")
+	)
+	(symbol
+		(lib_id "OHDSP_PWR_V10:GND")
+		(at 193.04 220.98 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "fefac692-2d88-4a55-a4c5-acb8092d133b")
+		(property "Reference" "#PWR6019"
+			(at 195.58 218.44 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "GND"
+			(at 193.04 224.68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 193.04 220.98 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" ""
+			(at 193.04 220.98 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" "GROUND power-flag symbol"
+			(at 193.04 220.98 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "4e1c9428-63b3-46f1-84fd-31e7c5e2117a")
+		)
+		(instances
+			(project "VOL-PGA4311"
+				(path "/ce2a4344-2b01-421e-91e0-5ddef6c02a11/c99840f5-2913-4882-a5c0-874c11f1ac4b"
+					(reference "#PWR6019")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(text "Debug UART"
+		(exclude_from_sim no)
+		(at 342.9 97.79 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left bottom)
+		)
+		(uuid "ccaeb275-ab7a-467b-81c7-a22c1a945ad3")
+	)
+	(symbol
+		(lib_id "OHDSP_V1_Symbols:CONN_3x1")
+		(at 365.76 109.22 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "2e0a2623-ae91-43fd-86f2-75d83d5e1ad1")
+		(property "Reference" "J602"
+			(at 363.22 102.87 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "DEBUG UART"
+			(at 363.22 104.77 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "OHDSP-V1-Footprints:CONN_SIL_3"
+			(at 365.76 109.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" ""
+			(at 365.76 109.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" ""
+			(at 365.76 109.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "MPN" "3-way 2.54 mm header"
+			(at 365.76 109.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "b02d7f30-d104-4158-add6-57e8d0f29504")
+		)
+		(pin "2"
+			(uuid "d09dc2b6-6885-41c4-bdc8-86f9b1953cd6")
 		)
 		(pin "3"
-			(uuid "a8aad1ee-e277-475f-9d4c-5b0955146294")
+			(uuid "dd316478-c312-4a90-b938-3869fa5a8d2e")
 		)
 		(instances
 			(project "VOL-PGA4311"
@@ -9251,18 +8669,29 @@
 	)
 	(wire
 		(pts
-			(xy 306.07 38.1)
-			(xy 303.53 38.1)
+			(xy 347.98 109.22)
+			(xy 365.76 109.22)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "5be5c4dc-4b26-458e-9222-0e5b51a46739")
+		(uuid "7032f4ca-a85f-4479-8837-bf40fa747c39")
+	)
+	(wire
+		(pts
+			(xy 347.98 109.22)
+			(xy 347.98 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6cdedcc6-867d-4e5e-8f86-5f1a44ea2583")
 	)
 	(symbol
 		(lib_id "OHDSP_PWR_V10:GND")
-		(at 303.53 38.1 270)
+		(at 347.98 119.38 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9270,9 +8699,9 @@
 		(on_board no)
 		(in_pos_files no)
 		(dnp no)
-		(uuid "11656ab8-7bfd-484e-9538-2a033410bf06")
-		(property "Reference" "#PWR089"
-			(at 306.07 35.56 0)
+		(uuid "38b6e343-9ddd-40f1-bdac-c5ca732325a4")
+		(property "Reference" "#PWR6020"
+			(at 350.52 116.84 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -9284,18 +8713,17 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 300.53 38.1 90)
+			(at 347.98 123.08 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
 			)
 		)
 		(property "Footprint" ""
-			(at 303.53 38.1 0)
+			(at 347.98 119.38 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -9307,7 +8735,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 303.53 38.1 0)
+			(at 347.98 119.38 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -9319,7 +8747,7 @@
 			)
 		)
 		(property "Description" "GROUND power-flag symbol"
-			(at 303.53 38.1 0)
+			(at 347.98 119.38 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -9331,12 +8759,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "900c52e5-958e-49c1-924f-a44d8eefd491")
+			(uuid "ca3500d3-af7a-4073-9cf2-564a588fb330")
 		)
 		(instances
 			(project "VOL-PGA4311"
 				(path "/ce2a4344-2b01-421e-91e0-5ddef6c02a11/c99840f5-2913-4882-a5c0-874c11f1ac4b"
-					(reference "#PWR089")
+					(reference "#PWR6020")
 					(unit 1)
 				)
 			)
@@ -9344,58 +8772,153 @@
 	)
 	(wire
 		(pts
-			(xy 306.07 40.64)
-			(xy 303.53 40.64)
+			(xy 350.52 111.76)
+			(xy 365.76 111.76)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "4cd1e937-27d2-4795-88ae-bd555ab0e2d7")
+		(uuid "a26a5373-9252-4361-99e2-a1a9cfb631d7")
 	)
 	(label "DBG_TX"
-		(at 303.53 40.64 180)
+		(at 350.52 111.76 0)
 		(effects
 			(font
 				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "4e97aa4b-cec0-4b66-a060-3405b313912f")
-	)
-	(wire
-		(pts
-			(xy 306.07 43.18)
-			(xy 303.53 43.18)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a7c944f4-0115-4219-b3b7-e49f20d23f97")
-	)
-	(label "DBG_RX"
-		(at 303.53 43.18 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "076d05d7-181c-4f7b-a31e-2cd00582b8a1")
-	)
-	(text "CONTROLLER"
-		(exclude_from_sim no)
-		(at 15 18 0)
-		(effects
-			(font
-				(size 3 3)
-				(thickness 0.3)
-				(bold yes)
 			)
 			(justify left bottom)
 		)
-		(uuid "9f32ff14-cce1-47ea-ac01-1b04738a1ed4")
+		(uuid "a1fa61e7-2895-49af-b8aa-8ff31ea113ec")
+	)
+	(wire
+		(pts
+			(xy 350.52 114.3)
+			(xy 365.76 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b6e45274-8c78-42aa-ba5d-4fd36ab3b4c5")
+	)
+	(label "DBG_RX"
+		(at 350.52 114.3 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "27bf11c9-7596-490f-a491-9d8beb933fb3")
+	)
+	(junction
+		(at 106.68 55.88)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ef653277-da1f-4ce0-995e-0675f2ad7b09")
+	)
+	(junction
+		(at 45.72 195.58)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "07545935-3ee9-4da2-a2b9-fa2b1ba23474")
+	)
+	(junction
+		(at 45.72 205.74)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d5c67803-8c08-4307-8dd5-4899d2e00a2a")
+	)
+	(junction
+		(at 63.5 205.74)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "97c86013-5803-43fe-af4c-ac3d4f5c29bb")
+	)
+	(junction
+		(at 63.5 195.58)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "88b9cdd8-1ee8-4601-bcaa-ec7c1a1b9f3e")
+	)
+	(junction
+		(at 81.28 205.74)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "bd0827fa-457d-4f77-ad2d-f2552ba1defe")
+	)
+	(junction
+		(at 81.28 195.58)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5578cff1-ba54-4d6a-a48d-89544eb78f71")
+	)
+	(junction
+		(at 347.98 68.58)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "083fc6fd-1cb9-435c-a807-e1fd9960e206")
+	)
+	(junction
+		(at 347.98 73.66)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "58f7eaba-c349-4cc1-a352-d9a144b061b7")
+	)
+	(junction
+		(at 209.55 76.2)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "589d6c8e-38f0-4f82-a73b-e7b731066eac")
+	)
+	(junction
+		(at 175.26 81.28)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "fa08a7a4-66be-4c40-bdf5-782492e0d350")
+	)
+	(junction
+		(at 209.55 109.22)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c088ba4b-f3f9-4156-b3ae-11e3d6ea2ba0")
+	)
+	(junction
+		(at 193.04 142.24)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "df8ccc84-092d-4561-b024-e12aa1f92afd")
+	)
+	(junction
+		(at 200.66 144.78)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8a58dd1a-d66c-44af-83da-3909921d6b2f")
+	)
+	(junction
+		(at 196.85 128.27)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a9eb01d9-9a1f-4312-8663-770cb5b79d5f")
+	)
+	(junction
+		(at 193.04 220.98)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f0e8c1eb-4547-49f2-855f-9e8a064322a5")
+	)
+	(junction
+		(at 193.04 207.01)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "db1976b1-c730-4d46-a329-1bda32575706")
+	)
+	(junction
+		(at 203.2 207.01)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8b5cd09e-d94f-42a5-9134-4093f90035b7")
 	)
 	(embedded_fonts no)
 )

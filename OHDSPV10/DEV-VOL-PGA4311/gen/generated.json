@@ -1,10 +1,10 @@
 {
- "KiCad-Project/Audio_12.kicad_sch": "ecc617c606b71534d8f11bcbb1a837a064e89669da65de85f15bcdb2f56657ad",
- "KiCad-Project/Audio_34.kicad_sch": "8f7f968f05fd6c5356af29be8f76887c27db42cdd03bfa6cec526029d49534b3",
- "KiCad-Project/Audio_IO.kicad_sch": "7fe2d7ae732d1aee3aca4e8f7cdc78a7a898b66657f06091f24a710fbf878fbb",
- "KiCad-Project/Controller.kicad_sch": "caeafca5a5b73fa4cb6d528c51ca76e381478e36cff48df0240a642a45c7f39e",
- "KiCad-Project/Interface.kicad_sch": "8aa9a35dbae99c922aad00df609794e8ec27f09571fa79c017272d5129c6920d",
- "KiCad-Project/Monitor.kicad_sch": "629714b8f319a18bf703ef7e27492eae2e1e9e6710ff4442bdd945c956882dac",
- "KiCad-Project/Power.kicad_sch": "31b2e9c0b345d87d679a170fb2f9b9eda3bd18ac0aef36129753919d414117ba",
+ "KiCad-Project/Audio_12.kicad_sch": "82e819588681575fa62ec52fb4554faac5e4afd21235cf15e543476127fcd6d4",
+ "KiCad-Project/Audio_34.kicad_sch": "a82407b689398918c9d841175d3f628b606b64e97d1a8d2c21964859059fee0b",
+ "KiCad-Project/Audio_IO.kicad_sch": "fa249f1fad0a79cbbfaa36467b26e73dc08933ae0fcd4f09261b82288283ae62",
+ "KiCad-Project/Controller.kicad_sch": "aa0f505ff5bf91809469f46f5b62ad893e6347470ebcb74e79efbdadcba41d16",
+ "KiCad-Project/Interface.kicad_sch": "400b1a99b028600c1998bd28695c1470f294de24c927307448242355fb04533e",
+ "KiCad-Project/Monitor.kicad_sch": "9d71eb385469d84d029ed0a1e6e841890875fddd40df5f307540976af506f14c",
+ "KiCad-Project/Power.kicad_sch": "f0e0fabd0b62ba7f47e89d15f2bdba3857e564a16bd9487e76f551084010a00b",
  "KiCad-Project/VOL-PGA4311.kicad_sch": "f2ac26c7eff1280400e5e2f481ea0a8a394cf9e53a03dbeed94628e6f522ae64"
 }

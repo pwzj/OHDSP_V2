@@ -5,7 +5,7 @@ Last updated 2026-12-24.
 ## 1. Where things are
 
 - Board folder `OHDSPV10/DEV-VOL-PGA4311/`, project `KiCad-Project/VOL-PGA4311.kicad_pro`.
-- Branch `claude/volume-control-dac-board-5ed0ba`. Commit or push only when asked.
+- The first version is merged into `main`. The redrawn schematic is on branch `claude/volume-control-schematic-tidy`. Commit or push only when asked.
 - New library parts came from `tools/kicad-gen/addstock_volume.py`. It has already been run.
 
 ## 2. Phase
@@ -24,12 +24,15 @@ Last updated 2026-12-24.
 | Monitor | 7xx | `monitor.py` |
 | Interface | 8xx | `interface.py` |
 
-Last check: ERC 0/0, no split or merged nets, `gen/check_design.py` passes, PCB 0 errors with 0 differences from the schematic.
+The sheets are drawn in the V1 style with `gen/draw.py`: every part and wire has a position in the script. The redraw changed no part, value or net, so the PCB still matches.
+
+Last check: ERC 0/0, `lint.py` 0 faults, no split or merged nets, `gen/check_design.py` passes, PCB 0 errors with 0 differences from the schematic.
 
 ## 4. Checks
 
 ```sh
 sh gen/check.sh                 # ERC and nets
+python gen/lint.py KiCad-Project/*.kicad_sch   # overlapping text, sideways power symbols
 python gen/check_design.py      # pins, audio path, voltages, footprints
 sh pcb/drc.sh KiCad-Project/VOL-PGA4311.kicad_pcb
 ```

@@ -88,6 +88,16 @@ def new_sheet(name, power_nets=('GND',), global_nets=()):
     return sh
 
 
+def new_drawing(name, power_nets=('GND',), global_nets=(), paper='A3'):
+    """Like new_sheet, but the script places everything itself (see draw.py)."""
+    from draw import Drawing
+    if name not in [s for s, _ in board.SHEETS]:
+        raise SystemExit(f'{name} is not in board.SHEETS (gen/board.py)')
+    sh = Drawing(lib(), board.BOARD, f"/{stable_uuid('root')}/{stable_uuid('sheet:' + name)}", board.POWER_LIB, paper)
+    sh.power_nets, sh.global_nets = set(power_nets), set(global_nets)
+    return sh
+
+
 def title_block(page_title):
     from sx import Q
     return ['title_block', ['title', Q(page_title)], ['date', Q(datetime.date.today().isoformat())],
@@ -104,6 +114,12 @@ def finish(sh, name):
     t = loads(open(path, encoding='utf8').read())[0]
     i = [n for n, c in enumerate(t) if isinstance(c, list) and c[0] == 'paper'][0]
     t.insert(i + 1, title_block(f'{board.TITLE} - {name}'))
+    # every part keeps its UUID when a sheet is redrawn: KiCad links the PCB footprints to the symbols through it
+    from sx import Q, kid, kids
+    for it in kids(t, 'symbol'):
+        ref = next(p[2] for p in kids(it, 'property') if p[1] == 'Reference')
+        if not ref.startswith('#'):
+            kid(it, 'uuid')[1] = Q(stable_uuid('symbol:' + ref))
     with open(path, 'w', encoding='utf8', newline='\n') as fh:
         fh.write(dumps(t) + '\n')
     record(path)
