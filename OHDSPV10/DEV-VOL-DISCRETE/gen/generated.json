@@ -1,0 +1,10 @@
+{
+ "KiCad-Project/Audio_IO.kicad_sch": "baceb5133afa3ef2bf929d51a1a94b02a411c7863a99ed524892f778e5aaf3fa",
+ "KiCad-Project/Channel_1.kicad_sch": "f22fd9aa968bf02e430a4ac8b5784ae271fc70ac8c83a319d8718ad1941592fe",
+ "KiCad-Project/Channel_2.kicad_sch": "32de69052b06ee5def16fe83478973c31acd968cdacba0401079b7acfaa75ddd",
+ "KiCad-Project/Controller.kicad_sch": "c67ef2905cbacee0702fb7474797af4ca26e73c770ce8c7b3006e28fa4c2e96a",
+ "KiCad-Project/Interface.kicad_sch": "3c91bd002a9be6bfdae50b1a90a3d69e8fe36dbbb56af0df01625910ac4e1bd5",
+ "KiCad-Project/Monitor.kicad_sch": "27c7a91765f679650c7a95ea123521e144c4c7ebed6648b0b304cc5cb4163b94",
+ "KiCad-Project/Power.kicad_sch": "1aa38259554a6f4a615e1f9453cb927216a88a4f6f558ac6551d979affebf982",
+ "KiCad-Project/VOL-DISCRETE.kicad_sch": "f27ecaa7cc616f172d268eb0795013570b187f3e13b24346d084e64848421a8d"
+}

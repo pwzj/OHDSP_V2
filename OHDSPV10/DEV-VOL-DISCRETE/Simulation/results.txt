@@ -1,0 +1,49 @@
+GAIN  code 0: 0.020 dB. Steps 0.412 to 0.588 dB. Error relative to code 0: -0.029 to +0.101 dB
+      SPICE against the formula in values.py: 0.0000 dB worst difference
+      mute: -157 dB at 1 kHz, -131 dB at 20 kHz (no board leakage modelled)
+FREQ     0.0 dB: 20 Hz -0.001, 20 kHz -0.015 dB, peak +0.000 dB, -3 dB at 300 kHz
+FREQ    -0.5 dB: 20 Hz -0.001, 20 kHz -0.015 dB, peak +0.000 dB, -3 dB at 300 kHz
+FREQ    -9.5 dB: 20 Hz -0.001, 20 kHz -0.015 dB, peak +0.000 dB, -3 dB at 300 kHz
+FREQ   -10.0 dB: 20 Hz -0.001, 20 kHz -0.014 dB, peak +0.000 dB, -3 dB at 300 kHz
+FREQ   -30.0 dB: 20 Hz -0.001, 20 kHz -0.014 dB, peak +0.000 dB, -3 dB at 300 kHz
+FREQ   -59.5 dB: 20 Hz -0.001, 20 kHz -0.015 dB, peak +0.000 dB, -3 dB at 300 kHz
+NOISE   0.0 dB: 1.70 uV rms, 20 Hz - 20 kHz
+NOISE  -5.0 dB: 1.53 uV rms, 20 Hz - 20 kHz
+NOISE  -9.5 dB: 1.46 uV rms, 20 Hz - 20 kHz
+NOISE -10.0 dB: 1.00 uV rms, 20 Hz - 20 kHz
+NOISE -20.0 dB: 0.86 uV rms, 20 Hz - 20 kHz
+NOISE -30.0 dB: 0.83 uV rms, 20 Hz - 20 kHz
+NOISE -40.0 dB: 0.82 uV rms, 20 Hz - 20 kHz
+NOISE -59.5 dB: 0.82 uV rms, 20 Hz - 20 kHz
+NOISE     mute: 0.82 uV rms, 20 Hz - 20 kHz
+THD      0.0 dB, 1.4 V peak in, switch model: 0.000032 % (-130 dB)
+THD      0.0 dB, 1.4 V peak in, constant Ron (numerical floor): 0.000000 % (-247 dB)
+THD      0.0 dB, 2.1 V peak in, switch model: 0.000048 % (-126 dB)
+THD      0.0 dB, 2.1 V peak in, constant Ron (numerical floor): 0.000000 % (-238 dB)
+THD     -4.5 dB, 1.4 V peak in, switch model: 0.000021 % (-134 dB)
+THD     -4.5 dB, 1.4 V peak in, constant Ron (numerical floor): 0.000000 % (-226 dB)
+THD     -4.5 dB, 2.1 V peak in, switch model: 0.000031 % (-130 dB)
+THD     -4.5 dB, 2.1 V peak in, constant Ron (numerical floor): 0.000000 % (-227 dB)
+THD     -9.5 dB, 1.4 V peak in, switch model: 0.000012 % (-138 dB)
+THD     -9.5 dB, 1.4 V peak in, constant Ron (numerical floor): 0.000000 % (-231 dB)
+THD     -9.5 dB, 2.1 V peak in, switch model: 0.000019 % (-135 dB)
+THD     -9.5 dB, 2.1 V peak in, constant Ron (numerical floor): 0.000000 % (-226 dB)
+THD    -20.0 dB, 1.4 V peak in, switch model: 0.000004 % (-147 dB)
+THD    -20.0 dB, 1.4 V peak in, constant Ron (numerical floor): 0.000000 % (-238 dB)
+THD    -20.0 dB, 2.1 V peak in, switch model: 0.000006 % (-144 dB)
+THD    -20.0 dB, 2.1 V peak in, constant Ron (numerical floor): 0.000000 % (-229 dB)
+STEP  peak: 238 half-dB steps, both stages switched together. Largest excursion beyond the two levels 254.18 mV (20>19); largest in the audio band about 8920.6 uV (20>19); largest level change 81.447 mV; settled within 4.4 us
+      audio band, median 42 uV and worst 2895 uV for ordinary steps; worst 8921 uV where the 10 dB range changes
+      mute 60>120: excursion 90.44 mV, level change 44.470 mV
+      mute 120>60: excursion 97.61 mV, level change 44.470 mV
+      mute 0>120: excursion 41.01 mV, level change 1402.762 mV
+      mute 120>0: excursion 158.45 mV, level change 1402.762 mV
+STEP  quiet: 238 half-dB steps, both stages switched together. Largest excursion beyond the two levels 83.26 mV (20>19); largest in the audio band about 2925.6 uV (20>19); largest level change 0.069 mV; settled within 4.8 us
+      audio band, median 19 uV and worst 1210 uV for ordinary steps; worst 2926 uV where the 10 dB range changes
+      mute 60>120: excursion 100.86 mV, level change 0.016 mV
+      mute 120>60: excursion 101.82 mV, level change 0.016 mV
+      mute 0>120: excursion 197.04 mV, level change 0.493 mV
+      mute 120>0: excursion 183.18 mV, level change 0.493 mV
+SPREAD 400 random legs, 0.1 % resistors, Ron 5 to 9 ohm: worst error 0.124 dB, steps 0.412 to 0.591 dB, mismatch between two legs 0.018 dB typical, 0.044 dB worst
+NGSPICE MESSAGES
+  stderr Warning: can't find the initialization file spinit.

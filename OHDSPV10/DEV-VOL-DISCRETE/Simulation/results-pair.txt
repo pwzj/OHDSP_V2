@@ -1,0 +1,17 @@
+NOISE    0.0 dB: 2.40 uV rms differential, 20 Hz - 20 kHz
+NOISE  -10.0 dB: 1.42 uV rms differential, 20 Hz - 20 kHz
+NOISE  -20.0 dB: 1.22 uV rms differential, 20 Hz - 20 kHz
+THD      0.0 dB, 1.4 V peak per leg: 0.0000000 % (-193 dB), switches only
+THD      0.0 dB, 2.1 V peak per leg: 0.0000001 % (-186 dB), switches only
+THD     -9.5 dB, 1.4 V peak per leg: 0.0000000 % (-212 dB), switches only
+THD     -9.5 dB, 2.1 V peak per leg: 0.0000000 % (-205 dB), switches only
+STEP  signal at its peak, +/-1.4 V, ordinary steps: audio band median 131 uV, worst 4101 uV (2>1, level change 162941 uV); largest excursion 6.06 mV
+STEP  signal at its peak, +/-1.4 V, 10 dB range changes: audio band median 125 uV, worst 712 uV (19>20, level change 48815 uV); largest excursion 242.51 mV
+STEP  within 50 mV of a zero crossing, ordinary steps: audio band median 4 uV, worst 202 uV (4>3, level change 4785 uV); largest excursion 1.90 mV
+STEP  within 50 mV of a zero crossing, 10 dB range changes: audio band median 61 uV, worst 95 uV (59>60, level change 179 uV); largest excursion 10.54 mV
+STEP  no signal, ordinary steps: audio band median 1 uV, worst 83 uV (11>12, level change 0 uV); largest excursion 2.35 mV
+STEP  no signal, 10 dB range changes: audio band median 64 uV, worst 89 uV (59>60, level change 0 uV); largest excursion 7.53 mV
+QUIET 8 sets of parts, legs sharing chips: audio band median 37 uV, worst 179 uV
+QUIET 8 sets of parts, legs in separate chips: audio band median 109 uV, worst 739 uV
+NGSPICE MESSAGES
+  stderr Warning: can't find the initialization file spinit.

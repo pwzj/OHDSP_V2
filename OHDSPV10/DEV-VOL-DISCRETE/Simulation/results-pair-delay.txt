@@ -1,0 +1,21 @@
+Steps across a 10 dB range change, +/-1.4 V on the legs. Worst of all ranges and 3 sets of parts
+coarse 0.00 us after fine, quieter: excursion  217.6 mV, audio band   7.72 mV
+coarse 0.00 us after fine,  louder: excursion  691.5 mV, audio band  24.28 mV
+coarse 0.10 us after fine, quieter: excursion  146.1 mV, audio band   4.95 mV
+coarse 0.10 us after fine,  louder: excursion  499.0 mV, audio band  17.30 mV
+coarse 0.20 us after fine, quieter: excursion  193.8 mV, audio band   0.71 mV
+coarse 0.20 us after fine,  louder: excursion  342.6 mV, audio band  11.36 mV
+coarse 0.30 us after fine, quieter: excursion  398.3 mV, audio band   5.26 mV
+coarse 0.30 us after fine,  louder: excursion  223.1 mV, audio band   6.38 mV
+coarse 0.40 us after fine, quieter: excursion  600.3 mV, audio band  10.97 mV
+coarse 0.40 us after fine,  louder: excursion  216.1 mV, audio band   2.07 mV
+coarse 0.45 us after fine, quieter: excursion  703.1 mV, audio band  14.08 mV
+coarse 0.45 us after fine,  louder: excursion  247.8 mV, audio band   0.44 mV
+coarse 0.50 us after fine, quieter: excursion  802.1 mV, audio band  17.32 mV
+coarse 0.50 us after fine,  louder: excursion  278.0 mV, audio band   2.31 mV
+coarse 0.70 us after fine, quieter: excursion 1144.6 mV, audio band  30.95 mV
+coarse 0.70 us after fine,  louder: excursion  380.7 mV, audio band   9.05 mV
+coarse 1.00 us after fine, quieter: excursion 1488.2 mV, audio band  52.76 mV
+coarse 1.00 us after fine,  louder: excursion  483.0 mV, audio band  17.92 mV
+coarse 2.00 us after fine, quieter: excursion 1836.8 mV, audio band 128.70 mV
+coarse 2.00 us after fine,  louder: excursion  583.4 mV, audio band  44.28 mV

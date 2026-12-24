@@ -1,0 +1,355 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "611d1097-77ff-4240-998e-48bf363c85ac")
+	(paper "A3")
+	(title_block
+		(title "OHDSP V10 Discrete Volume Control")
+		(date "2026-12-24")
+		(rev "A")
+		(company "OHDSP")
+	)
+	(lib_symbols)
+	(sheet
+		(at 30.48 45.72)
+		(size 41.91 40.64)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "a97ab6e1-50ef-485a-aaf5-ac03d1ae35e0")
+		(property "Sheetname" "Power"
+			(at 30.48 45.01 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Power.kicad_sch"
+			(at 30.48 86.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "VOL-DISCRETE"
+				(path "/611d1097-77ff-4240-998e-48bf363c85ac"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 119.38000000000001 45.72)
+		(size 41.91 40.64)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "25285d8e-4b7a-4851-aa29-5235847dbcf7")
+		(property "Sheetname" "Channel_1"
+			(at 119.38000000000001 45.01 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Channel_1.kicad_sch"
+			(at 119.38000000000001 86.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "VOL-DISCRETE"
+				(path "/611d1097-77ff-4240-998e-48bf363c85ac"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 208.28 45.72)
+		(size 41.91 40.64)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "11095f9b-21ee-4728-8b23-ee9914852c98")
+		(property "Sheetname" "Channel_2"
+			(at 208.28 45.01 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Channel_2.kicad_sch"
+			(at 208.28 86.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "VOL-DISCRETE"
+				(path "/611d1097-77ff-4240-998e-48bf363c85ac"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 297.18000000000006 45.72)
+		(size 41.91 40.64)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "33a7d459-2de5-4572-9b1b-7fd5148ef677")
+		(property "Sheetname" "Audio_IO"
+			(at 297.18000000000006 45.01 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Audio_IO.kicad_sch"
+			(at 297.18000000000006 86.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "VOL-DISCRETE"
+				(path "/611d1097-77ff-4240-998e-48bf363c85ac"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 30.48 104.14)
+		(size 41.91 40.64)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "7a867ebe-8267-4c1a-9995-5d11850708e3")
+		(property "Sheetname" "Controller"
+			(at 30.48 103.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Controller.kicad_sch"
+			(at 30.48 145.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "VOL-DISCRETE"
+				(path "/611d1097-77ff-4240-998e-48bf363c85ac"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 119.38000000000001 104.14)
+		(size 41.91 40.64)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "b235c23d-c5e5-464d-b40f-d6edbc89f50d")
+		(property "Sheetname" "Monitor"
+			(at 119.38000000000001 103.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Monitor.kicad_sch"
+			(at 119.38000000000001 145.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "VOL-DISCRETE"
+				(path "/611d1097-77ff-4240-998e-48bf363c85ac"
+					(page "7")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 208.28 104.14)
+		(size 41.91 40.64)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "ee414e8c-1568-4fda-9be0-fd8173888613")
+		(property "Sheetname" "Interface"
+			(at 208.28 103.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Interface.kicad_sch"
+			(at 208.28 145.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "VOL-DISCRETE"
+				(path "/611d1097-77ff-4240-998e-48bf363c85ac"
+					(page "8")
+				)
+			)
+		)
+	)
+	(text "OHDSP V10 Discrete Volume Control"
+		(exclude_from_sim no)
+		(at 15 18 0)
+		(effects
+			(font
+				(size 3 3)
+				(thickness 0.3)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "b78ff885-ac0e-4230-8c50-70da096f25b4")
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
